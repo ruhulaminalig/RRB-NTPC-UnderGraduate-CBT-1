@@ -8,7 +8,7 @@
 | [NINE-DAY-SCHEDULE.md](./NINE-DAY-SCHEDULE.md) | Nine-day rotation programme, 30 December 2026 to 7 January 2027: round procedure, mastery gates, daily structure, adjustment rules and examination-day provisions |
 | [PAPERS-ANALYSIS.md](./PAPERS-ANALYSIS.md) | QMaths UG 2025 English papers: full 32-set conversion report, Set 1 audit, classified topic means per paper and syllabus changes made |
 | [papers/SET-01-ENGLISH.md](./papers/SET-01-ENGLISH.md) | Set 1 converted in full (GA 40 + Maths 30 + Reasoning 30), syllabus-tagged, answer keys audited against the PDF file |
-| [papers/2025-EN/INDEX.md](./papers/2025-EN/INDEX.md) | All 32 CEN 07/2025 sets (3,200 questions) converted from `RRB-NTPC-UG-2025-EN-All-Papers.pdf`, one file per set per section, with printed answer keys and PDF page citations |
+| [papers/2025-EN/INDEX.md](./papers/2025-EN/INDEX.md) | All 32 CEN 07/2025 sets (3,200 questions) converted from `RRB-NTPC-UG-2025-EN-All-Papers.pdf`, one file per set per section, with printed answer keys |
 
 **Method:** No mock tests. One question at a time in fixed rotation — Mathematics, Reasoning, General Awareness — with the related concept family and one unaided variant completed before proceeding. Each round is issued as three files (`ROUND-<n>-MATHS.md`, `ROUND-<n>-REASONING.md`, `ROUND-<n>-GK.md`) on request, drawn from the converted CEN 07/2025 papers at Undergraduate level.
 
