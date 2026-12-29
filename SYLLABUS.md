@@ -1,107 +1,218 @@
-# RRB NTPC Undergraduate (CEN 07/2026) — CBT-1 Syllabus
+# RRB NTPC Undergraduate — CEN 07/2026
+## CBT-1 Syllabus
 
-### Exam: 8 January 2027 · How to study it: [9-Day Rotation Schedule](./NINE-DAY-SCHEDULE.md)
-
-> **No mocks.** Study method for this plan: one question at a time, in rotation
-> **Maths → Reasoning → GK → Maths…** — solve it, master its *related family*,
-> then move. This file is the ordered ladder for that rotation.
->
-> **Built from (29 Dec 2026):** official CEN 07/2026 Para 13.1 · UG CBT-1 2025 shift analyses (Aug–Sep 2025, the last Undergraduate cycle) · Graduate CBT-1 23–24 Dec 2026 analyses (same pattern, days ago) · **YouTube teacher transcripts** listed in §8 (Pawan Rao, Namu Ma'am, Sudhir Sir, Bhawani Sir, Anant Sir, Testbook) — paraphrased findings, cross-checked against written shift analyses. Counts vary by shift; use the *ranking*, not any single shift's number.
+**Examination date:** 8 January 2027
+**Companion document:** [Nine-Day Rotation Schedule](./NINE-DAY-SCHEDULE.md)
 
 ---
 
-## 1. Pattern & what the Undergraduate paper actually looks like
+## 1. Purpose and Application
 
-| Item | Detail |
+This document specifies the complete syllabus for the First Stage Computer-Based Test (CBT-1) under Centralised Employment Notice (CEN) No. 07/2026, Non-Technical Popular Categories (Under Graduate). Topics are presented in order of indicative frequency in recent CBT-1 papers and are to be studied through the rotation method defined in the companion schedule: one question, its related concept family, and one unaided variant, before proceeding to the next subject.
+
+Indicative question counts are ranges compiled from multiple shift analyses of the 2025 Undergraduate cycle and the December 2026 Graduate cycle. Counts vary by shift and classification practice; ranges are therefore indicative and are not additive.
+
+## 2. Examination Pattern
+
+| Particular | Specification |
 |---|---|
-| CBT-1 | **100 Qs · 100 marks · 90 min** (120 min eligible PwBD). GA 40 · Maths 30 · Reasoning 30 (indicative split) |
-| Marking | +1 correct · **−1/3 wrong** · 0 skipped |
-| Nature | Screening; normalised score shortlists 15× vacancies per RRB for CBT-2 |
-| UG 2025 reality check | **Reasoning easiest/most scoring** (good attempts ~25–30); Maths easy-to-moderate but calculative (~20–27); **GA toughest** (~20–28 good attempts, moderate-to-tough). In Anant Sir's 3-lakh-student UG-2025 data, *zero* candidates scored 40/40 in GA and only ~113 scored >30/40 — GA separates ranks precisely because nobody maxes it |
+| Notice | CEN No. 07/2026 — NTPC (Under Graduate), 1,688 posts |
+| Posts | Commercial cum Ticket Clerk; Junior Clerk cum Typist; Accounts Clerk cum Typist; Trains Clerk |
+| Stage | CBT-1 (screening) |
+| Total questions and marks | 100 questions, 100 marks |
+| Duration | 90 minutes (120 minutes for eligible PwBD candidates using a scribe) |
+| Section distribution (indicative) | General Awareness — 40; Mathematics — 30; General Intelligence and Reasoning — 30 |
+| Marking | +1 for a correct answer; −1/3 for an incorrect answer; 0 for an unattempted question |
+| Standard | Prescribed educational standard for the posts; Mathematics and Science at Class 10 level in practice |
+| Shortlisting | Normalised CBT-1 marks shortlist candidates for CBT-2 at 15 times the community-wise vacancies of the respective Board |
+| Minimum qualifying marks | UR/EWS 40%; OBC (Non-Creamy Layer)/SC 30%; ST 25% |
 
-**Teacher consensus (all UG analyses agree):** same pattern every shift since 7 Aug 2025; Maths = arithmetic + formula-direct advanced; Reasoning = direct pattern questions; GA = in-depth current affairs (10–12 Q) + static GK that repeats from **SSC + Railway PYQs of last ~5 years**.
+Observed difficulty in the most recent Undergraduate cycle: Reasoning — easy to moderate; Mathematics — easy to moderate, calculative; General Awareness — moderate to moderately difficult. General Awareness carries the widest score range and therefore has a decisive influence on normalised merit.
 
----
+## 3. Priority Classification
 
-## 2. The Rotation Ladders — importance order per subject
-
-Each ladder rung = one “question family”. In rotation you take the next unfinished rung of each subject. Tick a rung only when its *mastery gate* (§2.4) is passed.
-
-### 2.1 MATHEMATICS ladder (M1–M16)
-
-| Rung | Chapter / type | Why this rank (UG evidence) |
-|---|---|---|
-| **M1** | Simplification (BODMAS), Number System — divisibility, unit digit, remainders | 3–4 Q/shift in UG analyses; base of every calculation |
-| **M2** | Percentage incl. **election-based %**, %↔fraction equivalents | 2–4 Q; teachers drill fraction equivalents for speed |
-| **M3** | Ratio & Proportion + **Partnership** | 2–3 Q; partnership flagged “tricky” in UG shifts |
-| **M4** | Average — incl. **consecutive odd/even numbers (average = middle value)** | 2–4 Q; Sudhir Sir: consecutive odd/even average comes *every shift* |
-| **M5** | Profit, Loss & Discount | 2–3 Q; “tricky” P&L type reported in UG |
-| **M6** | SI & CI — incl. mixed SI+CI, half-yearly | 1–3 Q |
-| **M7** | Time & Work (LCM efficiency method) + Pipes & Cisterns | 1–3 Q |
-| **M8** | Time, Speed & Distance — trains, boats, relative speed | 1–3 Q |
-| **M9** | LCM & HCF | 2–5 Q in some UG shifts — higher than Graduate papers |
-| **M10** | Mensuration 2D — triangle area, rectangle/rhombus, circle/sector | 2–3 Q |
-| **M11** | **Regular Polygon** — diagonals n(n−3)/2, interior-angle sum (n−2)×180° | Sudhir Sir: asked *every shift*; formula-direct 1 mark |
-| **M12** | Geometry — polygon-based tricky, angles, triangles, circle basics | 1–2 Q |
-| **M13** | **Trigonometry** — standard-angle table, identities, height & distance | **2–4 Q in UG 2025** (Namu Ma'am: 2–3 in Shift-1) — upgraded, not optional |
-| **M14** | Algebra — identities (x²-type, a²−b²), linear equations | 1–3 Q |
-| **M15** | Data Interpretation (table/bar/pie, 2–3 Q) + **Statistics** — mean, median, mode, range, variance | Statistics = 1 guaranteed-type mark; Pawan Rao: 7–8 small topics, learnable in half a day |
-| **M16** | Decimals/Fractions, Ages, Mixture-Alligation, Mensuration 3D (cube/cuboid/cylinder/cone/sphere) | Remainder coverage; 3D formulas one-liner revision |
-
-*Memorise spine:* tables ≤30 · squares ≤30 · cubes ≤15 · %↔fractions (1/6≈16.67%, 1/8=12.5%, 1/12≈8.33%…) · one formula page (M2–M15 formulas together).
-
-### 2.2 REASONING ladder (R1–R11)
-
-| Rung | Topic | UG evidence |
-|---|---|---|
-| **R1** | Number & Alphabet Series (incl. missing term) | 3–5 Q — among the heaviest single types |
-| **R2** | Coding–Decoding | 3–4 Q, easy-scoring |
-| **R3** | Analogy + Classification / Odd-One-Out | 3–4 Q each in several UG analyses |
-| **R4** | Seating Arrangement & Puzzles (short sets) | 3–4 Q; Namu Ma'am: “puzzles asked a lot, not long ones” |
-| **R5** | Blood Relations (incl. coded) | 2 Q |
-| **R6** | Direction Sense + Order/Ranking | 1–2 Q each |
-| **R7** | Syllogism + Venn Diagrams | 1–2 Q each; Venn-diagram method solves both |
-| **R8** | Mathematical Operations + Missing Number | 1–3 Q |
-| **R9** | Statement–Conclusion / Course of Action / Assumptions | 2–3 Q in UG Shift-1 analysis |
-| **R10** | **Non-verbal 1-markers** — Counting Figures, Paper Folding, Mirror/Water Image, Calendar, Clock, Embedded Figures | 1 Q each appears in UG shifts — small, learnable, often skipped by students |
-| **R11** | Jumbling, Data Sufficiency, Decision Making, Maps/Graph interpretation, Inequality | 1–2 Q combined; trick-revision only |
-
-*Speed rule (from UG analyses):* Reasoning is meant to be finished fast — series/coding first, seating set capped. If a set crosses ~2 min without structure, park it (in rotation: note it, move to next subject, return next round).
-
-### 2.3 GK / GA ladder (G1–G9) — clusters, not single facts
-
-Every GK question opens its **related cluster** (see Schedule §3). GA is the differentiator section — in-depth CA, not headlines-only.
-
-| Rung | Cluster | UG evidence & must-cover related facts |
-|---|---|---|
-| **G1** | **Current Affairs, in depth** — last ~12 months, focus Oct–Dec 2026 | 10–12 Q. Sudhir Sir: CA questions are “in-depth”, doable only if last year's CA studied well. Namu Ma'am's UG Shift-1 examples: Delhi CM (Rekha Gupta, 4th woman CM), CBI Director (Praveen Sood). Cover: awards, appointments, sports winners/hosts, schemes (name→ministry→objective), summits/reports/indices, defence exercises, ISRO |
-| **G2** | **Polity clusters** | 4–5 Q easy-scoring if articles revised (Sudhir Sir). Clusters: **President Art. 52–62** (60 oath, 61 impeachment, 54–55 election); **Fundamental Rights 14, 16, 17, 18, 21, 32**; **Fundamental Duties 51A** — 11 duties, 42nd Amendment, Sardar Swaran Singh Committee, 11th duty by 86th Amendment 2002 (asked in UG); **48A + 39A by 42nd Amendment** (“mini-Constitution”, environment); amendments (39th…61st incl. **61st: voting age 21→18**), sources of features (country-wise), Parts & Schedules |
-| **G3** | **General Science (Class-10)** — rotate Physics/Chemistry/Biology | 4–8 Q. SSC+Railway last-5-year PYQ style (Sudhir Sir). Biology heaviest (cell, body systems, vitamins/diseases); Physics (light/mirage, electricity, sound); Chemistry (acids-bases-pH, metals, carbon, washing soda/baking soda/POP) |
-| **G4** | **History** — modern movements first, then ancient | 5–6 Q. Movements/acts set: Rowlatt Act 1919 + Rowlatt Satyagraha, Swadeshi, Non-Cooperation, Civil Disobedience, Individual Satyagraha, Quit India; **Surat Split 1907** (Moderates vs Extremists — asked per Bhawani Sir answer-key check); Ancient/Vedic: Rigveda, Vedas/Upanishads (Namu Ma'am flagged), dynasties (Haryanka, Gupta/Samudragupta, Rashtrakuta), battles (Kannauj) |
-| **G5** | **Geography** — extremes + India physical | 2–6 Q. **Highest/lowest-on-record facts**: Saddle Peak (Andaman & Nicobar highest), Purvanchal = easternmost Himalayan range, tropical evergreen forest–Western Ghats, Bhimbetka–Madhya Pradesh (all from Bhawani Sir's 57-shift answer-key analysis). Plus rivers/dams, national parks, monsoon, ports, straits |
-| **G6** | **Computers** — MS Office shortcuts + basics | **3–4 Q in UG** (Sudhir Sir; Namu's students reported “shortcut keys”). Word/Excel/PowerPoint shortcut keys, components (input/output/memory), units bit→TB, abbreviations, OS basics |
-| **G7** | **Static GK + Economy-in-CA + Orgs** | Static 7–8 Q (4–5 easy from 5-yr PYQs). Clusters: **Geneva-HQ orgs** (WTO est. 1 Jan 1995/free-trade, WHO, ILO, WMO, Red Cross — Namu Ma'am); Statue of Unity (tallest statue, Sardar Patel, Ram Sutar, 2018); Green Revolution benefit states (Punjab, Haryana, W. UP); economy mostly *mixed with current* — skip deep theory (Sudhir Sir) |
-| **G8** | **Railways & Transport** | Zones/HQs, first train 1853 Mumbai–Thane, Vande Bharat, Kavach, freight corridors, production units (ICF/CLW/RCF), gauges/electrification — one-page revision, repeats heavily |
-| **G9** | **Art/Culture/Books/Days one-liners** | Classical dances & states, festivals, UNESCO sites, books-authors, important days, personalities — last-day sheet only |
-
-### 2.4 Mastery gates (what “related things satisfactorily” means)
-
-- **Maths rung cleared:** you solved the seed question unaided (≤90 sec), then a same-family variant unaided, and can state the formula/trigger (“consecutive → average = middle value”).
-- **Reasoning rung cleared:** you named the pattern unprompted and solved a variant; for seating, you built the arrangement logic without hints.
-- **GK rung cleared:** you answered the seed *and* recalled the cluster's related facts (e.g. Duties question → all 11 duties + 42nd/86th + Swaran Singh; Geneva question → WTO/WHO/ILO/WMO/Red Cross HQs).
-- Not cleared after 2 attempts → rung repeats next rotation (same subject slot), at exam-level difficulty only. Cleared twice fast → skip remaining variants, advance.
+| Classification | Definition |
+|---|---|
+| **High** | Appears in most shifts; to be completed first |
+| **Moderate** | Appears regularly; to be completed after High topics |
+| **Low** | Appears occasionally or as a single-mark type; to be revised through formula and fact sheets after High and Moderate topics |
 
 ---
 
-## 3. Complete official-topic coverage check
+## 4. Mathematics — 30 Questions
 
-Everything in CEN 07/2026 appears in the ladders above: Maths (number system…statistics) §2.1 · Reasoning (analogies…graphs) §2.2 · GA (current events…transport systems, flora-fauna, flagship programmes, PSUs) §2.3 G1–G9 (flora-fauna inside G5 parks; programmes inside G1/G7; PSUs inside G7/G8). Nothing official is dropped — it is *sequenced by marks*.
+### 4.1 High-priority topics
 
-## 4. Sources
+**M1. Simplification and Number System — indicative 4–6 questions (combined)**
+BODMAS and approximation; divisibility rules; unit-digit and remainder problems; factors and multiples; integers, decimals and fractions.
 
-- Official pattern/syllabus, CEN 07/2026 Para 13.1: https://www.resultbharat.com/NOTICE/RRB-NTPC-UG-07-2026-ExamPattern-Syllabus.pdf · Dates 2–11 Jan 2027: https://www.careerpower.in/rrb-ntpc.html
-- **YouTube transcripts read 29 Dec 2026 (paraphrased):** Pawan Rao, *Last 10 Days Strategy* https://www.youtube.com/watch?v=296i9qo9YfA · Namu Ma'am (GK Centre), *UG 7 Aug Shift-1 Analysis* https://www.youtube.com/watch?v=QrdE3d-JU1s · Sudhir Sir (Exam Crack), *UG 13 Aug Shift-1 Analysis* https://www.youtube.com/watch?v=ByudcsgWh04 · Bhawani Sir, *GK Answer-Key Analysis (57 shifts)* https://www.youtube.com/watch?v=oEtNqnFYNNM · Anant Sir (Railway KD), *UG Answer-Key Analysis, 3-lakh data* https://www.youtube.com/watch?v=gWjKe_alR8s · Testbook, *23 Dec 2026 analysis* https://www.youtube.com/watch?v=Hd94ufcsmhY
-- Written UG-2025 shift analyses: https://www.jagranjosh.com/articles/rrb-ntpc-2025-ug-exam-analysis-live-updates-check-shift-wise-difficulty-level-good-attempts-and-paper-review-lb-106118 · https://www.practicemock.com/blog/rrb-ntpc-exam-analysis-2025/ · https://www.adda247.com/exams/railway/rrb-ntpc-ug-exam-analysis-2025-1st-shift-7th-august/ · https://testbook.com/blog/rrb-ntpc-ug-exam-analysis-2025-out/
-- Verify shift/city: rrb.indianrailways.gov.in / rrbapply.gov.in
+**M2. Percentage — indicative 2–3 questions**
+Percentage change; successive percentage change; election-based percentage; population and price-consumption problems; conversion between percentage values and equivalent fractions.
 
-*Study order & daily rotation: [NINE-DAY-SCHEDULE.md](./NINE-DAY-SCHEDULE.md)*
+**M3. Ratio, Proportion and Partnership — indicative 2–3 questions**
+Direct and inverse proportion; profit-sharing in partnership; mean proportional; componendo-dividendo.
+
+**M4. Average — indicative 1–3 questions**
+Average of quantities, ages and weights; replacement problems; average of consecutive natural, odd and even numbers, where the average equals the middle value (first *n* odd natural numbers: *n*; first *n* even numbers: *n* + 1).
+
+**M5. Profit, Loss and Discount — indicative 2–3 questions**
+Cost price, selling price and marked price; discount and successive discount; profit and loss percentages.
+
+**M6. Simple and Compound Interest — indicative 1–3 questions**
+Simple interest; compound interest over annual and half-periods; difference between compound and simple interest; combined simple-and-compound-interest questions.
+
+### 4.2 Moderate-priority topics
+
+**M7. Time and Work — indicative 1–3 questions**
+Combined work by the LCM/efficiency method; wages; pipes and cisterns.
+
+**M8. Time, Speed and Distance — indicative 1–3 questions**
+Average speed; relative speed; trains crossing poles and platforms; boats and streams.
+
+**M9. LCM and HCF — indicative 2–4 questions**
+Least common multiple and highest common factor; problems on bells, alarms and identical remainders; LCM/HCF of fractions.
+
+**M10. Mensuration (Two-Dimensional) — indicative 2–3 questions**
+Area and perimeter of triangles, rectangles, rhombus and circles; sector area.
+
+**M11. Regular Polygon — indicative 1 question per paper in some cycles**
+Number of diagonals, *n*(*n* − 3)/2; sum of interior angles, (*n* − 2) × 180°.
+
+**M12. Geometry — indicative 1–2 questions**
+Angles and lines; triangles and similarity; polygon-based problems; circle fundamentals.
+
+**M13. Trigonometry — indicative 1–3 questions**
+Standard-angle values (0°, 30°, 45°, 60°, 90°); identity sin²θ + cos²θ = 1; elementary height-and-distance problems.
+
+**M14. Elementary Algebra — indicative 1–3 questions**
+Linear equations; algebraic identities including *x*²-type and (*a* ± *b*)²; quadratic fundamentals.
+
+**M15. Data Interpretation and Elementary Statistics — indicative 2–4 questions (combined)**
+Reading of tables, bar graphs and pie charts; mean, median, mode, range and variance.
+
+### 4.3 Low-priority topics
+
+**M16. Remaining topics — indicative 1–2 questions (combined)**
+Ages; mixture and alligation; surds and indices; three-dimensional mensuration (cube, cuboid, cylinder, cone, sphere — surface area and volume), to be revised through the formula sheet.
+
+### Appendix to Section 4 — Formula inventory to be memorised
+Multiplication tables to 30; squares to 30; cubes to 15; percentage–fraction equivalents (e.g. 1/6 ≈ 16.67%, 1/8 = 12.5%, 1/12 ≈ 8.33%); and single-sheet formulae for percentage, profit and loss, simple and compound interest, time and work, time-speed-distance and trains, mensuration, polygon diagonals and interior angles, and mean/median/mode.
+
+---
+
+## 5. General Intelligence and Reasoning — 30 Questions
+
+### 5.1 High-priority topics
+
+**R1. Number and Alphabetical Series — indicative 3–5 questions**
+Number series by difference, multiplication, squares/cubes and prime patterns; alphabetical series by letter position (A = 1 to Z = 26); missing-term questions.
+
+**R2. Coding and Decoding — indicative 3–4 questions**
+Letter-shifting patterns; number and symbol coding; coded relations.
+
+**R3. Analogies and Classification — indicative 3–4 questions**
+Word, number and letter analogies; similarities and differences; odd-one-out classification.
+
+**R4. Puzzle and Seating Arrangement — indicative 3–4 questions**
+Linear, circular, floor-based and box arrangements; short sets to be solved within a fixed time limit.
+
+### 5.2 Moderate-priority topics
+
+**R5. Blood Relations — indicative 1–3 questions**
+Family-tree construction; coded blood relations.
+
+**R6. Direction Sense and Order/Ranking — indicative 1–2 questions each**
+Direction and distance; position and ranking.
+
+**R7. Syllogism and Venn Diagrams — indicative 1–3 questions each**
+All/Some/No statements by the Venn-diagram method; selection of the correct diagram for given categories.
+
+**R8. Mathematical Operations and Missing Number — indicative 1–3 questions each**
+Symbol substitution and interchange of signs or numbers; missing numbers in diagrams and series.
+
+**R9. Statement and Conclusion — indicative 2–3 questions**
+Statement-conclusion, statement-course of action and statement-assumption types.
+
+### 5.3 Low-priority topics
+
+**R10. Non-verbal and Figure-Based Questions — indicative 1 question per type, occasionally**
+Counting of figures; paper folding; mirror and water images; embedded figures; calendar and clock problems.
+
+**R11. Remaining types — indicative 1–2 questions (combined)**
+Jumbling and word arrangement; data sufficiency; decision making; interpretation of graphs and maps; inequality.
+
+---
+
+## 6. General Awareness — 40 Questions
+
+General Awareness is studied in fact clusters. A single question is to be followed by revision of its complete related cluster, as specified in the companion schedule.
+
+### 6.1 High-priority clusters
+
+**G1. Current Events of National and International Importance — indicative 8–13 questions**
+Coverage period: the preceding 12 months, with the most recent 6 months at the highest priority. Sub-topics: national and international appointments; awards and honours; sports — hosts, winners and records; flagship government programmes (scheme, ministry, objective and beneficiaries); summits, reports and indices; defence exercises and equipment; space missions and tests; economy-linked current affairs including monetary policy and major indices; important government and public-sector appointments and organisations.
+
+**G2. Indian Polity and Governance — indicative 3–5 questions**
+Constitutional parts and schedules; sources of constitutional features; amendments, including the 42nd Amendment (introduction of “socialist”, “secular” and “integrity” in the Preamble; Articles 39A and 48A) and the 61st Amendment (voting age reduced from 21 to 18 years); Fundamental Rights (Articles 12–35, in particular Articles 14, 16, 17, 18, 21 and 32); Fundamental Duties under Article 51A (eleven duties; the tenth category originally inserted by the 42nd Amendment on the recommendation of the Sardar Swaran Singh Committee; the eleventh duty inserted by the 86th Amendment, 2002); the President of India (Articles 52–62, in particular Article 60 — oath — and Article 61 — impeachment); emergencies (Articles 352, 356 and 360); Union Territories with elected legislatures (Delhi and Puducherry) and the creation of Ladakh as a Union Territory on 31 October 2019; municipalities under Article 243 and Part IX-A; Panchayati Raj; Parliament and the Supreme Court.
+
+**G3. General Science and Life Science (up to Class 10) — indicative 4–8 questions**
+Biology: cell structure, human body systems, vitamins and deficiency diseases, nutrition, micro-organisms and diseases, photosynthesis and ecology; Physics: light including mirage formation, electricity and Ohm’s law, sound, motion and SI units; Chemistry: acids, bases and pH, metals and non-metals, carbon compounds, and common substances (washing soda, baking soda, plaster of Paris) and alloys.
+
+**G4. History of India and Freedom Struggle — indicative 4–6 questions**
+Modern India: the Revolt of 1857; socio-religious reform movements; formation and phases of the Indian National Congress; moderate and extremist phases including the Surat Split of 1907; principal Acts (including the Rowlatt Act, 1919); principal movements (Swadeshi, Rowlatt Satyagraha, Non-Cooperation, Civil Disobedience and Salt Satyagraha, Individual Satyagraha, Quit India); tribal and peasant movements (including Birsa Munda, Sidhu Murmu and the Sannyasi-Fakir rebellion); Gandhi’s fasts and early movements including Champaran; the Instrument of Accession and accession of princely states. Medieval India: administration under Sher Shah and the Mughals, including *shiqqs* and the *mansabdari* system. Ancient India: Vedic period (Rigveda, Vedas and Upanishads); Maurya and Gupta empires; Chola naval expeditions; Gurjara-Pratihara and Kannauj; Pallava titles and administration; Arthashastra and Mauryan governance.
+
+### 6.2 Moderate-priority clusters
+
+**G5. Geography of India and the World — indicative 2–4 questions**
+Physical geography — rivers and tributaries, dams, soils, monsoon, forests (tropical evergreen forests of the Western Ghats; tropical deciduous forests as the largest vegetation cover), mountain ranges (including the Purvanchal range as the easternmost Himalayan range), and highest/lowest records (including Saddle Peak as the highest peak of the Andaman and Nicobar Islands); national parks, sanctuaries and flora and fauna; minerals, ports and straits; economic geography and world continents, oceans, lakes and capitals in current news; places of importance (including Bhimbetka, Madhya Pradesh).
+
+**G6. Basics of Computers and Applications — indicative 2–4 questions**
+Keyboard shortcut keys in MS Word, MS Excel and MS PowerPoint; hardware and software components; input and output devices; memory units; operating-system fundamentals; common abbreviations.
+
+**G7. Indian Economy, Organisations and Static General Knowledge — indicative 4–8 questions (combined)**
+Economic concepts in current-affairs form; the Reserve Bank of India, Securities and Exchange Board of India and Monetary Policy Committee; five-year plans and major reforms; headquarters of international organisations, including the Geneva-headquartered organisations (World Trade Organization — established 1 January 1995; World Health Organization; International Labour Organization; World Meteorological Organization; International Committee of the Red Cross); records and firsts (including the Statue of Unity as the tallest statue); the Green Revolution and its principal beneficiary states (Punjab, Haryana and western Uttar Pradesh); important government and public-sector organisations.
+
+**G8. Transport Systems in India, with Emphasis on Railways — indicative 1–3 questions**
+Railway zones and headquarters; the first train in India (1853); Vande Bharat trains; the Kavach safety system; dedicated freight corridors; production units; gauges and electrification; flagship station-redevelopment programmes.
+
+### 6.3 Low-priority clusters
+
+**G9. Culture, Literature, Sports and Miscellaneous Facts — indicative 3–5 questions (combined)**
+Art and culture of India, including classical dances and their states (including Pattachitra of Odisha), festivals and painting styles; Indian literature, including books and authors; monuments and places of India, including UNESCO World Heritage Sites; games and sports — trophies, awards and personalities; famous personalities of India and the world; common abbreviations; important days; and census and demographic facts.
+
+---
+
+## 7. Coverage Statement
+
+All topics specified in CEN 07/2026 are represented in Sections 4 to 6. Environmental issues are covered under G5 and G7; flagship government programmes under G1; flora and fauna under G5; transport systems under G8; and important government and public-sector organisations under G1 and G7.
+
+---
+
+## 8. Sources
+
+1. Centralised Employment Notice (CEN) No. 07/2026, Non-Technical Popular Categories (Under Graduate), Railway Recruitment Boards — examination pattern and syllabus, Para 13.1: https://www.resultbharat.com/NOTICE/RRB-NTPC-UG-07-2026-ExamPattern-Syllabus.pdf
+2. CBT-1 schedule notice, December 2026 (examination dates 2–11 January 2027): https://www.careerpower.in/rrb-ntpc.html
+3. RRB NTPC UG 2025 CBT-1 shift analyses — difficulty level, good attempts and topic distribution (August–September 2025): https://www.jagranjosh.com/articles/rrb-ntpc-2025-ug-exam-analysis-live-updates-check-shift-wise-difficulty-level-good-attempts-and-paper-review-lb-106118
+4. RRB NTPC UG 2025 CBT-1 shift analyses and memory-based questions: https://testbook.com/blog/rrb-ntpc-ug-exam-analysis-2025-out/
+5. RRB NTPC UG 2025 CBT-1 analysis, section-wise good attempts and topics (7–9 September 2025): https://www.practicemock.com/blog/rrb-ntpc-exam-analysis-2025/
+6. RRB NTPC UG 2025 CBT-1 analysis (7 August 2025, all shifts): https://www.adda247.com/exams/railway/rrb-ntpc-ug-exam-analysis-2025-1st-shift-7th-august/
+7. RRB NTPC CBT-1 syllabus and chapter-wise weightage, 2025–26 cycle: https://examatlas.com/blogs/rrb-ntpc-cbt-1-syllabus-section-weightage
+8. Chapter-wise previous-year question compilation and counts, CBT-1 (2019, 2024, 2025): https://www.pyqarena.com/rrb-ntpc-previous-year-questions/
+9. Per-shift General Awareness analysis, UG 2025 (57 shifts): https://www.scribd.com/document/928960876/RRB-NTPC-UG-2025-Per-Shift-Question-Analysis-57
+10. Memory-based General Awareness questions, UG 2025: https://www.scribd.com/document/1102005713/RRB-NTPC-UG-2025General-Awareness-Questions-pdf
+11. RRB NTPC Graduate CBT-1 analysis, 23 December 2026: https://www.careerpower.in/blog/rrb-ntpc-exam-analysis-2026
+12. RRB NTPC Graduate CBT-1 analysis, 23 December 2026 (topic distribution): https://www.collegesimplified.in/blogs/rrb-ntpc-23-december-2026-question-paper-analysis-and-solutions
+13. RRB NTPC 2026 current-affairs categories and scope: https://www.practicemock.com/blog/500-most-important-current-affairs-for-rrb-ntpc-2025-exam/
+14. RRB NTPC General Awareness syllabus and topic scope, 2026–27: https://www.futuretopper.in/rrb/ntpc-general-awareness-syllabus
+15. Last-days preparation guidance (revision, mock analysis and error recording): https://www.practicemock.com/blog/last-minute-preparation-tips-for-rrb-ntpc-exam/
+16. Last-nine-days preparation guidance: https://examatlas.com/blogs/rrb-ntpc-preparation-strategy-2026
+17. Video analysis — “RRB NTPC Last 10 Days Strategy”, Maths with Pawan Rao (25 May 2025), transcript reviewed: https://www.youtube.com/watch?v=296i9qo9YfA
+18. Video analysis — “RRB NTPC 2025 Undergraduate Exam Analysis (7 August, Shift 1)”, Namu Mam GK Centre, transcript reviewed: https://www.youtube.com/watch?v=QrdE3d-JU1s
+19. Video analysis — “RRB NTPC 2025, 13 August Shift-1 Analysis (UG)”, Exam Crack by Sudhir Sir, transcript reviewed: https://www.youtube.com/watch?v=ByudcsgWh04
+20. Video analysis — “RRB NTPC 2025, 21 August Shift-1 Analysis (UG)”, Exam Crack by Sudhir Sir, transcript reviewed: https://www.youtube.com/watch?v=7lIpk22nw04
+21. Video analysis — “RRB NTPC CBT 1 2025, GK Answer Key and Full Paper Analysis”, Quick Tricks by Sahil Sir, transcript reviewed: https://www.youtube.com/watch?v=oEtNqnFYNNM
+22. Video analysis — “RRB NTPC 2025, UG CBT-1 Answer Key Analysis (3 lakh+ student data)”, Railway KD Live, transcript reviewed: https://www.youtube.com/watch?v=gWjKe_alR8s
+23. Video analysis — “RRB NTPC Undergraduate 2025, CBT-1 Questions Asked”, Class24, transcript reviewed: https://www.youtube.com/watch?v=UDdkj14x0wM
+24. Video analysis — “RRB NTPC Exam Review, 23 December 2026, All Shifts”, Testbook, transcript reviewed: https://www.youtube.com/watch?v=Hd94ufcsmhY
+
+*Official information relating to examination city, date, shift and reporting time is available only through the Railway Recruitment Boards’ portals: rrb.indianrailways.gov.in and rrbapply.gov.in.*

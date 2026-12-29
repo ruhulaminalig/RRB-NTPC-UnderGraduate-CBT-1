@@ -1,12 +1,12 @@
-# RRB NTPC Undergraduate CBT-1 — CEN 07/2026
+# RRB NTPC Undergraduate — CEN 07/2026 (CBT-1)
 
-Exam: **8 January 2027** · Prepared 29 Dec 2026 (9 days left).
+**Examination date:** 8 January 2027
 
-**Study method: no mocks.** One question at a time, rotating **Maths → Reasoning → GK** — solve it, master its related family, then move on. Each round = 3 MD files (one per subject); just ask “give 3 questions”.
-
-| File | What it is |
+| Document | Contents |
 |---|---|
-| [SYLLABUS.md](./SYLLABUS.md) | Syllabus as priority ladders (Maths M1–M16, Reasoning R1–R11, GK G1–G9), built from UG 2025 analyses + teacher transcripts |
-| [NINE-DAY-SCHEDULE.md](./NINE-DAY-SCHEDULE.md) | The rotation protocol, daily rhythm, and day-by-day seed map 30 Dec → 7 Jan |
+| [SYLLABUS.md](./SYLLABUS.md) | Examination pattern; Mathematics (M1–M16), Reasoning (R1–R11) and General Awareness (G1–G9) by priority, with indicative question ranges; formula inventory; complete source list |
+| [NINE-DAY-SCHEDULE.md](./NINE-DAY-SCHEDULE.md) | Nine-day rotation programme, 30 December 2026 to 7 January 2027: round procedure, mastery gates, daily structure, adjustment rules and examination-day provisions |
 
-Every change here goes up as a PR and is merged by the agent.
+**Method:** No mock tests. One question at a time in fixed rotation — Mathematics, Reasoning, General Awareness — with the related concept family and one unaided variant completed before proceeding. Each round is issued as three files (`ROUND-<n>-MATHS.md`, `ROUND-<n>-REASONING.md`, `ROUND-<n>-GK.md`) on request.
+
+All revisions to this repository are submitted by pull request and merged on completion.

@@ -1,85 +1,137 @@
-# RRB NTPC UG (CEN 07/2026) — 9-Day Rotation Schedule · 30 Dec 2026 → 7 Jan 2027
+# RRB NTPC Undergraduate — CEN 07/2026
+## Nine-Day Rotation Schedule: 30 December 2026 to 7 January 2027
 
-### Exam: **8 January 2027** · Companion file: [Syllabus](./SYLLABUS.md)
-
-> **No mocks. No full papers.** You study **one question → its related family → next subject**, in rotation: **Maths → Reasoning → GK → Maths…**
-> Ladder order, topics and mastery gates are in [SYLLABUS.md](./SYLLABUS.md) §2. This file is *how each day runs*.
->
-> Built from YouTube teacher transcripts (Pawan Rao's last-days rules; Namu Ma'am / Sudhir Sir / Bhawani Sir / Anant Sir UG analyses; Testbook Dec-2026 analysis) — see Syllabus §4. Teacher guidance is paraphrased, cross-checked across teachers.
+**Examination date:** 8 January 2027 (Friday)
+**Companion document:** [Syllabus](./SYLLABUS.md)
 
 ---
 
-## 1. The rotation protocol (exactly how our rounds will run)
+## 1. Objective and Method
 
-When you say **“give 3 questions”**, I create **3 MD files in the repo (PR + merged, as always)**:
+The objective of this schedule is satisfactory mastery of each question's related concept family before proceeding to new material. Full-length mock tests are not scheduled. Study proceeds in fixed rotation across three subjects:
 
-| File | Contains |
+**Mathematics → General Intelligence and Reasoning → General Awareness → Mathematics …**
+
+Each subject advances independently through its numbered ladder in the Syllabus (Mathematics M1–M16; Reasoning R1–R11; General Awareness G1–G9). A subject is delayed only within its own slot; progress in one subject does not obstruct progress in another.
+
+## 2. Definitions
+
+| Term | Definition |
 |---|---|
-| `ROUND-<n>-MATHS.md` | **1 Maths question** (options, no solution) from the next Maths ladder rung + a blank “my attempt / time taken” space |
-| `ROUND-<n>-REASONING.md` | **1 Reasoning question** from the next Reasoning rung, same format |
-| `ROUND-<n>-GK.md` | **1 GK question** from the next GK cluster, same format |
+| **Round** | One set of three questions — one per subject — issued together as three separate files |
+| **Seed question** | The single question issued for a subject in a round, selected from the next incomplete ladder topic of that subject |
+| **Related family** | The complete concept set attached to a seed question: formula and method (Mathematics), pattern and steps (Reasoning), or fact cluster (General Awareness) |
+| **Variant** | One additional unaided question of the same family, issued after the seed question is attempted |
+| **Mastery gate** | The standard specified in Section 4. A topic is recorded complete only when its gate is passed |
+| **Cards** | Two cumulative revision sheets maintained by the candidate: (i) formula and error card; (ii) General Awareness cluster card |
 
-**Then the loop, per question — “related things satisfactorily”:**
+## 3. Procedure for Each Round
 
-1. **You solve it alone first** (tell me your answer + time taken + confidence). No peeking — there is no solution in the file.
-2. **I then give the full related family in that subject's next message/file update:**
-   - *Maths:* concept + formula, the trigger-word (“consecutive → middle value”), shortcut, **1 same-pattern variant** for you to solve unaided, error type (concept / slip / time / guess) recorded on your formula-error card.
-   - *Reasoning:* pattern name, step method, the trap options, **1 variant** unaided.
-   - *GK:* answer + **the whole related cluster** (e.g. a Fundamental-Duties question unlocks all 11 duties + 42nd/86th Amendments + Swaran Singh Committee; a Geneva-HQ question unlocks WTO/WHO/ILO/WMO/Red Cross table; Saddle-Peak unlocks highest/lowest-peaks sheet). You revise the cluster, then answer 1 related recall check.
-3. **Mastery gate:** variant/recall solved unaided → rung ticked in the ladder, rotate to the next subject. Failed twice → same rung returns in your next rotation slot (exam-level difficulty only — Pawan Rao's rule: never double-tough sets in last days; they kill speed/confidence).
-4. **Repeat:** next “give 3 questions” continues each subject's ladder from its own next rung. Subjects advance independently — a stuck Maths rung never blocks Reasoning/GK progress.
+### 3.1 Issue of files
+On request, three files are created and issued:
 
-**Your reply format each time (30 seconds):** `Maths: option ?, time ? min, confidence ?/10` — same for others. That data decides whether we advance, repeat, or drill the variant longer.
-
-**Pacing math:** one full 3-question rotation (solve + related family + variant per subject) ≈ 60–75 min. At 6–8 study hrs/day you can finish **5–7 rotations/day ≈ 15–21 questions with families** — roughly 140–180 deep questions over 9 days. That, not mock volume, is the plan (teachers' shared last-days rule: revise what you have, don't start untouched theory chapters; small formula chapters — Statistics, Trig table, Railway-GK sheet — are the only exceptions and they sit in the ladders as M13/M15, G8).
-
----
-
-## 2. Daily rhythm (no blocks of “subjects for 3 hours” — rotation all day)
-
-| Slot | Do |
+| File | Contents |
 |---|---|
-| Start of study session | Ask “give 3 questions” → solve Maths file → send answer → get family+variant → solve variant → Reasoning file → GK file. That's **1 rotation** |
-| Repeat rotations | 5–7 per day, ~10-min breaks between rotations (water/walk — Pawan Rao's reset rule; also helps the exam hall) |
-| After every ~3 rotations | 5-min tick-update: which ladder rungs cleared (Syllabus §2 tables), copy new formula/cluster facts onto your 2 cards (Maths formula card + GK cluster card) |
-| End of day (15 min before sleep) | Re-read today's cards only. No new round after dinner |
+| `ROUND-<n>-MATHS.md` | One Mathematics seed question with four options; no solution or hint |
+| `ROUND-<n>-REASONING.md` | One Reasoning seed question with four options; no solution or hint |
+| `ROUND-<n>-GK.md` | One General Awareness seed question with four options; no solution or hint |
 
-**Exam-hall translation of this training** (why rotation works): the real paper is mixed with no sectional timer — practising subject-switching without “warm-up” is exactly hall conditions. Keep your in-hall rules: start strongest subject, 60-second rule per Maths/Reasoning question, GK unknown >20 sec → move, guess only if ≥1 option eliminated (blind guess with −1/3 = 0 value), water-pause 25–30 sec if brain sticks on silly mistakes.
+### 3.2 Attempt and reporting
+Each seed question is attempted without assistance. The response for each subject is reported in the following format:
 
----
+`Subject — selected option; time taken (minutes); confidence (0–10)`
 
-## 3. Day-by-day rotation map (which ladder rungs get seeded each day)
+### 3.3 Related family and variant
+After the attempt is reported, the related family is provided:
 
-Seed order follows Syllabus §2. A day's map = *first attempts* that day; rungs repeat until gate-passed, so later days naturally re-seed failed rungs before new ones.
+| Subject | Related family issued | Unaided task thereafter |
+|---|---|---|
+| Mathematics | Concept, applicable formula, identifying trigger, standard shortcut, and the recorded error classification (concept / calculation / time / guessing) | One variant question of the same family |
+| Reasoning | Pattern name, step-by-step method, and distractor analysis | One variant question of the same family |
+| General Awareness | The complete fact cluster related to the seed question | One related recall question from the same cluster |
 
-| Day | Maths seeds | Reasoning seeds | GK seeds |
+### 3.4 Progression
+If the mastery gate is passed, the topic is recorded complete and the next round seeds the next incomplete topic of that subject. If the gate is not passed after two attempts, the same topic is seeded again in the next round for that subject, at examination-level difficulty. Difficulty above examination level is not to be practised in this period.
+
+## 4. Mastery Gates
+
+| Subject | Gate standard |
+|---|---|
+| Mathematics | Seed question solved unaided within 90 seconds; variant solved unaided; applicable formula and identifying trigger stated correctly |
+| Reasoning | Pattern named without prompting; variant solved unaided; for seating arrangements, the arrangement constructed without assistance |
+| General Awareness | Seed question answered correctly and the related cluster recalled (for example: a Fundamental Duties question requires all eleven duties, the 42nd and 86th Amendments, and the associated committee; a headquarters question requires the headquarters of the related organisations) |
+
+## 5. Daily Structure
+
+One complete round (three seed questions, three related families and three variants) requires approximately 60 to 75 minutes. Five to seven rounds per day are scheduled.
+
+| Element | Provision |
+|---|---|
+| Rounds | 5–7 per study day, in fixed subject rotation |
+| Breaks | Approximately 10 minutes of water and movement between rounds |
+| Card maintenance | Five minutes after every three rounds: new formulae and error types entered on the formula and error card; new facts entered on the cluster card |
+| End of day | Fifteen minutes of card revision only; no new round after the evening meal |
+| Sleep | Fixed time; not less than seven hours from 4 January onward |
+
+## 6. Nine-Day Programme
+
+| Date | Mathematics seeds | Reasoning seeds | General Awareness seeds |
 |---|---|---|---|
-| **Day 1 · Tue 30 Dec** | M1 Simplification · M2 Percentage | R1 Series · R2 Coding | G2 Polity clusters (President/Duties) · G1 CA: Oct 2026 |
-| **Day 2 · Wed 31 Dec** | M3 Ratio-Partnership · M4 Average (consecutive trick) | R3 Analogy/Classification · R4 Seating (short) | G1 CA: Nov 2026 · G3 Science: Biology |
-| **Day 3 · Thu 01 Jan** | M5 Profit-Loss · M6 SI/CI | R5 Blood Relations · R6 Direction/Ranking | G3 Science: Physics · G4 History: movements/acts |
-| **Day 4 · Fri 02 Jan** | M7 Time-Work · M8 TSD/Trains | R7 Syllogism/Venn · R8 Maths-Ops/Missing | G4 History: ancient/Vedic · G5 Geography extremes |
-| **Day 5 · Sat 03 Jan** | M9 LCM-HCF · M10 Mensuration 2D | R9 Statement-Conclusion · R10 Non-verbal 1-markers | G6 Computers/MS-Office shortcuts · G1 CA: Dec 2026 |
-| **Day 6 · Sun 04 Jan** | M11 **Regular Polygon** · M12 Geometry | R4 Seating (repeat/variants) · R1–R3 speed variants | G7 Static/Orgs: Geneva-HQ cluster · schemes |
-| **Day 7 · Mon 05 Jan** | M13 **Trigonometry table + height-distance** · M14 Algebra identities | R11 Graphs/Data-Sufficiency/Jumbling · weakest-rung repeats | G8 Railways sheet · G3 Science: Chemistry |
-| **Day 8 · Tue 06 Jan** | M15 DI + Statistics · M16 misc/3D formulas | All-rung rapid variants (only rungs not yet gate-passed) | G9 one-liners · G1 CA Oct–Dec rapid cluster pass |
-| **Day 9 · Wed 07 Jan — Light** | ❌ No new seeds. Formula card only (20 min) | ❌ Cards/pattern-names only (10 min) | ❌ GK cluster cards only (20 min). Pack admit card/ID/photos, check centre route, light food, early sleep |
+| Wednesday, 30 December 2026 | M1 Simplification; M2 Percentage | R1 Series; R2 Coding-Decoding | G2 Polity clusters; G1 Current affairs — October 2026 |
+| Thursday, 31 December 2026 | M3 Ratio and Partnership; M4 Average | R3 Analogy and Classification; R4 Seating arrangement | G1 Current affairs — November 2026; G3 Science — Biology |
+| Friday, 1 January 2027 | M5 Profit, Loss and Discount; M6 Simple and Compound Interest | R5 Blood Relations; R6 Direction and Ranking | G3 Science — Physics; G4 History — acts and movements |
+| Saturday, 2 January 2027 | M7 Time and Work; M8 Time, Speed and Distance | R7 Syllogism and Venn Diagrams; R8 Mathematical Operations | G4 History — ancient and medieval; G5 Geography — physical features and records |
+| Sunday, 3 January 2027 | M9 LCM and HCF; M10 Mensuration (2D) | R9 Statement and Conclusion; R10 Non-verbal types | G6 Computers and MS Office shortcuts; G1 Current affairs — December 2026 |
+| Monday, 4 January 2027 | M11 Regular Polygon; M12 Geometry | R4 Seating arrangement (variants); R1–R3 speed variants | G7 Organisations, static general knowledge and Government schemes |
+| Tuesday, 5 January 2027 | M13 Trigonometry; M14 Algebra identities | R11 Graphs, data sufficiency and jumbling; incomplete-topic repeats | G8 Railways and transport; G3 Science — Chemistry |
+| Wednesday, 6 January 2027 | M15 Data Interpretation and Statistics; M16 remaining topics | Rapid variants of incomplete topics only | G9 Culture, literature and miscellaneous facts; G1 October–December rapid cluster revision |
+| Thursday, 7 January 2027 | No new questions. Formula and error card revision only (20 minutes) | No new questions. Pattern-name revision only (10 minutes) | No new questions. Cluster card revision only (20 minutes). Examination documents verified and packed; centre route confirmed; light evening meal; early sleep |
 
-### Adaptation rules (the personalisation)
-- **Advance fast:** if you gate-pass a rung on first variant in <60% of usual time, I skip its extra variants and seed the next rung next rotation.
-- **Stuck rung:** repeats every rotation in that subject slot until passed; if still stuck by Day 7, it becomes a “formula/card-only” rung (memorise trigger + formula, accept partial marks) instead of eating Days 8–9.
-- **Subject imbalance:** tell me any time (“more GK rounds”) and the ratio changes from 1:1:1 — default stays 1:1:1 because UG data shows GA is the rank-decider (most toppers lose marks there, not in Reasoning).
-- **Day 9 is protected:** teachers are unanimous — no heavy test/new material the day before; only your two cards. Nervousness in the first 1–2 hall minutes is normal (Pawan Rao) — it settles once the paper starts.
+## 7. Adjustment Rules
+
+| Condition | Action |
+|---|---|
+| Gate passed on the first variant, within the time standard | Remaining variants of that topic are omitted; the next topic is seeded in the next round |
+| Gate not passed after two attempts | The topic is re-seeded in the next round of the same subject |
+| Topic still incomplete on 5 January | The topic is converted to card-only status: formula/trigger or fact cluster memorised to the extent required for partial accuracy; study time is reallocated to incomplete High-priority topics |
+| One subject predominates in errors | The rotation ratio for that subject is increased on request; the default ratio remains 1:1:1 |
+| Fatigue or persistent error pattern within a session | Session is closed after a water-and-movement break; the round resumes at the next subject in rotation |
+
+## 8. Examination-Day Provisions (8 January 2027)
+
+Time allocation within 90 minutes is to be maintained as follows: Reasoning approximately 25 minutes; General Awareness approximately 20 minutes for questions known immediately; Mathematics approximately 35 minutes; the final 5–10 minutes reserved for review of marked questions. The section order is to begin with the strongest subject. A Mathematics or Reasoning question exceeding 60 seconds is to be marked and deferred. An unverified General Awareness question is to be deferred after 20 seconds. A guess is permissible only where at least one option has been eliminated with confidence. In the event of a stuck sequence or repeated slips, a pause of 25–30 seconds with water is to be taken before resuming.
+
+## 9. Initiation
+
+Issue of rounds commences on request with the instruction “give 3 questions”. Round 1 seeds topic M1 (Simplification), topic R1 (Number and Alphabetical Series) and cluster G2 (Indian Polity and Governance).
 
 ---
 
-## 4. What to say next
+## 10. Sources
 
-Just message: **“give 3 questions”** (add a round number if you like, e.g. “round 1”). I'll create the 3 files (Maths / Reasoning / GK), PR + merge them, and start Round 1 at **M1, R1, G2** — the highest-yield first rungs in Syllabus §2.
+1. Centralised Employment Notice (CEN) No. 07/2026, Non-Technical Popular Categories (Under Graduate), Railway Recruitment Boards — Para 13.1: https://www.resultbharat.com/NOTICE/RRB-NTPC-UG-07-2026-ExamPattern-Syllabus.pdf
+2. CBT-1 schedule notice, December 2026: https://www.careerpower.in/rrb-ntpc.html
+3. RRB NTPC UG 2025 CBT-1 shift analyses (August–September 2025): https://www.jagranjosh.com/articles/rrb-ntpc-2025-ug-exam-analysis-live-updates-check-shift-wise-difficulty-level-good-attempts-and-paper-review-lb-106118
+4. RRB NTPC UG 2025 CBT-1 analysis and memory-based questions: https://testbook.com/blog/rrb-ntpc-ug-exam-analysis-2025-out/
+5. RRB NTPC UG 2025 CBT-1 analysis (September 2025): https://www.practicemock.com/blog/rrb-ntpc-exam-analysis-2025/
+6. RRB NTPC UG 2025 CBT-1 analysis (7 August 2025): https://www.adda247.com/exams/railway/rrb-ntpc-ug-exam-analysis-2025-1st-shift-7th-august/
+7. RRB NTPC CBT-1 syllabus and chapter-wise weightage, 2025–26 cycle: https://examatlas.com/blogs/rrb-ntpc-cbt-1-syllabus-section-weightage
+8. Chapter-wise previous-year question compilation, CBT-1 (2019, 2024, 2025): https://www.pyqarena.com/rrb-ntpc-previous-year-questions/
+9. Per-shift General Awareness analysis, UG 2025 (57 shifts): https://www.scribd.com/document/928960876/RRB-NTPC-UG-2025-Per-Shift-Question-Analysis-57
+10. Memory-based General Awareness questions, UG 2025: https://www.scribd.com/document/1102005713/RRB-NTPC-UG-2025General-Awareness-Questions-pdf
+11. RRB NTPC Graduate CBT-1 analysis, 23 December 2026: https://www.careerpower.in/blog/rrb-ntpc-exam-analysis-2026
+12. RRB NTPC Graduate CBT-1 topic distribution, 23 December 2026: https://www.collegesimplified.in/blogs/rrb-ntpc-23-december-2026-question-paper-analysis-and-solutions
+13. RRB NTPC current-affairs categories and scope, 2026: https://www.practicemock.com/blog/500-most-important-current-affairs-for-rrb-ntpc-2025-exam/
+14. RRB NTPC General Awareness syllabus and topic scope, 2026–27: https://www.futuretopper.in/rrb/ntpc-general-awareness-syllabus
+15. Last-days preparation guidance: https://www.practicemock.com/blog/last-minute-preparation-tips-for-rrb-ntpc-exam/
+16. Last-nine-days preparation guidance: https://examatlas.com/blogs/rrb-ntpc-preparation-strategy-2026
+17. Video analysis — “RRB NTPC Last 10 Days Strategy” (25 May 2025), transcript reviewed: https://www.youtube.com/watch?v=296i9qo9YfA
+18. Video analysis — “RRB NTPC 2025 Undergraduate Exam Analysis, 7 August Shift 1”, transcript reviewed: https://www.youtube.com/watch?v=QrdE3d-JU1s
+19. Video analysis — “RRB NTPC 2025, 13 August Shift-1 Analysis (UG)”, transcript reviewed: https://www.youtube.com/watch?v=ByudcsgWh04
+20. Video analysis — “RRB NTPC 2025, 21 August Shift-1 Analysis (UG)”, transcript reviewed: https://www.youtube.com/watch?v=7lIpk22nw04
+21. Video analysis — “RRB NTPC CBT 1 2025, GK Answer Key and Full Paper Analysis”, transcript reviewed: https://www.youtube.com/watch?v=oEtNqnFYNNM
+22. Video analysis — “RRB NTPC 2025, UG CBT-1 Answer Key Analysis”, transcript reviewed: https://www.youtube.com/watch?v=gWjKe_alR8s
+23. Video analysis — “RRB NTPC Undergraduate 2025, CBT-1 Questions Asked”, transcript reviewed: https://www.youtube.com/watch?v=UDdkj14x0wM
+24. Video analysis — “RRB NTPC Exam Review, 23 December 2026”, transcript reviewed: https://www.youtube.com/watch?v=Hd94ufcsmhY
 
-## 5. Sources
-
-- Teacher transcripts read 29 Dec 2026 (paraphrased): Pawan Rao https://www.youtube.com/watch?v=296i9qo9YfA · Namu Ma'am https://www.youtube.com/watch?v=QrdE3d-JU1s · Sudhir Sir https://www.youtube.com/watch?v=ByudcsgWh04 · Bhawani Sir https://www.youtube.com/watch?v=oEtNqnFYNNM · Anant Sir https://www.youtube.com/watch?v=gWjKe_alR8s · Testbook https://www.youtube.com/watch?v=Hd94ufcsmhY
-- UG-2025 written analyses: https://www.jagranjosh.com/articles/rrb-ntpc-2025-ug-exam-analysis-live-updates-check-shift-wise-difficulty-level-good-attempts-and-paper-review-lb-106118 · https://www.adda247.com/exams/railway/rrb-ntpc-ug-exam-analysis-2025-1st-shift-7th-august/ · https://testbook.com/blog/rrb-ntpc-ug-exam-analysis-2025-out/
-- Official: https://www.resultbharat.com/NOTICE/RRB-NTPC-UG-07-2026-ExamPattern-Syllabus.pdf · https://www.careerpower.in/rrb-ntpc.html
-
-*Back to: [SYLLABUS.md](./SYLLABUS.md)*
+*Official information relating to examination city, date, shift and reporting time is available only through the Railway Recruitment Boards’ portals: rrb.indianrailways.gov.in and rrbapply.gov.in.*
