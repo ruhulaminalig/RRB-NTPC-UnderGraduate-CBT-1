@@ -211,5 +211,6 @@ All topics specified in CEN 07/2026 are represented in Sections 4 to 6. Environm
 17. Video analysis — “RRB NTPC CBT 1 2025, GK Answer Key and Full Paper Analysis”, Quick Tricks by Sahil Sir, transcript reviewed: https://www.youtube.com/watch?v=oEtNqnFYNNM
 18. Video analysis — “RRB NTPC 2025, UG CBT-1 Answer Key Analysis (3 lakh+ student data)”, Railway KD Live, transcript reviewed: https://www.youtube.com/watch?v=gWjKe_alR8s
 19. Video analysis — “RRB NTPC Undergraduate 2025, CBT-1 Questions Asked”, Class24, transcript reviewed: https://www.youtube.com/watch?v=UDdkj14x0wM
+20. QMaths English question-paper compilations, RRB NTPC UG 2025 CBT-1 (CEN 07/2025; CBT-1 held 7 May–20 June 2026 as listed; 32 shifts with answer key) — Set 1 converted and analysed in `PAPERS-ANALYSIS.md` and `papers/SET-01-ENGLISH.md`; full conversion pending the original PDF file: https://rank.qmaths.in/rrb-ntpc-ug-2025-question-paper-pdf-download
 
 *Official information relating to examination city, date, shift and reporting time is available only through the Railway Recruitment Boards’ portals: rrb.indianrailways.gov.in and rrbapply.gov.in.*
