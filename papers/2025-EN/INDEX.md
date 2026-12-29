@@ -2,8 +2,7 @@
 
 Converted from `RRB-NTPC-UG-2025-EN-All-Papers.pdf` (QMaths, CEN 07/2025, 416 pages, 32 sets) by `scripts/convert_papers_to_md.py`.
 Answer keys come from the green-printed correct option in the PDF (3,200 checked).
-Questions flagged ⚠ have stem/option text rendered as images in the PDF; the PDF page is cited for each such question.
-Questions whose stem refers to a diagram/figure/table are text-complete except for the figure itself, which is on the cited PDF page.
+Questions are presented clean (stem and options only). Image-text flags and PDF pages are recorded per question in `_questions.jsonl`; figure/diagram questions are text-complete except for the figure itself, which is only in the PDF.
 Answer keys reproduce the PDF's printed key unchecked beyond Set 1: in Set 1, printed keys for GA Q5 and GA Q20 contradict the fact/logic (see `../../PAPERS-ANALYSIS.md`, Section 3.6; corrected in `../SET-01-ENGLISH.md`). Where working plainly contradicts a printed key, trust the working.
 
 | Set | Date/time (as printed) | Files | Flagged questions |

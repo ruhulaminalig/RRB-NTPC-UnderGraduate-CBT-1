@@ -28,16 +28,17 @@ assigned (exactly 100 green labels per set, no missing letters).
 
 - 96 questions have **no stem in the text layer** (all in Mathematics,
   about 3 per paper, concentrated at the end of the Quant section):
-  the stem is rendered as a formula image in the PDF. Each is flagged
-  `IMAGE-STEM` with its PDF page.
+  the stem is rendered as a formula image in the PDF. Each is recorded
+  as `IMAGE-STEM` in `_questions.jsonl` with its PDF page.
 - 86 questions have **image-rendered options** (85 Mathematics,
-  1 GA): flagged `IMAGE-OPTION-*` with the PDF page.
+  1 GA): recorded as `IMAGE-OPTION-*` in `_questions.jsonl` with the PDF page.
 - 13 questions keep their options inline in the stem field because the
   PDF text layer orders those option labels irregularly; the text is
   still readable and the answer is assigned.
 - Figure/diagram/table questions whose stems are text (for example Venn
   diagrams and DI tables) are complete as text except for the figure
-  itself, which exists only on the cited PDF page. Only 5 Reasoning
+  itself, which exists only in the PDF (page recorded in `_questions.jsonl`).
+  Only 5 Reasoning
   stems and 27 GA stems mention a figure/diagram/table/graph in words.
 
 **Printed-key caveat:** the converted keys reproduce the green-printed
@@ -56,10 +57,11 @@ contradicts the printed key, the working governs.
 | `papers/2025-EN/INDEX.md` | Set index with dates, links and per-set flag counts |
 | `papers/2025-EN/_questions.jsonl` | 3,200 machine-readable records (stem, options, answer, flags, PDF page) |
 
-Each question cites its PDF page as `(Paper Q<n> · PDF p.<page>)`.
-Superscripts and fraction layouts that the PDF renders as separate
-glyphs may flatten in the text (for example `24³` appears as `243`);
-the cited PDF page is authoritative for such questions.
+Questions are presented clean — stem and options only, with no
+per-question metadata. Flags and PDF pages are retained in
+`_questions.jsonl`. Superscripts and fraction layouts that the PDF
+renders as separate glyphs may flatten in the text (for example `24³`
+appears as `243`); the PDF itself is authoritative for such questions.
 
 
 Links are listed in Section 7.
@@ -322,7 +324,7 @@ python3 -m venv .venv && .venv/bin/pip install pypdf pdfplumber
 
 | File | Contents |
 |---|---|
-| `papers/2025-EN/INDEX.md` + `SET-01..32-{MATHS,GA,REASONING}.md` | All 32 sets converted (3,200 questions), with printed answer keys and per-question PDF page citations |
+| `papers/2025-EN/INDEX.md` + `SET-01..32-{MATHS,GA,REASONING}.md` | All 32 sets converted (3,200 questions), with printed answer keys (clean question presentation) |
 | `papers/2025-EN/_questions.jsonl` | Machine-readable records behind the conversion and counts |
 | `papers/SET-01-ENGLISH.md` | Set 1 hand-audited version (keys corrected against the PDF file; two printed-key errors flagged) |
 | `PAPERS-ANALYSIS.md` | This file |

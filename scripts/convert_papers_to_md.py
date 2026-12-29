@@ -13,7 +13,8 @@ numerical order at section ends (e.g. Set 1 Q99/Q100).
 Body text is taken from pypdf's text layer. Questions whose stem or
 options are rendered as images in the PDF (mostly formula questions at
 the end of the Quant section, and figure questions) keep whatever text
-exists and are flagged "IMAGE-..." with the PDF page number.
+exists and are recorded in the JSONL output with their PDF page;
+the Markdown question body is kept clean (stem and options only).
 
 The printed key is reproduced as printed, including any errors in the
 source PDF (see PAPERS-ANALYSIS.md, validation note on Set 1).
@@ -198,21 +199,12 @@ def main():
             out_lines = [
                 f"# RRB NTPC UG 2025 CBT-1 — Set {s} · {sec.title()} ({len(recs)} questions)",
                 "",
-                f"**Set:** {s} · {when} · English  ",
-                f"**Source:** QMaths all-papers PDF, PDF pp.{pg}–{pg2 - 1}. "
-                "Answers are in the collapsible key at the end; they are taken from the "
-                "green-printed correct option in the PDF.",
-                "",
             ]
             for r in recs:
                 out_lines.append(f"**{r['section_q']}.** {r['stem']}")
                 for L in "ABCD":
                     if L in r["options"]:
                         out_lines.append(f"{L}. {r['options'][L]}")
-                note = f"*(Paper Q{r['paper_q']} · PDF p.{r['pdf_page']}"
-                if r["flags"]:
-                    note += " · ⚠ " + ", ".join(r["flags"]) + " — see PDF page"
-                out_lines.append(note + ")*")
                 out_lines.append("")
             out_lines += ["<details>", f"<summary>Answer key — Set {s} {sec.title()}</summary>", ""]
             for i in range(0, len(recs), 10):
@@ -228,9 +220,11 @@ def main():
         "",
         "Converted from `RRB-NTPC-UG-2025-EN-All-Papers.pdf` (QMaths, CEN 07/2025, "
         "416 pages, 32 sets) by `scripts/convert_papers_to_md.py`.",
-        "Answer keys come from the green-printed correct option in the PDF (3,200 checked).",
-        "Questions flagged ⚠ have stem/option text rendered as images in the PDF; "
-        "the PDF page is cited for each such question.",
+        "Answer keys come from the green-printed correct option in the PDF (3,200 checked), "
+        "reproduced as printed — see PAPERS-ANALYSIS.md Section 3.6 for the two Set 1 exceptions.",
+        "Questions are presented clean (stem and options only). Image-text flags and PDF "
+        "pages are recorded per question in `_questions.jsonl`; figure/diagram questions "
+        "are text-complete except for the figure itself, which is only in the PDF.",
         "",
         "| Set | Date/time (as printed) | Files | Flagged questions |",
         "|---|---|---|---|",
