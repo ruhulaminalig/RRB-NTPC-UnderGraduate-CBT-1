@@ -1,6 +1,6 @@
 # Round 1 · Mathematics — First MCQ (Cubes / Simplification)
 
-> **Seed topic:** M1 Simplification (with M16 remainder-type number work) · **Source:** authentic CEN 07/2025 UG Set 1, Maths Q12 (superscripts restored — see [papers/SET-01-ENGLISH.md](./papers/SET-01-ENGLISH.md)) · **Time target:** 90 seconds; with the shortcut, under 30 seconds · **Gate:** solve the seed unaided, state the trigger, then solve Variant 2 unaided (see §7)
+> **Seed topic:** M1 Simplification (with M16 remainder-type number work) · **Source:** authentic CEN 07/2025 UG Set 1, Maths Q12 (superscripts restored — see [papers/SET-01-ENGLISH.md](./papers/SET-01-ENGLISH.md)) · **Time target:** 90 seconds; as a student you should finish in ~15 seconds (see §4 — you never need the full multiplication here) · **Gate:** solve the seed unaided, state the trigger, then solve Variant 2 unaided (see §7)
 
 **Attempt first, then read the solutions.** The report format is: `Subject — selected option; time taken (minutes); confidence (0–10)`.
 
@@ -29,11 +29,15 @@ Say it to yourself in this form before solving: if you can *hear* the three base
 
 That single check — *do the three bases add to zero?* — is the trigger for this entire question family.
 
+**Your first five seconds as a student (before any calculation):** eyes go to the *options*, not the cubes. Their last digits are 0, 6, 5, 8 — all different. That one glance decides how little you must compute: only a last digit is demanded, so only a last digit should be produced. Cubing 24 or multiplying 72 × 119 would be wasted motion. The rule for every MCQ: **match your precision to the options** — options differing in the unit digit need a unit-digit computation; options sharing the unit digit but differing higher need more; only options within a whisker of each other demand the full exact value.
+
 ---
 
-## 4. Solutions — four independent methods
+## 4. Solutions — student-first: cheapest sufficient computation, then escalate only on collision
 
 ### Method A — Direct evaluation (always works, slowest)
+
+> *Student's honesty box:* on this seed you should never reach for this method — the options' last digits already decide the answer (see Method B-plus). Direct evaluation is your fallback for when options collide on the last digit, and your audit when time remains. Even then, compute the cubes' **unit digits first** (24³→4, 7³→3, 17³→3, signs applied: 4−3−3 → units 8) and only expand the full cubes if that check does not separate the options.
 
 - 24³ = 24 × 24 × 24 = **13,824**
 - (−7)³ = **−343** (odd power keeps the sign)
@@ -51,19 +55,31 @@ Here 24 + (−7) + (−17) = **0**, so the whole right side is 0, which means:
 
 No big cubes needed — the largest multiplication is 24 × 119.
 
+#### Method B-plus — Unit digit of 3abc only (the student's actual exam path here)
+
+Do not even finish the multiplication in Method B. You need only the **last digit of 3abc**:
+
+- Last digits of the bases: 24→4, 7→7, 17→7. Product's last digit: 4 × 7 = 28 → 8; 8 × 7 = 56 → **6**.
+- Times 3: 6 × 3 = 18 → **8**.
+- Sign: two negative bases → product positive. The answer is positive and ends in 8.
+
+Check the options: 845**0**, 839**6**, 834**5**, 856**8** — only the last one ends in 8. **Mark it and move on (~15 seconds, zero big multiplications).**
+
+The full product (3 × 24 × 119 = 8568) is needed only if two or more options share the same last digit. Compute the cheapest sufficient digit first; escalate only on a collision.
+
 ### Method C — Unit-digit elimination (no full calculation)
 
 Look only at the last digit of the answer:
 
 - 24³ ends in **4**; (−7)³ = −343 pulls the units to 1; subtracting 4,913 (ends in 3) leaves units **8**.
 
-Only option **D (8568)** ends in 8. The other three end in 0, 6 and 5 — eliminated without computing any cube. (A mod-9 check works too: the result must be a multiple of 9; only 8568 is.)
+Only option **D (8568)** ends in 8. The other three end in 0, 6 and 5 — eliminated without computing any cube. (A mod-9 check works too: the result must be a multiple of 9; only 8568 is.) Note the hierarchy: Method B-plus (unit digit of the *product*) is cheaper than this method (unit digits of the *cubes*) because it needs no cubes at all — use C when the identity is unavailable but the options still separate by last digit.
 
 ### Method D — Grouping (rearrange to smaller numbers)
 
 24³ + (−7)³ + (−17)³ = 24³ − (7³ + 17³) = 13,824 − (343 + 4,913) = 13,824 − 5,256 = **8,568** ✓
 
-Use whichever method the numbers favour: big bases → Method B; messy options → Method C; small bases → Method A.
+Use whichever method the numbers *and options* favour — in this order of thrift as a student: **options scan first** (B-plus if last digits differ, §6A stack if not) → **identity full product** (Method B) only on a last-digit collision → **direct cubes** (Method A) only when the identity does not apply or as a time-permitting audit.
 
 ### Method E — Factorisation grouping (two cubes at a time)
 
@@ -92,6 +108,7 @@ If a + b + c = 0 then c = −(a + b). Expand with (a + b)³ = a³ + b³ + 3ab(a 
 |---|---|---|
 | Sign of an odd cube | (−17)³ taken as **+**4913 instead of −4913 | Odd power keeps sign; even power kills it |
 | Cube vs square | 24² = 576 used instead of 24³ = 13,824 | Read the small number first: "cubed" = three times |
+| Full-computation reflex | Cubing 24 (=13,824) or multiplying 72 × 119 when the options' last digits already decide the answer — burns 60+ seconds and invites slips | Options scan first; match precision to the options (unit digit → mod-100 → full value, escalating only on collisions) |
 | Borrow slip in long subtraction | 13,824 − 343 − 4,913 mis-subtracted (this is what options A–C are built from — they cluster within ~200 of the true value) | Method B or C avoids long subtraction entirely |
 | Identity misfire | Applying 3abc when the bases do **not** sum to zero | Always add the bases first — that check takes two seconds |
 | "Multiple of 9" assumption | Assuming every 3abc result is a multiple of 9 — only a multiple of 3 is guaranteed; mod-9 must be *computed* from the cubes | Compute bases mod 9, cube them, add (see §6A) |
@@ -128,7 +145,7 @@ Competitive classes teach one meta-rule for options-based questions: **stack che
 **Always-correct protocol for any three-cubes question:**
 
 1. **Add the signed bases first** (two seconds, non-negotiable).
-2. Sum = 0 → answer is 3abc: use sign parity + split multiplication (Method F), then audit by unit digit (Method C) before marking.
+2. Sum = 0 → answer is 3abc: **first compute only the unit digit of 3abc** and compare with the options' last digits (B-plus). Full product via split multiplication (Method F) only if last digits collide; audit afterwards by sign/divisibility if time permits.
 3. Sum ≠ 0, small bases → direct cubes from the memorised table (Method A).
 4. Sum ≠ 0, big bases → group a pair by factorisation (Method E), cancel equal-opposite pairs first, or compute each cube from a near-round anchor (Method F).
 5. Question in letters → dummy values (Method G); given sums/squares instead of bases → general formula (§6, Variant 8).
@@ -180,11 +197,11 @@ Solve each unaided, then open its answer. Stop the ladder once you pass Variant 
 
 ## 8. Thirty-second spoken drill (for commute revision)
 
-> "Three cubes — add the bases first. Twenty-four, minus seven, minus seventeen: zero. So the sum of the cubes is just three times their product: three into twenty-four into negative seven into negative seventeen — eight thousand five hundred sixty-eight. And the last digit check agrees: it must end in eight. Then stack the checks: two negative bases, so positive; last digit eight; divisible by seven, by seventeen and by twenty-four — only eight thousand five hundred sixty-eight passes every check."
+> "Three cubes — add the bases first. Twenty-four, minus seven, minus seventeen: zero. So the sum of the cubes is just three times their product — and you do not even multiply it fully: four times seven times seven ends in six, times three ends in eight, and two negatives make it positive. Only one choice ends in eight: eight thousand five hundred sixty-eight. And the last digit check agrees: it must end in eight. Then stack the checks: two negative bases, so positive; last digit eight; divisible by seven, by seventeen and by twenty-four — only eight thousand five hundred sixty-eight passes every check."
 
 ## 9. Mastery gate checklist
 
-- [ ] Seed solved unaided in under 90 seconds (target under 30 with Method B or C)
+- [ ] Seed solved unaided in under 90 seconds (target ~15 seconds via options scan + B-plus; state *why* the full multiplication was unnecessary)
 - [ ] Trigger stated in one line: "bases sum to zero → sum of cubes = 3abc"
 - [ ] Variant 2 solved unaided; Variants 3–7 attempted
 - [ ] Reported in the format: `Maths — option; time; confidence (0–10)`
