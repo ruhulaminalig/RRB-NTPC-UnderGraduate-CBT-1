@@ -65,6 +65,27 @@ Only option **D (8568)** ends in 8. The other three end in 0, 6 and 5 — elimin
 
 Use whichever method the numbers favour: big bases → Method B; messy options → Method C; small bases → Method A.
 
+### Method E — Factorisation grouping (two cubes at a time)
+
+24³ + (−17)³ = 24³ − 17³ = (24 − 17)(24² + 24·17 + 17²) = 7 × (576 + 408 + 289) = 7 × 1273 = 8911. Then subtract the remaining (−7)³ term: 8911 − 343 = **8568** ✓
+
+General pair rules: a³ + b³ = (a + b)(a² − ab + b²); a³ − b³ = (a − b)(a² + ab + b²). If two bases are equal and opposite they cancel outright (see Variant 10).
+
+### Method F — Near-round binomial cubes + split multiplication
+
+For a cube that is expensive to multiply directly, step from a round anchor: 24³ = (25 − 1)³ = 15625 − 1875 + 75 − 1 = **13,824**; 17³ = (20 − 3)³ = 8000 − 3600 + 540 − 27 = **4913** ✓
+
+The same near-round idea speeds up 3abc itself: 24 × 17 = (25 − 1) × 17 = 425 − 17 = 408; 408 × 7 = 2856; × 3 = **8568**.
+
+### Method G — Dummy-value test (only when the question is in letters)
+
+If the question asks *"if a + b + c = 0, then a³ + b³ + c³ equals?"* with expression options, do not prove anything — test one cast of numbers: a = 1, b = 1, c = −2. Sum of cubes = 1 + 1 − 8 = −6, and 3abc = 3 × 1 × 1 × (−2) = −6 ✓. Pick the option that matches. Guard: if two options tie on your first cast, test a second triple (e.g. 2, 3, −5), and never choose values that zero a denominator.
+
+### Method H — The twenty-second derivation (so the formula can never be forgotten)
+
+If a + b + c = 0 then c = −(a + b). Expand with (a + b)³ = a³ + b³ + 3ab(a + b): a³ + b³ = (a + b)³ − 3ab(a + b) = −c³ + 3abc. Move c³ across: **a³ + b³ + c³ = 3abc**. Thirty seconds of algebra buys permanent memory — this is why the shortcut is safe to trust.
+
+
 ## 5. Trap map
 
 | Trap | What goes wrong | Guard |
@@ -73,14 +94,45 @@ Use whichever method the numbers favour: big bases → Method B; messy options �
 | Cube vs square | 24² = 576 used instead of 24³ = 13,824 | Read the small number first: "cubed" = three times |
 | Borrow slip in long subtraction | 13,824 − 343 − 4,913 mis-subtracted (this is what options A–C are built from — they cluster within ~200 of the true value) | Method B or C avoids long subtraction entirely |
 | Identity misfire | Applying 3abc when the bases do **not** sum to zero | Always add the bases first — that check takes two seconds |
+| "Multiple of 9" assumption | Assuming every 3abc result is a multiple of 9 — only a multiple of 3 is guaranteed; mod-9 must be *computed* from the cubes | Compute bases mod 9, cube them, add (see §6A) |
+| Dummy-value abuse | Using one test triple whose values make two options coincide, or zero a denominator | Re-test with a second triple; avoid zeros in denominators (Method G) |
+| Missed second trigger | Believing a³ + b³ + c³ = 3abc needs a + b + c = 0 always — it also holds when a = b = c | Remember the half-form in §6: the second factor vanishes in both cases |
 
 ## 6. Formula / error card entry
 
 > **If a + b + c = 0, then a³ + b³ + c³ = 3abc.**
 > Odd power keeps the sign: (−n)³ = −n³. Even power removes it: (−n)² = n².
 > Trigger words: three cubes in a row, one positive and two negative bases (or any mix) — add the bases before touching anything else.
+>
+> **Extensions (same identity, other costumes):**
+> - Half-form: a³ + b³ + c³ − 3abc = ½(a + b + c)[(a − b)² + (b − c)² + (c − a)²] — so the sum of cubes also equals 3abc when a = b = c.
+> - General sum (bases need not add to zero): with S₁ = a + b + c and S₂ = ab + bc + ca, a³ + b³ + c³ = 3abc + S₁(S₁² − 3S₂). Check on 6, 2, −3: S₁ = 5, S₂ = 12 + (−6) + (−18) = −12 → −108 + 5(25 + 36) = −108 + 305 = 197 ✓
+> - Pair rules: a³ + b³ = (a + b)(a² − ab + b²); a³ − b³ = (a − b)(a² + ab + b²); a³ + b³ = (a + b)³ − 3ab(a + b).
+> - Cubes 1–25 by heart-build (memorise to 20): 1, 8, 27, 64, 125, 216, 343, 512, 729, 1000, 1331, 1728, 2197, 2744, 3375, 4096, 4913, 5832, 6859, 8000, 9261, 10648, 12167, 13824, 15625.
+> - Cube unit digits: 0, 1, 4, 5, 6, 9 stay the same when cubed; 2 ↔ 8 and 3 ↔ 7 swap.
 
 ---
+
+## 6A. Competitive elimination stack + always-correct protocol
+
+Competitive classes teach one meta-rule for options-based questions: **stack cheap checks until only one option survives** — sign, unit digit, divisibility, digital root, magnitude — instead of computing the full answer first. Applied to this seed (8450 / 8396 / 8345 / 8568):
+
+| Check | Rule for this family | Effect on the seed options |
+|---|---|---|
+| Sign parity | When bases sum to zero, sign of the answer = sign of abc = positive if 0 or 2 bases are negative | All four positive — no cut, but costs two seconds |
+| Unit digit | Cube unit digits: 0,1,4,5,6,9 stay; 2↔8, 3↔7 swap. Seed must end in 8 | **Only 8568 survives** |
+| Divisible by each base | 3abc is divisible by a, by b and by c individually | 8450, 8396, 8345 all fail ÷7 (remainders 1, 3, 1); only 8568 ÷ 24 = 357, ÷ 7 = 1224, ÷ 17 = 504 |
+| Digital root (mod 9) | Bases mod 9: 24≡6→0, −7≡2→8, −17≡1→1; cubes sum ≡ 0 (mod 9) | Only 8568 is a multiple of 9 (digit sum 27) |
+| Magnitude | ≈ 24³ − 17³ − 7³ ≈ 8.6 thousand | All survive — weakest check, use last |
+
+**Always-correct protocol for any three-cubes question:**
+
+1. **Add the signed bases first** (two seconds, non-negotiable).
+2. Sum = 0 → answer is 3abc: use sign parity + split multiplication (Method F), then audit by unit digit (Method C) before marking.
+3. Sum ≠ 0, small bases → direct cubes from the memorised table (Method A).
+4. Sum ≠ 0, big bases → group a pair by factorisation (Method E), cancel equal-opposite pairs first, or compute each cube from a near-round anchor (Method F).
+5. Question in letters → dummy values (Method G); given sums/squares instead of bases → general formula (§6, Variant 8).
+6. Options still ambiguous → stack eliminations (table above) until one survives; never guess while a check remains unused.
 
 ## 7. Family ladder — unaided variants (answers folded)
 
@@ -114,9 +166,21 @@ Solve each unaided, then open its answer. Stop the ladder once you pass Variant 
 
 <details><summary>Answer</summary>1638 — bases sum to zero (3 × 13 × (−6) × (−7) = 1638), and the unit digit is 8, which also eliminates the rest instantly.</details>
 
+**V8 — Given sums, not bases (identity in working clothes).** If a + b + c = 9 and a² + b² + c² = 29, find a³ + b³ + c³ − 3abc.
+
+<details><summary>Answer</summary>27. ab + bc + ca = (9² − 29) ÷ 2 = 26, so the expression = (a + b + c)(a² + b² + c² − ab − bc − ca) = 9 × (29 − 26) = 27.</details>
+
+**V9 — Fractions (identity works for any numbers).** Evaluate (½)³ + (⅓)³ + (−5/6)³.
+
+<details><summary>Answer</summary>−5/12. Bases sum to ½ + ⅓ − 5/6 = 0, so 3 × ½ × ⅓ × (−5/6) = −5/12. (Direct: 27/216 + 8/216 − 125/216 = −90/216.)</details>
+
+**V10 — Cancelling pair (grouping beats identity).** Evaluate 24³ + (−24)³ + 5³.
+
+<details><summary>Answer</summary>125. The bases sum to 5, not zero, so 3abc must not be used — but the equal-opposite pair cancels at sight: 0 + 125 = 125.</details>
+
 ## 8. Thirty-second spoken drill (for commute revision)
 
-> "Three cubes — add the bases first. Twenty-four, minus seven, minus seventeen: zero. So the sum of the cubes is just three times their product: three into twenty-four into negative seven into negative seventeen — eight thousand five hundred sixty-eight. And the last digit check agrees: it must end in eight."
+> "Three cubes — add the bases first. Twenty-four, minus seven, minus seventeen: zero. So the sum of the cubes is just three times their product: three into twenty-four into negative seven into negative seventeen — eight thousand five hundred sixty-eight. And the last digit check agrees: it must end in eight. Then stack the checks: two negative bases, so positive; last digit eight; divisible by seven, by seventeen and by twenty-four — only eight thousand five hundred sixty-eight passes every check."
 
 ## 9. Mastery gate checklist
 
@@ -126,3 +190,18 @@ Solve each unaided, then open its answer. Stop the ladder once you pass Variant 
 - [ ] Reported in the format: `Maths — option; time; confidence (0–10)`
 
 **Next in rotation:** Reasoning seed (R1 Series), then General Awareness seed (G2 Polity) — say "next" when ready, or issue the attempt report for this one first.
+
+---
+
+## 10. Sources — teaching videos and pages studied for this update
+
+Methods above were cross-checked against the following transcripts and pages (accessed via transcript extracts):
+
+1. Simplification tricks class (identity spotting, unit-digit and divisibility elimination stacking, approximation, near-round multiplication): https://www.youtube.com/watch?v=rTvN8dzKTlQ
+2. "Magic trick" short on the a³ + b³ + c³ − 3abc identity with a worked −12, 7, 5 example (the same numbers as Variant 4): https://www.youtube.com/shorts/6EUQJMfiKao
+3. Proof that a + b + c = 0 gives a³ + b³ + c³ = 3abc (NCERT exercises route): https://www.youtube.com/watch?v=ONKRPb9lYWA
+4. Hindi proof of the half-form identity (½(a + b + c) × sum of squared differences): https://www.youtube.com/watch?v=1WdOCS0kxuI
+5. Expansions class deriving the identity from (a + b)³: https://www.youtube.com/watch?v=UJnN99k6CoY
+6. Solved identity question using the dummy-value shortcut (a = b = 1, c = −2): https://testbook.com/question-answer/if-a-b-c-0-then-a3-b3-c3-is-equal-to--69ca0ea0a342ee4ba07624f3
+7. Algebra shortcuts compendium (three-variable identity, sum/product forms, a = b = c trigger): https://speedmath.in/blog/algebra-shortcuts-competitive-exams
+8. Squares/cubes tables and cube unit-digit rules: https://www.bookofexams.in/notes/squares-and-cubes-1-to-50/
