@@ -293,7 +293,7 @@ Methods above were cross-checked against the following transcripts and pages (ac
 
 This template is not a one-off: the same "Evaluate" zero-sum-cubes question appeared in **16 of the 32** CEN 07/2025 UG sets (Sets 1, 4, 5, 6, 8, 10, 12, 14, 15, 20, 21, 22, 25, 29, 30, 32) — always with the largest base equal to the sum of the other two magnitudes. The seed above is Set 1 Q12; the other 15 authentic siblings follow, renumbered, with source shown after each number (same layout as a PYQ bank page). Attempt each by the unit-digit path first; in a few of them two options share the last digit — there, escalate to the divisible-by-each-base check (§6A) instead of full multiplication.
 
-### Q.B1 (08 May 2026 · 12:45 PM - 2:15 PM · Set 4 Maths Q18)
+### Q.B1 (RRB NTPC Undergrad 8May2026)
 
 **Evaluate 20³ + (-9)³ + (-11)³.**
 
@@ -304,7 +304,7 @@ D. 6015
 
 <details><summary>Answer</summary>**C — 5940.** Bases 20 + (-9) + (-11) = 0, so the sum is 3abc; unit-digit check ends in 0.</details>
 
-### Q.B2 (08 May 2026 · 4:30 PM - 6:00 PM · Set 5 Maths Q7)
+### Q.B2 (RRB NTPC Undergrad 8May2026)
 
 **Evaluate 23³ + (-14)³ + (-9)³.**
 
@@ -315,7 +315,7 @@ D. 8498
 
 <details><summary>Answer</summary>**C — 8694.** Bases 23 + (-14) + (-9) = 0, so the sum is 3abc; unit-digit check ends in 4.</details>
 
-### Q.B3 (08 May 2026 · 9:00 AM - 10:30 AM · Set 6 Maths Q22)
+### Q.B3 (RRB NTPC Undergrad 8May2026)
 
 **Evaluate 21³ + (-2)³ + (-19)³.**
 
@@ -326,7 +326,7 @@ D. 2354
 
 <details><summary>Answer</summary>**B — 2394.** Bases 21 + (-2) + (-19) = 0, so the sum is 3abc; unit-digit check ends in 4 (two options share this last digit — escalate: only the answer is divisible by all three bases).</details>
 
-### Q.B4 (09 May 2026 · 4:30 PM - 6:00 PM · Set 8 Maths Q7)
+### Q.B4 (RRB NTPC Undergrad 9May2026)
 
 **Evaluate 22³ + (-15)³ + (-7)³.**
 
@@ -337,7 +337,7 @@ D. 6981
 
 <details><summary>Answer</summary>**B — 6930.** Bases 22 + (-15) + (-7) = 0, so the sum is 3abc; unit-digit check ends in 0.</details>
 
-### Q.B5 (13 Jun 2026 · 12:45 PM - 2:15 PM · Set 10 Maths Q23)
+### Q.B5 (RRB NTPC Undergrad 13Jun2026)
 
 **Evaluate 22³ + (-13)³ + (-9)³.**
 
@@ -348,7 +348,7 @@ D. 7730
 
 <details><summary>Answer</summary>**B — 7722.** Bases 22 + (-13) + (-9) = 0, so the sum is 3abc; unit-digit check ends in 2 (two options share this last digit — escalate: only the answer is divisible by all three bases).</details>
 
-### Q.B6 (14 Jun 2026 · 12:45 PM - 2:15 PM · Set 12 Maths Q15)
+### Q.B6 (RRB NTPC Undergrad 14Jun2026)
 
 **Evaluate 22³ + (-18)³ + (-4)³.**
 
@@ -359,7 +359,7 @@ D. 4752
 
 <details><summary>Answer</summary>**D — 4752.** Bases 22 + (-18) + (-4) = 0, so the sum is 3abc; unit-digit check ends in 2.</details>
 
-### Q.B7 (14 Jun 2026 · 9:00 AM - 10:30 AM · Set 14 Maths Q5)
+### Q.B7 (RRB NTPC Undergrad 14Jun2026)
 
 **Evaluate 25³ + (-20)³ + (-5)³.**
 
@@ -370,7 +370,7 @@ D. 7360
 
 <details><summary>Answer</summary>**B — 7500.** Bases 25 + (-20) + (-5) = 0, so the sum is 3abc; unit-digit check ends in 0 (two options share this last digit — escalate: only the answer is divisible by all three bases).</details>
 
-### Q.B8 (15 Jun 2026 · 12:45 PM - 2:15 PM · Set 15 Maths Q3)
+### Q.B8 (RRB NTPC Undergrad 15Jun2026)
 
 **Evaluate 23³ + (-19)³ + (-4)³.**
 
@@ -381,7 +381,7 @@ D. 4958
 
 <details><summary>Answer</summary>**B — 5244.** Bases 23 + (-19) + (-4) = 0, so the sum is 3abc; unit-digit check ends in 4.</details>
 
-### Q.B9 (16 Jun 2026 · 9:00 AM - 10:30 AM · Set 20 Maths Q5)
+### Q.B9 (RRB NTPC Undergrad 16Jun2026)
 
 **Evaluate 24³ + (-5)³ + (-19)³.**
 
@@ -392,7 +392,7 @@ D. 6572
 
 <details><summary>Answer</summary>**C — 6840.** Bases 24 + (-5) + (-19) = 0, so the sum is 3abc; unit-digit check ends in 0.</details>
 
-### Q.B10 (17 Jun 2026 · 12:45 PM - 2:15 PM · Set 21 Maths Q3)
+### Q.B10 (RRB NTPC Undergrad 17Jun2026)
 
 **Evaluate 23³ + (-15)³ + (-8)³.**
 
@@ -403,7 +403,7 @@ D. 8059
 
 <details><summary>Answer</summary>**C — 8280.** Bases 23 + (-15) + (-8) = 0, so the sum is 3abc; unit-digit check ends in 0 (two options share this last digit — escalate: only the answer is divisible by all three bases).</details>
 
-### Q.B11 (17 Jun 2026 · 4:30 PM - 6:00 PM · Set 22 Maths Q11)
+### Q.B11 (RRB NTPC Undergrad 17Jun2026)
 
 **Evaluate 20³ + (-16)³ + (-4)³.**
 
@@ -414,7 +414,7 @@ D. 3630
 
 <details><summary>Answer</summary>**C — 3840.** Bases 20 + (-16) + (-4) = 0, so the sum is 3abc; unit-digit check ends in 0 (two options share this last digit — escalate: only the answer is divisible by all three bases).</details>
 
-### Q.B12 (18 Jun 2026 · 4:30 PM - 6:00 PM · Set 25 Maths Q8)
+### Q.B12 (RRB NTPC Undergrad 18Jun2026)
 
 **Evaluate 23³ + (-11)³ + (-12)³.**
 
@@ -425,7 +425,7 @@ D. 8863
 
 <details><summary>Answer</summary>**A — 9108.** Bases 23 + (-11) + (-12) = 0, so the sum is 3abc; unit-digit check ends in 8.</details>
 
-### Q.B13 (19 Jun 2026 · 9:00 AM - 10:30 AM · Set 29 Maths Q16)
+### Q.B13 (RRB NTPC Undergrad 19Jun2026)
 
 **Evaluate 25³ + (-7)³ + (-18)³.**
 
@@ -436,7 +436,7 @@ D. 9490
 
 <details><summary>Answer</summary>**A — 9450.** Bases 25 + (-7) + (-18) = 0, so the sum is 3abc; unit-digit check ends in 0 (two options share this last digit — escalate: only the answer is divisible by all three bases).</details>
 
-### Q.B14 (20 Jun 2026 · 12:45 PM - 2:15 PM · Set 30 Maths Q4)
+### Q.B14 (RRB NTPC Undergrad 20Jun2026)
 
 **Evaluate 22³ + (-16)³ + (-6)³.**
 
@@ -447,7 +447,7 @@ D. 6313
 
 <details><summary>Answer</summary>**C — 6336.** Bases 22 + (-16) + (-6) = 0, so the sum is 3abc; unit-digit check ends in 6.</details>
 
-### Q.B15 (20 Jun 2026 · 9:00 AM - 10:30 AM · Set 32 Maths Q19)
+### Q.B15 (RRB NTPC Undergrad 20Jun2026)
 
 **Evaluate 22³ + (-6)³ + (-16)³.**
 
