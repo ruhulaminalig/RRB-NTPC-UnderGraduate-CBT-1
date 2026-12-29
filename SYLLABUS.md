@@ -57,7 +57,7 @@ Direct and inverse proportion; profit-sharing in partnership; mean proportional;
 **M4. Average — indicative 1–3 questions**
 Average of quantities, ages and weights; replacement problems; average of consecutive natural, odd and even numbers, where the average equals the middle value (first *n* odd natural numbers: *n*; first *n* even numbers: *n* + 1).
 
-**M5. Profit, Loss and Discount — indicative 2–3 questions**
+**M5. Profit, Loss and Discount — indicative 3–5 questions (CEN 07/2025 papers: classified mean 4.0 per paper, range 2–6; earlier-cycle sources gave 2–3)**
 Cost price, selling price and marked price; discount and successive discount; profit and loss percentages.
 
 **M6. Simple and Compound Interest — indicative 1–3 questions**
@@ -106,16 +106,16 @@ Multiplication tables to 30; squares to 30; cubes to 15; percentage–fraction e
 
 ### 5.1 High-priority topics
 
-**R1. Number and Alphabetical Series — indicative 3–5 questions**
+**R1. Number and Alphabetical Series — indicative 5–7 questions (CEN 07/2025 papers: classified mean 5.3 per paper for pure series, before counting-in-series questions classified under R11)**
 Number series by difference, multiplication, squares/cubes and prime patterns; alphabetical series by letter position (A = 1 to Z = 26); missing-term questions.
 
-**R2. Coding and Decoding — indicative 3–4 questions**
+**R2. Coding and Decoding — indicative 2 questions (exactly 2 in every CEN 07/2025 set, classified)**
 Letter-shifting patterns; number and symbol coding; coded relations.
 
-**R3. Analogies and Classification — indicative 3–4 questions**
+**R3. Analogies and Classification — indicative 6 questions (exactly 6 in every CEN 07/2025 set, classified)**
 Word, number and letter analogies; similarities and differences; odd-one-out classification.
 
-**R4. Puzzle and Seating Arrangement — indicative 3–4 questions**
+**R4. Puzzle and Seating Arrangement — indicative 3–5 questions (CEN 07/2025 papers: classified mean 4.1 per paper)**
 Linear, circular, floor-based and box arrangements; short sets to be solved within a fixed time limit.
 
 ### 5.2 Moderate-priority topics
@@ -154,7 +154,7 @@ General Awareness is studied in fact clusters. A single question is to be follow
 **G1. Current Events of National and International Importance — indicative 8–13 questions**
 Coverage period: the preceding 12 months, with the most recent 6 months at the highest priority. Sub-topics: national and international appointments; awards and honours; sports — hosts, winners and records; flagship government programmes (scheme, ministry, objective and beneficiaries); summits, reports and indices; defence exercises and equipment; space missions and tests; economy-linked current affairs including monetary policy and major indices; important government and public-sector appointments and organisations.
 
-**G2. Indian Polity and Governance — indicative 3–5 questions**
+**G2. Indian Polity and Governance — indicative 5–6 questions (CEN 07/2025 papers: classified mean 5.3 per paper on the classifiable subset, a floor; earlier-cycle sources gave 3–5)**
 Constitutional parts and schedules; sources of constitutional features; amendments, including the 42nd Amendment (introduction of “socialist”, “secular” and “integrity” in the Preamble; Articles 39A and 48A) and the 61st Amendment (voting age reduced from 21 to 18 years); Fundamental Rights (Articles 12–35, in particular Articles 14, 16, 17, 18, 21 and 32); Fundamental Duties under Article 51A (eleven duties; the tenth category originally inserted by the 42nd Amendment on the recommendation of the Sardar Swaran Singh Committee; the eleventh duty inserted by the 86th Amendment, 2002); the President of India (Articles 52–62, in particular Article 60 — oath — and Article 61 — impeachment); emergencies (Articles 352, 356 and 360); Union Territories with elected legislatures (Delhi and Puducherry) and the creation of Ladakh as a Union Territory on 31 October 2019; municipalities under Article 243 and Part IX-A; Panchayati Raj; Parliament and the Supreme Court.
 
 **G3. General Science and Life Science (up to Class 10) — indicative 4–8 questions**
@@ -211,6 +211,6 @@ All topics specified in CEN 07/2026 are represented in Sections 4 to 6. Environm
 17. Video analysis — “RRB NTPC CBT 1 2025, GK Answer Key and Full Paper Analysis”, Quick Tricks by Sahil Sir, transcript reviewed: https://www.youtube.com/watch?v=oEtNqnFYNNM
 18. Video analysis — “RRB NTPC 2025, UG CBT-1 Answer Key Analysis (3 lakh+ student data)”, Railway KD Live, transcript reviewed: https://www.youtube.com/watch?v=gWjKe_alR8s
 19. Video analysis — “RRB NTPC Undergraduate 2025, CBT-1 Questions Asked”, Class24, transcript reviewed: https://www.youtube.com/watch?v=UDdkj14x0wM
-20. QMaths English question-paper compilations, RRB NTPC UG 2025 CBT-1 (CEN 07/2025; CBT-1 held 7 May–20 June 2026 as listed; 32 shifts with answer key) — Set 1 converted and analysed in `PAPERS-ANALYSIS.md` and `papers/SET-01-ENGLISH.md`; full conversion pending the original PDF file: https://rank.qmaths.in/rrb-ntpc-ug-2025-question-paper-pdf-download
+20. QMaths English question-paper compilations, RRB NTPC UG 2025 CBT-1 (CEN 07/2025; CBT-1 held 7 May–20 June 2026 as listed; 32 shifts with answer key) — all 32 sets converted to Markdown in `papers/2025-EN/` (index: `papers/2025-EN/INDEX.md`) from the PDF file held in the repository root, and analysed in `PAPERS-ANALYSIS.md`; Set 1 hand-audited version in `papers/SET-01-ENGLISH.md`: https://rank.qmaths.in/rrb-ntpc-ug-2025-question-paper-pdf-download
 
 *Official information relating to examination city, date, shift and reporting time is available only through the Railway Recruitment Boards’ portals: rrb.indianrailways.gov.in and rrbapply.gov.in.*

@@ -18,10 +18,9 @@ answer key at the end of each section. Topic codes (G/M/R) refer to
 - Maths Q23: the stem was split across a page break (“…number exceeds 25%
   of it by 36”) and is rejoined here.
 - GA Q22: the stem was split across a page break and is rejoined here.
-- A few answer ticks sit on their own line in the PDF text layer and cannot
-  be placed reliably. Where this happens the key below is the **solved**
-  answer, cross-checked by working. GA Q26 is flagged — verify it against
-  the PDF page image when the full file is converted.
+- Answer keys were re-audited against the original PDF file after conversion
+  (see `../papers/2025-EN/SET-01-*.md`). Two printed keys in the PDF contradict
+  the fact/logic and are corrected here with notes: GA Q5 and GA Q20.
 - Figure/diagram-based questions in later sets cannot be converted from the
   text layer alone; they need the original PDF pages as images.
 
@@ -274,19 +273,18 @@ D. Fir
 
 | Q | Ans | Q | Ans | Q | Ans | Q | Ans |
 |---|---|---|---|---|---|---|---|
-| 1 | D | 11 | B | 21 | B | 31 | B |
-| 2 | D | 12 | A | 22 | B | 32 | B |
-| 3 | D | 13 | B | 23 | D | 33 | C |
-| 4 | B | 14 | C | 24 | D | 34 | B |
-| 5 | B | 15 | B | 25 | A | 35 | C |
-| 6 | B | 16 | A | 26 | D † | 36 | B |
-| 7 | C | 17 | C | 27 | D | 37 | A |
-| 8 | A | 18 | B | 28 | D | 38 | B |
-| 9 | A | 19 | B | 29 | B | 39 | A |
-| 10 | D | 20 | D | 30 | A | 40 | C |
+| 1 | D | 2 | D | 3 | D | 4 | B |
+| 5 | B | 6 | B | 7 | C | 8 | A |
+| 9 | A | 10 | D | 11 | B | 12 | A |
+| 13 | B | 14 | C | 15 | B | 16 | A |
+| 17 | C | 18 | B | 19 | B | 20 | D |
+| 21 | B | 22 | B | 23 | D | 24 | D |
+| 25 | A | 26 | D | 27 | D | 28 | D |
+| 29 | B | 30 | A | 31 | A | 32 | B |
+| 33 | C | 34 | B | 35 | C | 36 | B |
+| 37 | A | 38 | B | 39 | A | 40 | C |
 
-† Q26: tick not visible in the PDF text layer; keyed as D from the specific
-option (H3-24L) — verify against the PDF page image in the full conversion.
+Audit note: Q5 and Q20 differ from the green-printed key in the PDF (which prints D for Q5 and C for Q20). Q5: elaborate gopurams are the defining feature of Dravidian, not Vesara, architecture. Q20: heritage/classical-language Centres of Excellence are under PM VIKAS ("Virasat Ka Samvardhan" = heritage promotion), not PMJVK. All other keys follow the printed key, verified against the PDF file.
 
 </details>
 
@@ -482,21 +480,18 @@ D. 22
 <details>
 <summary>Mathematics — answer key (Set 1)</summary>
 
-| Q | Ans | Q | Ans | Q | Ans |
-|---|---|---|---|---|---|
-| 1 | C | 11 | A | 21 | A |
-| 2 | C | 12 | D | 22 | D |
-| 3 | B | 13 | B | 23 | A |
-| 4 | A | 14 | B | 24 | D |
-| 5 | C | 15 | A | 25 | C |
-| 6 | C | 16 | B | 26 | A |
-| 7 | B | 17 | D | 27 | C |
-| 8 | B | 18 | B | 28 | D |
-| 9 | C | 19 | A | 29 | B |
-| 10 | C | 20 | D | 30 | A |
+| 1 | C | 2 | B | 3 | B |
+| 4 | A | 5 | C | 6 | B |
+| 7 | B | 8 | B | 9 | C |
+| 10 | C | 11 | A | 12 | D |
+| 13 | B | 14 | A | 15 | A |
+| 16 | B | 17 | C | 18 | B |
+| 19 | A | 20 | D | 21 | A |
+| 22 | D | 23 | A | 24 | D |
+| 25 | C | 26 | A | 27 | C |
+| 28 | C | 29 | B | 30 | A |
 
-Q9 and Q26–Q30: key ticks were not visible in the PDF text layer; answers
-have been solved and verified arithmetically.
+Audit note (from the PDF file): Q2 = B (LCM 108 min → 7:48 am), Q6 = B (scheme C pays 74%, the most of the four), Q28 = C (54/7 = 7 5/7 hours). An earlier transcription from the web viewer had these three wrong.
 
 </details>
 
@@ -689,22 +684,18 @@ D. 16
 <details>
 <summary>Reasoning — answer key (Set 1)</summary>
 
-| Q | Ans | Q | Ans | Q | Ans |
-|---|---|---|---|---|---|
-| 1 | B | 11 | C | 21 | D |
-| 2 | B | 12 | D | 22 | D |
-| 3 | B | 13 | D | 23 | A |
-| 4 | D | 14 | D | 24 | D |
-| 5 | D | 15 | C | 25 | A |
-| 6 | C | 16 | D | 26 | A |
-| 7 | D | 17 | A | 27 | D |
-| 8 | D | 18 | B | 28 | C |
-| 9 | C | 19 | A | 29 | A |
-| 10 | B | 20 | A | 30 | B |
+| 1 | A | 2 | A | 3 | B |
+| 4 | D | 5 | D | 6 | B |
+| 7 | D | 8 | D | 9 | C |
+| 10 | B | 11 | C | 12 | D |
+| 13 | D | 14 | C | 15 | B |
+| 16 | D | 17 | A | 18 | B |
+| 19 | A | 20 | A | 21 | D |
+| 22 | D | 23 | A | 24 | D |
+| 25 | A | 26 | A | 27 | D |
+| 28 | C | 29 | A | 30 | B |
 
-Q5 and Q30: answers solved and verified (neither syllogism conclusion
-follows; Teachers-and-Dentists-only region = 29). All other keys follow
-the tick in the compilation.
+Audit note (from the PDF file): Q1 = A (3rd from right), Q2 = A, Q6 = B, Q15 = B (letter sums fall by 3; number falls by 14 → KE −9). Q30 Venn = B (Teachers-and-Dentists-only region). An earlier web-viewer transcription had several tick placements wrong; the keys above are the PDF's printed key.
 
 </details>
 
