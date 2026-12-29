@@ -6,6 +6,16 @@
 
 ---
 
+## 0. Exam toolkit (memorise these first)
+
+Speed tools for this whole simplification family — memorise before attempting variants:
+
+- **Cubes 1–20:** 1, 8, 27, 64, 125, 216, 343, 512, 729, 1000, 1331, 1728, 2197, 2744, 3375, 4096, 4913, 5832, 6859, 8000.
+- **Cube last digits:** 0, 1, 4, 5, 6, 9 stay the same when cubed; **2 ↔ 8 and 3 ↔ 7 swap**.
+- **Square ending in 5:** write 25, then multiply the front digit(s) by the next number in front: 35² → 3 × 4 = 12 → **1225**.
+- **Multiply by 11:** first digit, add neighbouring pairs, last digit: 243 × 11 → 2 | 2+4=6 | 4+3=7 | 3 → **2673**.
+- **Zero-sum cubes trigger:** bases add to 0 → sum of cubes = 3abc; sign = positive when 0 or 2 bases are negative.
+
 ## 1. Exam form
 
 **Evaluate 24³ + (−7)³ + (−17)³.**
@@ -30,6 +40,10 @@ Say it to yourself in this form before solving: if you can *hear* the three base
 That single check — *do the three bases add to zero?* — is the trigger for this entire question family.
 
 **Your first five seconds as a student (before any calculation):** eyes go to the *options*, not the cubes. Their last digits are 0, 6, 5, 8 — all different. That one glance decides how little you must compute: only a last digit is demanded, so only a last digit should be produced. Cubing 24 or multiplying 72 × 119 would be wasted motion. The rule for every MCQ: **match your precision to the options** — options differing in the unit digit need a unit-digit computation; options sharing the unit digit but differing higher need more; only options within a whisker of each other demand the full exact value.
+
+**Type name (say it in your head so the exam hall triggers it): "Zero-sum cubes."** Cue: the largest base equals the sum of the magnitudes of the other two (24 = 7 + 17) — spot that equality and the type is named before any arithmetic.
+
+**Group-first, leftover-last:** group the parts that combine cheaply *before* touching the biggest number — bases that cancel, same denominators, terms summing to zero. Solve the grouped pattern first; any leftover term is handled afterwards on its own. (Left-to-right calculation, starting with the largest cube, is the beginner's path.)
 
 ---
 
@@ -102,6 +116,34 @@ If the question asks *"if a + b + c = 0, then a³ + b³ + c³ equals?"* with exp
 If a + b + c = 0 then c = −(a + b). Expand with (a + b)³ = a³ + b³ + 3ab(a + b): a³ + b³ = (a + b)³ − 3ab(a + b) = −c³ + 3abc. Move c³ across: **a³ + b³ + c³ = 3abc**. Thirty seconds of algebra buys permanent memory — this is why the shortcut is safe to trust.
 
 
+## 4A. More ways to solve (at a glance) + rough-work layouts
+
+| Way | One-line version |
+|---|---|
+| **Exam-room way** (Method B-plus) | Bases sum to 0 → only the last digit of 3abc is needed: 4×7×7 ends 6, ×3 ends 8, two negatives → positive. Done. |
+| **Option elimination** (§6A stack) | Sign → unit digit → divisible by each base → digital root → magnitude; stop when one option survives. |
+| **Zero-sum product method** (named identity route) | a + b + c = 0 ⟹ a³ + b³ + c³ = 3abc — then compute only as much of the product as the options demand. |
+
+**Rough-work layout 1 — the 15-second path (write exactly this, line below line):**
+
+```text
+24 - 7 - 17 = 0
+units: 4 x 7 x 7 -> 6 ; 6 x 3 -> 8
+sign: minus x minus = plus
+answer ends 8 -> D
+```
+
+**Rough-work layout 2 — full audit only if last digits collide:**
+
+```text
+3abc = 3 x 24 x 119
+24 x 17 = 408
+408 x 7 = 2856
+2856 x 3 = 8568 ✓
+```
+
+In the exam hall, copy the layout first — the formula follows from the layout. The layouts contain only the writing itself; the explanations above are what teach you why each line is written.
+
 ## 5. Trap map
 
 | Trap | What goes wrong | Guard |
@@ -127,6 +169,9 @@ If a + b + c = 0 then c = −(a + b). Expand with (a + b)³ = a³ + b³ + 3ab(a 
 > - Pair rules: a³ + b³ = (a + b)(a² − ab + b²); a³ − b³ = (a − b)(a² + ab + b²); a³ + b³ = (a + b)³ − 3ab(a + b).
 > - Cubes 1–25 by heart-build (memorise to 20): 1, 8, 27, 64, 125, 216, 343, 512, 729, 1000, 1331, 1728, 2197, 2744, 3375, 4096, 4913, 5832, 6859, 8000, 9261, 10648, 12167, 13824, 15625.
 > - Cube unit digits: 0, 1, 4, 5, 6, 9 stay the same when cubed; 2 ↔ 8 and 3 ↔ 7 swap.
+> - **Condition-case check (read the adjectives first):** a³ + b³ + c³ − 3abc = 0 can come from *either* factor vanishing. If a, b, c are stated **natural/positive**, a + b + c = 0 is impossible (all-positive sum), so the case must be **a = b = c**. If the question states **a ≠ b ≠ c**, take the zero-sum case. Real numbers with no restriction: both cases possible. The examiner asks the zero-sum case most often — but the wording decides, not habit.
+> - **b → −b rule (derive, don't memorise):** every minus-formula comes from the plus-formula by replacing b with −b; only odd powers of b flip sign. This prevents the classic sign slip in pair rules (plus case: a² − ab + b²; minus case: a² + ab + b²).
+> - **Pyramid coefficients:** (a + b)ⁿ for n ≤ 4 uses 1-2-1, 1-3-3-1, 1-4-6-4-1 — a's power falls n, n−1, …, 0 while b's power rises 0, 1, …, n. Rebuild any expansion (e.g. near-round cubes in Method F) instead of recalling it.
 
 ---
 
@@ -195,6 +240,18 @@ Solve each unaided, then open its answer. Stop the ladder once you pass Variant 
 
 <details><summary>Answer</summary>125. The bases sum to 5, not zero, so 3abc must not be used — but the equal-opposite pair cancels at sight: 0 + 125 = 125.</details>
 
+**V11 — Giant consecutive numbers (half-form costume).** Evaluate 99³ + 100³ + 101³ − 3 × 99 × 100 × 101.
+
+<details><summary>Answer</summary>900. Bases do not sum to zero — use the half-form: ½(99 + 100 + 101)[(99−100)² + (100−101)² + (101−99)²] = ½ × 300 × (1 + 1 + 4) = 900. (Direct check: the three cubes sum to 2,970,901 and 3abc = 2,970,001; difference 900.)</details>
+
+**V12 — Fraction disguise.** If a + b + c = 0, find a²/bc + b²/ca + c²/ab.
+
+<details><summary>Answer</summary>3. Common denominator abc gives (a³ + b³ + c³)/abc = 3abc/abc = 3.</details>
+
+**V13 — Given the total cube (reverse route).** If a + b + c = 6 and (a + b)(b + c)(c + a) = 60, find a³ + b³ + c³.
+
+<details><summary>Answer</summary>36. Use (a + b + c)³ = a³ + b³ + c³ + 3(a + b)(b + c)(c + a): 216 = sum of cubes + 180, so the sum is 36. (Check: 1³ + 2³ + 3³ = 36.)</details>
+
 ## 8. Thirty-second spoken drill (for commute revision)
 
 > "Three cubes — add the bases first. Twenty-four, minus seven, minus seventeen: zero. So the sum of the cubes is just three times their product — and you do not even multiply it fully: four times seven times seven ends in six, times three ends in eight, and two negatives make it positive. Only one choice ends in eight: eight thousand five hundred sixty-eight. And the last digit check agrees: it must end in eight. Then stack the checks: two negative bases, so positive; last digit eight; divisible by seven, by seventeen and by twenty-four — only eight thousand five hundred sixty-eight passes every check."
@@ -204,6 +261,8 @@ Solve each unaided, then open its answer. Stop the ladder once you pass Variant 
 - [ ] Seed solved unaided in under 90 seconds (target ~15 seconds via options scan + B-plus; state *why* the full multiplication was unnecessary)
 - [ ] Trigger stated in one line: "bases sum to zero → sum of cubes = 3abc"
 - [ ] Variant 2 solved unaided; Variants 3–7 attempted
+- [ ] Condition-case stated: which factor vanishes here, and would the answer change if the numbers were stated natural/distinct?
+- [ ] Timed sprint: 10 shuffled zero-sum triples, unit-digit path only, under ~15 seconds each (understanding in class ≠ recall in the hall — only timed repetition makes it automatic)
 - [ ] Reported in the format: `Maths — option; time; confidence (0–10)`
 
 **Next in rotation:** Reasoning seed (R1 Series), then General Awareness seed (G2 Polity) — say "next" when ready, or issue the attempt report for this one first.
@@ -222,3 +281,178 @@ Methods above were cross-checked against the following transcripts and pages (ac
 6. Solved identity question using the dummy-value shortcut (a = b = 1, c = −2): https://testbook.com/question-answer/if-a-b-c-0-then-a3-b3-c3-is-equal-to--69ca0ea0a342ee4ba07624f3
 7. Algebra shortcuts compendium (three-variable identity, sum/product forms, a = b = c trigger): https://speedmath.in/blog/algebra-shortcuts-competitive-exams
 8. Squares/cubes tables and cube unit-digit rules: https://www.bookofexams.in/notes/squares-and-cubes-1-to-50/
+9. Complete Algebra in One Shot (condition-cases for the three-cube identity, b → −b derivations, pyramid coefficients, reciprocal chains): https://www.youtube.com/watch?v=UsFu4dAPwD0
+10. Algebra Complete One Shot (type-naming so the pattern is recognised in the hall): https://www.youtube.com/watch?v=pLEA4xHcYtg
+11. Maths Simplification One Shot (separate-and-group principle: integers/fractions apart, same denominators first, troublesome term parked and solved last): https://www.youtube.com/watch?v=N_JJwyANr-0
+12. Percentages PYQs page, BPSC AEDO 2026 (format inspiration: memorise-first toolkit, per-question Solution + "More ways to solve" with exam-room way and option elimination, rough-work layouts to copy first): https://app.notion.com/p/4440ab2e74bd8141b561d9466499f98d
+
+---
+
+## 11. Appendix — authentic PYQ bank for this exact variant
+
+This template is not a one-off: the same "Evaluate" zero-sum-cubes question appeared in **16 of the 32** CEN 07/2025 UG sets (Sets 1, 4, 5, 6, 8, 10, 12, 14, 15, 20, 21, 22, 25, 29, 30, 32) — always with the largest base equal to the sum of the other two magnitudes. The seed above is Set 1 Q12; the other 15 authentic siblings follow, renumbered, with source shown after each number (same layout as a PYQ bank page). Attempt each by the unit-digit path first; in a few of them two options share the last digit — there, escalate to the divisible-by-each-base check (§6A) instead of full multiplication.
+
+### Q.B1 (08 May 2026 · 12:45 PM - 2:15 PM · Set 4 Maths Q18)
+
+**Evaluate 20³ + (-9)³ + (-11)³.**
+
+A. 5992
+B. 5934
+C. 5940
+D. 6015
+
+<details><summary>Answer</summary>**C — 5940.** Bases 20 + (-9) + (-11) = 0, so the sum is 3abc; unit-digit check ends in 0.</details>
+
+### Q.B2 (08 May 2026 · 4:30 PM - 6:00 PM · Set 5 Maths Q7)
+
+**Evaluate 23³ + (-14)³ + (-9)³.**
+
+A. 8502
+B. 8581
+C. 8694
+D. 8498
+
+<details><summary>Answer</summary>**C — 8694.** Bases 23 + (-14) + (-9) = 0, so the sum is 3abc; unit-digit check ends in 4.</details>
+
+### Q.B3 (08 May 2026 · 9:00 AM - 10:30 AM · Set 6 Maths Q22)
+
+**Evaluate 21³ + (-2)³ + (-19)³.**
+
+A. 2397
+B. 2394
+C. 2468
+D. 2354
+
+<details><summary>Answer</summary>**B — 2394.** Bases 21 + (-2) + (-19) = 0, so the sum is 3abc; unit-digit check ends in 4 (two options share this last digit — escalate: only the answer is divisible by all three bases).</details>
+
+### Q.B4 (09 May 2026 · 4:30 PM - 6:00 PM · Set 8 Maths Q7)
+
+**Evaluate 22³ + (-15)³ + (-7)³.**
+
+A. 6826
+B. 6930
+C. 6929
+D. 6981
+
+<details><summary>Answer</summary>**B — 6930.** Bases 22 + (-15) + (-7) = 0, so the sum is 3abc; unit-digit check ends in 0.</details>
+
+### Q.B5 (13 Jun 2026 · 12:45 PM - 2:15 PM · Set 10 Maths Q23)
+
+**Evaluate 22³ + (-13)³ + (-9)³.**
+
+A. 7604
+B. 7722
+C. 7472
+D. 7730
+
+<details><summary>Answer</summary>**B — 7722.** Bases 22 + (-13) + (-9) = 0, so the sum is 3abc; unit-digit check ends in 2 (two options share this last digit — escalate: only the answer is divisible by all three bases).</details>
+
+### Q.B6 (14 Jun 2026 · 12:45 PM - 2:15 PM · Set 12 Maths Q15)
+
+**Evaluate 22³ + (-18)³ + (-4)³.**
+
+A. 4617
+B. 4819
+C. 4800
+D. 4752
+
+<details><summary>Answer</summary>**D — 4752.** Bases 22 + (-18) + (-4) = 0, so the sum is 3abc; unit-digit check ends in 2.</details>
+
+### Q.B7 (14 Jun 2026 · 9:00 AM - 10:30 AM · Set 14 Maths Q5)
+
+**Evaluate 25³ + (-20)³ + (-5)³.**
+
+A. 7467
+B. 7500
+C. 7244
+D. 7360
+
+<details><summary>Answer</summary>**B — 7500.** Bases 25 + (-20) + (-5) = 0, so the sum is 3abc; unit-digit check ends in 0 (two options share this last digit — escalate: only the answer is divisible by all three bases).</details>
+
+### Q.B8 (15 Jun 2026 · 12:45 PM - 2:15 PM · Set 15 Maths Q3)
+
+**Evaluate 23³ + (-19)³ + (-4)³.**
+
+A. 5089
+B. 5244
+C. 4998
+D. 4958
+
+<details><summary>Answer</summary>**B — 5244.** Bases 23 + (-19) + (-4) = 0, so the sum is 3abc; unit-digit check ends in 4.</details>
+
+### Q.B9 (16 Jun 2026 · 9:00 AM - 10:30 AM · Set 20 Maths Q5)
+
+**Evaluate 24³ + (-5)³ + (-19)³.**
+
+A. 6783
+B. 6763
+C. 6840
+D. 6572
+
+<details><summary>Answer</summary>**C — 6840.** Bases 24 + (-5) + (-19) = 0, so the sum is 3abc; unit-digit check ends in 0.</details>
+
+### Q.B10 (17 Jun 2026 · 12:45 PM - 2:15 PM · Set 21 Maths Q3)
+
+**Evaluate 23³ + (-15)³ + (-8)³.**
+
+A. 8050
+B. 8133
+C. 8280
+D. 8059
+
+<details><summary>Answer</summary>**C — 8280.** Bases 23 + (-15) + (-8) = 0, so the sum is 3abc; unit-digit check ends in 0 (two options share this last digit — escalate: only the answer is divisible by all three bases).</details>
+
+### Q.B11 (17 Jun 2026 · 4:30 PM - 6:00 PM · Set 22 Maths Q11)
+
+**Evaluate 20³ + (-16)³ + (-4)³.**
+
+A. 3661
+B. 3868
+C. 3840
+D. 3630
+
+<details><summary>Answer</summary>**C — 3840.** Bases 20 + (-16) + (-4) = 0, so the sum is 3abc; unit-digit check ends in 0 (two options share this last digit — escalate: only the answer is divisible by all three bases).</details>
+
+### Q.B12 (18 Jun 2026 · 4:30 PM - 6:00 PM · Set 25 Maths Q8)
+
+**Evaluate 23³ + (-11)³ + (-12)³.**
+
+A. 9108
+B. 9144
+C. 9070
+D. 8863
+
+<details><summary>Answer</summary>**A — 9108.** Bases 23 + (-11) + (-12) = 0, so the sum is 3abc; unit-digit check ends in 8.</details>
+
+### Q.B13 (19 Jun 2026 · 9:00 AM - 10:30 AM · Set 29 Maths Q16)
+
+**Evaluate 25³ + (-7)³ + (-18)³.**
+
+A. 9450
+B. 9350
+C. 9173
+D. 9490
+
+<details><summary>Answer</summary>**A — 9450.** Bases 25 + (-7) + (-18) = 0, so the sum is 3abc; unit-digit check ends in 0 (two options share this last digit — escalate: only the answer is divisible by all three bases).</details>
+
+### Q.B14 (20 Jun 2026 · 12:45 PM - 2:15 PM · Set 30 Maths Q4)
+
+**Evaluate 22³ + (-16)³ + (-6)³.**
+
+A. 6303
+B. 6220
+C. 6336
+D. 6313
+
+<details><summary>Answer</summary>**C — 6336.** Bases 22 + (-16) + (-6) = 0, so the sum is 3abc; unit-digit check ends in 6.</details>
+
+### Q.B15 (20 Jun 2026 · 9:00 AM - 10:30 AM · Set 32 Maths Q19)
+
+**Evaluate 22³ + (-6)³ + (-16)³.**
+
+A. 6127
+B. 6147
+C. 6336
+D. 6099
+
+<details><summary>Answer</summary>**C — 6336.** Bases 22 + (-6) + (-16) = 0, so the sum is 3abc; unit-digit check ends in 6.</details>
