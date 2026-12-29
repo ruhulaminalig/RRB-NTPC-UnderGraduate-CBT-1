@@ -1,70 +1,85 @@
-# RRB NTPC UG (CEN 07/2026) — 9-Day Schedule · 30 Dec 2026 → 7 Jan 2027
+# RRB NTPC UG (CEN 07/2026) — 9-Day Rotation Schedule · 30 Dec 2026 → 7 Jan 2027
 
 ### Exam: **8 January 2027** · Companion file: [Syllabus](./SYLLABUS.md)
 
-Built from: official CEN 07/2026 pattern · PYQ weightage · **YouTube teacher transcripts** (Maths with Pawan Rao, *Last 10 Days Strategy*; Testbook, *23 Dec 2026 paper analysis*) · Dec 2026 last-days guidance. Teacher rules below are paraphrased from the Pawan Rao transcript (extracted 29 Dec 2026); topic timings use the 23 Dec paper analysis.
+> **No mocks. No full papers.** You study **one question → its related family → next subject**, in rotation: **Maths → Reasoning → GK → Maths…**
+> Ladder order, topics and mastery gates are in [SYLLABUS.md](./SYLLABUS.md) §2. This file is *how each day runs*.
+>
+> Built from YouTube teacher transcripts (Pawan Rao's last-days rules; Namu Ma'am / Sudhir Sir / Bhawani Sir / Anant Sir UG analyses; Testbook Dec-2026 analysis) — see Syllabus §4. Teacher guidance is paraphrased, cross-checked across teachers.
 
 ---
 
-## 1. The 6 teacher rules this schedule follows
+## 1. The rotation protocol (exactly how our rounds will run)
 
-1. **Revision is must — no new topics.** Revise repeatedly what you have already studied. Spending 3 days on a never-touched topic (e.g. starting History/Physics from zero now) makes you lose even the questions you could already answer. *Sole exception:* 1-day small chapters — Statistics formulas, Trig table, Railway-GK one-pager.
-2. **Mocks daily, but mixed:** 1 mock from **PYQs** + 1 set of **new questions** — don't rely only on PYQs (only-PYQ students struggle when question wording is new). *Tailoring for you:* with 9 days left, Day 1 is diagnostic; from Day 3 you do 1 full mock/day at your shift time + 1 timed sectional/new-question set — that's the teacher's “2-mock” rule fitted into a day that also leaves revision time. Two full 90-min mocks/day from Day 1 would eat all revision time and burn you out — quality of analysis beats quantity.
-3. **Exam-level difficulty only (+10–20% max).** Very tough practice sets in the last days kill speed and confidence. If a set is far harder than Railway level, close it.
-4. **Silly mistakes → punishment notebook (the teacher’s signature method).** Don't just glance “achcha, isliye galat hua.” Copy each wrong/silly-mistake question into a notebook and **re-solve it fully, step-by-step from basic, in 2–3 minutes** — same day. Do 4–5 past papers this way. He claims repeated-error types drop by ~50% because the 2–3 minutes of re-solving sticks in memory. Classify every error: *concept gap / calculation slip / time trap / wild guess.*
-5. **Shrink daily targets.** If you keep missing a huge target (e.g. “300 questions today”), cut it to a size you *will* finish — finishing builds confidence and teaches you your real daily limit. Every day must include revision time, whatever else happens.
-6. **Body + hall calm.** Light food, more water, no outside/heavy food just before the exam (falling sick costs more than any chapter). First 1–2 minutes of nervousness in the hall is normal for prepared students — focus settles once the paper starts. If your brain “sticks” on silly mistakes mid-paper, **pause 25–30 seconds, drink water, restart** — the next question then goes clean. Also open the **official RRB mock on the RRB website once (Day 1, 10 min)** so the CBT interface is not new to you on exam day.
+When you say **“give 3 questions”**, I create **3 MD files in the repo (PR + merged, as always)**:
 
----
+| File | Contains |
+|---|---|
+| `ROUND-<n>-MATHS.md` | **1 Maths question** (options, no solution) from the next Maths ladder rung + a blank “my attempt / time taken” space |
+| `ROUND-<n>-REASONING.md` | **1 Reasoning question** from the next Reasoning rung, same format |
+| `ROUND-<n>-GK.md` | **1 GK question** from the next GK cluster, same format |
 
-## 2. Daily template (adjust clock; mock at YOUR shift time)
+**Then the loop, per question — “related things satisfactorily”:**
 
-| Block | Time | What |
-|---|---|---|
-| **A. Mock / sectional** | 90 min (full mock days) or 30–45 min (sectional days) | At same time of day as your real shift (body clock). No phone, timer on, −1/3 on |
-| **B. Analysis + notebook** | 45–60 min | New topic of analysis same day: re-solve every wrong + slow question fully (Rule 4). Count marks lost to guessing — if >2, tighten guessing rule |
-| **C. Maths revision** | 75 min | Formula sheet + 25–30 PYQs of the day’s P0 chapter (see table) |
-| **D. Reasoning speed set** | 45 min | 30 Qs in 15–20 min: Series/Coding/Analogy rotations |
-| **E. GA revision** | 90–120 min | Day’s block from syllabus + 20-min current-affairs capsule (Oct→Dec order) |
-| **F. Night** | 20 min | Re-read error notebook + formula sheet. Sleep fixed time; ≥7h from Day 6 |
+1. **You solve it alone first** (tell me your answer + time taken + confidence). No peeking — there is no solution in the file.
+2. **I then give the full related family in that subject's next message/file update:**
+   - *Maths:* concept + formula, the trigger-word (“consecutive → middle value”), shortcut, **1 same-pattern variant** for you to solve unaided, error type (concept / slip / time / guess) recorded on your formula-error card.
+   - *Reasoning:* pattern name, step method, the trap options, **1 variant** unaided.
+   - *GK:* answer + **the whole related cluster** (e.g. a Fundamental-Duties question unlocks all 11 duties + 42nd/86th Amendments + Swaran Singh Committee; a Geneva-HQ question unlocks WTO/WHO/ILO/WMO/Red Cross table; Saddle-Peak unlocks highest/lowest-peaks sheet). You revise the cluster, then answer 1 related recall check.
+3. **Mastery gate:** variant/recall solved unaided → rung ticked in the ladder, rotate to the next subject. Failed twice → same rung returns in your next rotation slot (exam-level difficulty only — Pawan Rao's rule: never double-tough sets in last days; they kill speed/confidence).
+4. **Repeat:** next “give 3 questions” continues each subject's ladder from its own next rung. Subjects advance independently — a stuck Maths rung never blocks Reasoning/GK progress.
 
-If you only have ~5–6 hrs/day: keep A+B+E, halve C/D. Never cut A/B on mock days.
+**Your reply format each time (30 seconds):** `Maths: option ?, time ? min, confidence ?/10` — same for others. That data decides whether we advance, repeat, or drill the variant longer.
 
-**Exam-hall time plan (inside the 90 min):** Reasoning ~25 min (easiest section in Dec shifts), GA ~15–20 min for known questions (don’t stare >20 sec at unknown GA), Maths ~30–35 min, last 5–10 min review marked questions only. **60-second rule:** Maths/Reasoning question crossing 60 sec → mark & move. Guess only if ≥1 option eliminated or ≥60% confident (blind 4-option guess with −1/3 = 0 expected value).
+**Pacing math:** one full 3-question rotation (solve + related family + variant per subject) ≈ 60–75 min. At 6–8 study hrs/day you can finish **5–7 rotations/day ≈ 15–21 questions with families** — roughly 140–180 deep questions over 9 days. That, not mock volume, is the plan (teachers' shared last-days rule: revise what you have, don't start untouched theory chapters; small formula chapters — Statistics, Trig table, Railway-GK sheet — are the only exceptions and they sit in the ladders as M13/M15, G8).
 
 ---
 
-## 3. Day-by-day (tick in order; P0 first)
+## 2. Daily rhythm (no blocks of “subjects for 3 hours” — rotation all day)
 
-| Day | Mock / Test | Maths (C block) | Reasoning (D block) | GA (E block) |
-|---|---|---|---|---|
-| **Day 1 · Tue 30 Dec — Diagnose** | **2025 UG PYQ full paper, 90 min**, shift-time. Then 10-min look at official RRB interface mock | After analysis: weakest P0 chapter only (fix, don’t restart syllabus) | Series + Coding PYQs (note your 15-min pace) | Biology + Physics one-liners; CA: Oct 2026 awards/appointments/sports |
-| **Day 2 · Wed 31 Dec** | Sectional: Maths 30 Qs timed + analysis | Percentage, Ratio-Partnership, Average | Analogy, Classification, Blood Relations, Direction | Polity: Articles 52–62 + Rights 12–35, 51A; CA: Nov 2026 |
-| **Day 3 · Thu 01 Jan** | **Full Mock-1** (new-question paper) + full notebook analysis | Profit-Loss-Discount + SI/CI (formula sheet rewrite) | Puzzles/Seating (60-sec rule drills) + Syllogism/Venn | **Statistics one-day chapter formulas** + History: Acts & movements set (Rowlatt→Quit India) |
-| **Day 4 · Fri 02 Jan** | Sectional: Reasoning 30 Qs timed + analysis | Time-Work, Time-Speed-Distance (trains/boats) | Mathematical Ops, Missing Number, Statement-Conclusion | Geography: rivers/dams/parks/**highest-lowest peaks**; CA: Dec 2026 |
-| **Day 5 · Sat 03 Jan** | **Full Mock-2** + analysis. Re-solve Day 1–4 notebook entries from scratch (test Rule 4 worked) | Number System/Simplification/LCM-HCF/Average-mix set | Coding + Series speed set (30 in 15) | History ancient/medieval (Haryanka/Gupta/Rashtrakuta, Kannauj) + Economics/MPC basics |
-| **Day 6 · Sun 04 Jan** | Sectional: GA 40 Qs in 20 min + analysis (find your unknown-GA pattern) | Mensuration 2D/3D + Algebra identities + Geometry formulas | Seating set + Blood/Direction mixed | Chemistry one-liners + **Railways & Transport sheet** + CA Oct–Dec full rapid pass |
-| **Day 7 · Mon 05 Jan** | **Full Mock-3** + analysis | Weakest chapter from Mocks 1–3 only + Trig table (30 min) | Weakest Reasoning chapter only | P2 one-liners: Computers, UN/HQ, Environment, Art/Culture, Books/Days |
-| **Day 8 · Tue 06 Jan — Last full mock** | **Full Mock-4 (final)** morning + analysis. **No mock after today** | Read formula sheet once; re-solve notebook Maths errors only, no new sets | 20 easy mixed Qs to stay warm | Error-notebook GA facts + awards/sports/appointments/schemes one-liners |
-| **Day 9 · Wed 07 Jan — Light** | ❌ No full mock, no new paper | Formula sheet 20 min | 10 easy Qs max | Error notebook only. Pack admit card + ID + photos, check centre route, light dinner, early sleep |
+| Slot | Do |
+|---|---|
+| Start of study session | Ask “give 3 questions” → solve Maths file → send answer → get family+variant → solve variant → Reasoning file → GK file. That's **1 rotation** |
+| Repeat rotations | 5–7 per day, ~10-min breaks between rotations (water/walk — Pawan Rao's reset rule; also helps the exam hall) |
+| After every ~3 rotations | 5-min tick-update: which ladder rungs cleared (Syllabus §2 tables), copy new formula/cluster facts onto your 2 cards (Maths formula card + GK cluster card) |
+| End of day (15 min before sleep) | Re-read today's cards only. No new round after dinner |
 
-### Tailor after Day 1 (personalisation branch)
-- **Diagnostic ≥60/100:** follow the teacher plan as written — daily full mock from Day 3, plus a PYQ paper on sectional days (his 2-mock rule).
-- **Score 40–59:** keep daily mock slot but alternate full mock ↔ sectional; spend saved time on the weakest P0 chapter (syllabus file §3–5).
-- **Score <40:** Days 1–4 = P0 revision + sectional tests *instead* of full mocks (a week of full mocks without concepts only records failure). First full mock on Day 5, then Days 5/7/8 only. Goal for you is P0 accuracy + safe attempts, not topic coverage.
-- **Section branches (any total):** Maths weakest → +45 min/day Maths, drop Trig/Geometry theory entirely. GA weakest → GA block becomes 2.5h (Science+History+Polity+Railways PYQs). Reasoning weakest → 75 PYQs/day of Series/Coding/Analogy, max 1 puzzle set/day.
-
-### Notebook template (one line per error, same day)
-`Date | Q topic | My answer vs correct | Error type (concept/slip/time/guess) | Full re-solve done date | Rule to remember`
-Day 8–9 revision = *only* this notebook + formula sheet + GA one-liners.
+**Exam-hall translation of this training** (why rotation works): the real paper is mixed with no sectional timer — practising subject-switching without “warm-up” is exactly hall conditions. Keep your in-hall rules: start strongest subject, 60-second rule per Maths/Reasoning question, GK unknown >20 sec → move, guess only if ≥1 option eliminated (blind guess with −1/3 = 0 value), water-pause 25–30 sec if brain sticks on silly mistakes.
 
 ---
 
-## 4. Sources & transcript note
+## 3. Day-by-day rotation map (which ladder rungs get seeded each day)
 
-- Pawan Rao (Maths with Pawan Rao), *RRB NTPC Last 10 Days Strategy*: https://www.youtube.com/watch?v=296i9qo9YfA — transcript retrieved 29 Dec 2026 (YouTube timed-text is blocked from this sandbox’s shell, but the caption text was pulled via a transcript service and read in full; guidance above is paraphrased, not copied). **If your other chat has a different teacher’s transcript, paste it here and this schedule will be revised in a follow-up PR.**
-- Testbook, *23 Dec 2026 All-Shift Analysis* (transcript started; topic findings cross-checked with written analyses): https://www.youtube.com/watch?v=Hd94ufcsmhY
-- Last-9-days / last-minute plans: https://examatlas.com/blogs/rrb-ntpc-preparation-strategy-2026 · https://www.practicemock.com/blog/last-minute-preparation-tips-for-rrb-ntpc-exam/ · https://www.oliveboard.in/blog/last-minute-preparation-tips-for-rrb-ntpc/ · https://examatlas.com/blogs/rrb-ntpc-exam-analysis
-- Official pattern/schedule: see Syllabus §7.
+Seed order follows Syllabus §2. A day's map = *first attempts* that day; rungs repeat until gate-passed, so later days naturally re-seed failed rungs before new ones.
+
+| Day | Maths seeds | Reasoning seeds | GK seeds |
+|---|---|---|---|
+| **Day 1 · Tue 30 Dec** | M1 Simplification · M2 Percentage | R1 Series · R2 Coding | G2 Polity clusters (President/Duties) · G1 CA: Oct 2026 |
+| **Day 2 · Wed 31 Dec** | M3 Ratio-Partnership · M4 Average (consecutive trick) | R3 Analogy/Classification · R4 Seating (short) | G1 CA: Nov 2026 · G3 Science: Biology |
+| **Day 3 · Thu 01 Jan** | M5 Profit-Loss · M6 SI/CI | R5 Blood Relations · R6 Direction/Ranking | G3 Science: Physics · G4 History: movements/acts |
+| **Day 4 · Fri 02 Jan** | M7 Time-Work · M8 TSD/Trains | R7 Syllogism/Venn · R8 Maths-Ops/Missing | G4 History: ancient/Vedic · G5 Geography extremes |
+| **Day 5 · Sat 03 Jan** | M9 LCM-HCF · M10 Mensuration 2D | R9 Statement-Conclusion · R10 Non-verbal 1-markers | G6 Computers/MS-Office shortcuts · G1 CA: Dec 2026 |
+| **Day 6 · Sun 04 Jan** | M11 **Regular Polygon** · M12 Geometry | R4 Seating (repeat/variants) · R1–R3 speed variants | G7 Static/Orgs: Geneva-HQ cluster · schemes |
+| **Day 7 · Mon 05 Jan** | M13 **Trigonometry table + height-distance** · M14 Algebra identities | R11 Graphs/Data-Sufficiency/Jumbling · weakest-rung repeats | G8 Railways sheet · G3 Science: Chemistry |
+| **Day 8 · Tue 06 Jan** | M15 DI + Statistics · M16 misc/3D formulas | All-rung rapid variants (only rungs not yet gate-passed) | G9 one-liners · G1 CA Oct–Dec rapid cluster pass |
+| **Day 9 · Wed 07 Jan — Light** | ❌ No new seeds. Formula card only (20 min) | ❌ Cards/pattern-names only (10 min) | ❌ GK cluster cards only (20 min). Pack admit card/ID/photos, check centre route, light food, early sleep |
+
+### Adaptation rules (the personalisation)
+- **Advance fast:** if you gate-pass a rung on first variant in <60% of usual time, I skip its extra variants and seed the next rung next rotation.
+- **Stuck rung:** repeats every rotation in that subject slot until passed; if still stuck by Day 7, it becomes a “formula/card-only” rung (memorise trigger + formula, accept partial marks) instead of eating Days 8–9.
+- **Subject imbalance:** tell me any time (“more GK rounds”) and the ratio changes from 1:1:1 — default stays 1:1:1 because UG data shows GA is the rank-decider (most toppers lose marks there, not in Reasoning).
+- **Day 9 is protected:** teachers are unanimous — no heavy test/new material the day before; only your two cards. Nervousness in the first 1–2 hall minutes is normal (Pawan Rao) — it settles once the paper starts.
+
+---
+
+## 4. What to say next
+
+Just message: **“give 3 questions”** (add a round number if you like, e.g. “round 1”). I'll create the 3 files (Maths / Reasoning / GK), PR + merge them, and start Round 1 at **M1, R1, G2** — the highest-yield first rungs in Syllabus §2.
+
+## 5. Sources
+
+- Teacher transcripts read 29 Dec 2026 (paraphrased): Pawan Rao https://www.youtube.com/watch?v=296i9qo9YfA · Namu Ma'am https://www.youtube.com/watch?v=QrdE3d-JU1s · Sudhir Sir https://www.youtube.com/watch?v=ByudcsgWh04 · Bhawani Sir https://www.youtube.com/watch?v=oEtNqnFYNNM · Anant Sir https://www.youtube.com/watch?v=gWjKe_alR8s · Testbook https://www.youtube.com/watch?v=Hd94ufcsmhY
+- UG-2025 written analyses: https://www.jagranjosh.com/articles/rrb-ntpc-2025-ug-exam-analysis-live-updates-check-shift-wise-difficulty-level-good-attempts-and-paper-review-lb-106118 · https://www.adda247.com/exams/railway/rrb-ntpc-ug-exam-analysis-2025-1st-shift-7th-august/ · https://testbook.com/blog/rrb-ntpc-ug-exam-analysis-2025-out/
+- Official: https://www.resultbharat.com/NOTICE/RRB-NTPC-UG-07-2026-ExamPattern-Syllabus.pdf · https://www.careerpower.in/rrb-ntpc.html
 
 *Back to: [SYLLABUS.md](./SYLLABUS.md)*

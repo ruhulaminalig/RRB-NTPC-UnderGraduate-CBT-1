@@ -1,135 +1,107 @@
 # RRB NTPC Undergraduate (CEN 07/2026) — CBT-1 Syllabus
 
-### Exam: 8 January 2027 · Companion file: [9-Day Schedule](./NINE-DAY-SCHEDULE.md)
+### Exam: 8 January 2027 · How to study it: [9-Day Rotation Schedule](./NINE-DAY-SCHEDULE.md)
 
-> **How this syllabus was built (29 Dec 2026, ~9 days left):**
-> 1. **Official CEN 07/2026 Para 13.1** — topic list and pattern.
-> 2. **PYQ weightage analyses (2019 + 2024 + 2025 CBT-1)** — to rank topics by expected questions.
-> 3. **YouTube teacher analysis** — *Maths with Pawan Rao, “RRB NTPC Last 10 Days Strategy”* (transcript extracted and summarised — revision-first rules) and *Testbook’s live review of the 23 Dec 2026 CBT-1 paper* (what actually came in the hall, from teachers who visited centres).
-> 4. **23–24 Dec 2026 Graduate CBT-1 shift analyses** (CEN 06/2026, same pattern/marking, held days ago) — used only as a live indicator of current level and topic mix. UG (07/2026) is a separate paper; treat Graduate data as indicative, not a guarantee.
-
-**The teacher rule that shapes everything below:** in the last ~9 days you *revise and practise*, you do not start new topics. (Pawan Rao, paraphrased from transcript: “Revision is must… repeatedly revise what you have already studied; do not spend 3 days on a topic you never touched — you will lose even the questions you could already do.”) So this syllabus is a **checklist to tick off with PYQs**, in priority order — not a list to learn from zero.
+> **No mocks.** Study method for this plan: one question at a time, in rotation
+> **Maths → Reasoning → GK → Maths…** — solve it, master its *related family*,
+> then move. This file is the ordered ladder for that rotation.
+>
+> **Built from (29 Dec 2026):** official CEN 07/2026 Para 13.1 · UG CBT-1 2025 shift analyses (Aug–Sep 2025, the last Undergraduate cycle) · Graduate CBT-1 23–24 Dec 2026 analyses (same pattern, days ago) · **YouTube teacher transcripts** listed in §8 (Pawan Rao, Namu Ma'am, Sudhir Sir, Bhawani Sir, Anant Sir, Testbook) — paraphrased findings, cross-checked against written shift analyses. Counts vary by shift; use the *ranking*, not any single shift's number.
 
 ---
 
-## 1. Official pattern (CEN 07/2026)
+## 1. Pattern & what the Undergraduate paper actually looks like
 
 | Item | Detail |
 |---|---|
-| Posts (UG, 1,688) | Commercial cum Ticket Clerk (700) · Junior Clerk cum Typist (600) · Accounts Clerk cum Typist (200) · Trains Clerk (188) |
-| CBT-1 | **100 Qs · 100 marks · 90 min** (120 min for eligible PwBD with scribe) |
-| Split (indicative) | **GA 40 · Mathematics 30 · Reasoning 30** |
-| Marking | +1 correct · **−1/3 wrong** · 0 unattempted |
-| Level | Prescribed post standard — Class-10-level Maths/Science in practice |
-| Nature | Screening only. Normalised score shortlists **15× community-wise vacancies** (per RRB) for CBT-2 |
-| Minimum qualifying (not cutoff) | UR/EWS 40% · OBC-NCL/SC 30% · ST 25% |
+| CBT-1 | **100 Qs · 100 marks · 90 min** (120 min eligible PwBD). GA 40 · Maths 30 · Reasoning 30 (indicative split) |
+| Marking | +1 correct · **−1/3 wrong** · 0 skipped |
+| Nature | Screening; normalised score shortlists 15× vacancies per RRB for CBT-2 |
+| UG 2025 reality check | **Reasoning easiest/most scoring** (good attempts ~25–30); Maths easy-to-moderate but calculative (~20–27); **GA toughest** (~20–28 good attempts, moderate-to-tough). In Anant Sir's 3-lakh-student UG-2025 data, *zero* candidates scored 40/40 in GA and only ~113 scored >30/40 — GA separates ranks precisely because nobody maxes it |
 
-**Live signal from 23 Dec 2026 Graduate CBT-1 (same pattern):** overall **Easy to Moderate**; reported good attempts ~80–86 (Shift 1), Reasoning easiest (28–30), GA 28–32, Maths calculative (20–24). No sectional timing; questions mixed across sections. Seating-arrangement and long-calculation Maths questions ate time; everything else was direct/PYQ-pattern.
+**Teacher consensus (all UG analyses agree):** same pattern every shift since 7 Aug 2025; Maths = arithmetic + formula-direct advanced; Reasoning = direct pattern questions; GA = in-depth current affairs (10–12 Q) + static GK that repeats from **SSC + Railway PYQs of last ~5 years**.
 
 ---
 
-## 2. Priority key
+## 2. The Rotation Ladders — importance order per subject
 
-- **P0 — Do first, PYQ-test yourself on it daily.** Roughly 55–65% of the paper.
-- **P1 — High return.** Days 3–6 of the schedule.
-- **P2 — One-liner/formula revision only** (Day 7–8). Never let P2 eat P0 time.
+Each ladder rung = one “question family”. In rotation you take the next unfinished rung of each subject. Tick a rung only when its *mastery gate* (§2.4) is passed.
 
----
+### 2.1 MATHEMATICS ladder (M1–M16)
 
-## 3. MATHEMATICS — 30 Qs
+| Rung | Chapter / type | Why this rank (UG evidence) |
+|---|---|---|
+| **M1** | Simplification (BODMAS), Number System — divisibility, unit digit, remainders | 3–4 Q/shift in UG analyses; base of every calculation |
+| **M2** | Percentage incl. **election-based %**, %↔fraction equivalents | 2–4 Q; teachers drill fraction equivalents for speed |
+| **M3** | Ratio & Proportion + **Partnership** | 2–3 Q; partnership flagged “tricky” in UG shifts |
+| **M4** | Average — incl. **consecutive odd/even numbers (average = middle value)** | 2–4 Q; Sudhir Sir: consecutive odd/even average comes *every shift* |
+| **M5** | Profit, Loss & Discount | 2–3 Q; “tricky” P&L type reported in UG |
+| **M6** | SI & CI — incl. mixed SI+CI, half-yearly | 1–3 Q |
+| **M7** | Time & Work (LCM efficiency method) + Pipes & Cisterns | 1–3 Q |
+| **M8** | Time, Speed & Distance — trains, boats, relative speed | 1–3 Q |
+| **M9** | LCM & HCF | 2–5 Q in some UG shifts — higher than Graduate papers |
+| **M10** | Mensuration 2D — triangle area, rectangle/rhombus, circle/sector | 2–3 Q |
+| **M11** | **Regular Polygon** — diagonals n(n−3)/2, interior-angle sum (n−2)×180° | Sudhir Sir: asked *every shift*; formula-direct 1 mark |
+| **M12** | Geometry — polygon-based tricky, angles, triangles, circle basics | 1–2 Q |
+| **M13** | **Trigonometry** — standard-angle table, identities, height & distance | **2–4 Q in UG 2025** (Namu Ma'am: 2–3 in Shift-1) — upgraded, not optional |
+| **M14** | Algebra — identities (x²-type, a²−b²), linear equations | 1–3 Q |
+| **M15** | Data Interpretation (table/bar/pie, 2–3 Q) + **Statistics** — mean, median, mode, range, variance | Statistics = 1 guaranteed-type mark; Pawan Rao: 7–8 small topics, learnable in half a day |
+| **M16** | Decimals/Fractions, Ages, Mixture-Alligation, Mensuration 3D (cube/cuboid/cylinder/cone/sphere) | Remainder coverage; 3D formulas one-liner revision |
 
-Recent papers: **arithmetic ≈ 20–22 Qs**, advanced (mensuration/geometry/algebra/trig) ≈ 4–8 Qs. Questions are mostly PYQ-pattern; 3–4 per shift need long calculations — those are the ones to skip-and-return, not stall on.
+*Memorise spine:* tables ≤30 · squares ≤30 · cubes ≤15 · %↔fractions (1/6≈16.67%, 1/8=12.5%, 1/12≈8.33%…) · one formula page (M2–M15 formulas together).
 
-### P0 — Arithmetic core
-- [ ] **Percentage** — change, successive change, **election-based %**, population, consumption-expenditure
-- [ ] **Ratio, Proportion, Partnership & Average** — partnership profit share (~2 Q in Dec shift), average (~2 Q), ages/mixture basics
-- [ ] **Profit, Loss & Discount** — CP/SP/MP, successive discount
-- [ ] **SI & CI** — annual/half-yearly CI, **mixed SI+CI**, CI−SI difference (2–3 Q in Dec shift)
-- [ ] **Time & Work** — LCM/efficiency method, wages, pipes & cisterns
-- [ ] **Time, Speed & Distance** — average speed, relative speed, **trains** (pole/platform), boats & streams
-- [ ] **Number System, Simplification, Decimals, Fractions, LCM & HCF** — BODMAS, divisibility, unit digit, remainder types (2 Q+ in Dec shift)
+### 2.2 REASONING ladder (R1–R11)
 
-### P1 — Formula-direct advanced
-- [ ] **Mensuration 2D/3D** — rectangle, rhombus (asked Dec 23), circle/sector; cube, cuboid, cylinder, cone, sphere surface area & volume
-- [ ] **Algebra** — linear equations, **identities (x²-type, a²−b², (a±b)²)** (1–3 Q)
-- [ ] **Geometry** — angles/lines, triangles, similarity, circle basics
-- [ ] **Statistics & DI** — mean, median, mode, **range, variance, coefficient of range** (Pawan Rao flags this as a 1-day, guaranteed-1-mark chapter: “7–8 small topics… if you study it, that question is 100% yours”), plus table/bar/pie-chart reading
+| Rung | Topic | UG evidence |
+|---|---|---|
+| **R1** | Number & Alphabet Series (incl. missing term) | 3–5 Q — among the heaviest single types |
+| **R2** | Coding–Decoding | 3–4 Q, easy-scoring |
+| **R3** | Analogy + Classification / Odd-One-Out | 3–4 Q each in several UG analyses |
+| **R4** | Seating Arrangement & Puzzles (short sets) | 3–4 Q; Namu Ma'am: “puzzles asked a lot, not long ones” |
+| **R5** | Blood Relations (incl. coded) | 2 Q |
+| **R6** | Direction Sense + Order/Ranking | 1–2 Q each |
+| **R7** | Syllogism + Venn Diagrams | 1–2 Q each; Venn-diagram method solves both |
+| **R8** | Mathematical Operations + Missing Number | 1–3 Q |
+| **R9** | Statement–Conclusion / Course of Action / Assumptions | 2–3 Q in UG Shift-1 analysis |
+| **R10** | **Non-verbal 1-markers** — Counting Figures, Paper Folding, Mirror/Water Image, Calendar, Clock, Embedded Figures | 1 Q each appears in UG shifts — small, learnable, often skipped by students |
+| **R11** | Jumbling, Data Sufficiency, Decision Making, Maps/Graph interpretation, Inequality | 1–2 Q combined; trick-revision only |
 
-### P2 — 1-hour revision only
-- [ ] **Trigonometry** — standard-angle table (0°–90°), sin²θ+cos²θ=1, simple **height & distance** (asked Dec 23, e.g. 60° tan-type)
-- [ ] Surds/indices, ages — formula line only
+*Speed rule (from UG analyses):* Reasoning is meant to be finished fast — series/coding first, seating set capped. If a set crosses ~2 min without structure, park it (in rotation: note it, move to next subject, return next round).
 
-### Memorise by heart (teachers repeat this in last-days videos)
-Tables to 20–30 · Squares to 30 · Cubes to 15 · **% ↔ fraction equivalents** (1/2=50%, 1/3≈33.33%, 1/4=25%, 1/5=20%, 1/6≈16.67%, 1/8=12.5%, 1/12≈8.33%, …) · One-page formula sheet: %, P&L, SI/CI, Time-Work, TSD/trains, mensuration all-in-one.
+### 2.3 GK / GA ladder (G1–G9) — clusters, not single facts
 
----
+Every GK question opens its **related cluster** (see Schedule §3). GA is the differentiator section — in-depth CA, not headlines-only.
 
-## 4. GENERAL INTELLIGENCE & REASONING — 30 Qs
+| Rung | Cluster | UG evidence & must-cover related facts |
+|---|---|---|
+| **G1** | **Current Affairs, in depth** — last ~12 months, focus Oct–Dec 2026 | 10–12 Q. Sudhir Sir: CA questions are “in-depth”, doable only if last year's CA studied well. Namu Ma'am's UG Shift-1 examples: Delhi CM (Rekha Gupta, 4th woman CM), CBI Director (Praveen Sood). Cover: awards, appointments, sports winners/hosts, schemes (name→ministry→objective), summits/reports/indices, defence exercises, ISRO |
+| **G2** | **Polity clusters** | 4–5 Q easy-scoring if articles revised (Sudhir Sir). Clusters: **President Art. 52–62** (60 oath, 61 impeachment, 54–55 election); **Fundamental Rights 14, 16, 17, 18, 21, 32**; **Fundamental Duties 51A** — 11 duties, 42nd Amendment, Sardar Swaran Singh Committee, 11th duty by 86th Amendment 2002 (asked in UG); **48A + 39A by 42nd Amendment** (“mini-Constitution”, environment); amendments (39th…61st incl. **61st: voting age 21→18**), sources of features (country-wise), Parts & Schedules |
+| **G3** | **General Science (Class-10)** — rotate Physics/Chemistry/Biology | 4–8 Q. SSC+Railway last-5-year PYQ style (Sudhir Sir). Biology heaviest (cell, body systems, vitamins/diseases); Physics (light/mirage, electricity, sound); Chemistry (acids-bases-pH, metals, carbon, washing soda/baking soda/POP) |
+| **G4** | **History** — modern movements first, then ancient | 5–6 Q. Movements/acts set: Rowlatt Act 1919 + Rowlatt Satyagraha, Swadeshi, Non-Cooperation, Civil Disobedience, Individual Satyagraha, Quit India; **Surat Split 1907** (Moderates vs Extremists — asked per Bhawani Sir answer-key check); Ancient/Vedic: Rigveda, Vedas/Upanishads (Namu Ma'am flagged), dynasties (Haryanka, Gupta/Samudragupta, Rashtrakuta), battles (Kannauj) |
+| **G5** | **Geography** — extremes + India physical | 2–6 Q. **Highest/lowest-on-record facts**: Saddle Peak (Andaman & Nicobar highest), Purvanchal = easternmost Himalayan range, tropical evergreen forest–Western Ghats, Bhimbetka–Madhya Pradesh (all from Bhawani Sir's 57-shift answer-key analysis). Plus rivers/dams, national parks, monsoon, ports, straits |
+| **G6** | **Computers** — MS Office shortcuts + basics | **3–4 Q in UG** (Sudhir Sir; Namu's students reported “shortcut keys”). Word/Excel/PowerPoint shortcut keys, components (input/output/memory), units bit→TB, abbreviations, OS basics |
+| **G7** | **Static GK + Economy-in-CA + Orgs** | Static 7–8 Q (4–5 easy from 5-yr PYQs). Clusters: **Geneva-HQ orgs** (WTO est. 1 Jan 1995/free-trade, WHO, ILO, WMO, Red Cross — Namu Ma'am); Statue of Unity (tallest statue, Sardar Patel, Ram Sutar, 2018); Green Revolution benefit states (Punjab, Haryana, W. UP); economy mostly *mixed with current* — skip deep theory (Sudhir Sir) |
+| **G8** | **Railways & Transport** | Zones/HQs, first train 1853 Mumbai–Thane, Vande Bharat, Kavach, freight corridors, production units (ICF/CLW/RCF), gauges/electrification — one-page revision, repeats heavily |
+| **G9** | **Art/Culture/Books/Days one-liners** | Classical dances & states, festivals, UNESCO sites, books-authors, important days, personalities — last-day sheet only |
 
-Easiest, most scoring section in Dec 2026 shifts (28–30 good attempts reported). Dec 23 topic pattern was direct: Analogy ~3, Classification ~3, Series ~3, Coding-Decoding ~3, Seating ~3, Mathematical Operations ~3, Blood Relations ~2, Direction ~2, Syllogism ~2, Venn ~2, Missing Number ~2, Statement-Conclusion ~2.
+### 2.4 Mastery gates (what “related things satisfactorily” means)
 
-### P0 — Pattern topics (practise daily, timed)
-- [ ] **Coding–Decoding** — letter shifting (+/− patterns), number/symbol coding
-- [ ] **Number & Alphabetical Series** — differences, ×, squares/cubes, prime; alphabet positions A=1…Z=26
-- [ ] **Analogy & Classification** — word/number/letter analogy, odd-one-out
-- [ ] **Seating Arrangement & Puzzles** — linear/circular/floor/box (straightforward but slow — cap these, see schedule)
-
-### P1 — Logic topics
-- [ ] **Blood Relations** (family-tree method) · **Direction Sense & Ranking**
-- [ ] **Syllogism** (All/Some/No Venn method) · **Venn Diagrams**
-- [ ] **Mathematical Operations** (symbol substitution) · **Missing Number**
-- [ ] **Statement–Conclusion**
-
-### P2 — 15-minute trick revision
-- [ ] Statement–Course of Action, Decision Making, Data Sufficiency, Jumbling/word arrangement, Maps & graph interpretation
-
----
-
-## 5. GENERAL AWARENESS — 40 Qs (largest section)
-
-Dec 2026 shifts: current affairs from the **last 6–8 months** (≈8–10 Qs in one analysis), general science, polity and history were the heavy blocks; one analysis counted History 3–6, Polity 3–5, Geography 2–6, Economy 2–3, Static/miscellaneous 4–8.
-
-### P0 — Revise first
-- [ ] **Current Affairs (Jun–Dec 2026, heaviest Oct–Dec)** — awards (Nobel/Booker/Padma), appointments, sports winners/hosts/records, govt flagship schemes (name→ministry→objective→beneficiary), summits/reports/indices, defence exercises, ISRO/space news, Military/ Monetary Policy type economy-current (e.g. MPC was asked 23 Dec)
-- [ ] **General Science, Class-10 CBSE**
-  - *Biology:* cell, human body systems, vitamins/deficiency diseases, nutrition, micro-organisms, photosynthesis/ecology
-  - *Physics:* light (mirage was asked 23 Dec), electricity/Ohm, sound, motion, units
-  - *Chemistry:* acids-bases-pH, metals/non-metals, carbon, common compounds (washing soda, baking soda, POP), alloys
-- [ ] **History**
-  - *Modern/freedom struggle (largest):* Acts — **Rowlatt Act 1919** (asked on Testbook’s review), Arms Act, Ilbert Bill; movements — Swadeshi, Rowlatt Satyagraha, Non-Cooperation, Civil Disobedience, Individual Satyagraha, Quit India; 1857, Jallianwala Bagh, INC sessions, viceroys
-  - *Ancient/medieval basics:* dynasties — Haryanka, Gupta/**Samudragupta**, Rashtrakuta; battles — Kannauj; medieval rulers/monuments
-
-### P1 — Direct-question blocks
-- [ ] **Polity & Constitution** — Parts & Schedules; Articles clusters: **President Art. 52–62** (52 post exists, 53 executive power, 54 election, 55 election procedure, **60 oath**, **61 impeachment**, 63 Vice-President), Fundamental Rights Art. 12–35 (**14, 16, 17, 18, 21, 32**), Fundamental Duties **51A**, DPSP, Parliament, Supreme Court, Panchayati Raj
-- [ ] **Geography — India + World** — rivers/dams, national parks, soils, monsoon, minerals, ports; **highest/lowest extremes** (e.g. **Saddle Peak = highest peak of Andaman & Nicobar**, asked 23 Dec), straits, capitals/currencies in news
-- [ ] **Economy basics** — GDP, Budget terms, RBI/SEBI/NABARD/MPC, inflation, banking terms
-- [ ] **Railways & Transport** — zones & HQs, first train 1853 (Mumbai–Thane), Vande Bharat, Kavach, freight corridors, production units (ICF/CLW/RCF…), electrification/gauges — revise from a 2025-PYQ railway-GK sheet; these repeat
-
-### P2 — One-liner sheet (Day 7–8 only)
-- [ ] Computers & abbreviations — full forms, memory units (bit→TB), OS/MS-Office basics
-- [ ] UN & world orgs — HQ + heads (WHO, UNESCO, IMF, World Bank, WTO)
-- [ ] Environment — parks/biosphere reserves, climate conventions, flora-fauna identities
-- [ ] Art/culture/literature — classical dances & states, festivals, UNESCO sites, books-authors
-- [ ] Static one-liners — important days, famous personalities, dances/ports/census-type facts
+- **Maths rung cleared:** you solved the seed question unaided (≤90 sec), then a same-family variant unaided, and can state the formula/trigger (“consecutive → average = middle value”).
+- **Reasoning rung cleared:** you named the pattern unprompted and solved a variant; for seating, you built the arrangement logic without hints.
+- **GK rung cleared:** you answered the seed *and* recalled the cluster's related facts (e.g. Duties question → all 11 duties + 42nd/86th + Swaran Singh; Geneva question → WTO/WHO/ILO/WMO/Red Cross HQs).
+- Not cleared after 2 attempts → rung repeats next rotation (same subject slot), at exam-level difficulty only. Cleared twice fast → skip remaining variants, advance.
 
 ---
 
-## 6. What to deliberately SKIP / deprioritise in 9 days
+## 3. Complete official-topic coverage check
 
-- ❌ **Any new topic never studied before** — per Pawan Rao’s transcript, 3 days on an untouched chapter costs you the marks you already had. Untouched-topic exception: only 1-day small chapters (Statistics formulas, Trigonometry table, Railway-GK sheet).
-- ❌ **Double/triple-tough practice sets** (teacher word-for-word paraphrase: practise at exam level or +10–20% extra; very hard sets destroy speed and confidence before the exam).
-- ❌ Thick books, 3rd current-affairs source, long theory videos. One compilation + PYQs only.
-- ❌ Geometry/Trigonometry *theory* deep-dives, and long seating puzzles beyond the 60-second rule.
+Everything in CEN 07/2026 appears in the ladders above: Maths (number system…statistics) §2.1 · Reasoning (analogies…graphs) §2.2 · GA (current events…transport systems, flora-fauna, flagship programmes, PSUs) §2.3 G1–G9 (flora-fauna inside G5 parks; programmes inside G1/G7; PSUs inside G7/G8). Nothing official is dropped — it is *sequenced by marks*.
 
----
+## 4. Sources
 
-## 7. Sources
+- Official pattern/syllabus, CEN 07/2026 Para 13.1: https://www.resultbharat.com/NOTICE/RRB-NTPC-UG-07-2026-ExamPattern-Syllabus.pdf · Dates 2–11 Jan 2027: https://www.careerpower.in/rrb-ntpc.html
+- **YouTube transcripts read 29 Dec 2026 (paraphrased):** Pawan Rao, *Last 10 Days Strategy* https://www.youtube.com/watch?v=296i9qo9YfA · Namu Ma'am (GK Centre), *UG 7 Aug Shift-1 Analysis* https://www.youtube.com/watch?v=QrdE3d-JU1s · Sudhir Sir (Exam Crack), *UG 13 Aug Shift-1 Analysis* https://www.youtube.com/watch?v=ByudcsgWh04 · Bhawani Sir, *GK Answer-Key Analysis (57 shifts)* https://www.youtube.com/watch?v=oEtNqnFYNNM · Anant Sir (Railway KD), *UG Answer-Key Analysis, 3-lakh data* https://www.youtube.com/watch?v=gWjKe_alR8s · Testbook, *23 Dec 2026 analysis* https://www.youtube.com/watch?v=Hd94ufcsmhY
+- Written UG-2025 shift analyses: https://www.jagranjosh.com/articles/rrb-ntpc-2025-ug-exam-analysis-live-updates-check-shift-wise-difficulty-level-good-attempts-and-paper-review-lb-106118 · https://www.practicemock.com/blog/rrb-ntpc-exam-analysis-2025/ · https://www.adda247.com/exams/railway/rrb-ntpc-ug-exam-analysis-2025-1st-shift-7th-august/ · https://testbook.com/blog/rrb-ntpc-ug-exam-analysis-2025-out/
+- Verify shift/city: rrb.indianrailways.gov.in / rrbapply.gov.in
 
-- Official CEN 07/2026 pattern & syllabus (Para 13.1): https://www.resultbharat.com/NOTICE/RRB-NTPC-UG-07-2026-ExamPattern-Syllabus.pdf
-- CBT-1 schedule 2–11 Jan 2027: https://www.careerpower.in/rrb-ntpc.html
-- **YouTube (transcripts extracted 29 Dec 2026):** Maths with Pawan Rao — *RRB NTPC Last 10 Days Strategy* https://www.youtube.com/watch?v=296i9qo9YfA · Testbook — *23 Dec All-Shift Analysis (24 Dec 2026 live)* https://www.youtube.com/watch?v=Hd94ufcsmhY
-- 23 Dec 2026 shift analysis (topic counts, good attempts): https://www.careerpower.in/blog/rrb-ntpc-exam-analysis-2026 · https://examatlas.com/blogs/rrb-ntpc-exam-analysis · https://www.collegesimplified.in/blogs/rrb-ntpc-23-december-2026-question-paper-analysis-and-solutions
-- Last-days teacher guidance (web summaries): https://www.practicemock.com/blog/last-minute-preparation-tips-for-rrb-ntpc-exam/ · https://examatlas.com/blogs/rrb-ntpc-preparation-strategy-2026 · https://www.oliveboard.in/blog/last-minute-preparation-tips-for-rrb-ntpc/
-- Verify your own shift/city: rrb.indianrailways.gov.in / rrbapply.gov.in
-
-*Next: [NINE-DAY-SCHEDULE.md](./NINE-DAY-SCHEDULE.md) — when to do each tick-box above, mock rules, and the silly-mistake notebook method.*
+*Study order & daily rotation: [NINE-DAY-SCHEDULE.md](./NINE-DAY-SCHEDULE.md)*
