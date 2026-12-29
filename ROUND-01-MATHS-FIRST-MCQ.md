@@ -39,7 +39,7 @@ Say it to yourself in this form before solving: if you can *hear* the three base
 
 That single check — *do the three bases add to zero?* — is the trigger for this entire question family.
 
-**Your first five seconds as a student (before any calculation):** eyes go to the *options*, not the cubes. Their last digits are 0, 6, 5, 8 — all different. That one glance decides how little you must compute: only a last digit is demanded, so only a last digit should be produced. Cubing 24 or multiplying 72 × 119 would be wasted motion. The rule for every MCQ: **match your precision to the options** — options differing in the unit digit need a unit-digit computation; options sharing the unit digit but differing higher need more; only options within a whisker of each other demand the full exact value.
+**Your first five seconds as a student (before any calculation):** eyes go to the *options*, not the cubes. Their last digits are 0, 6, 5, 8 — all different. That one glance decides how little you must compute: only a last digit is demanded, so only a last digit should be produced. Cubing the largest base or finishing the product would be wasted motion. The rule for every MCQ: **match your precision to the options** — options differing in the unit digit need a unit-digit computation; options sharing the unit digit need the next workaround check (divisible by each base, §6A) — the full product is never demanded.
 
 **Type name (name it in your head — the name triggers recall): "Zero-sum cubes."** Cue: the largest base equals the sum of the magnitudes of the other two (24 = 7 + 17) — spot that equality and the type is named before any arithmetic.
 
@@ -51,13 +51,9 @@ That single check — *do the three bases add to zero?* — is the trigger for t
 
 ### Method A — Direct evaluation (always works, slowest)
 
-> *Student's honesty box:* on this seed you should never reach for this method — the options' last digits already decide the answer (see Method B-plus). Direct evaluation is your fallback for when options collide on the last digit, and your audit when time remains. Even then, compute the cubes' **unit digits first** (24³→4, 7³→3, 17³→3, signs applied: 4−3−3 → units 8) and only expand the full cubes if that check does not separate the options.
+> *Student's honesty box:* on this seed you should never reach for this method — the options' last digits already decide the answer (see Method B-plus), and even a last-digit tie is broken by the §6A stack, never by expanding cubes. Direct evaluation matters only when the identity does not apply (bases do not sum to zero, Variant 3) **and** the bases are small enough for table cubes — then still take unit digits first (24³→4, 7³→3, 17³→3, signs applied: 4−3−3 → units 8).
 
-- 24³ = 24 × 24 × 24 = **13,824**
-- (−7)³ = **−343** (odd power keeps the sign)
-- (−17)³ = **−4,913**
-
-13,824 − 343 − 4,913 = **8,568** ✓
+Table lookup only, nothing written out: 24³ − 7³ − 17³ → **8,568** ✓. The value is read off when needed, never worked out in the rough sheet.
 
 ### Method B — The identity shortcut (fastest; learn this one)
 
@@ -65,9 +61,9 @@ For any three numbers, a³ + b³ + c³ − 3abc = (a + b + c)(a² + b² + c² �
 
 Here 24 + (−7) + (−17) = **0**, so the whole right side is 0, which means:
 
-**a³ + b³ + c³ = 3abc = 3 × 24 × (−7) × (−17) = 3 × 24 × 119 = 8,568** ✓
+**a³ + b³ + c³ = 3abc**
 
-No big cubes needed — the largest multiplication is 24 × 119.
+No big cubes — and not even the full product: its unit digit alone is enough (next section).
 
 #### Method B-plus — Unit digit of 3abc only (the student's actual exam path here)
 
@@ -79,7 +75,7 @@ Do not even finish the multiplication in Method B. You need only the **last digi
 
 Check the options: 845**0**, 839**6**, 834**5**, 856**8** — only the last one ends in 8. **Mark it and move on (~15 seconds, zero big multiplications).**
 
-The full product (3 × 24 × 119 = 8568) is needed only if two or more options share the same last digit. Compute the cheapest sufficient digit first; escalate only on a collision.
+If two options share that last digit, do **not** finish the product — escalate to the next workaround: the answer must be divisible by every base, so test the tied options ÷7, ÷17, ÷24 (§6A stack, Layout 2 in §4A). The product itself is never computed in the exam.
 
 ### Method C — Unit-digit elimination (no full calculation)
 
@@ -91,21 +87,19 @@ Only option **D (8568)** ends in 8. The other three end in 0, 6 and 5 — elimin
 
 ### Method D — Grouping (rearrange to smaller numbers)
 
-24³ + (−7)³ + (−17)³ = 24³ − (7³ + 17³) = 13,824 − (343 + 4,913) = 13,824 − 5,256 = **8,568** ✓
+24³ + (−7)³ + (−17)³ = 24³ − (7³ + 17³) — regrouping only changes the order; on this seed the workaround (B-plus) already finished in seconds, so no regrouped arithmetic is written at all.
 
-Use whichever method the numbers *and options* favour — in this order of thrift as a student: **options scan first** (B-plus if last digits differ, §6A stack if not) → **identity full product** (Method B) only on a last-digit collision → **direct cubes** (Method A) only when the identity does not apply or as a time-permitting audit.
+Order of thrift as a student: **options scan first** (B-plus unit digit if last digits differ) → **§6A stack** (divisible-by-each-base, then digital root) if they tie → identity/dummy-value routes when the question is in letters (Methods B, G). Direct table cubes (Method A) only when bases are small and the identity does not apply.
 
 ### Method E — Factorisation grouping (two cubes at a time)
 
-24³ + (−17)³ = 24³ − 17³ = (24 − 17)(24² + 24·17 + 17²) = 7 × (576 + 408 + 289) = 7 × 1273 = 8911. Then subtract the remaining (−7)³ term: 8911 − 343 = **8568** ✓
+Pair rules in letters: a³ + b³ = (a + b)(a² − ab + b²); a³ − b³ = (a − b)(a² + ab + b²). Apply a pair rule only when it visibly shrinks the numbers (close bases, or an equal-opposite pair that cancels outright — Variant 10); on the seed the workaround already decides, so no pair expansion is written.
 
-General pair rules: a³ + b³ = (a + b)(a² − ab + b²); a³ − b³ = (a − b)(a² + ab + b²). If two bases are equal and opposite they cancel outright (see Variant 10).
+Sign guard: the plus-pair middle term is −ab, the minus-pair is +ab — derive either from the other by b → −b (§6).
 
 ### Method F — Near-round binomial cubes + split multiplication
 
-For a cube that is expensive to multiply directly, step from a round anchor: 24³ = (25 − 1)³ = 15625 − 1875 + 75 − 1 = **13,824**; 17³ = (20 − 3)³ = 8000 − 3600 + 540 − 27 = **4913** ✓
-
-The same near-round idea speeds up 3abc itself: 24 × 17 = (25 − 1) × 17 = 425 − 17 = 408; 408 × 7 = 2856; × 3 = **8568**.
+A near-round base can be rebuilt from a round anchor with the pyramid coefficients (§6: 1-3-3-1 with alternating signs). Keep this as a *recognition* tool — when the identity does not apply and a base sits next to a round number whose cube is memorised. For the zero-sum family it is never needed: B-plus (the §6A stack on a tie) is always the shorter path, and no expansion is written in the rough sheet.
 
 ### Method G — Dummy-value test (only when the question is in letters)
 
@@ -122,7 +116,7 @@ If a + b + c = 0 then c = −(a + b). Expand with (a + b)³ = a³ + b³ + 3ab(a 
 |---|---|
 | **Exam-room way** (Method B-plus) | Bases sum to 0 → only the last digit of 3abc is needed: 4×7×7 ends 6, ×3 ends 8, two negatives → positive. Done. |
 | **Option elimination** (§6A stack) | Sign → unit digit → divisible by each base → digital root → magnitude; stop when one option survives. |
-| **Zero-sum product method** (named identity route) | a + b + c = 0 ⟹ a³ + b³ + c³ = 3abc — then compute only as much of the product as the options demand. |
+| **Zero-sum product method** (named identity route) | a + b + c = 0 ⟹ a³ + b³ + c³ = 3abc — take only its unit digit; on a tie, divisible-by-each-base. The product is never finished. |
 
 **Rough-work layout 1 — the 15-second path:**
 
@@ -135,16 +129,19 @@ If a + b + c = 0 then c = −(a + b). Expand with (a + b)³ = a³ + b³ + 3ab(a 
 8 ✓ D (circled)
 ```
 
-**Rough-work layout 2 — full audit only if last digits collide:**
+**Rough-work layout 2 — last digits tie? Divisible-by-each-base workaround (never the full product):**
 
-![Rough work: full audit](assets/rough-work/zero-sum-cubes-full-audit.png)
+![Rough work: collision workaround](assets/rough-work/zero-sum-cubes-collision.png)
 
 ```text
-3abc=3x24x119
-24x17=408
-408x7=2856
-2856x3=8568 ✓
+8450÷7 r1
+8396÷7 r3
+8345÷7 r1
+8568÷7 ✓
+8 ✓ Ⓓ
 ```
+
+Test with the smallest base first — usually one base separates all options; only if needed, repeat ÷17, ÷24 the same way.
 
 In the exam hall, copy the layout first — the formula follows from the layout. The layouts contain only the writing itself, written tight as exam rough work allows — lines stacked close, symbols and short annotations only, nothing extra; the explanations above teach why each line is written.
 
@@ -153,9 +150,9 @@ In the exam hall, copy the layout first — the formula follows from the layout.
 | Trap | What goes wrong | Guard |
 |---|---|---|
 | Sign of an odd cube | (−17)³ taken as **+**4913 instead of −4913 | Odd power keeps sign; even power kills it |
-| Cube vs square | 24² = 576 used instead of 24³ = 13,824 | Read the small number first: "cubed" = three times |
-| Full-computation reflex | Cubing 24 (=13,824) or multiplying 72 × 119 when the options' last digits already decide the answer — burns 60+ seconds and invites slips | Options scan first; match precision to the options (unit digit → mod-100 → full value, escalating only on collisions) |
-| Borrow slip in long subtraction | 13,824 − 343 − 4,913 mis-subtracted (this is what options A–C are built from — they cluster within ~200 of the true value) | Method B or C avoids long subtraction entirely |
+| Cube vs square | Square taken where the cube is asked | Read the small number first: "cubed" = three times |
+| Full-computation reflex | Expanding cubes or finishing the product when the options' last digits already decide the answer — burns 60+ seconds and invites slips | Options scan first; unit digit → divisible-by-each-base → digital root (never the full product) |
+| Borrow slip in long subtraction | Long cube subtraction mis-borrowed (options A–C cluster within ~200 of the true value — built for this slip) | B-plus / §6A stack avoids long subtraction entirely |
 | Identity misfire | Applying 3abc when the bases do **not** sum to zero | Always add the bases first — that check takes two seconds |
 | "Multiple of 9" assumption | Assuming every 3abc result is a multiple of 9 — only a multiple of 3 is guaranteed; mod-9 must be *computed* from the cubes | Compute bases mod 9, cube them, add (see §6A) |
 | Dummy-value abuse | Using one test triple whose values make two options coincide, or zero a denominator | Re-test with a second triple; avoid zeros in denominators (Method G) |
@@ -194,9 +191,9 @@ Competitive classes teach one meta-rule for options-based questions: **stack che
 **Always-correct protocol for any three-cubes question:**
 
 1. **Add the signed bases first** (two seconds, non-negotiable).
-2. Sum = 0 → answer is 3abc: **first compute only the unit digit of 3abc** and compare with the options' last digits (B-plus). Full product via split multiplication (Method F) only if last digits collide; audit afterwards by sign/divisibility if time permits.
-3. Sum ≠ 0, small bases → direct cubes from the memorised table (Method A).
-4. Sum ≠ 0, big bases → group a pair by factorisation (Method E), cancel equal-opposite pairs first, or compute each cube from a near-round anchor (Method F).
+2. Sum = 0 → answer is 3abc: **compute only the unit digit of 3abc** and compare with the options' last digits (B-plus). On a tie, stack the next checks (divisible by each base, then digital root) — the product is never finished.
+3. Sum ≠ 0, small bases → table cubes only (Method A), unit digits first.
+4. Sum ≠ 0, big bases → cancel equal-opposite pairs first, then pair factorisation in letters (Method E) or a near-round anchor (Method F) — still writing only what separates the options.
 5. Question in letters → dummy values (Method G); given sums/squares instead of bases → general formula (§6, Variant 8).
 6. Options still ambiguous → stack eliminations (table above) until one survives; never guess while a check remains unused.
 
@@ -246,7 +243,7 @@ Solve each unaided, then open its answer. Stop the ladder once you pass Variant 
 
 **V11 — Giant consecutive numbers (half-form costume).** Evaluate 99³ + 100³ + 101³ − 3 × 99 × 100 × 101.
 
-<details><summary>Answer</summary>900. Bases do not sum to zero — use the half-form: ½(99 + 100 + 101)[(99−100)² + (100−101)² + (101−99)²] = ½ × 300 × (1 + 1 + 4) = 900. (Direct check: the three cubes sum to 2,970,901 and 3abc = 2,970,001; difference 900.)</details>
+<details><summary>Answer</summary>900. Bases do not sum to zero — use the half-form: ½(99 + 100 + 101)[(99−100)² + (100−101)² + (101−99)²] = ½ × 300 × (1 + 1 + 4) = 900. (No direct expansion is ever written — the half-form already uses small numbers only.)</details>
 
 **V12 — Fraction disguise.** If a + b + c = 0, find a²/bc + b²/ca + c²/ab.
 
