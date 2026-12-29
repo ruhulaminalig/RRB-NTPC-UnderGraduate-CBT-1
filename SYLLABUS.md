@@ -10,7 +10,7 @@
 
 This document specifies the complete syllabus for the First Stage Computer-Based Test (CBT-1) under Centralised Employment Notice (CEN) No. 07/2026, Non-Technical Popular Categories (Under Graduate). Topics are presented in order of indicative frequency in recent CBT-1 papers and are to be studied through the rotation method defined in the companion schedule: one question, its related concept family, and one unaided variant, before proceeding to the next subject.
 
-Indicative question counts are ranges compiled from multiple shift analyses of the 2025 Undergraduate cycle and the December 2026 Graduate cycle. Counts vary by shift and classification practice; ranges are therefore indicative and are not additive.
+Indicative question counts are ranges compiled from multiple shift analyses of Undergraduate CBT-1 papers only. Graduate-level papers are not used in this document as evidence of topic frequency or difficulty, for the reason stated in Section 2.
 
 ## 2. Examination Pattern
 
@@ -23,9 +23,11 @@ Indicative question counts are ranges compiled from multiple shift analyses of t
 | Duration | 90 minutes (120 minutes for eligible PwBD candidates using a scribe) |
 | Section distribution (indicative) | General Awareness — 40; Mathematics — 30; General Intelligence and Reasoning — 30 |
 | Marking | +1 for a correct answer; −1/3 for an incorrect answer; 0 for an unattempted question |
-| Standard | Prescribed educational standard for the posts; Mathematics and Science at Class 10 level in practice |
+| Standard | Class 12 (+2) standard prescribed for the posts (see Level of examination below); General Science expressly up to Class 10 CBSE |
 | Shortlisting | Normalised CBT-1 marks shortlist candidates for CBT-2 at 15 times the community-wise vacancies of the respective Board |
 | Minimum qualifying marks | UR/EWS 40%; OBC (Non-Creamy Layer)/SC 30%; ST 25% |
+
+**Level of examination.** The topic list specified for CEN 07/2026 is textually identical to that specified for the Graduate notice, CEN 06/2026, and the pattern (100 questions; 40/30/30; 90 minutes; −1/3 negative marking) is likewise identical. The standard, however, is not identical. CEN 07/2026 prescribes the standard of CBT-1 questions by reference to the educational standard of the posts, and the posts in this notice require Class 12 (+2) or equivalent. In Undergraduate papers, therefore, Mathematics questions are direct applications of Class 10 concepts, Reasoning questions use simple patterns, and General Awareness questions require basic-to-intermediate knowledge, with General Science expressly limited to Class 10 CBSE. Graduate-level papers, by contrast, employ longer calculations, mixed-concept sets and deeper questions within the same topic headings. Only Undergraduate papers are accordingly used as evidence in this syllabus.
 
 Observed difficulty in the most recent Undergraduate cycle: Reasoning — easy to moderate; Mathematics — easy to moderate, calculative; General Awareness — moderate to moderately difficult. General Awareness carries the widest score range and therefore has a decisive influence on normalised merit.
 
@@ -196,23 +198,18 @@ All topics specified in CEN 07/2026 are represented in Sections 4 to 6. Environm
 4. RRB NTPC UG 2025 CBT-1 shift analyses and memory-based questions: https://testbook.com/blog/rrb-ntpc-ug-exam-analysis-2025-out/
 5. RRB NTPC UG 2025 CBT-1 analysis, section-wise good attempts and topics (7–9 September 2025): https://www.practicemock.com/blog/rrb-ntpc-exam-analysis-2025/
 6. RRB NTPC UG 2025 CBT-1 analysis (7 August 2025, all shifts): https://www.adda247.com/exams/railway/rrb-ntpc-ug-exam-analysis-2025-1st-shift-7th-august/
-7. RRB NTPC CBT-1 syllabus and chapter-wise weightage, 2025–26 cycle: https://examatlas.com/blogs/rrb-ntpc-cbt-1-syllabus-section-weightage
-8. Chapter-wise previous-year question compilation and counts, CBT-1 (2019, 2024, 2025): https://www.pyqarena.com/rrb-ntpc-previous-year-questions/
-9. Per-shift General Awareness analysis, UG 2025 (57 shifts): https://www.scribd.com/document/928960876/RRB-NTPC-UG-2025-Per-Shift-Question-Analysis-57
-10. Memory-based General Awareness questions, UG 2025: https://www.scribd.com/document/1102005713/RRB-NTPC-UG-2025General-Awareness-Questions-pdf
-11. RRB NTPC Graduate CBT-1 analysis, 23 December 2026: https://www.careerpower.in/blog/rrb-ntpc-exam-analysis-2026
-12. RRB NTPC Graduate CBT-1 analysis, 23 December 2026 (topic distribution): https://www.collegesimplified.in/blogs/rrb-ntpc-23-december-2026-question-paper-analysis-and-solutions
-13. RRB NTPC 2026 current-affairs categories and scope: https://www.practicemock.com/blog/500-most-important-current-affairs-for-rrb-ntpc-2025-exam/
-14. RRB NTPC General Awareness syllabus and topic scope, 2026–27: https://www.futuretopper.in/rrb/ntpc-general-awareness-syllabus
-15. Last-days preparation guidance (revision, mock analysis and error recording): https://www.practicemock.com/blog/last-minute-preparation-tips-for-rrb-ntpc-exam/
-16. Last-nine-days preparation guidance: https://examatlas.com/blogs/rrb-ntpc-preparation-strategy-2026
-17. Video analysis — “RRB NTPC Last 10 Days Strategy”, Maths with Pawan Rao (25 May 2025), transcript reviewed: https://www.youtube.com/watch?v=296i9qo9YfA
-18. Video analysis — “RRB NTPC 2025 Undergraduate Exam Analysis (7 August, Shift 1)”, Namu Mam GK Centre, transcript reviewed: https://www.youtube.com/watch?v=QrdE3d-JU1s
-19. Video analysis — “RRB NTPC 2025, 13 August Shift-1 Analysis (UG)”, Exam Crack by Sudhir Sir, transcript reviewed: https://www.youtube.com/watch?v=ByudcsgWh04
-20. Video analysis — “RRB NTPC 2025, 21 August Shift-1 Analysis (UG)”, Exam Crack by Sudhir Sir, transcript reviewed: https://www.youtube.com/watch?v=7lIpk22nw04
-21. Video analysis — “RRB NTPC CBT 1 2025, GK Answer Key and Full Paper Analysis”, Quick Tricks by Sahil Sir, transcript reviewed: https://www.youtube.com/watch?v=oEtNqnFYNNM
-22. Video analysis — “RRB NTPC 2025, UG CBT-1 Answer Key Analysis (3 lakh+ student data)”, Railway KD Live, transcript reviewed: https://www.youtube.com/watch?v=gWjKe_alR8s
-23. Video analysis — “RRB NTPC Undergraduate 2025, CBT-1 Questions Asked”, Class24, transcript reviewed: https://www.youtube.com/watch?v=UDdkj14x0wM
-24. Video analysis — “RRB NTPC Exam Review, 23 December 2026, All Shifts”, Testbook, transcript reviewed: https://www.youtube.com/watch?v=Hd94ufcsmhY
+7. Chapter-wise previous-year question compilation and counts, CBT-1 (2019, 2024, 2025): https://www.pyqarena.com/rrb-ntpc-previous-year-questions/
+8. Per-shift General Awareness analysis, UG 2025 (57 shifts): https://www.scribd.com/document/928960876/RRB-NTPC-UG-2025-Per-Shift-Question-Analysis-57
+9. Memory-based General Awareness questions, UG 2025: https://www.scribd.com/document/1102005713/RRB-NTPC-UG-2025General-Awareness-Questions-pdf
+10. RRB NTPC 2026 current-affairs categories and scope: https://www.practicemock.com/blog/500-most-important-current-affairs-for-rrb-ntpc-2025-exam/
+11. RRB NTPC General Awareness syllabus and topic scope, 2026–27: https://www.futuretopper.in/rrb/ntpc-general-awareness-syllabus
+12. Last-days preparation guidance (revision, mock analysis and error recording): https://www.practicemock.com/blog/last-minute-preparation-tips-for-rrb-ntpc-exam/
+13. Video analysis — “RRB NTPC Last 10 Days Strategy”, Maths with Pawan Rao (25 May 2025), transcript reviewed: https://www.youtube.com/watch?v=296i9qo9YfA
+14. Video analysis — “RRB NTPC 2025 Undergraduate Exam Analysis (7 August, Shift 1)”, Namu Mam GK Centre, transcript reviewed: https://www.youtube.com/watch?v=QrdE3d-JU1s
+15. Video analysis — “RRB NTPC 2025, 13 August Shift-1 Analysis (UG)”, Exam Crack by Sudhir Sir, transcript reviewed: https://www.youtube.com/watch?v=ByudcsgWh04
+16. Video analysis — “RRB NTPC 2025, 21 August Shift-1 Analysis (UG)”, Exam Crack by Sudhir Sir, transcript reviewed: https://www.youtube.com/watch?v=7lIpk22nw04
+17. Video analysis — “RRB NTPC CBT 1 2025, GK Answer Key and Full Paper Analysis”, Quick Tricks by Sahil Sir, transcript reviewed: https://www.youtube.com/watch?v=oEtNqnFYNNM
+18. Video analysis — “RRB NTPC 2025, UG CBT-1 Answer Key Analysis (3 lakh+ student data)”, Railway KD Live, transcript reviewed: https://www.youtube.com/watch?v=gWjKe_alR8s
+19. Video analysis — “RRB NTPC Undergraduate 2025, CBT-1 Questions Asked”, Class24, transcript reviewed: https://www.youtube.com/watch?v=UDdkj14x0wM
 
 *Official information relating to examination city, date, shift and reporting time is available only through the Railway Recruitment Boards’ portals: rrb.indianrailways.gov.in and rrbapply.gov.in.*
