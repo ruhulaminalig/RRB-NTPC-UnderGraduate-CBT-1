@@ -5,6 +5,7 @@
 | Document | Contents |
 |---|---|
 | [SYLLABUS.md](./SYLLABUS.md) | Examination pattern; Mathematics (M1–M16), Reasoning (R1–R11) and General Awareness (G1–G9) by priority, with indicative question ranges; formula inventory; complete source list |
+| [NOTEBOOKLM-AUDIO-PROMPT.md](./NOTEBOOKLM-AUDIO-PROMPT.md) | Copy-ready NotebookLM Audio Overview prompt (4,969 / 5,000 characters) that teaches this syllabus as audio — inspired by the BPSC AEDO ocean-currents audio format: every topic gets a why-hooked intro, a fully solved example, the trap, and rapid MCQs |
 | [NINE-DAY-SCHEDULE.md](./NINE-DAY-SCHEDULE.md) | Nine-day rotation programme, 30 December 2026 to 7 January 2027: round procedure, mastery gates, daily structure, adjustment rules and examination-day provisions |
 | [PAPERS-ANALYSIS.md](./PAPERS-ANALYSIS.md) | QMaths UG 2025 English papers: full 32-set conversion report, Set 1 audit, classified topic means per paper and syllabus changes made |
 | [papers/SET-01-ENGLISH.md](./papers/SET-01-ENGLISH.md) | Set 1 converted in full (GA 40 + Maths 30 + Reasoning 30), syllabus-tagged, answer keys audited against the PDF file |
