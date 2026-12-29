@@ -8,46 +8,59 @@ Maths / Reasoning / General Awareness PDFs, stated as 32 shifts).
 
 ---
 
-## 1. Download result — honest status
+## 1. Conversion result — completed
 
-direct file download into this workspace is **not possible** from the
-sandbox, for two independent reasons, both tested on 29 December 2026:
+The original PDF was added to the repository root
+(`RRB-NTPC-UG-2025-EN-All-Papers.pdf`, 17 MB, 416 pages, 32 sets,
+CEN 07/2025). All 32 sets are now converted to Markdown in
+`papers/2025-EN/` (index: `papers/2025-EN/INDEX.md`): one file per set
+per section (96 files), plus `_questions.jsonl` (machine-readable
+records used for the counts in Section 4).
 
-1. **Sandbox internet is restricted** to a small host allow-list
-   (GitHub, npm and PyPI package hosts). A direct `curl` — and a Python
-   `urllib` request — to `cdn.qmaths.in` both fail at the TLS handshake
-   (`SSL_ERROR_SYSCALL` / connection closed). The same failure occurred
-   earlier for other non-allow-listed hosts.
-2. **The web-page viewer can read the PDFs but cannot download them.**
-   Through the viewer, each English section PDF returns its text layer —
-   but the viewer parses **only the first 30 pages** of a PDF. Each
-   32-shift compilation runs to far more than 30 pages, so the returned
-   text stops mid-set (for example, the Maths text ends part-way through a
-   later set at Q8). It also returns no page images, so figure-based and
-   diagram-based questions (which the compilations place at the end of
-   each section) cannot be converted faithfully this way.
+**Method** (`scripts/convert_papers_to_md.py`): body text from the PDF
+text layer (pypdf); answer keys from the green-printed correct-option
+letter in the PDF, detected by text colour with pdfplumber and assigned
+to the question heading it follows in reading order. Integrity checks:
+3,200 question records parsed (100 per set, all 32 sets), 3,200 answers
+assigned (exactly 100 green labels per set, no missing letters).
 
-**Therefore, as anticipated in the request: the original PDF file is
-needed from you.** Section 5 lists exactly which file to attach. Once it
-is in the workspace, conversion is done locally by script
-(`scripts/convert_qmaths_pdfs.py`) — every shift, every question,
-including image-based questions rendered per page — with no transcription
-loss.
+**Flags carried in the converted files (151 of 3,200 questions):**
 
-What *was* possible without the file: Set 1 (both opening chunks of each
-section PDF) is complete and has been converted accurately. That
-conversion, and the analysis of Set 1 below, are the deliverable for this
-turn. Nothing in Section 3 is presented as a 32-shift statistic.
+- 96 questions have **no stem in the text layer** (all in Mathematics,
+  about 3 per paper, concentrated at the end of the Quant section):
+  the stem is rendered as a formula image in the PDF. Each is flagged
+  `IMAGE-STEM` with its PDF page.
+- 86 questions have **image-rendered options** (85 Mathematics,
+  1 GA): flagged `IMAGE-OPTION-*` with the PDF page.
+- 13 questions keep their options inline in the stem field because the
+  PDF text layer orders those option labels irregularly; the text is
+  still readable and the answer is assigned.
+- Figure/diagram/table questions whose stems are text (for example Venn
+  diagrams and DI tables) are complete as text except for the figure
+  itself, which exists only on the cited PDF page. Only 5 Reasoning
+  stems and 27 GA stems mention a figure/diagram/table/graph in words.
 
-## 2. English files on the source site
+**Printed-key caveat:** the converted keys reproduce the green-printed
+key of the source PDF. The Set 1 audit (Section 3.6) found two printed
+keys that contradict the fact/logic; keys for Sets 2–32 are reproduced
+unchecked beyond that audit, so where a question's working plainly
+contradicts the printed key, the working governs.
 
-| Compilation (English) | Content | Size as listed |
-|---|---|---|
-| Complete papers | All 3 sections + answer key, 32 papers | 16 MB |
-| Reasoning (section) | Reasoning only, 32 papers | 6 MB |
-| Mathematics (section) | Maths only, 32 papers | 6 MB |
-| General Awareness (section) | GA only, 32 papers | 7 MB |
-| GA topic-wise | GA regrouped by topic | 7 MB |
+## 2. Converted files
+
+| File pattern | Contents |
+|---|---|
+| `papers/2025-EN/SET-<01–32>-MATHS.md` | Mathematics Q1–30 of each set, with collapsible answer key |
+| `papers/2025-EN/SET-<01–32>-GA.md` | General Awareness Q1–40 of each set (paper Q31–70), with key |
+| `papers/2025-EN/SET-<01–32>-REASONING.md` | Reasoning Q1–30 of each set (paper Q71–100), with key |
+| `papers/2025-EN/INDEX.md` | Set index with dates, links and per-set flag counts |
+| `papers/2025-EN/_questions.jsonl` | 3,200 machine-readable records (stem, options, answer, flags, PDF page) |
+
+Each question cites its PDF page as `(Paper Q<n> · PDF p.<page>)`.
+Superscripts and fraction layouts that the PDF renders as separate
+glyphs may flatten in the text (for example `24³` appears as `243`);
+the cited PDF page is authoritative for such questions.
+
 
 Links are listed in Section 7.
 
@@ -162,47 +175,161 @@ for the current-affairs window of the next examination. For the
 in `SYLLABUS.md`; specific 2025 facts in these papers are practice
 material, not predicted questions.
 
-## 4. What the full conversion will add
+### 3.6 Answer-key audit (Set 1, against the PDF file)
 
-Once the PDF is supplied (Section 5), the following replace the
-single-shift reading above:
+The first conversion of Set 1 was made from the web viewer's text,
+where answer ticks sit on their own lines and are easily misplaced.
+Re-auditing Set 1 against the PDF file's printed (green) key corrected
+several keys — for example Maths Q2 (B: LCM 108 minutes → 7:48 am),
+Maths Q6 (B: scheme C pays 74%, the most of the four schemes),
+Maths Q17 (C: 75 seconds), Maths Q28 (C: 7 5/7 hours), Reasoning Q1
+(A: 3rd from the right), Reasoning Q15 (B: letter-sum falls by 3 and
+the number by 14 → KE −9), and Reasoning Q29/Q30 (A and B respectively;
+the last two questions are laid out in swapped column order, which the
+heading-proximity assignment in the converter handles).
 
-1. All 32 shifts converted to Markdown, shift-wise and section-wise,
-   with answer keys and image-based questions flagged per page image.
-2. Machine-counted topic distribution across all shifts per code
-   (M/R/G), variance between shifts, and any change justified to the
-   indicative ranges in `SYLLABUS.md` — ranges will only be revised on
-   the full count, never on one shift.
-3. A GA topic-wise Markdown file (from the topic-wise compilation, if
-   supplied) organised by G-cluster for fact-cluster revision.
-4. Rotation rounds for the nine-day schedule drawn from authentic UG
-   questions at the correct level, family-tagged.
+Two printed keys in the PDF itself contradict the fact/logic:
 
-## 5. File needed from you
+- **GA Q5** — the PDF prints **D (Vesara)**; elaborate gopurams are the
+  defining feature of **Dravidian** architecture (B).
+- **GA Q20** — the PDF prints **C (PMJVK)**; heritage and classical-language
+  Centres of Excellence fall under **PM VIKAS** (“Virasat Ka Samvardhan”,
+  D), not PMJVK.
 
-Please attach **one** of the following in your reply (the complete-papers
-file is preferred — one file covers everything):
+The hand-audited Set 1 file (`papers/SET-01-ENGLISH.md`) carries these
+two corrections with notes; the generated Set 1 files in
+`papers/2025-EN/` reproduce the printed key. Where else the printed
+key and a question's working disagree, trust the working.
 
-- **Preferred:** `RRB-NTPC-UG-2025-EN-All-Papers.pdf` — English, all
-  sections, 32 papers (listed as 16 MB), or
-- the three English section files:
-  `RRB-NTPC-UG-2025-EN-Maths.pdf`,
-  `RRB-NTPC-UG-2025-EN-Reasoning.pdf`,
-  `RRB-NTPC-UG-2025-EN-GA-GK.pdf`, and, if convenient,
-  `RRB-NTPC-UG-2025-EN-GK-Topicwise.pdf`.
 
-No account, payment or form on the site is needed from this side — only
-the file itself, attached here so it lands in the workspace. On receipt,
-conversion and the full analysis in Section 4 will be completed and
-merged by pull request, as before.
+## 4. Full 32-set analysis
 
-## 6. Files produced in this turn
+### 4.1 Method and validation
+
+Topic counts are from `scripts/classify_questions.py`: keyword scoring
+over stem + options per question, validated against the hand-tagged
+Set 1 (`papers/SET-01-ENGLISH.md`): **Mathematics 27/27 classifiable**
+(3 image-stem questions excluded), **Reasoning 28/30** (2 questions
+ambiguous between pure series R1 and counting-in-series R11),
+**General Awareness 39/40** (1 cross-tagged question). Denominators:
+Mathematics 858 of 960 questions have a text stem (102 image-stem
+questions, about 3 per paper, are excluded); Reasoning 960/960;
+General Awareness 1,280 stems, of which 370 (29%) contain no topic
+keyword and are unclassified fact questions. Means below are per paper
+over 32 sets. For categories whose questions are often keyword-free or
+image-rendered, the classified mean is a **floor**, and is labelled so.
+
+### 4.2 Mathematics — classified means per paper (n = 858)
+
+| Code | Mean | Range | | Code | Mean | Range |
+|---|---|---|---|---|---|---|
+| M1 Simplification/Number | 1.84 | 0–4 | | M9 LCM–HCF | 1.72 | 1–3 |
+| M2 Percentage | 2.41 | 1–4 | | M10 Mensuration 2-D | 0.53 | 0–3 |
+| M3 Ratio–Proportion | 2.72 | 1–6 | | M11 Regular Polygon | 0.28 | 0–1 |
+| M4 Average | 1.06 | 0–2 | | M12 Geometry | 0.81 | 0–2 |
+| M5 Profit/Loss/Discount | **4.03** | 2–6 | | M13 Trigonometry | 0.09 | 0–1 |
+| M6 SI–CI | 1.97 | 1–2 | | M14 Elementary Algebra | 0.78 | 0–2 |
+| M7 Time and Work | 2.03 | 1–3 | | M15 DI/Statistics | 0.81 | 0–2 |
+| M8 Time–Speed–Distance | 1.88 | 1–2 | | M16 Remaining | 2.00 | 0–4 |
+
+Unclassified with a text stem: 59 questions (bare expressions and
+simultaneous-equation word problems, mostly M1/M14 — hence M1 and M14
+means above are floors, as are M13 and M15, whose formula/table
+questions are disproportionately among the 102 excluded image stems).
+
+**Reading:** Profit, Loss and Discount is the largest single Maths
+family in this cycle (mean 4.0, never below 2 in any set). The stable
+core every paper is M2+M3+M6+M7+M8+M9 (each roughly 2, M9 at least 1).
+Mensuration appears more through 3-D/remaining topics (M16, mean 2.0,
+including ages, indices and cube/cylinder questions) than through 2-D
+area/perimeter in the text layer.
+
+### 4.3 Reasoning — classified means per paper (n = 960, all classified)
+
+| Code | Mean | Range | Per paper pattern |
+|---|---|---|---|
+| R1 Pure series | 5.31 | 5–7 | |
+| R11 Counting/digit/word family | 4.06 | 2–6 | |
+| R3 Analogy/Classification | **6.00** | **6–6** | exactly 6 in every set |
+| R4 Puzzle/Seating | 4.09 | 2–5 | |
+| R2 Coding–Decoding | **2.00** | **2–2** | exactly 2 in every set |
+| R5 Blood Relations | **2.00** | **2–2** | exactly 2 in every set |
+| R6 Direction/Ranking | 2.09 | 1–4 | |
+| R7 Syllogism/Venn | **2.00** | **2–2** | exactly 2 in every set |
+| R8 Number relation/Math ops | 2.44 | 1–4 | |
+| R9 Statement types, R10 Figure-based | 0 classified | — | see text |
+
+**Reading:** this Reasoning paper is built to a fixed template. Four
+slots are exact in all 32 sets (R3 = 6; R2 = R5 = R7 = 2). The
+pattern-recognition family (R1 + R11 + R3) averaging 15.4 of 30 is the
+paper: series, counting-in-series, digit/word transformation,
+odd-one-out and analogy. No question classified as R9 or R10, and only
+5 Reasoning stems mention a figure/diagram at all — statement-type and
+non-verbal/figure questions are near-absent in this cycle; they remain
+in the syllabus at low priority from the CEN topic list and other
+cycles, and should not displace pattern-family drilling.
+
+### 4.4 General Awareness — classified subset (n = 910 of 1,280)
+
+| Code | Classified mean | Range | Status |
+|---|---|---|---|
+| G1 Current Events | 7.31 | 5–10 | floor — many unclassified fact stems are current events |
+| G2 Polity | 5.28 | 3–7 | floor |
+| G3 General Science | 1.78 | 0–4 | floor — keyword-free science facts sit in the unclassified 370 |
+| G4 History | 4.62 | 1–9 | wide per-paper variance |
+| G5 Geography/Environment | 3.09 | 0–6 | floor |
+| G6 Computers | 2.75 | 1–5 | |
+| G7 Economy/Orgs/Static | 1.97 | 0–4 | floor |
+| G8 Railways (primary) | 0.22 | 0–1 | railway-worded questions are rare; cross-tagged items occur |
+| G9 Culture/Books/Sports/Misc | 1.41 | 0–5 | floor |
+
+**Reading:** even on the classified subset alone, Current Events and
+Polity lead, and History varies from 1 to 9 in a single paper — no
+single GA cluster can be skipped, and fact-cluster revision (Section 3.3)
+remains the method. The unclassified 370 are overwhelmingly
+single-fact stems (named persons, places, ratios, dates) that no
+keyword method can assign reliably; they inflate every true mean
+above, G1 and G3 most of all. Set 1's hand count (Section 3.3) remains
+the only fully classified GA shift.
+
+### 4.5 Changes made to SYLLABUS.md ranges
+
+On this full-cycle evidence, six indicative ranges in `SYLLABUS.md`
+were revised (each annotated there with its classified mean): **M5**
+2–3 → 3–5; **R1** 3–5 → 5–7 (pure series; counting-in-series sits in
+R11); **R2** 3–4 → 2; **R3** 3–4 → 6; **R4** 3–4 → 3–5; **G2** 3–5 →
+5–6. All other ranges are retained: their classified means are floors
+(image stems, keyword-free facts) or already contain the observed
+mean, and one cycle — however completely counted — does not repeal the
+CEN topic list or earlier-cycle evidence for low-frequency types
+(M11, M13, M15, R9, R10, G8).
+
+## 5. Source file — received; regeneration
+
+No further file is needed. The source PDF
+(`RRB-NTPC-UG-2025-EN-All-Papers.pdf`) is held in the repository root.
+To regenerate everything from it:
+
+```
+python3 -m venv .venv && .venv/bin/pip install pypdf pdfplumber
+.venv/bin/python scripts/convert_papers_to_md.py RRB-NTPC-UG-2025-EN-All-Papers.pdf \
+    --out papers/2025-EN --jsonl papers/2025-EN/_questions.jsonl
+.venv/bin/python scripts/classify_questions.py --jsonl papers/2025-EN/_questions.jsonl --validate-set1
+.venv/bin/python scripts/classify_questions.py --jsonl papers/2025-EN/_questions.jsonl
+```
+
+## 6. Files produced
 
 | File | Contents |
 |---|---|
-| `papers/SET-01-ENGLISH.md` | Set 1 converted in full: GA 40 + Maths 30 + Reasoning 30, syllabus-tagged, answers in collapsible keys |
-| `PAPERS-ANALYSIS.md` | This file: download status, Set 1 counts and reading, level confirmation, upload request |
-| `scripts/convert_qmaths_pdfs.py` | Local PDF→Markdown converter, ready to run on the uploaded file |
+| `papers/2025-EN/INDEX.md` + `SET-01..32-{MATHS,GA,REASONING}.md` | All 32 sets converted (3,200 questions), with printed answer keys and per-question PDF page citations |
+| `papers/2025-EN/_questions.jsonl` | Machine-readable records behind the conversion and counts |
+| `papers/SET-01-ENGLISH.md` | Set 1 hand-audited version (keys corrected against the PDF file; two printed-key errors flagged) |
+| `PAPERS-ANALYSIS.md` | This file |
+| `scripts/convert_papers_to_md.py` | PDF → Markdown converter (green-key detection) |
+| `scripts/classify_questions.py` | Topic classifier and Set 1 validation |
+| `scripts/convert_qmaths_pdfs.py` | Earlier generic converter (superseded by the two above; retained for any future single-section PDF) |
+
 
 ## 7. Sources
 
@@ -213,3 +340,4 @@ merged by pull request, as before.
 4. English Reasoning PDF: https://cdn.qmaths.in/pdfs/rrb-ntpc-ug-2025/reasoning/RRB-NTPC-UG-2025-EN-Reasoning.pdf
 5. English General Awareness PDF: https://cdn.qmaths.in/pdfs/rrb-ntpc-ug-2025/gk/RRB-NTPC-UG-2025-EN-GA-GK.pdf
 6. English GA topic-wise PDF: https://cdn.qmaths.in/pdfs/rrb-ntpc-ug-2025/gk-topicwise/RRB-NTPC-UG-2025-EN-GK-Topicwise.pdf
+7. Local source file (added to the repository root by the candidate): `RRB-NTPC-UG-2025-EN-All-Papers.pdf` — the file converted for Sections 1–6; identical in content to source 2 as listed.
