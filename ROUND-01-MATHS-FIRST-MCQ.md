@@ -41,7 +41,7 @@ That single check — *do the three bases add to zero?* — is the trigger for t
 
 **Your first five seconds as a student (before any calculation):** eyes go to the *options*, not the cubes. Their last digits are 0, 6, 5, 8 — all different. That one glance decides how little you must compute: only a last digit is demanded, so only a last digit should be produced. Cubing 24 or multiplying 72 × 119 would be wasted motion. The rule for every MCQ: **match your precision to the options** — options differing in the unit digit need a unit-digit computation; options sharing the unit digit but differing higher need more; only options within a whisker of each other demand the full exact value.
 
-**Type name (say it in your head so the exam hall triggers it): "Zero-sum cubes."** Cue: the largest base equals the sum of the magnitudes of the other two (24 = 7 + 17) — spot that equality and the type is named before any arithmetic.
+**Type name (name it in your head — the name triggers recall): "Zero-sum cubes."** Cue: the largest base equals the sum of the magnitudes of the other two (24 = 7 + 17) — spot that equality and the type is named before any arithmetic.
 
 **Group-first, leftover-last:** group the parts that combine cheaply *before* touching the biggest number — bases that cancel, same denominators, terms summing to zero. Solve the grouped pattern first; any leftover term is handled afterwards on its own. (Left-to-right calculation, starting with the largest cube, is the beginner's path.)
 
@@ -124,7 +124,9 @@ If a + b + c = 0 then c = −(a + b). Expand with (a + b)³ = a³ + b³ + 3ab(a 
 | **Option elimination** (§6A stack) | Sign → unit digit → divisible by each base → digital root → magnitude; stop when one option survives. |
 | **Zero-sum product method** (named identity route) | a + b + c = 0 ⟹ a³ + b³ + c³ = 3abc — then compute only as much of the product as the options demand. |
 
-**Rough-work layout 1 — the 15-second path (write exactly this, line below line):**
+**Rough-work layout 1 — the 15-second path:**
+
+![Rough work: 15-second path](assets/rough-work/zero-sum-cubes-15sec.png)
 
 ```text
 24 - 7 - 17 = 0
@@ -134,6 +136,8 @@ answer ends 8 -> D
 ```
 
 **Rough-work layout 2 — full audit only if last digits collide:**
+
+![Rough work: full audit](assets/rough-work/zero-sum-cubes-full-audit.png)
 
 ```text
 3abc = 3 x 24 x 119
