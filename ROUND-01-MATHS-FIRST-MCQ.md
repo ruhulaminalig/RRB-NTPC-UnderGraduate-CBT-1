@@ -129,10 +129,10 @@ If a + b + c = 0 then c = −(a + b). Expand with (a + b)³ = a³ + b³ + 3ab(a 
 ![Rough work: 15-second path](assets/rough-work/zero-sum-cubes-15sec.png)
 
 ```text
-24 - 7 - 17 = 0
-units: 4 x 7 x 7 -> 6 ; 6 x 3 -> 8
-sign: minus x minus = plus
-answer ends 8 -> D
+24-7-17=0
+4x7x7→6 ; 6x3→8 (circled)
+-x-=+
+8 ✓ D (circled)
 ```
 
 **Rough-work layout 2 — full audit only if last digits collide:**
@@ -140,13 +140,13 @@ answer ends 8 -> D
 ![Rough work: full audit](assets/rough-work/zero-sum-cubes-full-audit.png)
 
 ```text
-3abc = 3 x 24 x 119
-24 x 17 = 408
-408 x 7 = 2856
-2856 x 3 = 8568 ✓
+3abc=3x24x119
+24x17=408
+408x7=2856
+2856x3=8568 ✓
 ```
 
-In the exam hall, copy the layout first — the formula follows from the layout. The layouts contain only the writing itself; the explanations above are what teach you why each line is written.
+In the exam hall, copy the layout first — the formula follows from the layout. The layouts contain only the writing itself, written tight as exam rough work allows — lines stacked close, symbols and short annotations only, nothing extra; the explanations above teach why each line is written.
 
 ## 5. Trap map
 
