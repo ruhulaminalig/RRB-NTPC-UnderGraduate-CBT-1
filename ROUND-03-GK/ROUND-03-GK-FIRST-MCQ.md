@@ -50,7 +50,7 @@ Part VII was repealed by the 7th Amendment (1956). The remaining Parts (XI, XIII
 | Fifth | Scheduled Areas — **excluding** Assam, Meghalaya, Tripura, Mizoram |
 | Sixth | Tribal areas of Assam, Meghalaya, Tripura, Mizoram |
 | Seventh | Union / State / Concurrent Lists |
-| Eighth | Recognised languages (22) |
+| Eighth | Recognised languages (22) — Sindhi by the 21st (1967); Konkani, Manipuri, Nepali by the 71st (1992); Bodo, Dogri, Maithili, Santhali by the 92nd (2003) |
 | Ninth | Protected laws (1st Amendment shield) |
 | Tenth | Anti-defection (52nd Amendment) |
 | Eleventh | Panchayat subjects — **29** (73rd) |
@@ -59,14 +59,14 @@ Part VII was repealed by the 7th Amendment (1956). The remaining Parts (XI, XIII
 **High-yield article anchors — the spine to memorise cold:**
 
 - **1** India is a Union of States · **3** Parliament forms/reshapes States (President's recommendation first; State views sought, consent not needed) · **5–11** citizenship at commencement to Parliament's citizenship power — **9** bars dual citizenship (foreign citizenship taken voluntarily ends Indian citizenship)
-- **14** equality before law · **15** no discrimination on religion, race, caste, sex, place of birth — 15(2) wells, tanks, bathing ghats and public places stay open to all · 15(3) special laws for women and children · 15(4) reservation for socially and educationally backward classes (1st) · 15(6) weaker-section reservation (103rd) · **16** equal opportunity in public jobs · **17** untouchability abolished · **18** no titles · **19** **six** freedoms now — speech (incl. press freedom, 19(1)(a)), assembly, associations, movement, residence, profession; property was the seventh, removed by the 44th · **20** no retrospective punishment, no double jeopardy, no self-incrimination · **21** life and personal liberty · **21A** free compulsory education 6–14 (86th) · **22** arrest safeguards · **23–24** no forced labour / child labour below 14 in factories · **25–28** religion: profess/practise/propagate, manage affairs, no religious tax, instruction rules · **29–30** minorities conserve culture and run educational institutions · **32** constitutional remedies straight to the Supreme Court — Ambedkar's *"heart and soul"* · **35** Parliament alone legislates on rights subjects — including punishments for violating Articles 17 and 23
+- **12** 'State' defined for Part III · **13** laws inconsistent with Fundamental Rights are void — the base of judicial review · **14** equality before law · **15** no discrimination on religion, race, caste, sex, place of birth — 15(2) wells, tanks, bathing ghats and public places stay open to all · 15(3) special laws for women and children · 15(4) reservation for socially and educationally backward classes (1st) · 15(6) weaker-section reservation (103rd) · **16** equal opportunity in public jobs · **17** untouchability abolished · **18** no titles · **19** **six** freedoms now — speech (incl. press freedom, 19(1)(a)), assembly, associations, movement, residence, profession; property was the seventh, removed by the 44th · **20** no retrospective punishment, no double jeopardy, no self-incrimination · **21** life and personal liberty · **21A** free compulsory education 6–14 (86th) · **22** arrest safeguards · **23–24** no forced labour / child labour below 14 in factories · **25–28** religion: profess/practise/propagate, manage affairs, no religious tax, instruction rules · **29–30** minorities conserve culture and run educational institutions · **32** constitutional remedies straight to the Supreme Court — Ambedkar's *"heart and soul"* · **35** Parliament alone legislates on rights subjects — including punishments for violating Articles 17 and 23
 - **37** Directive Principles are **non-justiciable but fundamental** in governance · tested four: **39(d)** equal pay for equal work · **39A** free legal aid (42nd) · **42** maternity relief · **48A** environment, forests, wildlife (42nd)
 - **51A** Fundamental Duties — **eleven**: ten from the 42nd Amendment (1976, Swaran Singh Committee); the eleventh (educate a child of 6–14) from the 86th (2002)
 - **52** President · **54** electoral college (elected MPs + elected MLAs incl. Delhi, Puducherry) · **60** oath by the Chief Justice of India (senior-most judge if absent) · **61** impeachment for violating the Constitution · **64** Vice-President chairs the Rajya Sabha · **72** President pardons — death sentences and court-martial included · **123** ordinances when Parliament is not in session (die six weeks after it reassembles)
-- **74** Ministers advise the President — advice binding, but he may send it back **once** · **75** PM appointed by President, ministers on PM's advice; whole Council **collectively responsible to the Lok Sabha**; total ministers capped at **15%** of Lok Sabha strength; a non-member minister must win a seat in six months · **76** Attorney-General (speaks in either House under 88, no vote) · State twin: Advocate-General, **165**
+- **74** Ministers advise the President — advice binding, but he may send it back **once** · **74(2)** no court may inquire into that advice · **75** PM appointed by President, ministers on PM's advice; whole Council **collectively responsible to the Lok Sabha**; total ministers capped at **15%** of Lok Sabha strength; a non-member minister must win a seat in six months · **76** Attorney-General (speaks in either House under 88, no vote) · State twin: Advocate-General, **165**
 - **79** Parliament = President + Rajya Sabha + Lok Sabha · **80** Rajya Sabha maximum **250** (238 elected + 12 nominated) · **81** Lok Sabha maximum **550**, strength today 543 · **85** President summons/prorogues/dissolves; gap between sessions never over six months · **108** joint sitting on deadlock · **109/110** Money Bills start in Lok Sabha; Rajya Sabha gets **14 days** · **112** the Budget is laid as the Annual Financial Statement
 - **124** Supreme Court (sanctioned strength **34** = 1 + 33) · **129** court of record · **131** original jurisdiction (Centre–State disputes) · **132/133/134** appeals from High Courts — constitutional / civil / criminal · **136** special leave (discretionary) · **137** review its own judgments · **141** law declared binds **all courts in India** — the seed · **142** complete justice · **143** advisory opinion when the President refers a question
-- **154** Governor is the State's de jure (constitutional) head — executive power runs in his name; the Chief Minister is the real executive · **161** Governor pardons/suspends/remits for State-law offences (death-sentence pardon stays with the President) · **164(1A)** State ministries capped at **15%** of Assembly strength (minimum 12) · **168** State Legislature — Vidhan Sabha = Legislative Assembly, Vidhan Parishad = Legislative Council · **213** Governor's ordinance (State twin of 123)
+- **154** Governor is the State's de jure (constitutional) head — executive power runs in his name; the Chief Minister is the real executive · **161** Governor pardons/suspends/remits for State-law offences (death-sentence pardon stays with the President) · **164(1A)** State ministries capped at **15%** of Assembly strength (minimum 12) · **168** State Legislature — Vidhan Sabha = Legislative Assembly, Vidhan Parishad = Legislative Council · **174** Governor summons, prorogues and dissolves the Assembly — dissolution on the Chief Minister's advice · **213** Governor's ordinance (State twin of 123)
 - **226** High Court writs — Fundamental Rights **and any other legal right** (wider than 32) · **235** High Court controls district/subordinate courts (postings, promotions, leave)
 - **243A** Gram Sabha · **243B** Panchayats constituted · **243D** reservations — SC/ST in proportion, women not less than one-third · **243K** State Election Commission runs Panchayat polls · **243Q** Municipalities constituted · **243R** their composition · **243S** ward committees · **243ZA** State Election Commission for municipalities too
 - **280** Finance Commission: President sets it up within two years, then every five years; recommends tax sharing and **grants-in-aid principles** for States · **300A** property — legal right now, not a Fundamental Right (44th) · **315** UPSC · **324** Election Commission — a **constitutional body** superintending Parliament, Assembly, Presidential and Vice-Presidential elections · **326** adult voting at **18** (61st Amendment) — voting itself is a constitutional right, not a Fundamental Right
@@ -97,6 +97,8 @@ This cluster carries **5–6 questions per paper** on the wide count used in the
 - **Status/office forms:** "The Election Commission is a ___ body" (constitutional, not statutory) — the one-line status facts in the toolkit answer these.
 
 Everything is +1 / −⅓: eliminate first, guess only between survivors (Method M).
+
+**Pattern tally (undergraduate banks):** Article/Schedule/Parts questions dominate (125 of ~438 Polity questions in the Inspector Baba UG count), then Amendments (68), Constitution basics (60), Judiciary (60) and Government Bodies (44). In this repo's 169-question pool, 41 carry three or more article-number options and 27 name an amendment in the stem — the locator (Method A) and the ladder (Method E) therefore come first.
 
 ---
 
@@ -185,12 +187,13 @@ Twins papers swap freely. Panchayats: **73rd**, Part IX (243–243O), **Eleventh
 - **315 UPSC:** Union Public Service Commission — recruitment examinations and advice. State PSC members are appointed by the Governor but removable only by the President (317).
 - **148 CAG:** audits Union/State accounts; removal like a Supreme Court judge.
 - **323A Administrative Tribunals:** set up by Parliament's law — the Central Administrative Tribunal (1985) hears government servants' cases.
+- **Family Courts (1984 Act):** judges appointed by the State Government with the High Court's concurrence; appeals lie to the High Court.
 - **State Election Commission (243K/243ZA):** Panchayat + municipal polls.
 - **Lok Adalat (1987 statute):** conciliation, quick and cheap; its award binds like a civil-court decree, no appeal lies.
 
 ### Method L — Small numbers, big marks
 
-Countable facts papers test bare: ages **25** (Lok Sabha/Assembly) / **30** (Rajya Sabha/Council) / 35 (President) · Article 19 freedoms **6** · Duties **11** · ministry cap **15%** · Rajya Sabha max **250**, Lok Sabha max **550** · subjects **29 / 18** · approvals **1 month** (352) / **2 months** (356), President's Rule max **3 years** · Money Bill in Rajya Sabha **14 days** · quorum **one-tenth** of the House (100) · session gap max **6 months** (85) · Supreme Court strength **34**. Recite the row; move on.
+Countable facts papers test bare: ages **25** (Lok Sabha/Assembly) / **30** (Rajya Sabha/Council) / 35 (President) · Article 19 freedoms **6** · Duties **11** · ministry cap **15%** · Rajya Sabha max **250**, Lok Sabha max **550** · subjects **29 / 18** · approvals **1 month** (352) / **2 months** (356), President's Rule max **3 years** · Money Bill in Rajya Sabha **14 days** · quorum **one-tenth** of the House (100) · writs **5** (32/226) · session gap max **6 months** (85) · Supreme Court strength **34**. Recite the row; move on.
 
 ### Method M — The 45-second bailout (for recall questions)
 
@@ -287,7 +290,7 @@ Five fresh facts — report each the same way, fast:
 
 ## 10. Appendix — authentic PYQ bank for this family
 
-Fifteen classified G2 questions exactly as set in the converted 2025-EN papers (stem and options verbatim, answer per the paper key). Solve unaided, then open the folded answer.
+Fifteen classified G2 questions exactly as set in the converted 2025-EN papers (stem and options verbatim, answer per the paper key), followed by nine undergraduate questions harvested from exam-pattern websites (B16–B24, options verbatim, answer per the source bank). Solve unaided, then open the folded answer.
 
 ### Q.B1 (RRB NTPC Undergrad 7May2026)
 
@@ -516,10 +519,137 @@ D. Eleventh Schedule
 
 ---
 
+### Q.B16 (PyQArena · RRB NTPC UG 2025, 20 Jun 2026 Shift 2)
+
+**Which of the following correctly pairs the provision and its subject as per the Indian Constitution?**
+
+A. Article 9 – Citizenship by registration
+
+B. Article 7 – Power of Parliament to regulate citizenship
+
+C. Article 11 – Citizenship by birth
+
+D. Article 5 – Citizenship at commencement
+
+<details><summary>Answer</summary>**D — Article 5, citizenship at commencement.** Article 9 bars dual citizenship (foreign citizenship taken voluntarily), Article 7 covers migrants to Pakistan, and Article 11 gives Parliament the citizenship power — Method H's block, tested as a pairing.</details>
+
+### Q.B17 (PyQArena · RRB NTPC UG 2025, 20 Jun 2026 Shift 2)
+
+**Which Article allows constitutional remedies for enforcement of Fundamental Rights by courts?**
+
+A. Article 226
+
+B. Article 300
+
+C. Article 32
+
+D. Article 44
+
+<details><summary>Answer</summary>**C — Article 32.** The Supreme Court's direct remedy — Ambedkar's "heart and soul". Article 226 is the High Court's wider writ power; Article 300 covers suits by and against governments; Article 44 is the uniform-civil-code directive.</details>
+
+### Q.B18 (PyQArena · RRB NTPC UG 2025, 20 Jun 2026 Shift 2)
+
+**The Supreme Court of India can issue how many types of writs (orders)?**
+
+A. 3
+
+B. 6
+
+C. 2
+
+D. 5
+
+<details><summary>Answer</summary>**D — 5.** Habeas corpus, mandamus, prohibition, certiorari and quo warranto, issued under Article 32 (and by High Courts under 226) — the five names in Method A, asked here as a bare count.</details>
+
+### Q.B19 (PyQArena · RRB NTPC UG 2025, 20 Jun 2026 Shift 2)
+
+**The governor can dissolve Vidhan Sabha before the completion of its term on the advice of the ______.**
+
+A. Chief Minister
+
+B. High Court of the State
+
+C. President
+
+D. Election Commission
+
+<details><summary>Answer</summary>**A — Chief Minister.** Article 174 vests summoning, proroguing and dissolution in the Governor, exercised on the Chief Minister's advice; the President dissolves an Assembly only under President's Rule.</details>
+
+### Q.B20 (PyQArena · RRB NTPC UG 2025, 20 Jun 2026 Shift 2)
+
+**In which year was the Ninth Amendment to the Constitution passed in India?**
+
+A. 1962
+
+B. 1964
+
+C. 1960
+
+D. 1950
+
+<details><summary>Answer</summary>**C — 1960.** It gave effect to the Berubari territorial transfer to Pakistan (Nehru–Noon agreement, 1958). The 12th Amendment (1962) added Goa, Daman and Diu; the 17th (1964) added more land laws to the Ninth Schedule.</details>
+
+### Q.B21 (PyQArena · RRB NTPC UG 2025, 20 Jun 2026 Shift 1)
+
+**Which Article prohibits judicial inquiry into ministerial advice tendered to President during constitutional functioning?**
+
+A. Article 78
+
+B. Article 72
+
+C. Article 76
+
+D. Article 74
+
+<details><summary>Answer</summary>**D — Article 74.** Clause (2) shields the tendering of advice from court inquiry — the secrecy half of the 74/75 pair (78 is the PM informing the President; 72 pardons; 76 the Attorney-General).</details>
+
+### Q.B22 (PyQArena · RRB NTPC UG 2025, 19 Jun 2026 Shift 3)
+
+**Which Article prevents the state from making laws inconsistent with Fundamental Rights, forming the base of judicial review?**
+
+A. Article 17
+
+B. Article 9
+
+C. Article 5
+
+D. Article 13
+
+<details><summary>Answer</summary>**D — Article 13.** A law contravening Part III is void to the extent of the contravention — the textual base of judicial review. Article 17 abolishes untouchability; Articles 5 and 9 sit in the citizenship block.</details>
+
+### Q.B23 (PyQArena · RRB NTPC UG 2025, 20 Jun 2026 Shift 1)
+
+**Which Amendment added Konkani, Manipuri, and Nepali to the Eighth Schedule?**
+
+A. 52nd Amendment
+
+B. 42nd Amendment
+
+C. 71st Amendment
+
+D. 63rd Amendment
+
+<details><summary>Answer</summary>**C — 71st Amendment (1992).** It took the Eighth list from 15 to 18 languages. Sindhi came by the 21st (1967); Bodo, Dogri, Maithili and Santhali by the 92nd (2003), completing the 22.</details>
+
+### Q.B24 (PyQArena · RRB NTPC UG 2025, 20 Jun 2026 Shift 1)
+
+**Who among the following appoints judges of Family Courts in India?**
+
+A. State Government
+
+B. Governor
+
+C. President
+
+D. Union Home Minister
+
+<details><summary>Answer</summary>**A — State Government.** Under the Family Courts Act, 1984, appointments are made by the State Government with the High Court's concurrence; appeals from a Family Court lie to the High Court.</details>
+
 ## 11. Sources (reference only — none of this interrupts the study flow above)
 
 - Question bank: `papers/2025-EN/_questions.jsonl` (3,200 records; GA 1,280) and `papers/SET-01-ENGLISH.md` — seed Set 1, GA Q27, answer D (line "The law declared by the Supreme Court shall be binding on all courts within the territory of India"); gate Set 1, GA Q17, answer C. Flag-free G2 pool: 169 questions; their article/amendment frequency set the depth of this sheet. Undergraduate-pattern videos: Adda247 Bengali, "RRB NTPC Undergraduate GK GS Classes | Previous Year Question Paper GK GS | Set 1" (https://www.youtube.com/watch?v=wkX-mQZ9CQ8) — polity segment (separation of powers, 19th Amendment 1966 tribunal abolition, zamindari 1950, privy purse 1971); PyQArena, RRB NTPC UG Polity PYQs (https://www.pyqarena.com/rrb-ntpc-general-awareness-indian-polity-and-constitution/) — Lok Adalat, Art 368, press freedom 19(1)(a), EC 324 constitutional body, 26 January 1950, Vidhan Sabha. Transcript analysis: DS Sir, "Articles, Schedules and Parts | 22 Din 22 Marathon Polity | RRB NTPC 2025" (https://www.youtube.com/watch?v=Ee3RBMlJcW4) — elections/positions anchors (280 homework etc.). Guide: PrepGrind RRB NTPC Polity Notes (https://prepgrind.com/blog/rrb-ntpc-polity-notes) — weightage ranges. Textbook base on file: NCERT Class 11, *Indian Constitution at Work* (Indian Polity by Laxmikanth not on file — not drawn on).
 - This sheet was recalibrated 30 December 2026 to undergraduate density only: content the undergraduate papers actually ask — the toolkit anchors, the famous amendments, the emergency trio, local bodies and the tested offices — with graduate-level and matric-level depth removed. The appendix bank remains the full authentic pool for this family.
+- Website harvest (30 December 2026): PyQArena, RRB NTPC Indian Polity & Constitution PYQs (https://www.pyqarena.com/rrb-ntpc-general-awareness-indian-polity-and-constitution/) — undergraduate questions from the CEN 07/2025 cycle (May–June 2026 shifts) added as appendix B16–B24 after dedupe against the pool. Inspector Baba, RRB NTPC Under Graduate Level GK E-book (https://inspectorbaba.com/wp-content/uploads/2026/12/RRB_NTPC_Under_Graduate_Level_GK_E_book_English_by_Inspector_Baba.pdf) — chapter-wise UG Polity counts used for the pattern tally in the exam-form section. Paper inventories corroborating the shift pattern: Adda247 RRB NTPC previous-year paper page and Oliveboard UG PYQ page.
 
 ## 12. Study notes (full transcripts below — reference/background only, never needed to study the sections above)
 
@@ -536,11 +666,12 @@ D. Eleventh Schedule
 - The 169 flag-free G2 questions in the converted undergraduate bank put 41 questions with article-number options. The amendments recurring in stems and options are the 42nd (9 mentions), the 44th (6), the 86th (4), the 73rd and 74th (3 each). Parliament articles (79/80/81), panchayat/municipal articles (243 family), President articles, Supreme Court/High Court articles and the emergency trio are the recurring families. This recalibrated sheet teaches exactly those families, at the depth at which they are asked: direct identification, office-swap NOT-forms, amendment ↔ year ↔ change, schedule hooks, statement splits — and nothing beyond.
 - Three further undergraduate videos analysed 30 December 2026 — Vivek Sir, *Indian Polity One Shot* (https://www.youtube.com/watch?v=Kg38ev2CD8w); Pinki Mam (Adda247), *Articles 1–470 in one class* (https://www.youtube.com/watch?v=UaKSkUyA14s); SSC Crackers, *50 Most Expected Polity MCQs* (https://www.youtube.com/watch?v=4jqw7GnJ0js). What entered the sheet, each item pool-checked against the 169-question undergraduate pool: Preamble objectives and the Objective Resolution (7 Preamble stems, 2 naming the Resolution); Article 15(2)–(6) hooks; Article 35 punishment laws; borrowed-feature hooks (1 pool stem asks features NOT borrowed from the UK); Balwant Rai Mehta three tiers, 1957 (2 pool stems); Article 323A tribunals created by Parliament's law (1 pool stem); House quorum one-tenth (1 pool stem); State PSC removal by the President (1 pool stem); Election Commission appointment, 25 January 1950 setup and first chief, Sukumar Sen (undergraduate bank examples); the five writ names, taught in every undergraduate video though this cycle's pool asks only the remedies articles. Deliberately excluded as not undergraduate-pool content: Constituent Assembly composition (389 members, Cabinet Mission detail, temporary chairman), youngest-President and Speaker trivia, committee-name trivia beyond Balwant Rai Mehta, Article 370, Article 140, Sindhi-1967 and Goa-56th — all zero hits in the pool.
 - Post-exam undergraduate analyses checked 30 December 2026 — Sudhir Sir (Exam Crack By Sudhir Sir), *13 Aug Shift-1 UG analysis* (https://www.youtube.com/watch?v=ByudcsgWh04) and *12 Aug Shift-1* (https://www.youtube.com/watch?v=ky7DwO1L4Lg); written shift analyses (PracticeMock, Adda247, Testbook) count Polity at 2–3 questions a shift, Sudhir Sir at 4–5, with General Awareness moderate and current-affairs-heavy. His revision prescription for the remaining shifts — Articles, amendments, sources (feature to country), Parts and Schedules — is exactly this sheet's span-locator plus the borrowed-feature hooks; the two source items he names first, the parliamentary system (UK) and the amendment procedure's source (South Africa), were added to those hooks on this evidence. Pattern note: the undergraduate paper followed the graduate paper's pattern shift for shift, with no new question shapes appearing.
+- Website question harvest (30 December 2026): undergraduate questions were pulled from exam-pattern websites — PyQArena's UG bank (CEN 07/2025 cycle) chiefly — deduped against this sheet and the 169-question pool, and added as appendix B16–B24 in their original pattern forms (pairing, article-number options, count and year forms). Each concept was then checked: Articles 12 and 13 enter the toolkit anchors, Article 174 dissolution and 74(2) advice-secrecy enter the anchors, Eighth-Schedule growth (21st/71st/92nd) enters the schedule table, Family Court appointments enter the bodies method, and the writ count enters the small-numbers row. Skipped as off-family or duplicate: the RTI items, the Parliament Digital Library 1854 item, the eleven-duties repeat (already a variant and bank B2) and Article 39A (already a tested-four anchor). Inspector Baba's UG chapter counts (Article/Schedule/Parts 125, Amendments 68, Constitution 60, Judiciary 60, Government Bodies 44, Fundamental Rights and Duties 36, President/VP/PM 18, Parliament 17, Committee Reports 6, Sources 4) independently confirm this sheet's order: locator first, ladder second, bodies and judiciary after.
 - The undergraduate video analysis runs the same way: rapid previous-year questions, one-line elimination of each wrong option, live scoring — direct fact plus instant elimination. The sheet mirrors it: methods are elimination-based, variants are one-question families, and the banned level is both tails: matric-level fuzziness (below the paper) and graduate-level depth (theories and clauses the paper never asks).
 
 ### 12.3 Audio prompt for this sheet
 
-- File: `ROUND-03-GK/ROUND-03-GK-NOTEBOOKLM-AUDIO-PROMPT.md` — box 4,979 characters (see its own file). Coverage-first design: hard rules (no source/exam/date/score/heading mention; no part announcements; no pointing at shown material; all numbers and operations spoken in words; no answer choices or option letters read aloud; every step recomputed aloud) plus mandated coverage of the toolkit anchors, methods A–M, variant families + sprint + traps, and the 15-question appendix bank; the longest audio possible; presentation left to the tool.
+- File: `ROUND-03-GK/ROUND-03-GK-NOTEBOOKLM-AUDIO-PROMPT.md` — box 4,952 characters (see its own file). Coverage-first design: hard rules (no source/exam/date/score/heading mention; no part announcements; no pointing at shown material; all numbers and operations spoken in words; no answer choices or option letters read aloud; every step recomputed aloud) plus mandated coverage of the toolkit anchors, methods A–M, variant families + sprint + traps, and the 24-question appendix bank; the longest audio possible; presentation left to the tool.
 
 ### 12.4 Build notes
 
