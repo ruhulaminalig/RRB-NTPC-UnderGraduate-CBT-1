@@ -12,6 +12,10 @@
 
 **The book in numbers.** Adopted **26 November 1949** (now Constitution Day), enforced **26 January 1950** (Republic Day). As commenced: **395 articles, 22 parts, 8 schedules**; today **25 parts and 12 schedules**, with lettered insertions (21A, 51A, 243Q) swelling the article count. The Preamble's four objectives — **justice** (social, economic, political), **liberty** (thought, expression, belief, faith, worship), **equality** (status, opportunity), **fraternity** (dignity of the individual, unity and integrity of the Nation) — rest on the Objective Resolution Nehru moved on 13 December 1946 (accepted 22 January 1947).
 
+![Printed Preamble page of the Constitution with the four objectives in bold](assets/photos/preamble-page.jpg)
+
+*Figure (photo): The Preamble as printed, its four objectives in bold — conveys the page behind the Preamble questions: justice, liberty, equality, fraternity; the small footnotes record the 42nd Amendment (1976) inserting socialist, secular and integrity.*
+
 ![Calligraphed cover of the Constitution of India with national emblem](assets/photos/constitution-book.jpg)
 
 *Figure (photo): The calligraphed cover of the Constitution of India — conveys the one physical book behind the numbers: 395 articles at commencement, with lettered insertions (21A, 51A, 243Q) as later additions to this same book.*
@@ -60,6 +64,10 @@ Part VII was repealed by the 7th Amendment (1956). The remaining Parts (XI, XIII
 | Eleventh | Panchayat subjects — **29** (73rd) |
 | Twelfth | Municipal subjects — **18** (74th) |
 
+![Constituent Assembly members taking the pledge at the midnight session, 14-15 August 1947](assets/photos/constituent-assembly-midnight.jpg)
+
+*Figure (photo): The Constituent Assembly at the midnight session of 14-15 August 1947, members taking the pledge — conveys the body that debated the text and adopted it on 26 November 1949 (now Constitution Day).*
+
 ![Drafting Committee of the Constituent Assembly, 29 August 1947, Ambedkar at centre](assets/photos/drafting-committee.jpg)
 
 *Figure (photo): The Drafting Committee on 29 August 1947, Dr B. R. Ambedkar at centre — conveys who wrote the text: the makers behind the Preamble's objectives (justice, liberty, equality, fraternity) from Nehru's Objective Resolution.*
@@ -76,11 +84,43 @@ Part VII was repealed by the 7th Amendment (1956). The remaining Parts (XI, XIII
 - **51A** Fundamental Duties — **eleven**: ten from the 42nd Amendment (1976, Swaran Singh Committee); the eleventh (educate a child of 6–14) from the 86th (2002)
 - **52** President · **54** electoral college (elected MPs + elected MLAs incl. Delhi, Puducherry) · **60** oath by the Chief Justice of India (senior-most judge if absent) · **61** impeachment for violating the Constitution · **64** Vice-President chairs the Rajya Sabha · **72** President pardons — death sentences and court-martial included · **123** ordinances when Parliament is not in session (die six weeks after it reassembles)
 - **74** Ministers advise the President — advice binding, but he may send it back **once** · **74(2)** no court may inquire into that advice · **75** PM appointed by President, ministers on PM's advice; whole Council **collectively responsible to the Lok Sabha**; total ministers capped at **15%** of Lok Sabha strength; a non-member minister must win a seat in six months · **76** Attorney-General (speaks in either House under 88, no vote) · State twin: Advocate-General, **165**
+
+![President administering the oath of office to the Prime Minister at Rashtrapati Bhavan](assets/photos/president-oath.jpg)
+
+*Figure (photo): The President administering the oath to the Prime Minister — conveys Article 75(1): the President appoints the Prime Minister, and other Ministers on his advice; the Council of Ministers aids and advises (74) and is collectively responsible to the Lok Sabha (75(3)).*
 - **79** Parliament = President + Rajya Sabha + Lok Sabha · **80** Rajya Sabha maximum **250** (238 elected + 12 nominated) · **81** Lok Sabha maximum **550**, strength today 543 · **85** President summons/prorogues/dissolves; gap between sessions never over six months · **108** joint sitting on deadlock · **109/110** Money Bills start in Lok Sabha; Rajya Sabha gets **14 days** · **112** the Budget is laid as the Annual Financial Statement
+
+![Lok Sabha chamber seen from above, curved rows of seats around the Speaker's chair](assets/photos/lok-sabha-chamber.jpg)
+
+*Figure (photo): The Lok Sabha chamber from above — conveys the House of the People (81: maximum 550, today 543) under the Speaker; Money Bills begin here, and the Rajya Sabha gets 14 days to return one (109/110).*
 - **124** Supreme Court (sanctioned strength **34** = 1 + 33) · **129** court of record · **131** original jurisdiction (Centre–State disputes) · **132/133/134** appeals from High Courts — constitutional / civil / criminal · **136** special leave (discretionary) · **137** review its own judgments · **141** law declared binds **all courts in India** — the seed · **142** complete justice · **143** advisory opinion when the President refers a question
 - **154** Governor is the State's de jure (constitutional) head — executive power runs in his name; the Chief Minister is the real executive · **161** Governor pardons/suspends/remits for State-law offences (death-sentence pardon stays with the President) · **164(1A)** State ministries capped at **15%** of Assembly strength (minimum 12) · **168** State Legislature — Vidhan Sabha = Legislative Assembly, Vidhan Parishad = Legislative Council · **174** Governor summons, prorogues and dissolves the Assembly — dissolution on the Chief Minister's advice · **213** Governor's ordinance (State twin of 123)
+
+![Raj Bhavan, Lucknow, the white colonnaded residence of the Governor of Uttar Pradesh](assets/photos/raj-bhavan-lucknow.jpg)
+
+*Figure (photo): Raj Bhavan, Lucknow — conveys Article 154: the Governor is the State's de jure head in whose name executive power runs, the State twin of the President, while the Chief Minister is the real executive.*
+
+![Vidhan Bhavan, Lucknow, the curved building housing the Uttar Pradesh legislature](assets/photos/vidhan-bhavan-lucknow.jpg)
+
+*Figure (photo): Vidhan Bhavan, Lucknow — conveys Article 168: the State Legislature. Vidhan Sabha means Legislative Assembly; Vidhan Parishad, where it exists, is the Legislative Council.*
 - **226** High Court writs — Fundamental Rights **and any other legal right** (wider than 32) · **235** High Court controls district/subordinate courts (postings, promotions, leave)
+
+![Allahabad High Court building with the tricolour above its dome](assets/photos/allahabad-high-court.jpg)
+
+*Figure (photo): Allahabad High Court — conveys Article 226: a High Court issues writs for Fundamental Rights and for any other legal right, wider than Article 32, and controls the district courts under it (235).*
+
+![Diagram of the courts of India: Supreme Court at top, High Court below, district and subordinate courts under it, tribunals alongside](assets/photos/courts-hierarchy.jpg)
+
+*Figure (diagram): The court ladder at one glance — Supreme Court at top, High Courts below, district and subordinate courts under them, tribunals alongside: the structure Articles 124-147, 226 and 235 sit on.*
 - **243A** Gram Sabha · **243B** Panchayats constituted · **243D** reservations — SC/ST in proportion, women not less than one-third · **243K** State Election Commission runs Panchayat polls · **243Q** Municipalities constituted · **243R** their composition · **243S** ward committees · **243ZA** State Election Commission for municipalities too
+
+![Women members seated at an outdoor village meeting](assets/photos/women-panchayat.jpg)
+
+*Figure (photo): Women members at a village meeting — conveys 243D: seats reserved for SCs and STs in proportion and women not less than one-third, the reservation pattern the 73rd and 74th Amendments share.*
+
+![Brihanmumbai Municipal Corporation headquarters building in Mumbai, illuminated at night](assets/photos/bmc-building.jpg)
+
+*Figure (photo): The Brihanmumbai Municipal Corporation headquarters, Mumbai — conveys 243Q: municipalities under the 74th Amendment (Part IXA, Twelfth Schedule's 18 subjects) govern the cities, the urban twin of Panchayati Raj.*
 - **280** Finance Commission: President sets it up within two years, then every five years; recommends tax sharing and **grants-in-aid principles** for States · **300A** property — legal right now, not a Fundamental Right (44th) · **315** UPSC · **324** Election Commission — a **constitutional body** superintending Parliament, Assembly, Presidential and Vice-Presidential elections · **326** adult voting at **18** (61st Amendment) — voting itself is a constitutional right, not a Fundamental Right
 - **352** National Emergency (war, external aggression, armed rebellion) · **356** President's Rule · **360** Financial Emergency · **368** amendment: either House initiates; special majority (majority of total membership + two-thirds present and voting); listed federal changes also need half the States' ratification
 
@@ -229,11 +269,19 @@ Twins papers swap freely. Panchayats: **73rd**, Part IX (243–243O), **Eleventh
 
 *Figure (photo): Indelible ink on a voter's finger, the EVM behind — conveys Article 326 (vote at 18, a constitutional right) conducted by the Article 324 Election Commission.*
 - **315 UPSC:** Union Public Service Commission — recruitment examinations and advice. State PSC members are appointed by the Governor but removable only by the President (317).
+
+![Dholpur House, New Delhi, headquarters of the Union Public Service Commission, seen through trees](assets/photos/upsc-dholpur-house.jpg)
+
+*Figure (photo): Dholpur House, New Delhi, seat of the UPSC — conveys Article 315's Union Public Service Commission; the State twin's members, though appointed by the Governor, are removable only by the President (317).*
 - **148 CAG:** audits Union/State accounts; removal like a Supreme Court judge.
 - **323A Administrative Tribunals:** set up by Parliament's law — the Central Administrative Tribunal (1985) hears government servants' cases.
 - **Family Courts (1984 Act):** judges appointed by the State Government with the High Court's concurrence; appeals lie to the High Court.
 - **State Election Commission (243K/243ZA):** Panchayat + municipal polls.
 - **Lok Adalat (1987 statute):** conciliation, quick and cheap; its award binds like a civil-court decree, no appeal lies.
+
+![A judge hearing parties seated across a table at a Lok Adalat](assets/photos/lok-adalat.jpg)
+
+*Figure (photo): A Lok Adalat in session, parties across the table — conveys the people's court: settlement by compromise, quick and cheap, the award binding like a civil-court decree with no appeal (1987 Act; first Lok Adalat, Gujarat 1982).*
 
 ### Method L — Small numbers, big marks
 
@@ -501,6 +549,10 @@ D. 2017
 
 <details><summary>Answer</summary>**A — 2019.** Ladakh became a Union Territory on 31 October 2019 under the reorganisation that made Jammu & Kashmir a UT with a legislature — Ladakh's UT has no legislature. Worked fact: the date asked is the year option A.</details>
 
+![Map of the Union Territory of Jammu and Kashmir and the Union Territory of Ladakh after the 2019 reorganisation](assets/photos/ut-jk-ladakh-map.jpg)
+
+*Figure (photo): The 2019 reorganisation map — conveys the split behind that question: Ladakh became a Union Territory without a legislature on 31 October 2019, while Jammu and Kashmir became a Union Territory with one.*
+
 ### Q.B12 (RRB NTPC Undergrad 8May2026)
 
 **'Effect of Proclamation of Emergency' is explicitly provided in which of the following provisions of the Constitution of India?**
@@ -720,4 +772,4 @@ D. Union Home Minister
 ### 12.4 Build notes
 
 - Built by hand from the converted undergraduate bank (`papers/2025-EN/_questions.jsonl`, 3,200 records) and `papers/SET-01-ENGLISH.md`; figures generated from the sheet's own tables.
-- Recalibrated 30 December 2026 to undergraduate density only, for an exam on 8 January 2027: the pre-recalibration draft carried graduate-level depth (emergency-effects theory, lesser articles, ladder trivia) and has been removed in favour of the UG-evidenced families above. Figure files: `assets/figures/constitution-at-a-glance.png`, `parts-map.png`, `fundamental-rights-map.png`, `amendment-ladder.png`, `union-government-map.png`, `local-bodies-mirror.png`. Enrichment pass (same day): Preamble objectives, Article 15 hooks, borrowed features, Balwant tiers, tribunals, quorum and writ names added from three further undergraduate videos, each cross-checked against the pool. Post-exam shift analyses (Sudhir Sir UG reviews; PracticeMock/Adda247/Testbook counts) checked the same day; borrowed hooks extended with the parliamentary system and amendment-procedure sources. Photograph pass (30 December 2026): web photographs in assets/photos/ added as visual anchors at the concepts they illustrate, each captioned with what it conveys (11 photographs; diagrams remain in assets/figures/). One municipal-building candidate carrying a stock watermark was rejected and not used.
+- Recalibrated 30 December 2026 to undergraduate density only, for an exam on 8 January 2027: the pre-recalibration draft carried graduate-level depth (emergency-effects theory, lesser articles, ladder trivia) and has been removed in favour of the UG-evidenced families above. Figure files: `assets/figures/constitution-at-a-glance.png`, `parts-map.png`, `fundamental-rights-map.png`, `amendment-ladder.png`, `union-government-map.png`, `local-bodies-mirror.png`. Enrichment pass (same day): Preamble objectives, Article 15 hooks, borrowed features, Balwant tiers, tribunals, quorum and writ names added from three further undergraduate videos, each cross-checked against the pool. Post-exam shift analyses (Sudhir Sir UG reviews; PracticeMock/Adda247/Testbook counts) checked the same day; borrowed hooks extended with the parliamentary system and amendment-procedure sources. Photograph pass (30 December 2026): web photographs in assets/photos/ added as visual anchors at the concepts they illustrate, each captioned with what it conveys (24 photographs; diagrams remain in assets/figures/). Pass two added Wikimedia, official-government and textbook-style diagram crops (Preamble page, midnight Constituent Assembly, Lucknow Raj Bhavan and Vidhan Bhavan, the Jammu and Kashmir-Ladakh map after its appendix question, courts hierarchy, BMC building and Dholpur House); watermarked stock, branded thumbnails and undersized candidates were rejected.
