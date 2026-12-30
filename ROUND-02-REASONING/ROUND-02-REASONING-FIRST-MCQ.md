@@ -23,6 +23,7 @@ Speed tools for this whole series family — memorise before attempting variants
 - **Last-digit fingerprints (option elimination):** squares end only in 0, 1, 4, 5, 6, 9 — for bases ending 1–9 the square endings cycle 1, 4, 9, 6, 5, 6, 9, 4, 1; cube unit digits run 0→0, 1→1, 2→8, 3→7, 4→4, 5→5, 6→6, 7→3, 8→2, 9→9. If your rule predicts a square/cube ending, wrong-ending options die before any full computation.
 - **Vowel positions chant:** A=1, E=5, I=9, O=15, U=21 (steps +4, +4, +6, +6) — the fastest alphabet anchors in letter series.
 - **No-magic rule (Careerwill's opening line, paraphrased):** number questions contain no magic and no shortcut substitute for prepared basics — tables, primes, squares/cubes *are* the trick. Calculation speed built from these tables is what teachers mean by "speed"; there is no other speed.
+- **Blank-page rule (Substack learning-science summaries):** close this sheet and write the toolkit from memory — squares 1–30, cubes, primes to 100, alphabet anchors. Every stuck point is a visible gap to fix. Re-reading creates a fluency illusion (recognition is not retrieval; the Roediger & Karpicke result quoted in these posts: ~80% retained after a week by self-testing vs ~34% by re-reading).
 - **Gap-first rule:** never stare at the terms themselves. The gaps between neighbouring terms almost always carry the pattern in this family.
 
 ## 1. Exam form
@@ -113,14 +114,14 @@ If '?' is the first term, classify the visible gaps, extend the gap sequence one
 
 ### Method H — Alternating gaps (two interleaved patterns)
 
-If the gap sequence oscillates (e.g. 8, 11, 8, 11 … or 31, 62, 31, 62 …), stop trying to force one pattern: split the gaps into two interleaved sequences (odd-position gaps, even-position gaps) and extend each. Appendix Q.B2 and Q.B13 are this type. The tell: gaps-of-gaps alternate instead of settling.
+If the gap sequence oscillates (e.g. 8, 11, 8, 11 … or 31, 62, 31, 62 … — including sign-alternating gaps +2, −5, +2, −5 … in 110, 112, 107, 109, 104 → 106), stop trying to force one pattern: split the gaps into two interleaved sequences (odd-position gaps, even-position gaps) and extend each. Appendix Q.B2 and Q.B13 are this type. The tell: gaps-of-gaps alternate instead of settling.
 
 ### Method I — Multiplication family ×k ± c (the big-jump family)
 
 When the tail jumps (each term roughly doubles or trebles), drop the gap table and ask the teacher's question: *"approx kitna guna?"* — roughly how many times? Read the approximate multiplier off the last two known terms, then test it exactly:
 - **Constant multiplier:** ×2+1 (Variant 5), ×2+2, ×3−1 (Variant 13: 5, 14, 41, 122, 365, 1094), ×1½ (4, 6, 9, 13½ …). Check: exact multiplier × term ± small number = next term, for *every* known step.
 - **Varying multipliers:** ×6−1, ×5−2, ×4−3, ×3−4 (Variant 14) — multipliers fall by 1 while the subtracted part rises by 1; or ×k − (k−1): ×6−5, ×5−4, ×4−3, ×3−2. Fractional rising multipliers also occur: ×½+½, ×1+1, ×1½+1½, ×2+2.
-- **Rising-addend variants:** constant multiplier, rising addition (×2+1, ×2+2, ×2+3, ×2+4: 3, 7, 16, 35, 74 → 153); or multiplier and addend both rise (×1+1, ×2+2, ×3+3, ×4+4: 1, 2, 6, 21, 88 → 445, Variant 21).
+- **Rising-addend variants:** constant multiplier, rising addition (×2+1, ×2+2, ×2+3, ×2+4: 3, 7, 16, 35, 74 → 153); odd addends rising by 2 also occur (×2+3, ×2+5, ×2+7, ×2+9, ×2+11: 13, 29, 63, 133, 275 → 561, Variant 24); or multiplier and addend both rise (×1+1, ×2+2, ×3+3, ×4+4: 1, 2, 6, 21, 88 → 445, Variant 21).
 - **Pure rising multipliers:** ×2, ×3, ×4, ×5, ×6 with nothing added (3, 6, 18, 72, 360 → 2160, Variant 23); the factorial-lookalike 1, 2, 6, 24, 120 is the same family (ratios 2, 3, 4, 5). Tell for a pure-ratio series: the gaps themselves are proportional to the terms (e.g. ×4 series gaps 9, 36, 144).
 - **×k + k^k style:** ×1+1¹, ×2+2², ×3+3³, ×4+4⁴ — a rare SSC-level costume; recognise, rarely needed at UG level.
 
@@ -456,6 +457,15 @@ D. 1080
 
 <details><summary>Answer</summary>**A — 2160.** Multipliers rise 2, 3, 4, 5, so next is ×6: 360 × 6 = 2160.</details>
 
+**V24 — ×2 plus rising odd addends (Method I).** What should come in place of '?' in the given series? 13 29 63 133 275 ?
+
+A. 563
+B. 561
+C. 559
+D. 557
+
+<details><summary>Answer</summary>**B — 561.** Steps: ×2+3=29, ×2+5=63, ×2+7=133, ×2+9=275, so next is ×2+11=561.</details>
+
 ## 8. Thirty-second spoken drill (for commute revision)
 
 > "Nature first, five seconds: slow rise or slow fall means a difference series; a big jump at the end means multiplication; zigzag means alternate; decimals mean difference or multiplication only. Then gaps first, tail first. Ten to nineteen is nine, nineteen to thirty-five is sixteen, thirty-five to sixty is twenty-five — squares, three squared, four squared, five squared, read backwards. So the full gaps are one, four, nine, sixteen, twenty-five. The missing number is five plus one: six — and six plus four makes ten, checked. If the gaps refuse and the tail jumps, ask how many times: times two plus one, times three minus one. If terms hug squares or cubes, name the nearest square. A prime pattern gets top priority, but check it against every term, including after the question mark. Forty-five seconds with no pattern: test the options once, then move on. Letters become positions, one to twenty-six, wrapping past Z to A, and the same gap method runs per column."
@@ -471,8 +481,13 @@ D. 1080
 - [ ] Square/cube direct family attempted (Variants 4, 15, 16); alternate split attempted (Variant 17)
 - [ ] 45-second bailout + elimination stack stated (unit digit, parity, bracket, common divisor)
 - [ ] Hide-the-tail test passed (rule built without the last known term reproduces it — Method N)
-- [ ] Sprint errors logged by type — nature mis-ID / forward-check miss / calculation slip / position slip — and only the failing type re-drilled
+- [ ] Sprint errors logged by type — nature mis-ID / forward-check miss / calculation slip / position slip — and only the failing type re-drilled, recorded in the 5-field tracker (Topic · My answer · Correct answer · Why I got it wrong · Lesson for next time)
 - [ ] Timed sprint: 10 shuffled series from the appendix below, gap-table only, under ~30 seconds each (understanding in class ≠ recall in the hall — only timed repetition makes it automatic). Add a name-the-family-first drill: 10 more series where you say the nature + family aloud *before* computing anything — identification speed, not calculation speed, is the trained skill
+- [ ] Blank-page toolkit recall passed: squares 1–30, cubes, primes to 100 and alphabet anchors written from memory, gaps fixed (retrieval, not re-reading)
+- [ ] Spaced re-sprints booked on the 1-3-7 pattern compressed to the exam window: appendix subset re-sprinted Day+1, Day+3 and Day+7 — retrieve after partial forgetting, never same-day re-read
+- [ ] Right-for-wrong-reason audit done: lucky-correct sprint answers counted as errors and re-drilled
+- [ ] Teach-back passed: Variant 19's trap and one weak family explained aloud to the wall in ~30 seconds without notes; one self-set series per weak family created and solved (paper-setter test)
+- [ ] Sleep protected in the final days — consolidation beats trading sleep for extra hours
 - [ ] Reported in the format: `Reasoning — option; time; confidence (0–10)`
 
 **Next in rotation:** General Awareness seed (G2 Polity), then back to Mathematics M2. Say "next" when ready, or issue the attempt report for this one first.
@@ -670,6 +685,13 @@ Teaching methods above were cross-checked against the following major one-shot t
 13. Ritika Mam (Reasoning with Ritika Mam) — expected-paper reasoning class: close-differences→difference / large-gap→multiplication / double-difference fallback restated; repeating-block letter-series reading ("the answer is hidden in the question itself"); elimination-first solving: https://www.youtube.com/watch?v=bJNd98w3RiE
 14. Bugstate — "Number Series: rules, tricks and solved questions": geometric-series gap tell (gaps proportional to terms), the almost-fit second-layer trap, wrong-term rebuild method (flag — absent in UG): https://bugstate.in/logical-reasoning/number-series
 15. Loksewa Tayari — "Reasoning and Aptitude Shortcuts": quick-check difference decision rules (equal gaps / equal second differences / equal ratios) and two-track interleaved worked example: https://loksewatayariapp.com/blog/loksewa-reasoning-aptitude-shortcuts-2
+16. Lineman Insider (Substack) — "SWLCAT Aptitude Test Study Guide 2026": number-series difference method with worked examples (alternating +2/−5 gaps → 106; rising gaps +3…+7; ×3 ratios), timed-practice discipline and a mistake log tracking missed problem types: https://linemaninsider.substack.com/p/swlcat-aptitude-test-study-guide
+17. Chemistry with HJ / The JEE Teacher (Substack) — "You Have Studied This Chapter Three Times. Why Can't You Solve The Question?": the fluency illusion, Blank Page Method, the 1-3-7 Revision System and paper-setter self-questioning (Roediger & Karpicke 2006 and Cepeda et al. 2006 cited therein): https://thejeeteacher.substack.com/p/you-have-studied-this-chapter-three
+18. Austin Scholar (Substack) #214 — "How to use learning science…": diagnostic → targeted retrieval (blank-page brain-dump, 15–20 questions, teach-it-to-the-wall) → interleaved mixed practice phases counted backwards from the exam date; grade right-for-wrong-reason answers as concept misses: https://austinscholar.substack.com/p/austin-scholar-214-how-to-use-learning
+19. InnaHVator (Substack) — "Puzzles Supporting Alzheimer's" sequence puzzles: ×2 + rising odd addends worked puzzle (13, 29, 63, 133, 275, 561 — Variant 24) and an (x+k)×k rising-costume example kept as recognition: https://innohvator.substack.com/
+20. TKsWorld (Substack) — "The Secret to Memorising Anything": spaced intervals (same day, +1, +3, +7, +14 days), explain-aloud/Feynman steps, why-questions, and the sleep-consolidation warning: https://tumelokauseni.substack.com/p/the-secret-to-memorising-anything
+21. The Clinical Edits (Substack) — "Why You're Studying So Much But Still Not Getting the Grades": the 5-field MCQ mistake tracker and the understand→recall→practice→review→consolidate session structure: https://theclinicaledits.substack.com/p/why-youre-studying-so-much-but-still
+22. Margaret Corinne (Substack) — "How to plan your exam week with The Exam Week Block Planner": prioritised to-do boxes (practice tests + high-yield concepts, not topics), materials assembled in one folder before sessions, re-plan instead of overrun: https://margaretcorinne.substack.com/p/how-to-plan-your-exam-week-with-the
 
 Every ladder and appendix pattern above was verified programmatically against the keyed answers in the conversion (gaps recomputed from the printed options). Printed-key errors documented elsewhere in this repository (Set 1 GA Q5/Q20) do not affect any question used here. SSC-level costumes from the one-shots (factorial and ×k+k^k series) are included as recognition flags only; all drilled variants are Undergraduate level except the labelled wrong-term flag (Variant 22), kept for recognition only since that type has 0 occurrences in the 32 UG sets (checked). Web strategy guides studied for this update follow as items 9–12.
 
@@ -677,7 +699,7 @@ Every ladder and appendix pattern above was verified programmatically against th
 
 ## 12. English transcript notes (sources — kept at the very end)
 
-English rendering, condensed to the teaching content, of the Hindi one-shot classes listed in Sources (items 1–3); items 4–5 and 13–15 were already in English and are summarised briefly. This section is reference material only — the study method is Sections 0–9 above; original videos are linked in Sources. Examples are reproduced exactly as taught; where a live-class number was unclear in the transcript, only the concept is recorded.
+English rendering, condensed to the teaching content, of the Hindi one-shot classes listed in Sources (items 1–3); items 4–5, 13–15 and 16–22 (Substack) were already in English and are summarised briefly. This section is reference material only — the study method is Sections 0–9 above; original videos are linked in Sources. Examples are reproduced exactly as taught; where a live-class number was unclear in the transcript, only the concept is recorded.
 
 ### 12.1 Careerwill Reasoning — Number Series 2026 Complete Concept One Shot
 
@@ -778,3 +800,19 @@ English rendering, condensed to the teaching content, of the Hindi one-shot clas
 **Loksewa Tayari shortcuts page:**
 - Quick-check decision rules: if d1 = d2 = d3 (equal gaps) the series is arithmetic; if second differences are equal it is quadratic (next gap = last gap + the constant second difference); if ratios are equal it is geometric (next = last × ratio). Claimed to settle 90%+ of series in under 30 seconds with practice.
 - Two-track interleaved example: odd positions 3, 5, 7 (+2) and even positions 10, 13, 16 (+3); '?', sitting in an odd place, comes from the odd track (9) — position first, then the track's own difference.
+
+### 12.7 Substack notes (analysed this update)
+
+**Lineman Insider — SWLCAT Aptitude Test Study Guide (number-series section):** approach in three steps — write the differences between consecutive pairs, look for a repeating pattern in those differences, apply it. Worked examples: alternating differences +2, −5, +2, −5 (110, 112, 107, 109, 104 → 106); differences rising by 1 (+3, +4, +5, +6 → next +7, 21 → 28); constant ×3 ratios. Practice set includes ×2/−2 alternating operations (5, 10, 8, 16, 14, 28, 26 → 52) and falling arithmetic gaps −5, −10, −15, −20, −25. Study discipline: full timed practice tests every 3–4 days with no pausing, every wrong answer reviewed for *why* it was missed, and a mistake log tracking which problem types are missed most.
+
+**Chemistry with HJ (The JEE Teacher) — fluency illusion post:** re-reading creates recognition, exams demand retrieval; the quoted Roediger & Karpicke (2006) result retains ~80% after a week for self-testing vs ~34% for re-reading, and the Cepeda et al. (2006) meta-analysis favoured spaced over massed practice in 96% of comparisons. Prescriptions adopted here: the Blank Page Method (close everything, write all you remember until the page is full — stuck points are the gaps) and the 1-3-7 Revision System (revise new material on Day 1, Day 3, Day 7, always by recall not re-reading), plus metacognitive self-questioning — "what do I know for certain, what still confuses me, what question would I set as the paper setter?"
+
+**Austin Scholar #214 — learning-science phases:** (1) timed diagnostic first to map strengths/weaknesses; (2) targeted retrieval on the weakest unit only — 10-minute blank-page brain-dump, then check and fill gaps, 15–20 real questions, and a 5-minute "teach it to the wall" explanation (the protégé effect); (3) interleaved mixed practice, which feels harder because pattern-matching shortcuts fail, and transfers better to the real paper. Grade right-for-wrong-reason answers as concept misses, not successes. Count the schedule backwards from the actual exam date; alternate subjects across days rather than stacking them.
+
+**InnaHVator sequence puzzles (Substack):** worked example ×2 with addends 3, 5, 7, 9, 11 (13, 29, 63, 133, 275, 561 — now Variant 24); another costume solved as (44+2)×1, (46+3)×2, (98+4)×3 … with both the added and multiplied sequences rising — kept as a recognition pattern in Method I's family notes.
+
+**TKsWorld — memorising:** spaced review at same-day, +1, +3, +7, +14 days (retrieve after some forgetting, then reinforce); Feynman steps (identify the central concept, connect to what you know, explain simply without notes, investigate wherever the explanation turns vague); elaborative why-questions (why does this happen, what connects to what, what if one part changed); sleep consolidates memory — sacrificing a full night's sleep for three extra hours is usually a terrible bargain.
+
+**The Clinical Edits — mistake tracker:** for every wrong MCQ record Topic, My Answer, Correct Answer, Why I Got It Wrong, and Key Learning Point; structure sessions as understand → active recall → practice questions → review mistakes → consolidate and schedule the next review.
+
+**Margaret Corinne — Exam Week Block Planner:** rank subjects by current score, difficulty and weightage; to-do boxes list practice tests and high-yield concepts (topics that keep recurring), not topic names; assemble all materials in one folder before the session so no time is lost to admin; when a task overruns, cross it out and re-plan rather than drifting.
