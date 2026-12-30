@@ -199,59 +199,124 @@ Competitive classes teach one meta-rule for options-based questions: **stack che
 
 ## 7. Family ladder — unaided variants (answers folded)
 
-Solve each unaided, then open its answer. Stop the ladder once you pass Variant 2 cleanly within time (per the mastery gate); return to the rest later if this family reappears.
+Each variant below is in exact exam form — stem with four options, like the real paper. Solve one by one unaided, then open the folded solution. Stop the ladder once you pass Variant 2 cleanly within time (per the mastery gate); return to the rest later if this family reappears.
 
 **V1 — Order change (same family, same answer).** Evaluate (−17)³ + 24³ + (−7)³.
 
-<details><summary>Answer</summary>8,568 — addition does not care about order; the bases still sum to zero, so 3abc gives the same result.</details>
+A. 8568
+B. 8450
+C. 8396
+D. 8345
+
+<details><summary>Answer</summary>**A — 8568.** Addition does not care about order; the bases still sum to zero, so 3abc gives the same result — positive, ends in 8 (B-plus).</details>
 
 **V2 — New numbers, same trigger (the gate variant).** Evaluate 9³ + (−4)³ + (−5)³.
 
-<details><summary>Answer</summary>540. Bases: 9 − 4 − 5 = 0, so 3 × 9 × (−4) × (−5) = 540. (Direct check: 729 − 64 − 125 = 540.)</details>
+A. 504
+B. 576
+C. 540
+D. −540
+
+<details><summary>Answer</summary>**C — 540.** Bases: 9 − 4 − 5 = 0, so the sum is 3abc: unit digit 9×4×5 ends 0, ×3 ends 0; two negatives → positive. A ends in 4, B in 6, D is negative — only C survives.</details>
 
 **V3 — Trigger absent (identity must NOT be used).** Evaluate 6³ + 2³ + (−3)³.
 
-<details><summary>Answer</summary>197. Bases sum to 5, not zero — go direct: 216 + 8 − 27 = 197.</details>
+A. 251
+B. 181
+C. −108
+D. 197
+
+<details><summary>Answer</summary>**D — 197.** Bases sum to 5, not zero — go direct with small table cubes: 216 + 8 − 27 = 197. (A is the sign slip, B drops a sign, C is the 3abc misfire.)</details>
 
 **V4 — Negative result.** Evaluate (−12)³ + 5³ + 7³.
 
-<details><summary>Answer</summary>−1260. Bases: −12 + 5 + 7 = 0, so 3 × (−12) × 5 × 7 = −1260. (Direct: −1728 + 125 + 343 = −1260.)</details>
+A. −1260
+B. 1260
+C. −1170
+D. −1330
+
+<details><summary>Answer</summary>**A — −1260.** Bases: −12 + 5 + 7 = 0, so the sum is 3abc. One negative base → negative; magnitude 12×5×7 = 420, ×3 = 1260. Only A fits both.</details>
 
 **V5 — Reverse form.** If a + b + c = 0, a = 10 and b = −3, find a³ + b³ + c³.
 
-<details><summary>Answer</summary>630. c = −7, so 3 × 10 × (−3) × (−7) = 630. (Direct: 1000 − 27 − 343 = 630.)</details>
+A. −630
+B. 570
+C. 690
+D. 630
+
+<details><summary>Answer</summary>**D — 630.** c = −7, so the sum is 3abc = 3 × 10 × (−3) × (−7): two negatives → positive; 10×3×7 = 210, ×3 = 630, ends in 0.</details>
 
 **V6 — Cube/square contrast.** Evaluate 24² + (−7)² + (−17)².
 
-<details><summary>Answer</summary>914, and the 3abc identity does **not** apply (it is cubes-only, and squares remove signs anyway): 576 + 49 + 289 = 914.</details>
+A. 788
+B. 8568
+C. 914
+D. 674
 
-**V7 — Elimination drill.** Evaluate 13³ + (−6)³ + (−7)³, choices: 1630, 1638, 1648, 1738.
+<details><summary>Answer</summary>**C — 914.** The 3abc identity does **not** apply (cubes-only, and squares remove signs anyway): table squares 576 + 49 + 289 = 914. (B is the seed answer — the trap for misreading the power.)</details>
 
-<details><summary>Answer</summary>1638 — bases sum to zero (3 × 13 × (−6) × (−7) = 1638), and the unit digit is 8, which also eliminates the rest instantly.</details>
+**V7 — Elimination drill.** Evaluate 13³ + (−6)³ + (−7)³.
+
+A. 1630
+B. 1638
+C. 1648
+D. 1738
+
+<details><summary>Answer</summary>**B — 1638.** Bases sum to zero → 3abc; unit digit 8 eliminates A; magnitude 13×6×7 = 546, ×3 = 1638, positive — only B fits both.</details>
 
 **V8 — Given sums, not bases (identity in working clothes).** If a + b + c = 9 and a² + b² + c² = 29, find a³ + b³ + c³ − 3abc.
 
-<details><summary>Answer</summary>27. ab + bc + ca = (9² − 29) ÷ 2 = 26, so the expression = (a + b + c)(a² + b² + c² − ab − bc − ca) = 9 × (29 − 26) = 27.</details>
+A. 261
+B. 495
+C. 3
+D. 27
+
+<details><summary>Answer</summary>**D — 27.** ab + bc + ca = (9² − 29) ÷ 2 = 26, so the expression = (a + b + c)(a² + b² + c² − ab − bc − ca) = 9 × (29 − 26) = 27.</details>
 
 **V9 — Fractions (identity works for any numbers).** Evaluate (½)³ + (⅓)³ + (−5/6)³.
 
-<details><summary>Answer</summary>−5/12. Bases sum to ½ + ⅓ − 5/6 = 0, so 3 × ½ × ⅓ × (−5/6) = −5/12. (Direct: 27/216 + 8/216 − 125/216 = −90/216.)</details>
+A. −5/12
+B. 5/12
+C. −13/12
+D. −5/36
+
+<details><summary>Answer</summary>**A — −5/12.** Bases sum to ½ + ⅓ − 5/6 = 0, so the sum is 3abc = 3 × ½ × ⅓ × (−5/6) = −5/12 — one negative base, hence negative (B is the sign slip).</details>
 
 **V10 — Cancelling pair (grouping beats identity).** Evaluate 24³ + (−24)³ + 5³.
 
-<details><summary>Answer</summary>125. The bases sum to 5, not zero, so 3abc must not be used — but the equal-opposite pair cancels at sight: 0 + 125 = 125.</details>
+A. 0
+B. 125
+C. −8640
+D. 27773
+
+<details><summary>Answer</summary>**B — 125.** The bases sum to 5, not zero, so 3abc must not be used (C is that misfire) — but the equal-opposite pair cancels at sight: 0 + 125 = 125.</details>
 
 **V11 — Giant consecutive numbers (half-form costume).** Evaluate 99³ + 100³ + 101³ − 3 × 99 × 100 × 101.
 
-<details><summary>Answer</summary>900. Bases do not sum to zero — use the half-form: ½(99 + 100 + 101)[(99−100)² + (100−101)² + (101−99)²] = ½ × 300 × (1 + 1 + 4) = 900. (No direct expansion is ever written — the half-form already uses small numbers only.)</details>
+A. 600
+B. 1800
+C. 900
+D. 0
+
+<details><summary>Answer</summary>**C — 900.** Bases do not sum to zero — use the half-form: ½(99 + 100 + 101)[(99−100)² + (100−101)² + (101−99)²] = ½ × 300 × (1 + 1 + 4) = 900. (No direct expansion is ever written — the half-form already uses small numbers only.)</details>
 
 **V12 — Fraction disguise.** If a + b + c = 0, find a²/bc + b²/ca + c²/ab.
 
-<details><summary>Answer</summary>3. Common denominator abc gives (a³ + b³ + c³)/abc = 3abc/abc = 3.</details>
+A. 0
+B. 1
+C. a + b + c
+D. 3
+
+<details><summary>Answer</summary>**D — 3.** Common denominator abc gives (a³ + b³ + c³)/abc = 3abc/abc = 3.</details>
 
 **V13 — Given the total cube (reverse route).** If a + b + c = 6 and (a + b)(b + c)(c + a) = 60, find a³ + b³ + c³.
 
-<details><summary>Answer</summary>36. Use (a + b + c)³ = a³ + b³ + c³ + 3(a + b)(b + c)(c + a): 216 = sum of cubes + 180, so the sum is 36. (Check: 1³ + 2³ + 3³ = 36.)</details>
+A. 156
+B. 36
+C. 396
+D. 216
+
+<details><summary>Answer</summary>**B — 36.** Use (a + b + c)³ = a³ + b³ + c³ + 3(a + b)(b + c)(c + a): 216 = sum of cubes + 180, so the sum is 36. (Check: 1³ + 2³ + 3³ = 36.)</details>
 
 ## 8. Thirty-second spoken drill (for commute revision)
 
