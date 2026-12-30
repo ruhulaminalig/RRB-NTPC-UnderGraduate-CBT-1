@@ -2,7 +2,9 @@
 
 > **Seed topic:** R1 Number and Alphabetical Series · **Source:** authentic CEN 07/2025 UG Set 1, Reasoning Q24 (see [papers/SET-01-ENGLISH.md](../papers/SET-01-ENGLISH.md)) · **Time target:** 90 seconds; as a student you should finish in ~20 seconds (gap table from the tail only) · **Gate:** solve the seed unaided, state the trigger, then solve Variant 2 unaided
 
-**Attempt first, then read the solutions.** The report format is: `Subject — selected option; time taken (minutes); confidence (0–10)`.
+**Attempt first, then read the solutions.**
+
+**One-shot upgrade:** this sheet was rebuilt after studying the major one-shot classes listed in Sources (Careerwill Complete Concept one-shot, Vinay Sir's NTPC series class, Maths with Vivek's 1000-question RRB NTPC marathon) — nature-first identification, the full multiplication and square/cube families, and the forward-verification guard are now part of the method, with Variants 13–20 drilling them. The report format is: `Subject — selected option; time taken (minutes); confidence (0–10)`.
 
 ---
 
@@ -12,8 +14,13 @@ Speed tools for this whole series family — memorise before attempting variants
 
 - **Squares 1–20:** 1, 4, 9, 16, 25, 36, 49, 64, 81, 100, 121, 144, 169, 196, 225, 256, 289, 324, 361, 400.
 - **Cubes 1–12:** 1, 8, 27, 64, 125, 216, 343, 512, 729, 1000, 1331, 1728.
-- **Primes to 30:** 2, 3, 5, 7, 11, 13, 17, 19, 23, 29.
+- **Primes to 30:** 2, 3, 5, 7, 11, 13, 17, 19, 23, 29. **Primes to 100 (memorise all 25):** 31, 37, 41, 43, 47, 53, 59, 61, 67, 71, 73, 79, 83, 89, 97 continue the list.
 - **Alphabet positions (A = 1 … Z = 26), in chunks of five:** A1 B2 C3 D4 E5 · F6 G7 H8 I9 J10 · K11 L12 M13 N14 O15 · P16 Q17 R18 S19 T20 · U21 V22 W23 X24 Y25 Z26. **Wrap-around:** one step past Z comes back to A (Z + 1 = A, A − 1 = Z).
+- **Squares 21–30:** 441, 484, 529, 576, 625, 676, 729, 784, 841, 900. **Cubes 13–20:** 2197, 2744, 3375, 4096, 4913, 5832, 6859, 8000. (One-shot teachers drill squares to 30 and cubes to 16–20 — the exact values that appear mid-series.)
+- **Multiplication tables 1–20:** compulsory (every one-shot starts here). A series can literally be a table: 7, 14, 21, 28, 35.
+- **The x-table (build once for x = 1…6, use forever):** x²+1 = 2, 5, 10, 17, 26, 37 · x²−1 = 0, 3, 8, 15, 24, 35 · x²+x = 2, 6, 12, 20, 30, 42 · x²−x = 0, 2, 6, 12, 20, 30 · x³+1 = 2, 9, 28, 65, 126, 217 · x³−1 = 0, 7, 26, 63, 124, 215 · x³+x = 2, 10, 30, 70, 132, 222 · x³−x = 0, 6, 24, 60, 120, 210 · x³+x² = 2, 12, 36, 84, 150, 252 · x³−x² = 0, 4, 18, 48, 100, 180. When a term is *near* a square/cube, this table names the exact variant.
+- **Alphabet anchors:** EJOTY — E=5, J=10, O=15, T=20, Y=25 (every fifth letter); M=13 is the middle; **opposite pairs sum to 27** (A+Z, B+Y, C+X … M+N). Position slips (writing Z=25) are the top letter-series error — anchors prevent them.
+- **No-magic rule (Careerwill's opening line, paraphrased):** number questions contain no magic and no shortcut substitute for prepared basics — tables, primes, squares/cubes *are* the trick. Calculation speed built from these tables is what teachers mean by "speed"; there is no other speed.
 - **Gap-first rule:** never stare at the terms themselves. The gaps between neighbouring terms almost always carry the pattern in this family.
 
 ## 1. Exam form
@@ -47,6 +54,24 @@ That single check — *what do the gaps between known neighbours look like?* —
 
 ---
 
+## 3A. Nature first — the five-second identification (one-shot method)
+
+Before any computation, glance at the *end* of the series and name its nature. Careerwill's one-shot classification, confirmed against our 64 authentic UG candidates:
+
+| Nature (5-sec glance) | First test | Families inside |
+|---|---|---|
+| Slow rise/fall, no big jump | Gaps, tail first | Constant, arithmetic, square/cube, prime, doubling/halving, triangular gaps (≈90% of questions are difference series) |
+| Big jump at the end | Approximate multiplier at tail | ×k±c constant, varying/fractional multipliers |
+| Terms hug squares/cubes | Nearest memorised square/cube | n²/n³ direct, ±1/±x alternating, odd/even/prime bases, n²–n³ pairs |
+| Zigzag up-down-up-down | Split odd/even terms | Two interleaved patterns |
+| Down once, then rising fast | Multiplication (halving first step) | ×½±c rising multipliers |
+| Sudden big ± swings | Alternating operations | × then ÷, + then × (double operation) |
+| Decimals/fractions present | Difference *or* multiplication only | Close numbers → gaps; jumping numbers → ×/÷ |
+| Starts from 0 | Never multiplication | Square/cube or difference families |
+| Prime pattern spotted | Top priority — verify ALL terms | Prime gaps, prime terms, prime squares (Careerwill: no logic outranks prime) |
+
+PrepGrind's RRB NTPC analysis weights the same families: arithmetic progression ~25%, square series ~20%, geometric ~15%, alternating ~12%, cubes ~10%, primes/mixed/position-based the rest — five families cover ~82%. **Identification first, computation second** is the whole game: the glance above costs five seconds and chooses the method before a single gap is written.
+
 ## 4. Solutions — student-first: cheapest sufficient computation, then escalate only on collision
 
 ### Method A — Gap table from the tail (fastest; learn this one)
@@ -62,6 +87,7 @@ Only option **D (6)** fits. **Mark it and move on (~20 seconds).**
 ### Method B — Gaps of gaps (second differences)
 
 If the tail gaps are not instant squares, take gaps *of* the gaps: 9, 16, 25 → differences 7, 9 → next difference down the line would be 5, then 3 — giving earlier gaps 4 (= 9 − 5) and 1 (= 4 − 3). Same answer, one step more work. Use this when the gap sequence is arithmetic (constant second difference) rather than squares — Variant 2 is exactly that case.
+- **Forward-verification guard (Vinay Sir's cautionary example):** in 5, 6, 9, 15, ?, 40 the gaps are 1, 3, 6, ? and the second differences start 2, 3 — it is tempting to continue with the next prime 5 and answer 27. That answer is *wrong*: 40 − 27 = 13, and the second differences would become 2, 3, 5, 7 breaking forward. The correct continuation is consecutive numbers 2, 3, 4, 5, giving gaps 1, 3, 6, 10, 15 and '?' = 25 (Variant 19 drills this). **A pattern fitted only on the left of '?' is unfinished — it must also produce the terms after '?'.**
 
 ### Method C — Option testing (always works, slower)
 
@@ -86,6 +112,39 @@ If '?' is the first term, classify the visible gaps, extend the gap sequence one
 ### Method H — Alternating gaps (two interleaved patterns)
 
 If the gap sequence oscillates (e.g. 8, 11, 8, 11 … or 31, 62, 31, 62 …), stop trying to force one pattern: split the gaps into two interleaved sequences (odd-position gaps, even-position gaps) and extend each. Appendix Q.B2 and Q.B13 are this type. The tell: gaps-of-gaps alternate instead of settling.
+
+### Method I — Multiplication family ×k ± c (the big-jump family)
+
+When the tail jumps (each term roughly doubles or trebles), drop the gap table and ask the teacher's question: *"approx kitna guna?"* — roughly how many times? Read the approximate multiplier off the last two known terms, then test it exactly:
+- **Constant multiplier:** ×2+1 (Variant 5), ×2+2, ×3−1 (Variant 13: 5, 14, 41, 122, 365, 1094), ×1½ (4, 6, 9, 13½ …). Check: exact multiplier × term ± small number = next term, for *every* known step.
+- **Varying multipliers:** ×6−1, ×5−2, ×4−3, ×3−4 (Variant 14) — multipliers fall by 1 while the subtracted part rises by 1; or ×k − (k−1): ×6−5, ×5−4, ×4−3, ×3−2. Fractional rising multipliers also occur: ×½+½, ×1+1, ×1½+1½, ×2+2.
+- **×k + k^k style:** ×1+1¹, ×2+2², ×3+3³, ×4+4⁴ — a rare SSC-level costume; recognise, rarely needed at UG level.
+
+### Method J — Direct square/cube terms (terms hug a memorised value)
+
+If a term sits *next to* a square or cube you know (145 near 144, 37 near 36, 65 near 64), the terms themselves are the pattern, with bases consecutive, odd-only, even-only, or prime-only:
+- Exact: 1, 4, 9, 16, 25, 36 (Variant 4); odd cubes 1, 27, 125, 343, 729; prime squares 4, 9, 25, 49, 121 (bases 2, 3, 5, 7, 11 — prime priority applies).
+- ±1 or ±x alternating adjustments: 9²−1, 10²+1, 11²−1, 12²+1 (Variant 15); x³−x, x³+x alternating starting from 0: 0, 10, 24, 68, 120, 222 (Variant 16); x³−x² giving 0, 4, 18, 48, 100.
+- Paired powers: 1, 1, 4, 8, 9, 27, 16, 64 … = n², n³ in pairs. Test: subtract the nearest memorised square/cube from each term — if the remainders are 0, ±1, or the base itself in a rhythm, the family is found.
+- **Zero-start rule:** a series starting from 0 can *never* be a multiplication series (0 × k stays 0 forever) — it is always a square/cube or difference family.
+
+### Method K — Alternate split (terms zigzag, two patterns interleaved)
+
+Up-down-up-down zigzag means the series is really two series wearing one coat: apply the pattern separately to odd-position terms and even-position terms (Variant 17: odd positions 6, 18, 54 ×3; even 3, 9, ? ×3 → 27). Dual readings are common: interleaved square series + cube series, or alternating gaps (Method H). **Contrast:** down-once then *continuously* up is NOT alternate — it is a multiplication series whose first step is halving (÷2), recognisable because the rise then accelerates.
+
+### Method L — Previous-two and factorial flags (rare, recognise only)
+
+- **Previous-two:** each term built from the two before it — sum (Fibonacci-like: 2, 3, 5, 8, 13, 21) or, rarely, product (3 × 30 = 90, 30 × 6 = 180 …). Test only if gaps and multipliers both refuse to settle.
+- **Factorial-near:** gaps near n! values (1, 2, 6, 24, 120, 720) ± n. SSC-level costume seen in one-shots; at UG level, merely recognising the neighbourhood (720, 120, 24 appearing) is enough to switch method.
+
+### Method M — Option-elimination stack + 45-second bailout
+
+When the pattern is slow to declare itself, eliminate instead of deriving:
+- **Unit-digit check:** the missing term's last digit = (neighbour ± gap's last digit) — a one-second filter.
+- **Parity walk:** odd/even gaps force the missing term's parity; options of the wrong parity die instantly.
+- **Magnitude bracket:** in a rising series '?' must sit strictly between its neighbours — options outside the bracket die.
+- **Common-divisor check:** if every visible gap is a multiple of 11 (or 5, 7…), the two gaps around '?' must be multiples too — only one option usually survives.
+- **Plug-in test** (Method C) then finishes. **45-second rule:** if no pattern has declared itself by ~45 seconds, run this stack once; still nothing, mark for return and move on — a skipped series costs less than a guessed one (−⅓).
 
 ## 4A. More ways to solve (at a glance) + rough-work layout
 
@@ -118,6 +177,14 @@ In the exam hall, copy the layout first — the pattern follows from the layout.
 | Forced multiplication | Fitting × patterns to a gap-pattern series and burning a minute | Two-second ratio ruling (Method E), then gaps — gaps first, always |
 | Letter wrap missed | In D W A − 3, writing a letter before A instead of wrapping to X | Positions mod 26: below 1, add 26 (Variant 10) |
 | Close-options panic | Options 6, 7, 8, 9 differ by 1 — guessing feels tempting | Close options are precisely where the exact gap table pays; it is never harder, only more exact |
+| Prime second-difference trap | Continuing 2, 3 with the next prime 5 gives 27 in 5, 6, 9, 15, ?, 40 — wrong, as the forward check 40−27=13 exposes | Pattern must fit terms *after* '?' too (Method B guard, Variant 19) |
+| Big-jump forced into gaps | Writing a long gap table for a series that trebles each step | Nature glance first: big end jump → ×k±c test (Method I) |
+| Decimal panic | Freezing at 13½ or 2.5 in the series | Decimals mean difference or multiplication only — close numbers take gaps, jumping numbers take multipliers |
+| Zero-start multiplication | Trying × patterns on 0, 10, 24 … | 0 × k = 0 forever — zero-start is always square/cube or difference |
+| Down-up misread as alternate | Splitting a down-then-rising series into two patterns | Down once + continuous rise = multiplication with halving first step (Method K contrast) |
+| Exact-square blindness | Missing 145 = 12²+1 because 145 is not itself a square | Nearest-square test with ±1/±x remainders (Method J, x-table) |
+| Position slip Z=25 | Letter at position 25 written as Z, shifting every later step | Anchors: A=1, M=13, Z=26, EJOTY, opposite pairs sum 27 |
+| Calculation-speed leak | Knowing the pattern but losing 90 seconds on slow arithmetic | Tables 1–20 + squares/cubes drilled = the speed itself (no-magic rule) |
 
 ## 6. Pattern card
 
@@ -138,6 +205,11 @@ In the exam hall, copy the layout first — the pattern follows from the layout.
 > - Alphabetical series: letters → positions (A = 1 … Z = 26), then identical gap method with wrap-around (Variant 10).
 > - Letter-number clusters: run the gap method per column independently — letters by position, number by value (Variant 11: letters −1 per column, numbers −5).
 > - Alternating operations on terms (×2, −2, ×2, −2 … Variant 8): read the operation sequence, not just gaps.
+- **×k±c family:** constant (×2+1, ×3−1), varying multipliers (×6−1, ×5−2, ×4−3…), fractional (×½+½, ×1+1, ×1½+1½) — test when the tail jumps (Method I, Variants 13–14).
+- **Direct power terms:** n²±1 alternating, x³∓x alternating from 0, prime-base squares, n²/n³ pairs — nearest-square test (Method J, Variants 15–16).
+- **Alternate split:** zigzag terms = two interleaved patterns (Variant 17). Down-then-rising is multiplication, not alternate.
+- **Rare flags:** previous-two sums/products, factorial-neighbour gaps (Method L) — recognise only.
+- **Nature weights (PrepGrind RRB NTPC analysis):** arithmetic 25% · squares 20% · geometric 15% · alternating 12% · cubes 10% · primes/mixed/position ~18% combined. Learn in that order; the first five cover ~82%.
 
 ---
 
@@ -145,12 +217,15 @@ In the exam hall, copy the layout first — the pattern follows from the layout.
 
 **Protocol for any series question (number, letter, or mixed):**
 
+0. **Nature glance (5 seconds):** look at the tail — big jump? doubling? zigzag? decimals? zero start? terms hugging squares/cubes? Name the nature (difference / multiplication / square-cube / alternate) before computing anything.
 1. **Write the gaps between known neighbours first** — tail first, both sides of '?' included (two to ten seconds, non-negotiable).
-2. **Classify the gap sequence:** constant → arithmetic gaps → squares → cubes → primes → doubling → alternating. Name the family in your head ("square-step") before computing.
-3. **Extend the gap sequence across '?'** (forwards, backwards, or both) and compute the missing term.
-4. **Verify both sides of '?'** — the term must satisfy the gap before it *and* the gap after it. A one-sided answer is a guess.
-5. **Letters → positions first** (A = 1 … Z = 26, wrap at Z/A), then steps 1–4 per column for clusters.
-6. **Pattern still unclear → option testing** (Method C): plug each option in, compute both neighbouring gaps, keep the only split inside a clean sequence. Never guess while a check remains unused.
+2. **Classify the gap sequence:** constant → arithmetic gaps → squares/cubes → primes → doubling/halving → alternating. A prime pattern gets top priority — but must verify against *every* term, including those after '?' (forward-verification guard, Method B).
+3. **Gaps refuse and the tail jumps → ×k±c test** (Method I): approximate multiplier from the last step, then exact constant/varying/fractional form.
+4. **Terms hug squares/cubes → Method J:** nearest memorised power, remainder rhythm (±1, ±x), base rhythm (consecutive/odd/even/prime).
+5. **Zigzag → split odd/even positions** (Method K) and solve each half separately.
+6. **Extend across '?' and verify BOTH sides AND forward to the last term.** A one-sided answer is a guess.
+7. **Letters → positions first** (A = 1 … Z = 26; anchors EJOTY, M=13, opposite pairs sum 27; wrap past Z to A), then steps 1–6 per column for clusters.
+8. **45-second bailout:** no pattern declared → run the elimination stack (Method M) once; still stuck → skip and return. Never guess while a check remains unused.
 
 ## 7. Family ladder — unaided variants (answers folded)
 
@@ -264,16 +339,92 @@ D. 150
 
 <details><summary>Answer</summary>**A — 145.** Gaps are −15, −13, −11, −9, −7 (subtract odd numbers, falling by 2 each time): 152 − 7 = 145.</details>
 
+**V13 — Constant multiplier ×3−1 (Method I).** What should come in place of '?' in the given series? 5 14 41 ? 365 1094
+
+A. 121
+B. 122
+C. 123
+D. 124
+
+<details><summary>Answer</summary>**B — 122.** Each term is ×3−1: 41×3−1 = 122, and 122×3−1 = 365 ✓ (gaps 9, 27, 81, 243, 729 treble — the multiplication family's fingerprint).</details>
+
+**V14 — Varying multipliers ×6−1, ×5−2, ×4−3 (Method I).** What should come in place of '?' in the given series? 7 41 203 ?
+
+A. 810
+B. 812
+C. 809
+D. 806
+
+<details><summary>Answer</summary>**C — 809.** Multipliers fall 6, 5, 4 while the subtracted part rises 1, 2, 3: 7×6−1=41, 41×5−2=203, 203×4−3=809.</details>
+
+**V15 — Squares with alternating ±1 (Method J).** What should come in place of '?' in the given series? 80 101 120 145 ?
+
+A. 170
+B. 169
+C. 167
+D. 168
+
+<details><summary>Answer</summary>**D — 168.** 9²−1=80, 10²+1=101, 11²−1=120, 12²+1=145, so next is 13²−1=168. (169 is the exact-square trap for readers who miss the −1.)</details>
+
+**V16 — Cubes alternating −x, +x from zero (Method J).** What should come in place of '?' in the given series? 0 10 24 68 120 ?
+
+A. 220
+B. 222
+C. 224
+D. 216
+
+<details><summary>Answer</summary>**B — 222.** 1³−1=0, 2³+2=10, 3³−3=24, 4³+4=68, 5³−5=120, so next is 6³+6=222. (Zero start also rules out every multiplication reading.)</details>
+
+**V17 — Alternate split, both halves ×3 (Method K).** What should come in place of '?' in the given series? 6 3 18 9 54 ?
+
+A. 28
+B. 26
+C. 27
+D. 81
+
+<details><summary>Answer</summary>**C — 27.** Odd positions 6, 18, 54 each ×3; even positions 3, 9, ? each ×3 → 27.</details>
+
+**V18 — Halving gaps backwards (Method B in reverse).** What should come in place of '?' in the given series? 37 21 13 9 ?
+
+A. 8
+B. 6
+C. 5
+D. 7
+
+<details><summary>Answer</summary>**D — 7.** Gaps −16, −8, −4 halve each time, so the next gap is −2: 9−2=7.</details>
+
+**V19 — The forward-verification caution (Vinay Sir's example).** What should come in place of '?' in the given series? 5 6 9 15 ? 40
+
+A. 27
+B. 25
+C. 26
+D. 28
+
+<details><summary>Answer</summary>**B — 25.** Gaps 1, 3, 6, 10, 15; second differences 2, 3, 4, 5 (consecutive). Option A (27) is the prime trap: continuing 2, 3 with prime 5 works left of '?' but fails forward — 40−27=13 breaks the sequence. Always verify past '?'.</details>
+
+**V20 — Opposite-letter pairs (alphabet anchors).** What should come in place of '?' in the given series based on the English alphabetical order? AZ BY CX ?
+
+A. DW
+B. DX
+C. EV
+D. WD
+
+<details><summary>Answer</summary>**A — DW.** Each pair sums to 27 (opposite letters): A+Z, B+Y, C+X, so D+W (4+23). First letters step +1, partners step −1.</details>
+
 ## 8. Thirty-second spoken drill (for commute revision)
 
-> "Gaps first, tail first. Ten to nineteen is nine, nineteen to thirty-five is sixteen, thirty-five to sixty is twenty-five — squares, three squared, four squared, five squared, read backwards. So the full gaps are one, four, nine, sixteen, twenty-five. The missing number is five plus one: six — and six plus four makes ten, checked. Then the protocol: gaps between known neighbours, classify the gap sequence, extend across the question mark, verify both sides. Letters become positions, one to twenty-six, wrapping past Z to A, and the same gap method runs per column."
+> "Nature first, five seconds: slow rise or slow fall means a difference series; a big jump at the end means multiplication; zigzag means alternate; decimals mean difference or multiplication only. Then gaps first, tail first. Ten to nineteen is nine, nineteen to thirty-five is sixteen, thirty-five to sixty is twenty-five — squares, three squared, four squared, five squared, read backwards. So the full gaps are one, four, nine, sixteen, twenty-five. The missing number is five plus one: six — and six plus four makes ten, checked. If the gaps refuse and the tail jumps, ask how many times: times two plus one, times three minus one. If terms hug squares or cubes, name the nearest square. A prime pattern gets top priority, but check it against every term, including after the question mark. Forty-five seconds with no pattern: test the options once, then move on. Letters become positions, one to twenty-six, wrapping past Z to A, and the same gap method runs per column."
 
 ## 9. Mastery gate checklist
 
 - [ ] Seed solved unaided in under 90 seconds (target ~20 seconds via tail gaps; state *why* the sum-of-gaps check alone could not decide)
 - [ ] Trigger stated in one line: "gaps between known neighbours first — classify, extend, verify both sides"
-- [ ] Variant 2 solved unaided; Variants 3–7 attempted
-- [ ] Gap families named: constant, arithmetic (+k), squares, cubes, primes, doubling, alternating, ×k ± c
+- [ ] Variant 2 solved unaided; Variant 19 understood (why 27 fails the forward check); Variants 3–7 and 13–18 attempted
+- [ ] Nature named in 5 seconds (difference / multiplication / square-cube / alternate) before computing
+- [ ] Gap families named: constant, arithmetic (+k), squares, cubes, primes, doubling/halving, alternating, triangular
+- [ ] Multiplication family solved unaided: constant ×k±c (Variants 5, 13) and varying multipliers (Variant 14)
+- [ ] Square/cube direct family attempted (Variants 4, 15, 16); alternate split attempted (Variant 17)
+- [ ] 45-second bailout + elimination stack stated (unit digit, parity, bracket, common divisor)
 - [ ] Timed sprint: 10 shuffled series from the appendix below, gap-table only, under ~30 seconds each (understanding in class ≠ recall in the hall — only timed repetition makes it automatic)
 - [ ] Reported in the format: `Reasoning — option; time; confidence (0–10)`
 
@@ -281,15 +432,20 @@ D. 150
 
 ---
 
-## 10. Sources — paper data studied for this sheet
+## 10. Sources — one-shot classes and paper data studied for this update
 
-This sheet is built entirely from your own converted CEN 07/2025 UG papers (no external teaching claims are made):
+Teaching methods above were cross-checked against the following major one-shot transcripts and pages (accessed via transcript extracts), then filtered to Undergraduate level and verified against your own paper data:
 
-1. Set 1 hand-audited file (seed = Reasoning Q24; gate variant = Reasoning Q19; Variants 10–11 = Reasoning Q12/Q14): [papers/SET-01-ENGLISH.md](../papers/SET-01-ENGLISH.md)
-2. Full 32-set conversion, all 3,200 questions (64 flag-free number-series missing-term candidates extracted; the 15 cleanest Undergraduate-level ones form the appendix): [papers/2025-EN/_questions.jsonl](../papers/2025-EN/_questions.jsonl)
-3. Topic priority and indicative ranges for R1 (5–7 questions per paper; classified mean 5.3): [SYLLABUS.md](../SYLLABUS.md), Section 5.1
+1. Careerwill Reasoning — "Number Series Reasoning 2026 | Complete Concept One Shot" (Special 26 series): toolkit memorisation (tables 1–20, primes to 100, squares to 30, cubes to 20, the x²±1 / x²±x / x³±1 table), the five-six nature classification with difference series ≈90%, prime-pattern top priority, approximate-multiplier tail test ("kitna guna?"), varying and fractional multipliers (×6−1…; ×½+½…), square/cube ±-variant terms, alternate-vs-multiplication cues, zero-start rule, decimal-series rule, previous-two and factorial flags: https://www.youtube.com/watch?v=qb49tIfu_Ew
+2. Vinay Sir (Adda247 SSC) — "Reasoning Number Series for RRB Group D / NTPC 2025": gaps as multiples of a common number, doubling gaps, decimal gap increments, double-difference with the forward-verification caution (5, 6, 9, 15, ?, 40 — the 27 prime trap), prime series, prime-square and odd-square series, n²/n³ pairs, decreasing multipliers read backwards: https://www.youtube.com/watch?v=5h9yQC56ZH4
+3. Maths with Vivek — "Number Series Reasoning | 1000 Number Series Questions | RRB NTPC CBT-1": cubes memorised to 16, odd-cube and odd-square series, double difference (12, 18, 24, 30), alternating gaps, ×2+2 constant operation, reverse and halving gap readings, x³−x² zero-start family: https://www.youtube.com/watch?v=32nIVvPHklM
+4. PrepGrind — "RRB NTPC Series Completion: Smart Tricks to Solve Faster": eight-pattern taxonomy with RRB NTPC family weights (arithmetic 25%, squares 20%, geometric 15%, alternating 12%, cubes 10%), the systematic first-difference → second-difference → ratio → alternating check order, and the common-mistakes list (incl. Z=26 position errors): https://prepgrind.com/blog/rrb-ntpc-series-completion
+5. Unacademy — "Methods to Solve Alphabetical Series Questions Easily": opposite-letter pairs summing to 27 and the position-anchor system used in Variant 20: https://unacademy.com/content/nta-ugc/study-material/logical-reasoning/methods-to-solve-alphabetical-series-questions-easily/
+6. Set 1 hand-audited file (seed = Reasoning Q24; gate variant = Reasoning Q19; Variants 10–11 = Reasoning Q12/Q14): [papers/SET-01-ENGLISH.md](../papers/SET-01-ENGLISH.md)
+7. Full 32-set conversion, all 3,200 questions (64 flag-free number-series missing-term candidates extracted; the 15 cleanest Undergraduate-level ones form the appendix): [papers/2025-EN/_questions.jsonl](../papers/2025-EN/_questions.jsonl)
+8. Topic priority and indicative ranges for R1 (5–7 questions per paper; classified mean 5.3): [SYLLABUS.md](../SYLLABUS.md), Section 5.1
 
-Every ladder and appendix pattern above was verified programmatically against the keyed answers in the conversion (gaps recomputed from the printed options). Printed-key errors documented elsewhere in this repository (Set 1 GA Q5/Q20) do not affect any question used here.
+Every ladder and appendix pattern above was verified programmatically against the keyed answers in the conversion (gaps recomputed from the printed options). Printed-key errors documented elsewhere in this repository (Set 1 GA Q5/Q20) do not affect any question used here. SSC-level costumes from the one-shots (factorial and ×k+k^k series) are included as recognition flags only; all drilled variants are Undergraduate level.
 
 ## 11. Appendix — authentic PYQ bank for this family
 
