@@ -28,13 +28,13 @@ Each subject advances independently through its numbered ladder in the Syllabus 
 ## 3. Procedure for Each Round
 
 ### 3.1 Issue of files
-On request, three files are created and issued:
+On request, one folder per subject is created and issued. Each folder contains its sheet and its own `assets/` folder (images and other assets for that sheet only):
 
-| File | Contents |
+| Folder / sheet | Contents |
 |---|---|
-| `ROUND-<n>-MATHS.md` | One Mathematics seed question with four options; no solution or hint |
-| `ROUND-<n>-REASONING.md` | One Reasoning seed question with four options; no solution or hint |
-| `ROUND-<n>-GK.md` | One General Awareness seed question with four options; no solution or hint |
+| `ROUND-<n>-MATHS/ROUND-<n>-MATHS.md` | One Mathematics seed question with four options; no solution or hint |
+| `ROUND-<n>-REASONING/ROUND-<n>-REASONING.md` | One Reasoning seed question with four options; no solution or hint |
+| `ROUND-<n>-GK/ROUND-<n>-GK.md` | One General Awareness seed question with four options; no solution or hint |
 
 ### 3.2 Attempt and reporting
 Each seed question is attempted without assistance. The response for each subject is reported in the following format:
