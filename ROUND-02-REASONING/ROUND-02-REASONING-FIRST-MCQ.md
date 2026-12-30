@@ -121,6 +121,7 @@ When the tail jumps (each term roughly doubles or trebles), drop the gap table a
 - **Constant multiplier:** ×2+1 (Variant 5), ×2+2, ×3−1 (Variant 13: 5, 14, 41, 122, 365, 1094), ×1½ (4, 6, 9, 13½ …). Check: exact multiplier × term ± small number = next term, for *every* known step.
 - **Varying multipliers:** ×6−1, ×5−2, ×4−3, ×3−4 (Variant 14) — multipliers fall by 1 while the subtracted part rises by 1; or ×k − (k−1): ×6−5, ×5−4, ×4−3, ×3−2. Fractional rising multipliers also occur: ×½+½, ×1+1, ×1½+1½, ×2+2.
 - **Rising-addend variants:** constant multiplier, rising addition (×2+1, ×2+2, ×2+3, ×2+4: 3, 7, 16, 35, 74 → 153); or multiplier and addend both rise (×1+1, ×2+2, ×3+3, ×4+4: 1, 2, 6, 21, 88 → 445, Variant 21).
+- **Pure rising multipliers:** ×2, ×3, ×4, ×5, ×6 with nothing added (3, 6, 18, 72, 360 → 2160, Variant 23); the factorial-lookalike 1, 2, 6, 24, 120 is the same family (ratios 2, 3, 4, 5). Tell for a pure-ratio series: the gaps themselves are proportional to the terms (e.g. ×4 series gaps 9, 36, 144).
 - **×k + k^k style:** ×1+1¹, ×2+2², ×3+3³, ×4+4⁴ — a rare SSC-level costume; recognise, rarely needed at UG level.
 
 ### Method J — Direct square/cube terms (terms hug a memorised value)
@@ -129,15 +130,17 @@ If a term sits *next to* a square or cube you know (145 near 144, 37 near 36, 65
 - Exact: 1, 4, 9, 16, 25, 36 (Variant 4); odd cubes 1, 27, 125, 343, 729; prime squares 4, 9, 25, 49, 121 (bases 2, 3, 5, 7, 11 — prime priority applies).
 - ±1 or ±x alternating adjustments: 9²−1, 10²+1, 11²−1, 12²+1 (Variant 15); x³−x, x³+x alternating starting from 0: 0, 10, 24, 68, 120, 222 (Variant 16); x³−x² giving 0, 4, 18, 48, 100.
 - Paired powers: 1, 1, 4, 8, 9, 27, 16, 64 … = n², n³ in pairs. Test: subtract the nearest memorised square/cube from each term — if the remainders are 0, ±1, or the base itself in a rhythm, the family is found.
+- **Bases guard:** read the bases list itself before answering. Squares of primes (bases 2, 3, 5, 7, 11 → 4, 9, 25, 49, 121) are not consecutive squares (bases 2, 3, 4, 5, 6); choosing the plain square when the bases are prime is a named distractor. Likewise odd-only bases (1, 9, 25, 49, 81 → 121) skip every even base.
 - **Zero-start rule:** a series starting from 0 can *never* be a multiplication series (0 × k stays 0 forever) — it is always a square/cube or difference family.
 
 ### Method K — Alternate split (terms zigzag, two patterns interleaved)
 
-Up-down-up-down zigzag means the series is really two series wearing one coat: apply the pattern separately to odd-position terms and even-position terms (Variant 17: odd positions 6, 18, 54 ×3; even 3, 9, ? ×3 → 27). Dual readings are common: interleaved square series + cube series, or alternating gaps (Method H). **Contrast:** down-once then *continuously* up is NOT alternate — it is a multiplication series whose first step is halving (÷2), recognisable because the rise then accelerates.
+Up-down-up-down zigzag means the series is really two series wearing one coat: apply the pattern separately to odd-position terms and even-position terms (Variant 17: odd positions 6, 18, 54 ×3; even 3, 9, ? ×3 → 27). Dual readings are common: interleaved square series + cube series, or alternating gaps (Method H). **First count the place of '?': odd place or even place decides which track produces it — picking the wrong track is the standard alternate-series error. **Contrast:** down-once then *continuously* up is NOT alternate — it is a multiplication series whose first step is halving (÷2), recognisable because the rise then accelerates.
 
 ### Method L — Previous-two and factorial flags (rare, recognise only)
 
 - **Previous-two:** each term built from the two before it — sum (Fibonacci-like: 2, 3, 5, 8, 13, 21) or, rarely, product (3 × 30 = 90, 30 × 6 = 180 …). Test only if gaps and multipliers both refuse to settle. The Fibonacci tell: the gaps themselves repeat the series (3, 4, 7, 11, 18 → gaps 1, 3, 4, 7, 11).
+- **Repeating-block letter strings** (fill blanks from the smallest repeating block — "the answer is hidden in the question itself": if q is always followed by a, the blank after q is a) and **unordered odd-one-out sets** (test properties — prime/square/cube/divisibility — not steps; that is the R3 classification chapter) both occur **0 times in the 32 UG sets** (checked: no blank-string or single-letter-option series stems among 960 reasoning questions). Recognition flags only here.
 - **Factorial-near:** gaps near n! values (1, 2, 6, 24, 120, 720) ± n. SSC-level costume seen in one-shots; at UG level, merely recognising the neighbourhood (720, 120, 24 appearing) is enough to switch method.
 
 ### Method M — Option-elimination stack + 45-second bailout
@@ -197,6 +200,7 @@ In the exam hall, copy the layout first — the pattern follows from the layout.
 | Calculation-speed leak | Knowing the pattern but losing 90 seconds on slow arithmetic | Tables 1–20 + squares/cubes drilled = the speed itself (no-magic rule) |
 | One-sided fit | Rule fits the first three terms but breaks at the fifth — the classic distractor | Verify on EVERY term; hide-the-tail test before marking (Method N) |
 | Two rules fit | Burning minutes choosing between two plausible patterns | Simplest rule wins; pick the answer that appears in the options (Method N) |
+| Almost-fit stopping | A rule that nearly works is forced onto every term | Look for the second layer: a growing multiplier/addend under a near-fit first rule (Bugstate) |
 
 ## 6. Pattern card
 
@@ -233,7 +237,7 @@ In the exam hall, copy the layout first — the pattern follows from the layout.
 
 0. **Nature glance (5 seconds):** look at the tail — big jump? doubling? zigzag? decimals? zero start? terms hugging squares/cubes? Name the nature (difference / multiplication / square-cube / alternate) before computing anything.
 1. **Write the gaps between known neighbours first** — tail first, both sides of '?' included (two to ten seconds, non-negotiable).
-2. **Classify the gap sequence:** constant → arithmetic gaps → squares/cubes → primes → doubling/halving → alternating. A prime pattern gets top priority — but must verify against *every* term, including those after '?' (forward-verification guard, Method B).
+2. **Classify the gap sequence:** constant → arithmetic gaps → squares/cubes → primes → doubling/halving → alternating. A prime pattern gets top priority — but must verify against *every* term, including those after '?' (forward-verification guard, Method B). Quick-check form: all gaps equal → done; second differences equal → next gap = last gap + that constant; ratios equal → multiply.
 3. **Gaps refuse and the tail jumps → ×k±c test** (Method I): approximate multiplier from the last step, then exact constant/varying/fractional form.
 4. **Terms hug squares/cubes → Method J:** nearest memorised power, remainder rhythm (±1, ±x), base rhythm (consecutive/odd/even/prime).
 5. **Zigzag → split odd/even positions** (Method K) and solve each half separately.
@@ -443,6 +447,15 @@ D. 11
 
 <details><summary>Answer</summary>**A — 48.** The rule ×2+1 rebuilds 2, 5, 11, 23, **47**, 95 — every term fits except 48 (which should be 47), and 95 is correctly built from 47, not from 48. Exactly one term is wrong by design; never "correct" two.</details>
 
+**V23 — Pure rising multipliers ×2, ×3, ×4, ×5 (Method I).** What should come in place of '?' in the given series? 3 6 18 72 360 ?
+
+A. 2160
+B. 1800
+C. 1440
+D. 1080
+
+<details><summary>Answer</summary>**A — 2160.** Multipliers rise 2, 3, 4, 5, so next is ×6: 360 × 6 = 2160.</details>
+
 ## 8. Thirty-second spoken drill (for commute revision)
 
 > "Nature first, five seconds: slow rise or slow fall means a difference series; a big jump at the end means multiplication; zigzag means alternate; decimals mean difference or multiplication only. Then gaps first, tail first. Ten to nineteen is nine, nineteen to thirty-five is sixteen, thirty-five to sixty is twenty-five — squares, three squared, four squared, five squared, read backwards. So the full gaps are one, four, nine, sixteen, twenty-five. The missing number is five plus one: six — and six plus four makes ten, checked. If the gaps refuse and the tail jumps, ask how many times: times two plus one, times three minus one. If terms hug squares or cubes, name the nearest square. A prime pattern gets top priority, but check it against every term, including after the question mark. Forty-five seconds with no pattern: test the options once, then move on. Letters become positions, one to twenty-six, wrapping past Z to A, and the same gap method runs per column."
@@ -459,7 +472,7 @@ D. 11
 - [ ] 45-second bailout + elimination stack stated (unit digit, parity, bracket, common divisor)
 - [ ] Hide-the-tail test passed (rule built without the last known term reproduces it — Method N)
 - [ ] Sprint errors logged by type — nature mis-ID / forward-check miss / calculation slip / position slip — and only the failing type re-drilled
-- [ ] Timed sprint: 10 shuffled series from the appendix below, gap-table only, under ~30 seconds each (understanding in class ≠ recall in the hall — only timed repetition makes it automatic)
+- [ ] Timed sprint: 10 shuffled series from the appendix below, gap-table only, under ~30 seconds each (understanding in class ≠ recall in the hall — only timed repetition makes it automatic). Add a name-the-family-first drill: 10 more series where you say the nature + family aloud *before* computing anything — identification speed, not calculation speed, is the trained skill
 - [ ] Reported in the format: `Reasoning — option; time; confidence (0–10)`
 
 **Next in rotation:** General Awareness seed (G2 Polity), then back to Mathematics M2. Say "next" when ready, or issue the attempt report for this one first.
@@ -654,6 +667,9 @@ Teaching methods above were cross-checked against the following major one-shot t
 10. Pareeksha — "Number Series Reasoning: Find the Rule in Four Checks": growth-shape as check 1, verify-on-every-term discipline, simplest-rule tie-break when two rules fit: https://pareeksha.in/blog/number-series-tricks
 11. DesperateMinds — "How to Solve Number Sequence Questions": hide-the-last-term self-test and the three-column scratch log (observation / rule tested / check): https://www.desperateminds.com/articles/how-to-solve-number-sequence-questions-five-worked-examples/
 12. Padhaku — "Number & Letter Series – Tricks and 36 Solved Questions": digit-based and wrong-term costumes — checked against the conversion (0 occurrences in UG sets), retained as recognition flags only: https://padhaku.net/en/reasoning/reasoning-series
+13. Ritika Mam (Reasoning with Ritika Mam) — expected-paper reasoning class: close-differences→difference / large-gap→multiplication / double-difference fallback restated; repeating-block letter-series reading ("the answer is hidden in the question itself"); elimination-first solving: https://www.youtube.com/watch?v=bJNd98w3RiE
+14. Bugstate — "Number Series: rules, tricks and solved questions": geometric-series gap tell (gaps proportional to terms), the almost-fit second-layer trap, wrong-term rebuild method (flag — absent in UG): https://bugstate.in/logical-reasoning/number-series
+15. Loksewa Tayari — "Reasoning and Aptitude Shortcuts": quick-check difference decision rules (equal gaps / equal second differences / equal ratios) and two-track interleaved worked example: https://loksewatayariapp.com/blog/loksewa-reasoning-aptitude-shortcuts-2
 
 Every ladder and appendix pattern above was verified programmatically against the keyed answers in the conversion (gaps recomputed from the printed options). Printed-key errors documented elsewhere in this repository (Set 1 GA Q5/Q20) do not affect any question used here. SSC-level costumes from the one-shots (factorial and ×k+k^k series) are included as recognition flags only; all drilled variants are Undergraduate level except the labelled wrong-term flag (Variant 22), kept for recognition only since that type has 0 occurrences in the 32 UG sets (checked). Web strategy guides studied for this update follow as items 9–12.
 
@@ -661,7 +677,7 @@ Every ladder and appendix pattern above was verified programmatically against th
 
 ## 12. English transcript notes (sources — kept at the very end)
 
-English rendering, condensed to the teaching content, of the Hindi one-shot classes listed in Sources (items 1–3); items 4–5 were already in English and are summarised briefly. This section is reference material only — the study method is Sections 0–9 above; original videos are linked in Sources. Examples are reproduced exactly as taught; where a live-class number was unclear in the transcript, only the concept is recorded.
+English rendering, condensed to the teaching content, of the Hindi one-shot classes listed in Sources (items 1–3); items 4–5 and 13–15 were already in English and are summarised briefly. This section is reference material only — the study method is Sections 0–9 above; original videos are linked in Sources. Examples are reproduced exactly as taught; where a live-class number was unclear in the transcript, only the concept is recorded.
 
 ### 12.1 Careerwill Reasoning — Number Series 2026 Complete Concept One Shot
 
@@ -746,3 +762,19 @@ English rendering, condensed to the teaching content, of the Hindi one-shot clas
 - Position system A=1 … Z=26 is the foundation; series move forward/backward by fixed steps, skip patterns, reverse progressions, or combined forward-backward alternation.
 - Opposite-letter trick: two letters are opposite when their positions sum to 27 (A↔Z, B↔Y, C↔X … M↔N) — the basis of pair series such as AZ, BY, CX, DW.
 - Solve letter series by converting to numbers and using exactly the number-series patterns (differences, alternating, skips), handling wrap-around past Z back to A.
+
+### 12.6 Ritika Mam expected-paper class + Bugstate/Loksewa guides (analysed this update)
+
+**Ritika Mam (English auto-transcript, mixed SSC/Railway paper class):**
+- Series rule of thumb restated: when differences are close together, take the difference series; a large gap means apply the multiplication series; if a single difference does not explain it, take the difference once more (double difference). Worked example: gaps running on the 15-times table (15, 30, 45, 60 → next gap 75; 185 + 75 = 260).
+- Repeating-block letter series reading: "the answer is hidden in the question itself" — if q is followed by a elsewhere in the string, the blank after q is also a; likewise t→m and the middle letter repeats. She notes this repeated-series type had not appeared in the papers she surveyed — consistent with the 0 occurrences found in our 32 UG sets.
+- General habit taught across the class: solve by elimination first where possible, and cross-check an answer once more before marking (also her figure-counting discipline: count, then re-scan for hidden figures before finalising).
+
+**Bugstate guide (placement-test oriented):**
+- Geometric tell: in a ×4 series (3, 12, 48, 192) the differences 9, 36, 144 are exactly the terms scaled — gaps proportional to terms confirm a ratio series.
+- Mistakes named: trusting two terms (two numbers fit many rules — test every pair); stopping at one pattern (an almost-fit usually hides a second layer such as a growing multiplier); forgetting the position/track of '?' in alternating series; assuming the wrong term must be last.
+- Wrong-term method (flag only for UG): find the rule from the first three terms, rebuild every later term — the single mismatch is wrong, and terms after it are built from the correct value.
+
+**Loksewa Tayari shortcuts page:**
+- Quick-check decision rules: if d1 = d2 = d3 (equal gaps) the series is arithmetic; if second differences are equal it is quadratic (next gap = last gap + the constant second difference); if ratios are equal it is geometric (next = last × ratio). Claimed to settle 90%+ of series in under 30 seconds with practice.
+- Two-track interleaved example: odd positions 3, 5, 7 (+2) and even positions 10, 13, 16 (+3); '?', sitting in an odd place, comes from the odd track (9) — position first, then the track's own difference.
