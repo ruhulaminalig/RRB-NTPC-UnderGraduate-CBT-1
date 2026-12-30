@@ -434,7 +434,7 @@ D. WD
 
 ## 10. Sources — one-shot classes and paper data studied for this update
 
-Teaching methods above were cross-checked against the following major one-shot transcripts and pages (accessed via transcript extracts), then filtered to Undergraduate level and verified against your own paper data:
+Teaching methods above were cross-checked against the following major one-shot transcripts and pages (accessed via transcript extracts), then filtered to Undergraduate level and verified against your own paper data. English notes from these transcripts are kept at the very end of this sheet (Section 12, below the appendix):
 
 1. Careerwill Reasoning — "Number Series Reasoning 2026 | Complete Concept One Shot" (Special 26 series): toolkit memorisation (tables 1–20, primes to 100, squares to 30, cubes to 20, the x²±1 / x²±x / x³±1 table), the five-six nature classification with difference series ≈90%, prime-pattern top priority, approximate-multiplier tail test ("kitna guna?"), varying and fractional multipliers (×6−1…; ×½+½…), square/cube ±-variant terms, alternate-vs-multiplication cues, zero-start rule, decimal-series rule, previous-two and factorial flags: https://www.youtube.com/watch?v=qb49tIfu_Ew
 2. Vinay Sir (Adda247 SSC) — "Reasoning Number Series for RRB Group D / NTPC 2025": gaps as multiples of a common number, doubling gaps, decimal gap increments, double-difference with the forward-verification caution (5, 6, 9, 15, ?, 40 — the 27 prime trap), prime series, prime-square and odd-square series, n²/n³ pairs, decreasing multipliers read backwards: https://www.youtube.com/watch?v=5h9yQC56ZH4
@@ -615,3 +615,94 @@ C. 322
 D. 321
 
 <details><summary>Answer</summary>**B — 324.** Each term ×3: 4→12→36→108→324→972.</details>
+
+
+---
+
+## 12. English transcript notes (sources — kept at the very end)
+
+English rendering, condensed to the teaching content, of the Hindi one-shot classes listed in Sources (items 1–3); items 4–5 were already in English and are summarised briefly. This section is reference material only — the study method is Sections 0–9 above; original videos are linked in Sources. Examples are reproduced exactly as taught; where a live-class number was unclear in the transcript, only the concept is recorded.
+
+### 12.1 Careerwill Reasoning — Number Series 2026 Complete Concept One Shot
+
+**Opening toolkit (memorise before anything else):**
+- Multiplication tables from 1 to 20 — compulsory for every number-based chapter.
+- Prime numbers from 1 to 100 — compulsory.
+- Squares up to 30 and cubes up to 20 — compulsory; these are homework, not classwork.
+- Build a personal table for x = 1 to 10 of: x²+1, x²−1, x²+x, x²−x, x³+1, x³−1, x³+x, x³−x, plus x+x² and x−x². This table rescues the square/cube questions where students usually get stuck.
+- His framing: number questions contain no magic. Your hard work on the basics *is* the trick; where students struggle is exactly where the basics are unprepared.
+
+**First identify the nature of the series (5–6 natures):**
+1. Difference (±) series — the most asked; he estimates ~90% of series questions. Cue: the series rises or falls slowly, without jumping. Then take differences.
+2. Multiply/divide series. Cue: a clear jump, especially at the end. Test from the end: is the next term even roughly double? If it is not even doubling properly, it cannot be a multiplication series — go to differences.
+3. Square/cube series. Cue: terms sitting on or near memorised squares/cubes.
+4. Alternate series: logic applied on every second element (A, C, E … positions).
+5. Double-operation series: two operations inside one series (addition and multiplication together, or multiplication and division alternating).
+6. Previous-two series: previous two numbers combine to make the next (A and B make C, then B and C make the next).
+7. Other series — and inside it, the prime number series. His priority rule: if a prime-number logic fits anywhere in the series, give it the highest priority and stop looking for other logics.
+
+**Difference-series teaching points:**
+- Gaps themselves can be primes, skipping one prime at a time (e.g. gaps running 23, 31, 41 — alternate primes), or consecutive primes in the *second* difference: one worked example had gaps 3, 16, 33, 52, 75, 104, 135 whose second differences 13, 17, 19, 23, 29, 31 are consecutive primes; the next second difference is 37, the next gap 172, giving 423 + 172 = 595.
+- Decimal terms tip-off: if some numbers come in points, the series is one of only two kinds — difference or multiplication. Numbers very close together rule out multiplication; then the gaps were +1.5, +2, +2.5, so next is +3 (16 → 19).
+- Slowly decreasing series is still a difference series: subtract 7, 14, 21, 28, next subtract 35 — and do not fear the result going negative (−26).
+- Decreasing odd subtractions (+1, −3, −5, −7, −9 pattern of odd drops) is the same family.
+
+**Multiplication-series teaching points:**
+- Judge the multiplier approximately from the tail ("how many times, roughly?"), then check exactly how far it is from that product (e.g. six times minus 1, five times minus 2, four times minus 3, three times minus 4 → answer 983); one example used multiplier k with subtraction (k−1), reaching 37.
+- Falling multipliers with rising subtraction is a standard costume; fractional multipliers rising by halves also occur: ×½+½, ×1+1, ×1½+1½, ×2+2, ×2½+2½ (decimal series — jumps plus points confirm multiplication).
+- A series that first falls and then rises continuously is a multiplication series, because the fall is a halving step (×½), after which multipliers like ×1, ×1½, ×2 take over with a rising addition (+5, +10, +15, +20).
+- Sudden up-down-up-down swings with big jumps signal double operation: ×2, ÷4, ×6, ÷8, ×10, ÷12 — next operation ×14.
+- Advanced costume shown once: ×1+1¹, ×2+2², ×3+3³, ×4+4⁴ (4⁴ = 256 added) → 748.
+
+**Square/cube teaching points:**
+- Alternating powers: 1³, 2², 3³, 4², 5³ → next 6² = 36.
+- Terms near consecutive squares with alternating adjustments: e.g. 9²−1, 10²+1, 11²−1, 12²+1 = 145, 13²−1; and descending 10²−1, 9²+1, 8²−1, 7²+1, 6²−1 → 5²+1 = 26; also −3/+4 alternating near descending even squares (…11²+4 = 125).
+- Gaps that are whole squares from 4²: 16, 25, 36 → next gap 7² = 49 (→ 341). Gaps that are cubes+1: 2, 9, 28, 65 → next 126 (→ 246). Gaps that are pure cubes: 1, 8, 27, 64, 125.
+- Slowly falling series with cube gaps descending: subtract 125, 64, 27, 8 → next subtract 1 (→ 150).
+- Zero-start rule: a series starting from 0 can never be a multiplication series (0 × anything stays 0); it is always square/cube or difference. Examples: n²−1, n²−2 alternating (0, 2, 8, 14 → 5²−1 = 24); and x³−x, x³+x alternating: 0, 10, 24, 68, 120 → 6³+6 = 222.
+- Membership type (SSC style): two bracketed numbers are tested against the series logic (even squares +1: 0²+1, 2²+1, 4²+1, 6²+1, 8²+1 …); the one absent from the pattern is the odd one out.
+
+**Alternate teaching points:**
+- Down-up-down-up = alternate series (99%): apply logic on alternate terms separately — one example: odd positions ×4 (5, 20, 80), even positions ×3 (3, 9, 27) → 81 in the other reading order.
+- Down once then continuously up = multiplication series, NOT alternate.
+
+**Rare/advanced flags shown at the end:**
+- Factorial series: 1! = 1, 2! = 2, 3! = 6, 4! = 24, 5! = 120, 6! = 720; gaps near factorials ± the number itself (e.g. gaps 3, 7, 25, 121 = 2!+1, 3!+1, 4!+1, 5!+1 → next gap 6!+1 = 721 → 882); also falling factorial gaps where the term stops changing (853 stays 853).
+- Previous-two product: multiply the two previous numbers to get the next (30 × 3 = 90, 30 × 6 = 180 …) — taught as an exam-difficult pattern to recognise.
+
+### 12.2 Vinay Sir (Adda247) — Number Series for RRB Group D / NTPC
+
+- Start homework-style questions by taking differences: one had gaps 11, 22, 33 (multiples of 11) → next gap 44. Another: 325, 259, 204, 160, 127, 105 — gaps −66, −55, −44, −33, −22 (11-multiples falling) → next −11 → 94. Teaching point: if every gap shares a common divisor, the missing gap must too.
+- Doubling gaps: 1, 4, 10, 22, 46 — gaps 3, 6, 12, 24 (each double) → next gap 48 → 94.
+- Decimal gaps: increments 0.05, 0.10, 0.15, 0.20 (rising by 0.05) — points do not change the gap method.
+- Double difference, with the overconfidence warning: 5, 6, 9, 15, ?, 40 — gaps 1, 3, 6, ?; second differences begin 2, 3. Students who continue with the next prime 5 answer 27 and lose the mark: 40 − 27 = 13 breaks the pattern forward. Continuing 2, 3, 4, 5 gives gaps 1, 3, 6, 10, 15 and answer 25. His moral: overconfidence (pattern fitted on one side only) is what sinks students; verify the whole series piece by piece, completing the solution rather than leaving half done.
+- Pure prime series: 2, 3, 5, 7, 11 → 13.
+- Prime squares: 4, 9, 25, ?, 121, 169, 289 are squares of primes 2, 3, 5, 7, 11, 13, 17 → missing 7² = 49.
+- Odd squares: 1, 9, 25, 49, 81 → 11² = 121.
+- Power pairs: 1, 1, 4, 8, 9, 27, 16, ? taken in pairs (2², 2³), (3², 3³), (4², 4³) → 64. Point made: a series need not be solved continuously term-to-term; pairings are allowed.
+- Constant ×3: 4, 12, 36, 108 → 324. Alternate reading taught alongside: one interleaved square series plus one interleaved cube series explains the same terms.
+- Speed moral (repeated): the biggest student problem is calculation speed — knowing the method but needing an hour for a ten-minute question. Drill the arithmetic until it is automatic.
+
+### 12.3 Maths with Vivek — 1000 Number Series Questions (RRB NTPC CBT-1)
+
+- Memorise cubes at least to 16 (he lists 1³=1 … 16³=4096 and advises writing them out 2–4 times). Odd cubes: 1, 27, 125, 343 → 9³ = 729 (even bases skipped). Odd squares: 1, 9, 25, 49, 81 → 11² = 121.
+- When gaps say nothing, take the gap of the gaps: 4, 11, 30, 67, 128 — gaps 7, 19, 37, 61, 91; second gaps 12, 18, 24, 30 (+6) → next gap 91 → 219.
+- Alternating gaps: gaps repeat 10, 20, 10, 20 … → next term 163.
+- Constant double operation: ×2+2 each step: 5, 12, 26, 54 → 110.
+- Read a decreasing series from the small end: 214, 197, 179, 160, ? — gaps −17, −18, −19 → next −20 → 140.
+- Halving gaps read backwards: visible gaps 4, 8, 16 halve in reverse (2 before 4); applied to a falling series, subtract 16, 8, 4, 2 …
+- Consecutive squares as terms: 4², 5², 6², 7² → 8² = 64. Table series: 7, 14, 21, 28, 35 (the 7-times table).
+- Zero-start cube family opened at the end of the extract: 0, 4, 18, 48 … fits x³−x² (2³−2²=4, 3³−3²=18, 4³−4²=48).
+
+### 12.4 PrepGrind guide (RRB NTPC Series Completion, English)
+
+- Eight patterns cover ~95% of RRB NTPC series questions, weighted: arithmetic progression 25%, square series 20%, geometric progression 15%, alternating 12%, cube series 10%, prime series 8%, mixed operations 8%, position-based 2%.
+- Systematic check order: (1) first differences — constant means arithmetic; rising by 2 means squares; (2) second differences if needed; (3) ratios for geometric series when numbers double/triple; (4) odd/even positions separately for alternating series; (5) apply and verify. Identification in ~20 seconds, total ~40–50 seconds per question against a ~54-second average budget.
+- Common mistakes: checking only the first difference; confusing square vs cube series (confirm with second differences); letter-position slips (Z = 26, not 25 — anchors A=1, M=13, Z=26); alternating-series blind spots (forcing one pattern on two interleaved series).
+- Letter series: always convert to positions first (converting directly from letters is slower and error-prone); 60–70% of series questions are number series, 30–40% letter series.
+
+### 12.5 Unacademy — Alphabetical Series (English)
+
+- Position system A=1 … Z=26 is the foundation; series move forward/backward by fixed steps, skip patterns, reverse progressions, or combined forward-backward alternation.
+- Opposite-letter trick: two letters are opposite when their positions sum to 27 (A↔Z, B↔Y, C↔X … M↔N) — the basis of pair series such as AZ, BY, CX, DW.
+- Solve letter series by converting to numbers and using exactly the number-series patterns (differences, alternating, skips), handling wrap-around past Z back to A.
