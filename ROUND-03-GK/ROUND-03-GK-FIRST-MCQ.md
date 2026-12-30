@@ -12,6 +12,10 @@
 
 **The book in numbers.** Adopted **26 November 1949** (now Constitution Day), enforced **26 January 1950** (Republic Day). As commenced: **395 articles, 22 parts, 8 schedules**; today **25 parts and 12 schedules**, with lettered insertions (21A, 51A, 243Q) swelling the article count. The Preamble's four objectives — **justice** (social, economic, political), **liberty** (thought, expression, belief, faith, worship), **equality** (status, opportunity), **fraternity** (dignity of the individual, unity and integrity of the Nation) — rest on the Objective Resolution Nehru moved on 13 December 1946 (accepted 22 January 1947).
 
+![Calligraphed cover of the Constitution of India with national emblem](assets/photos/constitution-book.jpg)
+
+*Figure (photo): The calligraphed cover of the Constitution of India — conveys the one physical book behind the numbers: 395 articles at commencement, with lettered insertions (21A, 51A, 243Q) as later additions to this same book.*
+
 | Part | Articles | Contains (tested parts only) |
 |---|---|---|
 | I | 1–4 | Union and territory; forming States |
@@ -56,10 +60,18 @@ Part VII was repealed by the 7th Amendment (1956). The remaining Parts (XI, XIII
 | Eleventh | Panchayat subjects — **29** (73rd) |
 | Twelfth | Municipal subjects — **18** (74th) |
 
+![Drafting Committee of the Constituent Assembly, 29 August 1947, Ambedkar at centre](assets/photos/drafting-committee.jpg)
+
+*Figure (photo): The Drafting Committee on 29 August 1947, Dr B. R. Ambedkar at centre — conveys who wrote the text: the makers behind the Preamble's objectives (justice, liberty, equality, fraternity) from Nehru's Objective Resolution.*
+
 **High-yield article anchors — the spine to memorise cold:**
 
 - **1** India is a Union of States · **3** Parliament forms/reshapes States (President's recommendation first; State views sought, consent not needed) · **5–11** citizenship at commencement to Parliament's citizenship power — **9** bars dual citizenship (foreign citizenship taken voluntarily ends Indian citizenship)
 - **12** 'State' defined for Part III · **13** laws inconsistent with Fundamental Rights are void — the base of judicial review · **14** equality before law · **15** no discrimination on religion, race, caste, sex, place of birth — 15(2) wells, tanks, bathing ghats and public places stay open to all · 15(3) special laws for women and children · 15(4) reservation for socially and educationally backward classes (1st) · 15(6) weaker-section reservation (103rd) · **16** equal opportunity in public jobs · **17** untouchability abolished · **18** no titles · **19** **six** freedoms now — speech (incl. press freedom, 19(1)(a)), assembly, associations, movement, residence, profession; property was the seventh, removed by the 44th · **20** no retrospective punishment, no double jeopardy, no self-incrimination · **21** life and personal liberty · **21A** free compulsory education 6–14 (86th) · **22** arrest safeguards · **23–24** no forced labour / child labour below 14 in factories · **25–28** religion: profess/practise/propagate, manage affairs, no religious tax, instruction rules · **29–30** minorities conserve culture and run educational institutions · **32** constitutional remedies straight to the Supreme Court — Ambedkar's *"heart and soul"* · **35** Parliament alone legislates on rights subjects — including punishments for violating Articles 17 and 23
+![Republic Day parade with flags on Kartavya Path](assets/photos/republic-day.jpg)
+
+*Figure (photo): Republic Day parade, 26 January — conveys the enforcement date itself (26 January 1950) and the Part III promise lived in public: justice, liberty, equality, fraternity under the flag.*
+
 - **37** Directive Principles are **non-justiciable but fundamental** in governance · tested four: **39(d)** equal pay for equal work · **39A** free legal aid (42nd) · **42** maternity relief · **48A** environment, forests, wildlife (42nd)
 - **51A** Fundamental Duties — **eleven**: ten from the 42nd Amendment (1976, Swaran Singh Committee); the eleventh (educate a child of 6–14) from the 86th (2002)
 - **52** President · **54** electoral college (elected MPs + elected MLAs incl. Delhi, Puducherry) · **60** oath by the Chief Justice of India (senior-most judge if absent) · **61** impeachment for violating the Constitution · **64** Vice-President chairs the Rajya Sabha · **72** President pardons — death sentences and court-martial included · **123** ordinances when Parliament is not in session (die six weeks after it reassembles)
@@ -77,6 +89,10 @@ Part VII was repealed by the 7th Amendment (1956). The remaining Parts (XI, XIII
 ![Fundamental Rights map: Equality 14-18, Freedom 19-22, Exploitation 23-24, Religion 25-28, Culture and Education 29-30, Remedies 32-35](assets/figures/fundamental-rights-map.png)
 
 *Figure: Fundamental Rights map — six groups inside Part III.*
+
+![Lady Justice statue with scales and sword](assets/photos/lady-justice.jpg)
+
+*Figure (photo): Lady Justice with scales and sword — conveys Article 13 in one symbol: laws breaking Fundamental Rights are void (sword) so rights stay in balance (scales) — the base of judicial review.*
 
 ![Amendment ladder timeline: 1st 1951 through 106th 2023 with one-line changes](assets/figures/amendment-ladder.png)
 
@@ -112,6 +128,10 @@ For ear-only revision, every anchor is spoken with its holder: *"one forty-one �
 
 - **Seed, one line:** *141 sits in the Supreme Court block (124–147); law declared there binds every court in India — D.*
 - **"Binding on all courts"** → **141**. **"Heart and soul"** → **32**. **"Complete justice"** → **142**. **"Advice sought by the President"** → **143**.
+
+![Dr B R Ambedkar statue holding the Constitution](assets/photos/ambedkar-statue.jpg)
+
+*Figure (photo): Dr B. R. Ambedkar's statue holding the Constitution — conveys Article 32's anchor: Ambedkar called direct Supreme Court remedies the Constitution's 'heart and soul'.*
 - **"Mini-Constitution"** → **42nd, 1976**. **"Rollback"** → **44th, 1978**. **"Voting age"** → **61st → 18**. **"Education 6–14"** → **86th → 21A**.
 - **"Presides over the Rajya Sabha"** → **Vice-President (64)**, never the President. **"Pardons a death sentence"** → **President (72)**. **"Ordinance at the Centre"** → **123**; *"in a State"* → **213**.
 - **"Non-justiciable but fundamental"** → **Directives (37)**. **"Eleventh duty"** → **51A, 86th**.
@@ -136,6 +156,10 @@ Name the *shape* first; each shape has one first move:
 
 Article 141 is answered by *placement*. The Supreme Court block runs 124–147: 124 establishment, 131 original jurisdiction, 132–134 appeals (constitutional, civil, criminal), 136 special leave, 137 review, **141 binding precedent**, 142 complete justice, 143 references from the President. Once 141 is located, the content follows: law *declared* by the Supreme Court binds **all courts within the territory of India** — the only option that neither shrinks the set ("only High Courts", "State governments") nor invents an exception ("all tribunals except civil courts"). Answer **D**, in seconds, with 142/143 as the neighbouring decoys. Court remedies in names (32/226): **habeas corpus** frees the illegally detained; **mandamus** orders a public duty performed; **prohibition** stops a lower court exceeding its jurisdiction; **quo warranto** asks by what authority a public office is held; **certiorari** quashes a lower court's order.
 
+![Supreme Court of India building with dome](assets/photos/supreme-court.jpg)
+
+*Figure (photo): The Supreme Court of India — conveys the 124–147 block made visible: law declared here binds all courts (141), complete justice (142), advisory opinions (143) — the seed's own neighbourhood.*
+
 ![Union government swap map: President, Council of Ministers, Attorney-General, Parliament and Supreme Court boxes with article anchors](assets/figures/union-government-map.png)
 
 *Figure: Union government swap map — whose function is whose.*
@@ -147,6 +171,14 @@ Polity options cluster around one number: 243P/Q/R/S; 79/80/81; 141/142/143; 72/
 ### Method C — Office-holder swap check
 
 NOT-questions are won by tracking *whose* function each option is. President: summons/prorogues (85), ordinances (123), pardons (72), appoints on advice (75), emergencies. Vice-President: chairs Rajya Sabha (64). Speaker: chairs Lok Sabha. Prime Minister: leads the House, informs the President (78 — dropped here as a tested one-liner only). Governor (**154**): de jure State head in whose name executive power runs; Chief Minister: real executive. Chief Justice: administers the President's oath (60), heads the courts. One option wearing another office's badge is your answer.
+
+![Rashtrapati Bhavan, official residence of the President](assets/photos/rashtrapati-bhavan.jpg)
+
+*Figure (photo): Rashtrapati Bhavan, the President's residence — conveys Articles 52–72 at one address (election 54, oath 60, impeachment 61, pardon 72); the President lives here but never presides over the Rajya Sabha.*
+
+![Parliament House, New Delhi](assets/photos/parliament-house.jpg)
+
+*Figure (photo): Parliament House, New Delhi — conveys Article 79 made concrete: President plus two Houses under one circular roof; inside, the Vice-President chairs the Rajya Sabha (64) and the Speaker the Lok Sabha.*
 
 ### Method D — Rights / Directives / Duties sorter
 
@@ -168,6 +200,10 @@ Judge each clause separately against its anchor. True halves papers reuse: "Dire
 
 5 citizens at commencement · 6 migrants from Pakistan · 7 migrants to Pakistan · 8 persons of Indian origin abroad · **9 no dual citizenship** · 10 continuance · 11 Parliament legislates (the Citizenship Act, 1955). The 2019 amendment admits Hindus, Sikhs, Buddhists, Jains, Parsis, Christians from **Afghanistan, Bangladesh, Pakistan** who entered by **31 December 2014** — six communities, three countries, one cutoff; distractors swap in Bhutan, Sri Lanka, Myanmar or Nepal.
 
+![Hands holding an Indian passport](assets/photos/indian-passport.jpg)
+
+*Figure (photo): An Indian passport — conveys single citizenship as a physical object: Article 9 means voluntary foreign citizenship ends Indian citizenship; India permits no dual citizenship.*
+
 ![Local bodies mirror comparing 73rd Panchayats and 74th Municipalities by Part, articles, schedule, subjects, constitution article and election commission article](assets/figures/local-bodies-mirror.png)
 
 *Figure: local-bodies mirror — the 73rd/74th twins side by side.*
@@ -175,6 +211,10 @@ Judge each clause separately against its anchor. True halves papers reuse: "Dire
 ### Method I — Local bodies mirror (73rd vs 74th)
 
 Twins papers swap freely. Panchayats: **73rd**, Part IX (243–243O), **Eleventh** Schedule, **29** subjects, constituted by **243B**, Gram Sabha **243A**. Municipalities: **74th**, Part IXA (243P–243ZG), **Twelfth**, **18** subjects, constituted by **243Q**. Common: five-year term, SC/ST seats in proportion, women at least one-third, elections by the **State Election Commission** (243K / 243ZA) — never the Election Commission of India (324). The three-tier design was first recommended by the Balwant Rai Mehta Committee (1957), and **243W** lets States empower municipalities with Twelfth-Schedule functions.
+
+![Gram Sabha meeting seated in a circle outdoors](assets/photos/gram-sabha.jpg)
+
+*Figure (photo): A Gram Sabha meeting — conveys Article 243A's village assembly, the base unit of the 73rd Amendment's three-tier Panchayati Raj first recommended by the Balwant Rai Mehta Committee (1957).*
 
 ### Method J — Emergency trio and effects
 
@@ -184,6 +224,10 @@ Twins papers swap freely. Panchayats: **73rd**, Part IX (243–243O), **Eleventh
 
 - **280 Finance Commission:** President's body every five years; tax sharing + grants-in-aid principles for States.
 - **324 Election Commission:** a **constitutional body** (not statutory) — Parliament, Assemblies, President, Vice-President elections. Its chief and members are appointed by the President; it was set up on 25 January 1950 (National Voters' Day), became a three-member body in 1993, and its first head was Sukumar Sen.
+
+![Indelible ink being marked on a voter's finger with EVM behind](assets/photos/voter-ink.jpg)
+
+*Figure (photo): Indelible ink on a voter's finger, the EVM behind — conveys Article 326 (vote at 18, a constitutional right) conducted by the Article 324 Election Commission.*
 - **315 UPSC:** Union Public Service Commission — recruitment examinations and advice. State PSC members are appointed by the Governor but removable only by the President (317).
 - **148 CAG:** audits Union/State accounts; removal like a Supreme Court judge.
 - **323A Administrative Tribunals:** set up by Parliament's law — the Central Administrative Tribunal (1985) hears government servants' cases.
@@ -676,4 +720,4 @@ D. Union Home Minister
 ### 12.4 Build notes
 
 - Built by hand from the converted undergraduate bank (`papers/2025-EN/_questions.jsonl`, 3,200 records) and `papers/SET-01-ENGLISH.md`; figures generated from the sheet's own tables.
-- Recalibrated 30 December 2026 to undergraduate density only, for an exam on 8 January 2027: the pre-recalibration draft carried graduate-level depth (emergency-effects theory, lesser articles, ladder trivia) and has been removed in favour of the UG-evidenced families above. Figure files: `assets/figures/constitution-at-a-glance.png`, `parts-map.png`, `fundamental-rights-map.png`, `amendment-ladder.png`, `union-government-map.png`, `local-bodies-mirror.png`. Enrichment pass (same day): Preamble objectives, Article 15 hooks, borrowed features, Balwant tiers, tribunals, quorum and writ names added from three further undergraduate videos, each cross-checked against the pool. Post-exam shift analyses (Sudhir Sir UG reviews; PracticeMock/Adda247/Testbook counts) checked the same day; borrowed hooks extended with the parliamentary system and amendment-procedure sources.
+- Recalibrated 30 December 2026 to undergraduate density only, for an exam on 8 January 2027: the pre-recalibration draft carried graduate-level depth (emergency-effects theory, lesser articles, ladder trivia) and has been removed in favour of the UG-evidenced families above. Figure files: `assets/figures/constitution-at-a-glance.png`, `parts-map.png`, `fundamental-rights-map.png`, `amendment-ladder.png`, `union-government-map.png`, `local-bodies-mirror.png`. Enrichment pass (same day): Preamble objectives, Article 15 hooks, borrowed features, Balwant tiers, tribunals, quorum and writ names added from three further undergraduate videos, each cross-checked against the pool. Post-exam shift analyses (Sudhir Sir UG reviews; PracticeMock/Adda247/Testbook counts) checked the same day; borrowed hooks extended with the parliamentary system and amendment-procedure sources. Photograph pass (30 December 2026): web photographs in assets/photos/ added as visual anchors at the concepts they illustrate, each captioned with what it conveys (11 photographs; diagrams remain in assets/figures/). One municipal-building candidate carrying a stock watermark was rejected and not used.
