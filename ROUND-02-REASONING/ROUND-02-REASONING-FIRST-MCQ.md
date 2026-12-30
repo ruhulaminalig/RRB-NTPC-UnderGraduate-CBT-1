@@ -1,0 +1,461 @@
+# Round 2 · Reasoning — First MCQ (Number Series / R1)
+
+> **Seed topic:** R1 Number and Alphabetical Series · **Source:** authentic CEN 07/2025 UG Set 1, Reasoning Q24 (see [papers/SET-01-ENGLISH.md](../papers/SET-01-ENGLISH.md)) · **Time target:** 90 seconds; as a student you should finish in ~20 seconds (gap table from the tail only) · **Gate:** solve the seed unaided, state the trigger, then solve Variant 2 unaided
+
+**Attempt first, then read the solutions.** The report format is: `Subject — selected option; time taken (minutes); confidence (0–10)`.
+
+---
+
+## 0. Exam toolkit (memorise these first)
+
+Speed tools for this whole series family — memorise before attempting variants:
+
+- **Squares 1–20:** 1, 4, 9, 16, 25, 36, 49, 64, 81, 100, 121, 144, 169, 196, 225, 256, 289, 324, 361, 400.
+- **Cubes 1–12:** 1, 8, 27, 64, 125, 216, 343, 512, 729, 1000, 1331, 1728.
+- **Primes to 30:** 2, 3, 5, 7, 11, 13, 17, 19, 23, 29.
+- **Alphabet positions (A = 1 … Z = 26), in chunks of five:** A1 B2 C3 D4 E5 · F6 G7 H8 I9 J10 · K11 L12 M13 N14 O15 · P16 Q17 R18 S19 T20 · U21 V22 W23 X24 Y25 Z26. **Wrap-around:** one step past Z comes back to A (Z + 1 = A, A − 1 = Z).
+- **Gap-first rule:** never stare at the terms themselves. The gaps between neighbouring terms almost always carry the pattern in this family.
+
+## 1. Exam form
+
+**What should come in place of '?' in the given series? 5 ? 10 19 35 60**
+
+A. 8
+B. 7
+C. 9
+D. 6
+
+**Answer: D — 6.**
+
+## 2. Spoken / audio form (no letters, no symbols)
+
+> "Five, then a missing number, then ten, nineteen, thirty-five, sixty. The choices given are eight, seven, nine, and six."
+
+Say it to yourself in this form before solving: if you can *hear* the jumps between the known neighbours at the tail — ten to nineteen, nineteen to thirty-five, thirty-five to sixty — you are already one step from the shortcut.
+
+## 3. One-line trigger form
+
+**Terms: 5, ?, 10, 19, 35, 60. Gaps at the tail: 10→19 = 9, 19→35 = 16, 35→60 = 25.**
+
+That single check — *what do the gaps between known neighbours look like?* — is the trigger for this entire question family.
+
+**Your first ten seconds as a student (before any solving):** eyes go to the *gaps*, not the terms, and start from the *tail*. The last three gaps are 9, 16, 25 — consecutive squares (3², 4², 5²) read backwards. That one glance decides the whole question: the gaps must be 1, 4, 9, 16, 25 in order, so the missing term is 5 + 1 = 6 (and 6 + 4 = 10 checks the other side). The options here (6, 7, 8, 9) are too close for any approximation — only the exact gap pattern separates them, and it costs about twenty seconds. The rule for every series MCQ: **write the gaps first, classify the gap sequence, then compute** — never guess the next term from the terms' faces.
+
+**Type name (name it in your head — the name triggers recall): "Square-step series."** Cue: the gaps themselves are 1², 2², 3², 4², 5². Spot consecutive squares (or cubes, or primes) in the gaps and the type is named before any term is computed.
+
+**Tail-first, head-last:** work out the gaps you *can* see (both terms known) before touching anything around '?'. The pattern announces itself in the visible gaps; the missing term is then forced from both sides. (Left-to-right term-staring, starting at 5 and the '?', is the beginner's path.)
+
+---
+
+## 4. Solutions — student-first: cheapest sufficient computation, then escalate only on collision
+
+### Method A — Gap table from the tail (fastest; learn this one)
+
+Write only the gaps between known neighbours, starting at the tail:
+
+- 35 → 60: **25**; 19 → 35: **16**; 10 → 19: **9**.
+- 25, 16, 9 are squares read backwards: 5², 4², 3². So the full gap sequence is **1, 4, 9, 16, 25** (1², 2², 3², 4², 5²).
+- The two gaps around '?' are therefore 1 then 4: '?' = 5 + 1 = **6**, and the check 6 + 4 = 10 ✓ closes the loop.
+
+Only option **D (6)** fits. **Mark it and move on (~20 seconds).**
+
+### Method B — Gaps of gaps (second differences)
+
+If the tail gaps are not instant squares, take gaps *of* the gaps: 9, 16, 25 → differences 7, 9 → next difference down the line would be 5, then 3 — giving earlier gaps 4 (= 9 − 5) and 1 (= 4 − 3). Same answer, one step more work. Use this when the gap sequence is arithmetic (constant second difference) rather than squares — Variant 2 is exactly that case.
+
+### Method C — Option testing (always works, slower)
+
+Plug each option into '?' and compute *both* neighbouring gaps: 8 gives gaps 3, 2 (sequence 3, 2, 9, 16, 25 — no pattern); 7 gives 2, 3 (no pattern); 9 gives 4, 1 (reversed pair — breaks the rising order); 6 gives 1, 4 (completes 1, 4, 9, 16, 25 ✓). Only D survives. Slower than Method A, but it is the guaranteed fallback whenever the pattern does not announce itself in ten seconds — never guess while a check remains unused.
+
+### Method D — Sum-of-gaps check (use honestly: it cannot decide this seed)
+
+Total rise 5 → 60 is 55. Known gaps sum to 9 + 16 + 25 = 50, leaving 5 for the two gaps around '?'. But *every* option splits that 5 somehow (6 → 1+4, 7 → 2+3, 8 → 3+2, 9 → 4+1) — the sum check narrows nothing here. Its lesson is general: **a sum check validates the total, never the split**; the split must come from the gap *pattern* (Method A). Knowing which checks cannot work is worth as much as knowing which can.
+
+### Method E — Multiplication check (rule it out, then drop it)
+
+Ratios: 10/6, 19/10, 35/19, 60/35 — no constant multiplier, and with '?' unknown near the head there is no clean ×k + c either. Two seconds spent ruling multiplication out protects you from forcing it. Protocol order is always: **gaps first, multiplication second** — most UG series live in the gaps.
+
+### Method F — Alphabet-position method (the letter cousin of this family)
+
+Letter series are number series in costume. Convert every letter to its position (A = 1 … Z = 26), then take gaps exactly as in Method A, wrapping past Z back to A. Example (Variant 10): M F J → positions 13, 6, 10 per column down the clusters: 13, 10, 7, 4, **1** — each column falls by 3, wrapping Z → W → T. Same gap table, same tail-first habit.
+
+### Method G — Backward reconstruction (when '?' is first or last)
+
+If '?' is the first term, classify the visible gaps, extend the gap sequence one step backwards, and subtract. If '?' is last, extend one step forwards. Variant 9 drills the first-term case: visible gaps 9, 16, 25 → the gap before 9 is 4 → '?' = 8 − 4 = 4.
+
+### Method H — Alternating gaps (two interleaved patterns)
+
+If the gap sequence oscillates (e.g. 8, 11, 8, 11 … or 31, 62, 31, 62 …), stop trying to force one pattern: split the gaps into two interleaved sequences (odd-position gaps, even-position gaps) and extend each. Appendix Q.B2 and Q.B13 are this type. The tell: gaps-of-gaps alternate instead of settling.
+
+## 4A. More ways to solve (at a glance) + rough-work layout
+
+| Way | One-line version |
+|---|---|
+| **Exam-room way** (Method A) | Tail gaps 25, 16, 9 = squares backwards → gaps 1, 4, 9, 16, 25 → '?' = 5 + 1 = 6, check 6 + 4 = 10. |
+| **Option testing** (Method C) | Plug in each option, compute both neighbouring gaps, keep the only split inside a clean gap sequence. |
+| **Second differences** (Method B) | Gaps 9, 16, 25 → gap-gaps 7, 9 → earlier gap-gaps 5, 3 → gaps 4, 1 → '?' = 6. |
+
+**Rough-work layout — the 20-second path:**
+
+```text
+10→19=9 ; 19→35=16 ; 35→60=25
+9,16,25 = 3²,4²,5²  →  gaps 1,4,9,16,25
+?=5+1=6 ✓ (6+4=10 ✓)
+D (circled)
+```
+
+In the exam hall, copy the layout first — the pattern follows from the layout. Write only gap numbers and one-line labels, stacked tight; the explanations above teach why each line is written.
+
+## 5. Trap map
+
+| Trap | What goes wrong | Guard |
+|---|---|---|
+| Term-staring | Reading 5, ?, 10, 19, 35, 60 as faces and hunting for a property of the terms themselves | Gaps first, tail first — the pattern lives between terms, not in them |
+| Constant-gap assumption | Assuming one fixed difference (arithmetic series) because the first visible gap is 9 | Classify the *whole* visible gap sequence before computing anything |
+| One-sided check | Computing '?' = 5 + 1 = 6 from the left and never verifying 6 + 4 = 10 | Every '?' has two neighbours (or a tail) — verify BOTH sides, always |
+| Square/cube confusion | Reading gaps 1, 8, 27, 64 as squares | 1, 4, 9, 16, 25 are squares; 1, 8, 27, 64, 125 are cubes — name the family out loud |
+| Sum-check overconfidence | Believing "gaps sum to 55" selects the option | The sum validates the total only; the split around '?' needs the gap pattern (Method D) |
+| Forced multiplication | Fitting × patterns to a gap-pattern series and burning a minute | Two-second ratio ruling (Method E), then gaps — gaps first, always |
+| Letter wrap missed | In D W A − 3, writing a letter before A instead of wrapping to X | Positions mod 26: below 1, add 26 (Variant 10) |
+| Close-options panic | Options 6, 7, 8, 9 differ by 1 — guessing feels tempting | Close options are precisely where the exact gap table pays; it is never harder, only more exact |
+
+## 6. Pattern card
+
+> **Write the gaps first. Classify the gap sequence. Then compute — and verify both sides of '?'.**
+> Gap families, in the order to test them:
+> - **Constant gap:** 5, 5, 5 … (plain arithmetic series, Variant 3)
+> - **Arithmetic gaps:** gap-gaps constant — 3, 6, 9, 12, 15 or 6, 12, 18, 24, 30 (Variants 2, appendix Q.B1/Q.B9)
+> - **Square gaps:** 1, 4, 9, 16, 25 (the seed; appendix Q.B12) · negative squares descending: −25, −16, −9, −4, −1 (Q.B5)
+> - **Cube gaps:** 1, 8, 27, 64, 125 (Variant 6, appendix Q.B6)
+> - **Prime gaps:** 2, 3, 5, 7, 11 (Variant 7)
+> - **Doubling/halving gaps:** 6, 12, 24, 48, 96 (Q.B3) · term-wise ×3, ÷2 (Q.B8, Q.B15)
+> - **Alternating gaps:** 8, 11, 8, 11 (Q.B2) · 31, 62, 31, 62 (Q.B13) — split into two interleaved sequences
+> - **×k ± c terms:** 3, 7, 15, 31 (×2 + 1, Variant 5) · ×3 − 1 (Q.B4) — test only after gaps fail
+> - **Decreasing series:** gaps negative, often arithmetic (−45, −40, −35 … Q.B11; odd magnitudes falling Q.B7/Q.B10) — same table, signed gaps
+>
+> **Extensions (same gap method, other costumes):**
+> - Terms themselves are squares/cubes: 1, 4, 9, 16, 25, 36 (Variant 4) — gaps 3, 5, 7, 9, 11 give it away.
+> - Alphabetical series: letters → positions (A = 1 … Z = 26), then identical gap method with wrap-around (Variant 10).
+> - Letter-number clusters: run the gap method per column independently — letters by position, number by value (Variant 11: letters −1 per column, numbers −5).
+> - Alternating operations on terms (×2, −2, ×2, −2 … Variant 8): read the operation sequence, not just gaps.
+
+---
+
+## 6A. Always-correct protocol
+
+**Protocol for any series question (number, letter, or mixed):**
+
+1. **Write the gaps between known neighbours first** — tail first, both sides of '?' included (two to ten seconds, non-negotiable).
+2. **Classify the gap sequence:** constant → arithmetic gaps → squares → cubes → primes → doubling → alternating. Name the family in your head ("square-step") before computing.
+3. **Extend the gap sequence across '?'** (forwards, backwards, or both) and compute the missing term.
+4. **Verify both sides of '?'** — the term must satisfy the gap before it *and* the gap after it. A one-sided answer is a guess.
+5. **Letters → positions first** (A = 1 … Z = 26, wrap at Z/A), then steps 1–4 per column for clusters.
+6. **Pattern still unclear → option testing** (Method C): plug each option in, compute both neighbouring gaps, keep the only split inside a clean sequence. Never guess while a check remains unused.
+
+## 7. Family ladder — unaided variants (answers folded)
+
+Each variant below is in exact exam form — stem with four options, like the real paper. Solve one by one unaided, then open the folded solution. Stop the ladder once you pass Variant 2 cleanly within time (per the mastery gate); return to the rest later if this family reappears.
+
+**V1 — Same pattern, '?' at the end.** What should come in place of '?' in the given series? 3 4 8 17 33 ?
+
+A. 56
+B. 58
+C. 59
+D. 61
+
+<details><summary>Answer</summary>**B — 58.** Gaps 1, 4, 9, 16 are squares (1², 2², 3², 4²) — the next gap is 5² = 25, so 33 + 25 = 58.</details>
+
+**V2 — New numbers, arithmetic gaps (the gate variant).** What should come in place of '?' in the given series? 67 70 ? 85 97 112
+
+A. 76
+B. 78
+C. 80
+D. 82
+
+<details><summary>Answer</summary>**A — 76.** Tail gaps: 85→97 = 12, 97→112 = 15 — gaps rise by 3 each time, so the full gap sequence is 3, 6, 9, 12, 15. '?' = 70 + 6 = 76, and 76 + 9 = 85 ✓.</details>
+
+**V3 — Constant gap.** What should come in place of '?' in the given series? 14 19 24 29 ?
+
+A. 32
+B. 35
+C. 33
+D. 34
+
+<details><summary>Answer</summary>**D — 34.** Every gap is 5, so '?' = 29 + 5 = 34. (The trap is overthinking: check the gaps are constant before classifying anything fancier.)</details>
+
+**V4 — Terms are squares.** What should come in place of '?' in the given series? 1 4 9 16 25 ?
+
+A. 30
+B. 32
+C. 36
+D. 49
+
+<details><summary>Answer</summary>**C — 36.** The terms are 1², 2², 3², 4², 5² — the next is 6² = 36. (Gaps 3, 5, 7, 9, 11 confirm it the gap way too.)</details>
+
+**V5 — ×2 + 1 terms (doubling gaps).** What should come in place of '?' in the given series? 3 7 15 31 ?
+
+A. 61
+B. 63
+C. 65
+D. 62
+
+<details><summary>Answer</summary>**B — 63.** Each term is ×2 + 1 (3→7→15→31→63); equivalently the gaps double: 4, 8, 16, 32, so 31 + 32 = 63.</details>
+
+**V6 — Cube gaps.** What should come in place of '?' in the given series? 2 3 11 38 ?
+
+A. 100
+B. 101
+C. 105
+D. 102
+
+<details><summary>Answer</summary>**D — 102.** Gaps are 1, 8, 27, 64 (cubes) — next gap 64: 38 + 64 = 102.</details>
+
+**V7 — Prime gaps.** What should come in place of '?' in the given series? 5 7 10 15 22 ?
+
+A. 33
+B. 31
+C. 32
+D. 36
+
+<details><summary>Answer</summary>**A — 33.** Gaps are the primes 2, 3, 5, 7, 11 — next gap 11: 22 + 11 = 33.</details>
+
+**V8 — Alternating operations.** What should come in place of '?' in the given series? 6 12 10 20 18 ?
+
+A. 34
+B. 35
+C. 36
+D. 38
+
+<details><summary>Answer</summary>**C — 36.** Operations alternate ×2, −2: 6×2=12, −2=10, ×2=20, −2=18, ×2=36.</details>
+
+**V9 — '?' at the start (backward reconstruction).** What should come in place of '?' in the given series? ? 8 17 33 58
+
+A. 3
+B. 4
+C. 5
+D. 6
+
+<details><summary>Answer</summary>**B — 4.** Visible gaps 9, 16, 25 are squares 3², 4², 5², so the gap before 9 is 2² = 4: '?' = 8 − 4 = 4, and 4 + 4 = 8 ✓.</details>
+
+**V10 — Alphabetical series with wrap-around.** What should come in place of '?' in the given series based on the English alphabetical order? MFJ JCG GZD DWA ?
+
+A. ATZ
+B. AKR
+C. ASY
+D. ATX
+
+<details><summary>Answer</summary>**D — ATX.** Per column, letters fall by 3 (wrapping past A to Z): col 1: M→J→G→D→A; col 2: F→C→Z→W→T; col 3: J→G→D→A→X. Hence ATX.</details>
+
+**V11 — Letter-number clusters (per-column gaps).** Which letter-number cluster will replace '?' in the given series? GDH 66 FCG 61 EBF 56 DAE 51 ?
+
+A. CKT 45
+B. CAC 46
+C. CZD 46
+D. CYC 45
+
+<details><summary>Answer</summary>**C — CZD 46.** Each letter column falls by 1 (D→C→B→A→Z in column 2, wrapping) giving C, Z, D; the numbers fall by 5: 66, 61, 56, 51, 46.</details>
+
+**V12 — Decreasing series, odd gaps.** What should come in place of '?' in the given series? 200 185 172 161 152 ?
+
+A. 145
+B. 143
+C. 147
+D. 150
+
+<details><summary>Answer</summary>**A — 145.** Gaps are −15, −13, −11, −9, −7 (subtract odd numbers, falling by 2 each time): 152 − 7 = 145.</details>
+
+## 8. Thirty-second spoken drill (for commute revision)
+
+> "Gaps first, tail first. Ten to nineteen is nine, nineteen to thirty-five is sixteen, thirty-five to sixty is twenty-five — squares, three squared, four squared, five squared, read backwards. So the full gaps are one, four, nine, sixteen, twenty-five. The missing number is five plus one: six — and six plus four makes ten, checked. Then the protocol: gaps between known neighbours, classify the gap sequence, extend across the question mark, verify both sides. Letters become positions, one to twenty-six, wrapping past Z to A, and the same gap method runs per column."
+
+## 9. Mastery gate checklist
+
+- [ ] Seed solved unaided in under 90 seconds (target ~20 seconds via tail gaps; state *why* the sum-of-gaps check alone could not decide)
+- [ ] Trigger stated in one line: "gaps between known neighbours first — classify, extend, verify both sides"
+- [ ] Variant 2 solved unaided; Variants 3–7 attempted
+- [ ] Gap families named: constant, arithmetic (+k), squares, cubes, primes, doubling, alternating, ×k ± c
+- [ ] Timed sprint: 10 shuffled series from the appendix below, gap-table only, under ~30 seconds each (understanding in class ≠ recall in the hall — only timed repetition makes it automatic)
+- [ ] Reported in the format: `Reasoning — option; time; confidence (0–10)`
+
+**Next in rotation:** General Awareness seed (G2 Polity), then back to Mathematics M2. Say "next" when ready, or issue the attempt report for this one first.
+
+---
+
+## 10. Sources — paper data studied for this sheet
+
+This sheet is built entirely from your own converted CEN 07/2025 UG papers (no external teaching claims are made):
+
+1. Set 1 hand-audited file (seed = Reasoning Q24; gate variant = Reasoning Q19; Variants 10–11 = Reasoning Q12/Q14): [papers/SET-01-ENGLISH.md](../papers/SET-01-ENGLISH.md)
+2. Full 32-set conversion, all 3,200 questions (64 flag-free number-series missing-term candidates extracted; the 15 cleanest Undergraduate-level ones form the appendix): [papers/2025-EN/_questions.jsonl](../papers/2025-EN/_questions.jsonl)
+3. Topic priority and indicative ranges for R1 (5–7 questions per paper; classified mean 5.3): [SYLLABUS.md](../SYLLABUS.md), Section 5.1
+
+Every ladder and appendix pattern above was verified programmatically against the keyed answers in the conversion (gaps recomputed from the printed options). Printed-key errors documented elsewhere in this repository (Set 1 GA Q5/Q20) do not affect any question used here.
+
+## 11. Appendix — authentic PYQ bank for this family
+
+The missing-term number-series question appeared in **every one of the 32** CEN 07/2025 UG sets (64 flag-free candidates in the conversion — about 2 per set, inside the R1 range of 5–7 once alphabetical and counting series are added). The seed above is Set 1 Q24; the 15 cleanest Undergraduate-level siblings follow, renumbered, with source shown after each number (same layout as a PYQ bank page). Attempt each by the gap table first; each folded answer names its gap family in one line.
+
+### Q.B1 (RRB NTPC Undergrad 7May2026)
+
+**20 ? 38 56 80 110**
+
+A. 32
+B. 24
+C. 26
+D. 22
+
+<details><summary>Answer</summary>**C — 26.** Gaps 6, 12, 18, 24, 30 (multiples of 6, rising by 6): '?' = 20 + 6 = 26, check 26 + 12 = 38 ✓.</details>
+
+### Q.B2 (RRB NTPC Undergrad 7May2026)
+
+**26 34 45 53 64 72 ?**
+
+A. 86
+B. 83
+C. 88
+D. 81
+
+<details><summary>Answer</summary>**B — 83.** Gaps alternate 8, 11, 8, 11, 8, 11: '?' = 72 + 11 = 83.</details>
+
+### Q.B3 (RRB NTPC Undergrad 7May2026)
+
+**13 19 31 55 103 ?**
+
+A. 199
+B. 203
+C. 190
+D. 195
+
+<details><summary>Answer</summary>**A — 199.** Gaps double each time: 6, 12, 24, 48, 96 → '?' = 103 + 96 = 199.</details>
+
+### Q.B4 (RRB NTPC Undergrad 7May2026)
+
+**5 14 41 122 ? 1094**
+
+A. 365
+B. 381
+C. 361
+D. 368
+
+<details><summary>Answer</summary>**A — 365.** Each term is ×3 − 1 (5→14→41→122→365→1094); gaps 9, 27, 81, 243, 729 confirm it.</details>
+
+### Q.B5 (RRB NTPC Undergrad 8May2026)
+
+**65 ? 24 15 11 10**
+
+A. 38
+B. 42
+C. 40
+D. 44
+
+<details><summary>Answer</summary>**C — 40.** Gaps are negative squares descending: −25, −16, −9, −4, −1. '?' = 65 − 25 = 40, check 40 − 16 = 24 ✓.</details>
+
+### Q.B6 (RRB NTPC Undergrad 9May2026)
+
+**90 91 ? 126 190 315**
+
+A. 101
+B. 91
+C. 111
+D. 99
+
+<details><summary>Answer</summary>**D — 99.** Gaps are cubes 1, 8, 27, 64, 125: '?' = 91 + 8 = 99, check 99 + 27 = 126 ✓.</details>
+
+### Q.B7 (RRB NTPC Undergrad 9May2026)
+
+**217 190 165 142 121 102 ?**
+
+A. 85
+B. 92
+C. 87
+D. 90
+
+<details><summary>Answer</summary>**A — 85.** Gaps −27, −25, −23, −21, −19, −17 (subtract odd numbers, magnitudes falling by 2): '?' = 102 − 17 = 85.</details>
+
+### Q.B8 (RRB NTPC Undergrad 13Jun2026)
+
+**352 ? 88 44 22 11**
+
+A. 176
+B. 164
+C. 178
+D. 160
+
+<details><summary>Answer</summary>**A — 176.** Each term halves (÷2): 352→176→88→44→22→11.</details>
+
+### Q.B9 (RRB NTPC Undergrad 13Jun2026)
+
+**156 180 228 300 ? 516**
+
+A. 376
+B. 402
+C. 396
+D. 382
+
+<details><summary>Answer</summary>**C — 396.** Gaps 24, 48, 72, 96, 120 (multiples of 24): '?' = 300 + 96 = 396, check 396 + 120 = 516 ✓.</details>
+
+### Q.B10 (RRB NTPC Undergrad 14Jun2026)
+
+**17 40 61 80 97 112 ?**
+
+A. 125
+B. 130
+C. 127
+D. 122
+
+<details><summary>Answer</summary>**A — 125.** Gaps 23, 21, 19, 17, 15, 13 (odd numbers falling by 2): '?' = 112 + 13 = 125.</details>
+
+### Q.B11 (RRB NTPC Undergrad 15Jun2026)
+
+**486 441 401 366 336 ?**
+
+A. 313
+B. 310
+C. 312
+D. 311
+
+<details><summary>Answer</summary>**D — 311.** Gaps −45, −40, −35, −30, −25 (subtract 45, then 5 less each time): '?' = 336 − 25 = 311.</details>
+
+### Q.B12 (RRB NTPC Undergrad 16Jun2026)
+
+**56 57 ? 70 86 111**
+
+A. 64
+B. 61
+C. 63
+D. 62
+
+<details><summary>Answer</summary>**B — 61.** Gaps 1, 4, 9, 16, 25 (squares — the seed's exact pattern): '?' = 57 + 4 = 61, check 61 + 9 = 70 ✓.</details>
+
+### Q.B13 (RRB NTPC Undergrad 17Jun2026)
+
+**118 149 211 242 304 335 ?**
+
+A. 387
+B. 427
+C. 397
+D. 407
+
+<details><summary>Answer</summary>**C — 397.** Gaps alternate 31, 62, 31, 62, 31, 62: '?' = 335 + 62 = 397.</details>
+
+### Q.B14 (RRB NTPC Undergrad 18Jun2026)
+
+**280 225 175 130 90 55 ?**
+
+A. 34
+B. 31
+C. 25
+D. 28
+
+<details><summary>Answer</summary>**C — 25.** Gaps −55, −50, −45, −40, −35, −30 (subtract 55, then 5 less each time): '?' = 55 − 30 = 25.</details>
+
+### Q.B15 (RRB NTPC Undergrad 19Jun2026)
+
+**4 12 36 108 ? 972**
+
+A. 323
+B. 324
+C. 322
+D. 321
+
+<details><summary>Answer</summary>**B — 324.** Each term ×3: 4→12→36→108→324→972.</details>
