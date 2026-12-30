@@ -26,6 +26,14 @@ Speed tools for this whole series family — memorise before attempting variants
 - **Blank-page rule:** close this sheet and write the toolkit from memory — squares 1–30, cubes, primes to 100, alphabet anchors. Every stuck point is a visible gap to fix. Re-reading creates a fluency illusion — recognition is not retrieval.
 - **Gap-first rule:** never stare at the terms themselves. The gaps between neighbouring terms almost always carry the pattern in this family.
 
+![Squares 1 to 20, cubes 1 to 12 and primes to 100 tables](assets/figures/toolkit-tables.png)
+
+*Figure: the memorise-first tables - squares to 20, cubes to 12, primes to 100.*
+
+![Unit digits of squares and cubes for n equals 0 to 9](assets/figures/last-digit-fingerprints.png)
+
+*Figure: unit-digit fingerprints - square endings 0,1,4,9,6,5,6,9,4,1 and cube endings with the 3-to-7 and 2-to-8 swaps.*
+
 ## 1. Exam form
 
 **What should come in place of '?' in the given series? 5 ? 10 19 35 60**
@@ -75,6 +83,10 @@ Before any computation, glance at the *end* of the series and name its nature. U
 
 **Identification first, computation second** is the whole game: the glance above costs five seconds and chooses the method before a single gap is written.
 
+![Six mini series showing how to identify the family from the tail shape](assets/figures/nature-glance.png)
+
+*Figure: the five-second nature glance - read the tail shape, name the family, then compute.*
+
 ## 4. Solutions — student-first: cheapest sufficient computation, then escalate only on collision
 
 ### Method A — Gap table from the tail (fastest; learn this one)
@@ -87,10 +99,22 @@ Write only the gaps between known neighbours, starting at the tail:
 
 Only option **D (6)** fits. **Mark it and move on (~20 seconds).**
 
+![Seed series 5 ? 10 19 35 60 with square gaps 1 4 9 16 25](assets/figures/seed-gap-table.png)
+
+*Figure: seed walkthrough - tail gaps 25, 16, 9 run backwards as squares to fill 4, 1; then verify 6 + 4 = 10.*
+
 ### Method B — Gaps of gaps (second differences)
 
 If the tail gaps are not instant squares, take gaps *of* the gaps: 9, 16, 25 → differences 7, 9 → next difference down the line would be 5, then 3 — giving earlier gaps 4 (= 9 − 5) and 1 (= 4 − 3). Same answer, one step more work. Use this when the gap sequence is arithmetic (constant second difference) rather than squares — Variant 2 is exactly that case.
 - **Forward-verification guard:** in 5, 6, 9, 15, ?, 40 the gaps are 1, 3, 6, ? and the second differences start 2, 3 — it is tempting to continue with the next prime 5 and answer 27. That answer is *wrong*: 40 − 27 = 13, and the second differences would become 2, 3, 5, 7 breaking forward. The correct continuation is consecutive numbers 2, 3, 4, 5, giving gaps 1, 3, 6, 10, 15 and '?' = 25 (Variant 19 drills this). **A pattern fitted only on the left of '?' is unfinished — it must also produce the terms after '?'.**
+
+![Six gap-family panels: arithmetic, square, prime, doubling, halving, constant](assets/figures/gap-families.png)
+
+*Figure: six gap families at a glance - arithmetic gaps (gate Variant 2), square (Variant 1), prime, doubling, halving (Variant 18), constant.*
+
+![Correct continuation 25 versus prime trap 26 44 for series 5 6 9 15 ? 40](assets/figures/forward-verification.png)
+
+*Figure: forward-verification - prime second-differences predict 26, 44 and miss the given 40; consecutive 2, 3, 4, 5 give 25 and land on it.*
 
 ### Method C — Option testing (always works, slower)
 
@@ -108,6 +132,14 @@ Ratios: 10/6, 19/10, 35/19, 60/35 — no constant multiplier, and with '?' unkno
 
 Letter series are number series in costume. Convert every letter to its position (A = 1 … Z = 26), then take gaps exactly as in Method A, wrapping past Z back to A. Example (Variant 10): M F J → positions 13, 6, 10 per column down the clusters: 13, 10, 7, 4, **1** — each column falls by 3, wrapping Z → W → T. Same gap table, same tail-first habit.
 
+![Alphabet positions 1 to 26 and opposite letter pairs summing to 27](assets/figures/alphabet-opposites.png)
+
+*Figure: alphabet positions A=1 to Z=26 and opposite pairs summing to 27 - Variant 20 runs AZ, BY, CX, DW.*
+
+![Columns X5C U8F ? O17L L23O solved per column giving R12I](assets/figures/alpha-numeric-columns.png)
+
+*Figure: letter-number clusters - solve each column on its own track (authentic bank example AEDO 15-04-2026).*
+
 ### Method G — Backward reconstruction (when '?' is first or last)
 
 If '?' is the first term, classify the visible gaps, extend the gap sequence one step backwards, and subtract. If '?' is last, extend one step forwards. Variant 9 drills the first-term case: visible gaps 9, 16, 25 → the gap before 9 is 4 → '?' = 8 − 4 = 4.
@@ -115,6 +147,10 @@ If '?' is the first term, classify the visible gaps, extend the gap sequence one
 ### Method H — Alternating gaps (two interleaved patterns)
 
 If the gap sequence oscillates (e.g. 8, 11, 8, 11 … or 31, 62, 31, 62 … — including sign-alternating gaps +2, −5, +2, −5 … in 110, 112, 107, 109, 104 → 106), stop trying to force one pattern: split the gaps into two interleaved sequences (odd-position gaps, even-position gaps) and extend each. The tell: gaps-of-gaps alternate instead of settling.
+
+![Series 110 112 107 109 104 with alternating gaps +2 -5 giving 106](assets/figures/sign-alternating-gaps.png)
+
+*Figure: sign-alternating gaps +2, -5 split into two interleaved gap tracks, giving 106.*
 
 ### Method I — Multiplication family ×k ± c (the big-jump family)
 
@@ -125,6 +161,14 @@ When the tail jumps (each term roughly doubles or trebles), drop the gap table a
 - **Pure rising multipliers:** ×2, ×3, ×4, ×5, ×6 with nothing added (3, 6, 18, 72, 360 → 2160, Variant 23); the factorial-lookalike 1, 2, 6, 24, 120 is the same family (ratios 2, 3, 4, 5). Tell for a pure-ratio series: the gaps themselves are proportional to the terms (e.g. ×4 series gaps 9, 36, 144).
 - **×k + k^k style:** ×1+1¹, ×2+2², ×3+3³, ×4+4⁴ — a rare SSC-level costume; recognise, rarely needed at UG level.
 
+![Series 3 7 15 31 ? with repeating step x2+1 giving 63](assets/figures/multiply-tail.png)
+
+*Figure: multiply family - read the multiplier off the tail ratio (about 2), then test ×2+1 on every step.*
+
+![Series 3 6 18 72 360 ? with rising multipliers x2 to x6 giving 2160](assets/figures/multiply-rising.png)
+
+*Figure: rising multipliers ×2, ×3, ×4, ×5, ×6 - the multiplier climbs by 1 (Variant 23).*
+
 ### Method J — Direct square/cube terms (terms hug a memorised value)
 
 If a term sits *next to* a square or cube you know (145 near 144, 37 near 36, 65 near 64), the terms themselves are the pattern, with bases consecutive, odd-only, even-only, or prime-only:
@@ -134,15 +178,27 @@ If a term sits *next to* a square or cube you know (145 near 144, 37 near 36, 65
 - **Bases guard:** read the bases list itself before answering. Squares of primes (bases 2, 3, 5, 7, 11 → 4, 9, 25, 49, 121) are not consecutive squares (bases 2, 3, 4, 5, 6); choosing the plain square when the bases are prime is a named distractor. Likewise odd-only bases (1, 9, 25, 49, 81 → 121) skip every even base.
 - **Zero-start rule:** a series starting from 0 can *never* be a multiplication series (0 × k stays 0 forever) — it is always a square/cube or difference family.
 
+![Squares on consecutive, odd and prime base lists](assets/figures/bases-guard.png)
+
+*Figure: direct powers - the base list (consecutive, odd-only, prime) decides the next term.*
+
 ### Method K — Alternate split (terms zigzag, two patterns interleaved)
 
 Up-down-up-down zigzag means the series is really two series wearing one coat: apply the pattern separately to odd-position terms and even-position terms (Variant 17: odd positions 6, 18, 54 ×3; even 3, 9, ? ×3 → 27). Dual readings are common: interleaved square series + cube series, or alternating gaps (Method H). **First count the place of '?': odd place or even place decides which track produces it — picking the wrong track is the standard alternate-series error. **Contrast:** down-once then *continuously* up is NOT alternate — it is a multiplication series whose first step is halving (÷2), recognisable because the rise then accelerates.
+
+![Variant 17 series 6 3 18 9 54 ? split into two x3 lanes giving 27](assets/figures/alternate-tracks.png)
+
+*Figure: alternate split (Variant 17) - odd positions and even positions each run ×3, solved as two lanes.*
 
 ### Method L — Previous-two and factorial flags (rare, recognise only)
 
 - **Previous-two:** each term built from the two before it — sum (Fibonacci-like: 2, 3, 5, 8, 13, 21) or, rarely, product (3 × 30 = 90, 30 × 6 = 180 …). Test only if gaps and multipliers both refuse to settle. The Fibonacci tell: the gaps themselves repeat the series (3, 4, 7, 11, 18 → gaps 1, 3, 4, 7, 11).
 - **Repeating-block letter strings** (fill blanks from the smallest repeating block — "the answer is hidden in the question itself": if q is always followed by a, the blank after q is a) and **unordered odd-one-out sets** (test properties — prime/square/cube/divisibility — not steps; that is the R3 classification chapter) both occur **0 times in the 32 UG sets** (checked: no blank-string or single-letter-option series stems among 960 reasoning questions). Recognition flags only here.
 - **Factorial-near:** gaps near n! values (1, 2, 6, 24, 120, 720) ± n. SSC-level costume; at UG level, merely recognising the neighbourhood (720, 120, 24 appearing) is enough to switch method.
+
+![Series 3 4 7 11 18 29 where each term sums the previous two](assets/figures/previous-two.png)
+
+*Figure: previous-two sums - the gaps repeat the series itself (Fibonacci tell).*
 
 ### Method M — Option-elimination stack + 45-second bailout
 
@@ -153,12 +209,20 @@ When the pattern is slow to declare itself, eliminate instead of deriving:
 - **Common-divisor check:** if every visible gap is a multiple of 11 (or 5, 7…), the two gaps around '?' must be multiples too — only one option usually survives.
 - **Plug-in test** (Method C) then finishes. **45-second rule:** if no pattern has declared itself by ~45 seconds, run this stack once; still nothing, mark for return and move on — a skipped series costs less than a guessed one (−⅓).
 
+![Options 24 25 36 45 filtered by magnitude, parity and unit digit leaving 25](assets/figures/elimination-stack.png)
+
+*Figure: elimination stack (illustration on the Variant 19 numbers) - magnitude bracket, parity walk and unit-digit check leave one survivor.*
+
 ### Method N — Hide-the-tail self-test, simplest-rule tie-break, dual-method confirm
 
 Three quick guards, each seconds long:
 - **Hide-the-tail test:** cover the last known term with a finger. Build your rule from the rest, predict the covered term, uncover and compare. A rule that cannot reproduce a term you *can* see must not be trusted for '?' — especially when two readings both look plausible. (Variant 19's 27 fails exactly this kind of check, one term earlier.)
 - **Simplest rule wins:** if two rules genuinely fit, prefer the simpler one (constant difference over cubic, one operation over two) and the one whose answer actually appears in the options. Well-made questions have one defensible answer; ambiguity is the setter's error, not yours.
 - **Dual-method confirm:** if a second, independent reading lands on the same answer (e.g. terms are n²−2 *and* gaps are consecutive odd numbers), mark it immediately — agreement of two methods is the fastest full verification there is.
+
+![Series 3 7 15 31 63 with the last term covered for prediction](assets/figures/hide-the-tail.png)
+
+*Figure: hide-the-tail self-test - predict a covered term before trusting a rule.*
 
 ## 4A. More ways to solve (at a glance) + rough-work layout
 
@@ -178,6 +242,10 @@ D (circled)
 ```
 
 In the exam hall, copy the layout first — the pattern follows from the layout. Write only gap numbers and one-line labels, stacked tight; the explanations above teach why each line is written. For a stuck question only, switch to a three-column scratch log — Observation | Rule tested | Check — one row per attempt (e.g. "gaps rise by 3 | extend gap 15 | predicts last term? ✓/✗"). The log is what stops the same failed rule being retried three times.
+
+![Three-column rough work for the seed: terms, gaps, gap-of-gaps](assets/figures/rough-work-log.png)
+
+*Figure: rough-work layout - terms, gaps and gap-of-gaps in three columns, tail first.*
 
 ## 5. Trap map
 
@@ -202,6 +270,10 @@ In the exam hall, copy the layout first — the pattern follows from the layout.
 | One-sided fit | Rule fits the first three terms but breaks at the fifth — the classic distractor | Verify on EVERY term; hide-the-tail test before marking (Method N) |
 | Two rules fit | Burning minutes choosing between two plausible patterns | Simplest rule wins; pick the answer that appears in the options (Method N) |
 | Almost-fit stopping | A rule that nearly works is forced onto every term | Look for the second layer: a growing multiplier/addend under a near-fit first rule |
+
+![Variant 13 series 5 14 41 ? 365 1094 with step x3-1](assets/figures/almost-fit-tail.png)
+
+*Figure: almost-fit trap (Variant 13) - the tail ratio about 3 exposes head-only rules; ×3-1 survives every term.*
 
 ## 6. Pattern card
 
@@ -246,9 +318,17 @@ In the exam hall, copy the layout first — the pattern follows from the layout.
 7. **Letters → positions first** (A = 1 … Z = 26; anchors EJOTY, M=13, opposite pairs sum 27; wrap past Z to A), then steps 1–6 per column for clusters.
 8. **45-second bailout:** no pattern declared → run the elimination stack (Method M) once; still stuck → skip and return. Never guess while a check remains unused.
 
+![Five-step protocol flow: name, gaps, extend, verify, eliminate](assets/figures/protocol-flow.png)
+
+*Figure: the always-correct protocol in five moves.*
+
 ## 7. Family ladder — unaided variants (answers folded)
 
 Each variant below is in exact exam form — stem with four options, like the real paper. Solve one by one unaided, then open the folded solution. Stop the ladder once you pass Variant 2 cleanly within time (per the mastery gate); return to the rest later if this family reappears.
+
+![Map of the 24 variants grouped by family](assets/figures/ladder-map.png)
+
+*Figure: family ladder map - where each of the 24 unaided variants lives.*
 
 **V1 — Same pattern, '?' at the end.** What should come in place of '?' in the given series? 3 4 8 17 33 ?
 
@@ -830,3 +910,8 @@ The Notion workspace (Massive Database + Chapter Database M(BBS)) was analysed a
 ### 12.9 Material moved out of the study flow (30 December 2026)
 
 Sections 0–9 now contain only what is needed to solve, written in place. Moved below on this date: source attributions for every method (the Careerwill, Vinay Sir and Maths with Vivek one-shots; the PrepGrind, Unacademy, Pareeksha, Bugstate, Loksewa, Ritika Mam and DesperateMinds guides; the Substack study posts) — full details in section 11 Sources and sections 12.1–12.8; the PrepGrind nature weights (arithmetic progression 25%, square series 20%, geometric 15%, alternating 12%, cubes 10%, primes/mixed/position-based the rest — five families ≈82%, with difference series ≈90% of questions in the one-shot classification) — see 12.4; the Roediger & Karpicke retention figures quoted for the blank-page rule (≈80% retained after a week by self-testing vs ≈34% by re-reading) — see 12.7; and the appendix cross-pointers (Q.B1–Q.B15 tags) — the authentic bank itself remains section 10, below the study flow. Wherever a moved reference carried a worked example needed for solving (for example the forward-verification caution 5, 6, 9, 15, ?, 40 → 25), the example is written out in place in the study flow; only the attribution moved.
+
+
+### 12.10 Figures added (30 December 2026)
+
+Twenty diagrams were generated from this sheet's own numbers and checked term by term before insertion (seed, gate Variant 2, Variants 1, 13, 17, 18, 20 and 23, and the AEDO bank siblings from 12.8); the few crafted teaching illustrations (prime-gap and doubling-gap panels, the elimination demo) are labelled 'illustration' inside the image. Files live in assets/figures/: toolkit tables and unit-digit fingerprints in section 0; nature glance in 3A; seed, gap-family, forward-verification, alphabet, multiply, bases, alternate-track, previous-two, elimination and hide-the-tail diagrams inside their Methods in section 4; rough-work log in 4A; almost-fit tail check in section 5; protocol flow in 6A; ladder map at the head of section 7. Every number printed in a figure was recomputed from its series before saving.
