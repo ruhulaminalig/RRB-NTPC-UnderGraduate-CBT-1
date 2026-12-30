@@ -671,7 +671,7 @@ D. Union Home Minister
 
 ### 12.3 Audio prompt for this sheet
 
-- File: `ROUND-03-GK/ROUND-03-GK-NOTEBOOKLM-AUDIO-PROMPT.md` — box 4,952 characters (see its own file). Coverage-first design: hard rules (no source/exam/date/score/heading mention; no part announcements; no pointing at shown material; all numbers and operations spoken in words; no answer choices or option letters read aloud; every step recomputed aloud) plus mandated coverage of the toolkit anchors, methods A–M, variant families + sprint + traps, and the 24-question appendix bank; the longest audio possible; presentation left to the tool.
+- File: `ROUND-03-GK/ROUND-03-GK-NOTEBOOKLM-AUDIO-PROMPT.md` — box 4,984 characters (see its own file). Journey-guided coverage design, inspired by the user's Geography mental-map audio prompt (frame first, walk in number order, define at first use, trap-first corrections echoed, per-district recall tours, final consolidation re-walk; exact numbers in words kept per the hard rules): hard rules (no source/exam/date/score/heading mention; no part announcements; no pointing at shown material; all numbers and operations spoken in words; no answer choices or option letters read aloud; every step recomputed aloud) plus mandated coverage of the toolkit anchors, methods A–M, variant families + sprint + traps, and the 24-question appendix bank; the longest audio possible; presentation left to the tool.
 
 ### 12.4 Build notes
 
