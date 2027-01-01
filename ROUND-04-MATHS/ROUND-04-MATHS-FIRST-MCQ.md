@@ -24,7 +24,7 @@ Method 2: Assume the number is $100$: the two values are $40$ and $25$, gap $15$
 
 Method 3: Fractions: $\frac25-\frac14=\frac3{20}$; $\frac3{20}$ of the number equals $36$, so number $=36\times\frac{20}{3}=240$.
 
-Method 4: Option test: for $240$, $40$% is $96$ and $25$% is $60$, difference $36$ ✓; $280$ would give difference $15$% of $280=42$, so only $240$ fits.
+Method 4: Back-solving from options: test $280$: gap $15$% of $280=42\neq36$ ✗ too high, so number $<280$; test $260$: gap $39\neq36$ ✗ still high, so number $<260$; test $240$: gap $15$% of $240=36$ ✓.
 
 </details>
 
@@ -50,7 +50,7 @@ Method 2: Assume the old price is $100$; scaling by $220/200=1.1$ gives new pric
 
 Method 3: The increase as a fraction of the old price is $\frac{20}{200}=\frac1{10}$, and $\frac1{10}\times100=10$%.
 
-Method 4: Option test: $10$% of $200$ is $20$, and $200+20=220$ ✓; $8$% would give only $216$.
+Method 4: Back-solving from options: test $8$%: increase $8$% of $200=16$ gives $216\neq220$ ✗ too low, so percent $>8$% (eliminates $5$% also); test $12$%: $24$ gives $224\neq220$ ✗ too high; test $10$%: $20$ gives $220$ ✓.
 
 </details>
 
@@ -100,7 +100,7 @@ Method 2: Chunks: $25$% of $960$ is $240$, plus $12.5$% ( $=1/8$) of $960$ is $1
 
 Method 3: Base-100 scale: $37.5$% means $37.5$ per $100$; scale factor $960/100=9.6$, so value $=37.5\times9.6=360$.
 
-Method 4: Plug back: $360/960$ simplifies (divide by $120$) to $3/8=37.5$% ✓.
+Method 4: Option elimination by divisibility and bound: $37.5$% $=\frac38$, so the value must be a multiple of $960/8=120$ — eliminates $320$ and $400$; and $37.5$% $<50$%, while $50$% of $960=480$, so value $<480$ — eliminates $480$; only $360$ remains ✓.
 
 </details>
 
@@ -124,7 +124,7 @@ Method 2: Fraction: $16$% $=\frac4{25}$, so maximum $=512\times\frac{25}{4}=3200
 
 Method 3: Deviation from pass marks: maximum $=512\div16\times100=3200$; friend is $672-512=160$ above pass, $160/3200=5$%, so $16$% $+5$% $=21$%.
 
-Method 4: Plug back: $21$% of $3200$ is $672$ ✓, and $16$% of $3200$ is $512=448+64$ ✓.
+Method 4: Back-solving from options: maximum is $3200$ (from $512=16$%); test friend $19$%: $19$% of $3200=608\neq672$ ✗ too low; test $22$%: $704\neq672$ ✗ too high; test $21$%: $672$ ✓.
 
 </details>
 
@@ -222,7 +222,7 @@ Method 2: First-year anchor: let first-year price be $x$; second year $0.80x$, t
 
 Method 3: Third-year ratio: third year $=\frac65$ of second year, so the difference $1920$ is $\frac15$ of the second-year price $9600$; first-year price $=9600/0.8=12000$, $40$% of it $4800$.
 
-Method 4: Option test: $4800$ as $40$% means first-year price $12000$, start $10000$; chain $12000\to9600\to11520$ has difference $1920$ ✓.
+Method 4: Back-solving from options: test $3600$ as $40$% of the first-year price: first-year $9000$, start $7500$, chain $9000\to7200\to8640$ gives difference $1440\neq1920$ ✗ too low, so prices are higher (eliminates $2400$ and $3200$ too); test $4800$: first-year $12000$, chain difference $1920$ ✓.
 
 </details>
 
@@ -246,7 +246,7 @@ Method 2: Apply $20$% twice (successive formula): $20+20+\frac{20\times20}{100}=
 
 Method 3: Assume radius $100$: area proportional to $10000$; radius $120$ gives $14400$, rise $4400$ on $10000=44$%.
 
-Method 4: Option test: the factor must be $1.20^2=1.44$; $44$% gives factor $1.44$ ✓, while $40$% would need $1.40\neq1.44$.
+Method 4: Option elimination by bound: two successive $+20$% rises must net more than $20+20=40$% (the cross term is positive) — eliminates $40$%, $22$% and $20$%; only $44$% remains ✓.
 
 </details>
 
@@ -296,7 +296,7 @@ Method 2: Assume start $100$ and run forwards: $100\to112\to100.8$, excess $0.8$
 
 Method 3: Algebra: $1.008x-x=1584$, i.e. $0.008x=1584$, so $x=198000$.
 
-Method 4: Plug back: $198000\times1.12=221760$, then $\times0.90=199584$; excess over $198000$ is $1584$ ✓.
+Method 4: Back-solving from options: test $175000$: $\times1.12\times0.90$ gives $176400$, excess $1400\neq1584$ ✗ too low, so original is higher; test $189000$: excess $1512\neq1584$ ✗ still low; test $200000$: excess $1600\neq1584$ ✗ too high; test $198000$: excess $1584$ ✓.
 
 </details>
 
@@ -322,7 +322,7 @@ Method 2: Fraction-parts: $+25$% $=\frac14$ (parts $4\to5$); to return from $5$ 
 
 Method 3: Algebra: $125\left(1-\frac{f}{100}\right)=100$ gives $1-\frac{f}{100}=\frac45$, so $f=20$%.
 
-Method 4: Plug back: $20$% of $125$ is $25$, and $125-25=100$ ✓ back to the original.
+Method 4: Back-solving from options: test $22$% cut on $125$: $125\times0.78=97.5\neq100$ ✗ cut too deep, so percent $<22$% (eliminates $30$% and $25$% too); test $20$%: $125-25=100$ ✓.
 
 </details>
 
@@ -346,7 +346,7 @@ Method 2: Hundred-method units: spending $100$ buys $100$ units at price $100$; 
 
 Method 3: Inverse proportion: consumption $\propto 1/\text{price}$, factor $=100/125=\frac45$; cut $=1-\frac45=20$%.
 
-Method 4: Plug back: $80$ units at $125$ costs $10000$, exactly the original $100\times100$ spend ✓, so consumption is down $20$%.
+Method 4: Back-solving from options: test $25$% cut: consumption $75$ units at $125$ spends $9375\neq10000$ ✗ cut too deep, so percent $<25$% (eliminates $22$% too); test $20$%: $80\times125=10000$ ✓.
 
 </details>
 
@@ -370,7 +370,7 @@ Method 2: Reciprocal factor: time multiplies by $1/0.75=\frac43$; increase $=\fr
 
 Method 3: Ratio: new speed : old speed $=75:100=3:4$, so new time : old time $=4:3$; extra time is $\frac13$ of the old $=33.33$%.
 
-Method 4: Plug back: time $\times\frac43$ with speed $\times\frac34$ leaves distance unchanged, and $\frac43-1=33.33$% ✓.
+Method 4: Back-solving from options: test $25.67$% more time: time factor $1.2567$ with speed factor $0.75$ gives $0.9425\neq1$ ✗ too small, so time percent is higher (eliminates $20.33$% too); test $30.67$%: $1.3067\times0.75=0.98\neq1$ ✗ still small; test $33.33$%: $\frac43\times\frac34=1$ ✓.
 
 </details>
 
@@ -396,7 +396,7 @@ Method 2: Increment view: income rises $25$ per $100$, expenditure rises $10$% o
 
 Method 3: Algebra in income $x$: savings go from $0.30x$ to $1.25x-0.77x=0.48x$; ratio $0.48/0.30=1.6$, increase $60$%.
 
-Method 4: Option test: $60$% rise needs savings $30\times1.6=48$ per $100$ income, matching the rebuild ✓; $40$% would need only $42$.
+Method 4: Back-solving from options: actual new savings per $100$ income are $125-77=48$; test $40$% rise: $30\times1.4=42\neq48$ ✗ too low (eliminates $30$% too); test $50$%: $45\neq48$ ✗; test $60$%: $30\times1.6=48$ ✓.
 
 </details>
 
@@ -420,7 +420,7 @@ Method 2: Change view: savings start $45000-36000=9000$; income rises $4500$, ex
 
 Method 3: Income-share scale: expenditure starts as $80$% of income; per $100$ income the new figures are income $110$, expenditure $96$, savings $14$; scale $45000/100=450$ gives $14\times450=6300$.
 
-Method 4: Option reconstruction: savings $6300$ would need expenditure $49500-6300=43200=1.20\times36000$ ✓ and income $49500=1.10\times45000$ ✓.
+Method 4: Back-solving from options: new income is $49500$; test savings $6200$: expenditure $49500-6200=43300$, which is $43300/36000\approx120.28$% of $36000\neq120$% ✗; test $6400$: expenditure $43100\approx119.72$% ✗; test $6300$: expenditure $43200=120$% of $36000$ ✓.
 
 </details>
 
@@ -444,7 +444,7 @@ Method 2: Rate algebra: savings go from $0.35S$ to $0.40\times1.10S=0.44S$; rise
 
 Method 3: Present-salary anchor: with present salary $y$, old savings $=0.35\times\frac{y}{1.1}=\frac{7y}{22}$ and new savings $=\frac{2y}{5}$; difference $\frac{9y}{110}=3150$ gives $y=38500$.
 
-Method 4: Option test: present $38500$ gives old savings $0.35\times35000=12250$ and new savings $0.44\times35000=15400$; rise $3150$ ✓.
+Method 4: Back-solving from options: test present salary $35000$: savings rise $=14000-0.35\times(35000/1.1)=2864\neq3150$ ✗ too low, so present salary is higher; test $37500$: rise $3068\neq3150$ ✗ still low; test $38500$: rise $15400-12250=3150$ ✓.
 
 </details>
 
@@ -466,7 +466,7 @@ Method 1: Gross-100 equation: with tax rate $r$%, extra tax $0.18r$ equals the $
 
 Method 2: Ratio parts: $18$% of tax $=2$% of net income, so tax : net $=2:18=1:9$; rate on gross $=\frac1{1+9}=10$%.
 
-Method 3: Option test: $10$% gives extra tax $18$% of $10=1.8$ on net $90$, exactly $2$% ✓; $8$% gives $1.44$ on $92\approx1.57$% ✗ and $12$% gives $2.16$ on $88\approx2.45$% ✗.
+Method 3: Back-solving from options: test $5$%: extra tax $18$% of $5=0.9$ on net $95$ is $\approx0.95$% of net $\neq2$% ✗ too low; test $8$%: $1.44$ on $92\approx1.57$% ✗ still low; test $10$%: $1.8$ on $90=2$% ✓.
 
 </details>
 
@@ -542,7 +542,7 @@ Method 2: Two-factor paid fraction: quantity paid fraction $\frac{1900}{2000}=0.
 
 Method 3: Effective per-kg price: at marked rate $100$/kg, paying $161.5$ for $2$ kg received is $80.75$/kg $=80.75$% of marked, so discount $=19.25$%.
 
-Method 4: Plug back: $19.25$% off a $2000$-unit value is $385$; $2000-385=1615$, the amount actually charged ✓.
+Method 4: Back-solving from options: actual charge per $2000$ value is $1900\times0.85=1615$; test $19.50$% discount: paid $80.5$% of $2000=1610\neq1615$ ✗; test $19.10$%: paid $1618\neq1615$ ✗; test $19.25$%: paid $1615$ ✓.
 
 </details>
 
@@ -566,7 +566,7 @@ Method 2: Paid fraction: $\frac{4+0.5}{5}=0.90$ of marked price is paid; $47\tim
 
 Method 3: Assume marked price $100$: total paid $=400+50=450$ for $5$, per pen $90$; scale by $47/100$ gives $42.30$.
 
-Method 4: Plug back: $42.30\times5=211.50=4\times47+23.50$ ✓.
+Method 4: Back-solving from options: actual total paid is $4\times47+23.50=211.50$; test $40.30$ per pen: $\times5=201.50\neq211.50$ ✗ too low, so per-pen price is higher (eliminates $39.30$ and $38.30$ too); test $42.30$: $\times5=211.50$ ✓.
 
 </details>
 
@@ -616,7 +616,7 @@ Method 2: Per-item stepwise money: $3000\to2700$ after $10$%, then $\to2565$ aft
 
 Method 3: Combined discount: $1-0.855=14.5$% saved; saving $=14.5$% of $75000=10875$; pay $=75000-10875=64125$.
 
-Method 4: Plug back: $64125/25=2565$ per item, and $3000\times0.90\times0.95=2565$ ✓.
+Method 4: Back-solving from options: per item must be $3000\times0.90\times0.95=2565$; test $25650$ total: per item $1026\neq2565$ ✗; test $72543$: per item $\approx2901.72\neq2565$ ✗; test $64125$: per item $2565$ ✓.
 
 </details>
 
@@ -642,7 +642,7 @@ Method 2: Assume $100$ members: age-sums are $60\times51=3060$ and $40\times55=2
 
 Method 3: Deviation from women's average $55$: men average $4$ lower and are $60$% of members: $55-4\times\frac{60}{100}=55-2.4=52.6$.
 
-Method 4: Plug back: $100\times52.6=5260=3060+2200$, the two age-sums ✓.
+Method 4: Option elimination by range: an average of $51$ and $55$ must lie between them — eliminates $59.7$ and $60.9$ above, and $50.2$ below both; only $52.6$ remains ✓.
 
 </details>
 
@@ -666,7 +666,7 @@ Method 2: In money: $15$% of $35000$ is $5250$ and $5$% of $15000$ is $750$; tot
 
 Method 3: Deviation from $5$%: the extra $10$% discount applies only to the first $70$% part, adding $7$ points: $5$% $+7$% $=12$%.
 
-Method 4: Plug back: $12$% of $50000$ is $6000=5250+750$ ✓.
+Method 4: Back-solving from options: actual split discount is $5250+750=6000$; test $13$%: $13$% of $50000=6500\neq6000$ ✗ too high; test $11$%: $5500\neq6000$ ✗ too low; test $12$%: $6000$ ✓.
 
 </details>
 
@@ -692,7 +692,7 @@ Method 2: Equal bases average the percents: $\frac{+20-10}{2}=+5$% on the total.
 
 Method 3: Algebra: each subject $x$ marks; new total $=1.20x+0.90x=2.10x$ against $2x$; rise $=0.10x/2x=5$%.
 
-Method 4: Plug back: $5$% of $200$ is $10$, exactly the net $+20-10$ marks ✓.
+Method 4: Option elimination by sign and back-solving: net marks $+20-10=+10$ on $200$ must be an increase — eliminates no-change and $5$% decrease; test $10$% increase: $10$% of $200=20\neq10$ ✗; test $5$% increase: $10$ ✓.
 
 </details>
 
@@ -714,7 +714,7 @@ Method 1: Salary $100$: let expenditure be $x$, savings $100-x$; difference $=(1
 
 Method 2: Ratio parts: let the difference be $1$ part; expenditure $=2$ parts, savings $=$ expenditure $+$ difference $=3$ parts; salary $=5$ parts, expenditure share $=\frac25=40$%.
 
-Method 3: Option test: $40$% leaves savings $60$, difference $20$, doubled $40$ ✓; $44$% leaves $56$, difference $12$, doubled $24\neq44$ ✗.
+Method 3: Back-solving from options: test $44$% expenditure: savings $56$, difference $12$, doubled $24\neq44$ ✗ too high, so percent is lower (eliminates $46$% too); test $42$%: savings $58$, difference $16$, doubled $32\neq42$ ✗; test $40$%: savings $60$, difference $20$, doubled $40$ ✓.
 
 </details>
 
@@ -738,7 +738,7 @@ Method 2: Algebra: $138\left(1-\frac{f}{100}\right)=105$ gives $1-\frac{f}{100}=
 
 Method 3: Fraction: $\frac{33}{138}=\frac{11}{46}\approx0.2391=23.91$%.
 
-Method 4: Plug back: a $23.91$% fall gives $138\times0.7609\approx105$ ✓, the required $5$% overall rise on $100$.
+Method 4: Back-solving from options: test $21.39$% fall: $138\times0.7861\approx108.48\neq105$ ✗ fall too small; test $21.93$%: $\approx107.74\neq105$ ✗; test $23.19$%: $\approx106.00\neq105$ ✗ still small; test $23.91$%: $\approx105$ ✓.
 
 </details>
 
@@ -762,7 +762,7 @@ Method 2: In fractions of the original: $1.20-1.20\times\frac{x}{100}+0.10=1$, s
 
 Method 3: Assume original $1000$: $1200$ after $+20$%, $+100$ at the end; the middle fall must be $300$ to return to $1000$, and $300/1200=25$%.
 
-Method 4: Plug back: $25$% of $120$ is $30$; $120-30+10=100$ ✓.
+Method 4: Back-solving from options: test $12.25$%: fall $12.25$% of $120=14.7$ leaves $120-14.7+10=115.3\neq100$ ✗ too high, so $x$ is larger; test $17.5$%: leaves $109\neq100$ ✗; test $22.75$%: leaves $102.7\neq100$ ✗ still high; test $25$%: leaves $100$ ✓.
 
 </details>
 
@@ -788,7 +788,7 @@ Method 2: Assume $100$ valid votes: margin is $40$; scale $1600/40=40$, so valid
 
 Method 3: Fraction: margin $=\frac25$ of valid votes; valid votes $=1600\times\frac52=4000$.
 
-Method 4: Plug back: winner $70$% of $4000=2800$, loser $30$% of $4000=1200$; difference $1600$ ✓ and total is $4000$.
+Method 4: Back-solving from options: test $3600$ valid votes: margin $40$% of $3600=1440\neq1600$ ✗ too low, so valid votes exceed $3600$ (eliminates $3200$ too); test $4000$: margin $1600$ ✓.
 
 </details>
 
@@ -812,7 +812,7 @@ Method 2: Scale the old percent to $100$: factor $100/40=2.5$; new percent becom
 
 Method 3: Ratio: $\frac{46}{40}=\frac{23}{20}=1.15$; excess over $1$ is $0.15=15$%.
 
-Method 4: Plug back: $15$% of old $40$ is $6$, and $40+6=46$ ✓.
+Method 4: Back-solving from options: test $11.5$%: rise $11.5$% of $40=4.6$ points gives $44.6\neq46$ ✗ too low; test $15$%: rise $6$ gives $46$ ✓.
 
 </details>
 
@@ -836,6 +836,6 @@ Method 2: Assume true value $100$: measured becomes $275\times100/250=110$; erro
 
 Method 3: Ratio: measured/true $=275/250=1.1$; excess over true is $0.1=10$%.
 
-Method 4: Plug back: $10$% of true $250$ is $25$, and $250+25=275$ ✓.
+Method 4: Back-solving from options: test $9.09$%: error $9.09$% of $250\approx22.7\neq25$ ✗ too low; test $10$%: error $25$ ✓.
 
 </details>
