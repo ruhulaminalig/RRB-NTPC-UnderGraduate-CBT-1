@@ -566,10 +566,11 @@ of Q9–Q13 is presented as a previous-year question.
   No question added or
   removed: every candidate new template from the fuller transcripts either
   duplicates an existing paper template or has zero UG-pool evidence (§5).
-- Q7's solution opens with a hint (plain-sum gaps disagree between the two
-  examples, so try counting from the Z end), added on user request after
-  the transcript pass. The hint is guidance only: it does not name the −6
-  adjustment or the answer route.
+- Q7 Method 1 opens with the decision cue in-line (plain-sum gaps disagree
+  between the two examples — 0 vs 6 — so count from the Z end), added on
+  user request. There is deliberately no separate hint line: in the exam
+  hall the solver commits to one method, so the cue must live inside the
+  method actually used. The cue does not name the −6 adjustment.
 - Renderer: 0 `%` characters and 0 double-dollar sequences in the paper;
   every opening math delimiter is preceded by a space (script-audited after
   writing); every authentic answer letter/value re-derived from its stem rule
