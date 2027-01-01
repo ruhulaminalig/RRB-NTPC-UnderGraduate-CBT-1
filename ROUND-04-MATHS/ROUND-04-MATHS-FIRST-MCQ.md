@@ -18,17 +18,11 @@ D. 220
 
 **A — 240.**
 
-Method 1: Subtract the percents on the same base: $40\% - 25\% = 15\%$.
+Method 1: Subtract the percents on the same base: $40\% - 25\% = 15\%$, so $\frac{15}{100} \times N = 36 \Rightarrow N = 240$.
 
-$$\frac{15}{100} \times N = 36 \Rightarrow N = 240$$
+Method 2: Fractions: $\frac{2}{5} - \frac{1}{4} = \frac{3}{20}$, so $\frac{3}{20} \times N = 36$.
 
-Method 2: Fractions: $\frac{2}{5} - \frac{1}{4} = \frac{3}{20}$.
-
-$$\frac{3}{20} \times N = 36$$
-
-Method 3: Algebra.
-
-$$\frac{40}{100}x - \frac{25}{100}x = 36$$
+Method 3: Algebra: $\frac{40}{100}x - \frac{25}{100}x = 36$.
 
 Method 4: Assume the number is $100$: the gap part is $15$. Scale factor $= 36/15 = 2.4$; number $= 100 \times 2.4 = 240$.
 
@@ -50,17 +44,11 @@ D. 192
 
 **D — 192.**
 
-Method 1: Subtract the percents on the same base: $45\% - 20\% = 25\%$.
+Method 1: Subtract the percents on the same base: $45\% - 20\% = 25\%$, so $\frac{25}{100} \times N = 48 \Rightarrow N = 192$.
 
-$$\frac{25}{100} \times N = 48 \Rightarrow N = 192$$
+Method 2: Fractions: $\frac{9}{20} - \frac{1}{5} = \frac{1}{4}$, so $\frac{1}{4} \times N = 48$.
 
-Method 2: Fractions: $\frac{9}{20} - \frac{1}{5} = \frac{1}{4}$.
-
-$$\frac{1}{4} \times N = 48$$
-
-Method 3: Algebra.
-
-$$\frac{45}{100}x - \frac{20}{100}x = 48$$
+Method 3: Algebra: $\frac{45}{100}x - \frac{20}{100}x = 48$.
 
 Method 4: Assume the number is $100$: the gap part is $25$. Scale factor $= 48/25 = 1.92$; number $= 100 \times 1.92 = 192$.
 
@@ -82,17 +70,11 @@ D. 140
 
 **B — 120.**
 
-Method 1: Subtract the percents on the same base: $45\% - 20\% = 25\%$.
+Method 1: Subtract the percents on the same base: $45\% - 20\% = 25\%$, so $\frac{25}{100} \times N = 30 \Rightarrow N = 120$.
 
-$$\frac{25}{100} \times N = 30 \Rightarrow N = 120$$
+Method 2: Fractions: $\frac{9}{20} - \frac{1}{5} = \frac{1}{4}$, so $\frac{1}{4} \times N = 30$.
 
-Method 2: Fractions: $\frac{9}{20} - \frac{1}{5} = \frac{1}{4}$.
-
-$$\frac{1}{4} \times N = 30$$
-
-Method 3: Algebra.
-
-$$\frac{45}{100}x - \frac{20}{100}x = 30$$
+Method 3: Algebra: $\frac{45}{100}x - \frac{20}{100}x = 30$.
 
 Method 4: Assume the number is $100$: the gap part is $25$. Scale factor $= 30/25 = 1.2$; number $= 100 \times 1.2 = 120$.
 
@@ -114,17 +96,11 @@ D. 280
 
 **D — 280.**
 
-Method 1: Subtract the percents on the same base: $40\% - 25\% = 15\%$.
+Method 1: Subtract the percents on the same base: $40\% - 25\% = 15\%$, so $\frac{15}{100} \times N = 42 \Rightarrow N = 280$.
 
-$$\frac{15}{100} \times N = 42 \Rightarrow N = 280$$
+Method 2: Fractions: $\frac{2}{5} - \frac{1}{4} = \frac{3}{20}$, so $\frac{3}{20} \times N = 42$.
 
-Method 2: Fractions: $\frac{2}{5} - \frac{1}{4} = \frac{3}{20}$.
-
-$$\frac{3}{20} \times N = 42$$
-
-Method 3: Algebra.
-
-$$\frac{40}{100}x - \frac{25}{100}x = 42$$
+Method 3: Algebra: $\frac{40}{100}x - \frac{25}{100}x = 42$.
 
 Method 4: Assume the number is $100$: the gap part is $15$. Scale factor $= 42/15 = 2.8$; number $= 100 \times 2.8 = 280$.
 
@@ -146,17 +122,11 @@ D. 124
 
 **A — 144.**
 
-Method 1: Subtract the percents on the same base: $45\% - 20\% = 25\%$.
+Method 1: Subtract the percents on the same base: $45\% - 20\% = 25\%$, so $\frac{25}{100} \times N = 36 \Rightarrow N = 144$.
 
-$$\frac{25}{100} \times N = 36 \Rightarrow N = 144$$
+Method 2: Fractions: $\frac{9}{20} - \frac{1}{5} = \frac{1}{4}$, so $\frac{1}{4} \times N = 36$.
 
-Method 2: Fractions: $\frac{9}{20} - \frac{1}{5} = \frac{1}{4}$.
-
-$$\frac{1}{4} \times N = 36$$
-
-Method 3: Algebra.
-
-$$\frac{45}{100}x - \frac{20}{100}x = 36$$
+Method 3: Algebra: $\frac{45}{100}x - \frac{20}{100}x = 36$.
 
 Method 4: Assume the number is $100$: the gap part is $25$. Scale factor $= 36/25 = 1.44$; number $= 100 \times 1.44 = 144$.
 
@@ -180,17 +150,11 @@ D. 10%
 
 **D — 10%.**
 
-Method 1: Percent change is always measured on the old value.
+Method 1: Percent change is always measured on the old value: $\frac{220 - 200}{200} \times 100 = 10\%$.
 
-$$\frac{220 - 200}{200} \times 100 = 10%$$
+Method 2: Ratio route: $\frac{220}{200} = 1.1$.
 
-Method 2: Ratio route.
-
-$$\frac{220}{200} = 1.1$$
-
-Method 3: Fraction route: $\frac{20}{200} = \frac{1}{10}$.
-
-$$\frac{1}{10} \times 100 = 10%$$
+Method 3: Fraction route: $\frac{20}{200} = \frac{1}{10}$, so $\frac{1}{10} \times 100 = 10\%$.
 
 Method 4: Assume the old value is $100$: the new value becomes $110$, a change of $10$ on base $100$.
 
@@ -212,17 +176,11 @@ D. 5%
 
 **C — 10%.**
 
-Method 1: Percent change is always measured on the old value.
+Method 1: Percent change is always measured on the old value: $\frac{180 - 200}{200} \times 100 = 10\%$.
 
-$$\frac{180 - 200}{200} \times 100 = 10%$$
+Method 2: Ratio route: $\frac{180}{200} = 0.9$.
 
-Method 2: Ratio route.
-
-$$\frac{180}{200} = 0.9$$
-
-Method 3: Fraction route: $\frac{20}{200} = \frac{1}{10}$.
-
-$$\frac{1}{10} \times 100 = 10%$$
+Method 3: Fraction route: $\frac{20}{200} = \frac{1}{10}$, so $\frac{1}{10} \times 100 = 10\%$.
 
 Method 4: Assume the old value is $100$: the new value becomes $90$, a change of $10$ on base $100$.
 
@@ -244,17 +202,11 @@ D. 10%
 
 **D — 10%.**
 
-Method 1: Percent change is always measured on the old value.
+Method 1: Percent change is always measured on the old value: $\frac{7200 - 8000}{8000} \times 100 = 10\%$.
 
-$$\frac{7200 - 8000}{8000} \times 100 = 10%$$
+Method 2: Ratio route: $\frac{7200}{8000} = 0.9$.
 
-Method 2: Ratio route.
-
-$$\frac{7200}{8000} = 0.9$$
-
-Method 3: Fraction route: $\frac{800}{8000} = \frac{1}{10}$.
-
-$$\frac{1}{10} \times 100 = 10%$$
+Method 3: Fraction route: $\frac{800}{8000} = \frac{1}{10}$, so $\frac{1}{10} \times 100 = 10\%$.
 
 Method 4: Assume the old value is $100$: the new value becomes $90$, a change of $10$ on base $100$.
 
@@ -276,17 +228,11 @@ D. 25%
 
 **D — 25%.**
 
-Method 1: Percent change is always measured on the old value.
+Method 1: Percent change is always measured on the old value: $\frac{500 - 400}{400} \times 100 = 25\%$.
 
-$$\frac{500 - 400}{400} \times 100 = 25%$$
+Method 2: Ratio route: $\frac{500}{400} = 1.25$.
 
-Method 2: Ratio route.
-
-$$\frac{500}{400} = 1.25$$
-
-Method 3: Fraction route: $\frac{100}{400} = \frac{1}{4}$.
-
-$$\frac{1}{4} \times 100 = 25%$$
+Method 3: Fraction route: $\frac{100}{400} = \frac{1}{4}$, so $\frac{1}{4} \times 100 = 25\%$.
 
 Method 4: Assume the old value is $100$: the new value becomes $125$, a change of $25$ on base $100$.
 
@@ -308,17 +254,11 @@ D. 20%
 
 **A — 15%.**
 
-Method 1: Percent change is always measured on the old value.
+Method 1: Percent change is always measured on the old value: $\frac{212500 - 250000}{250000} \times 100 = 15\%$.
 
-$$\frac{212500 - 250000}{250000} \times 100 = 15%$$
+Method 2: Ratio route: $\frac{212500}{250000} = 0.85$.
 
-Method 2: Ratio route.
-
-$$\frac{212500}{250000} = 0.85$$
-
-Method 3: Fraction route: $\frac{37500}{250000} = \frac{3}{20}$.
-
-$$\frac{3}{20} \times 100 = 15%$$
+Method 3: Fraction route: $\frac{37500}{250000} = \frac{3}{20}$, so $\frac{3}{20} \times 100 = 15\%$.
 
 Method 4: Assume the old value is $100$: the new value becomes $85$, a change of $15$ on base $100$.
 
@@ -340,17 +280,11 @@ D. 12.5%
 
 **B — 15%.**
 
-Method 1: Percent change is always measured on the old value.
+Method 1: Percent change is always measured on the old value: $\frac{575 - 500}{500} \times 100 = 15\%$.
 
-$$\frac{575 - 500}{500} \times 100 = 15%$$
+Method 2: Ratio route: $\frac{575}{500} = 1.15$.
 
-Method 2: Ratio route.
-
-$$\frac{575}{500} = 1.15$$
-
-Method 3: Fraction route: $\frac{75}{500} = \frac{3}{20}$.
-
-$$\frac{3}{20} \times 100 = 15%$$
+Method 3: Fraction route: $\frac{75}{500} = \frac{3}{20}$, so $\frac{3}{20} \times 100 = 15\%$.
 
 Method 4: Assume the old value is $100$: the new value becomes $115$, a change of $15$ on base $100$.
 
@@ -372,17 +306,11 @@ D. 6.4%
 
 **A — 8%.**
 
-Method 1: Percent change is always measured on the old value.
+Method 1: Percent change is always measured on the old value: $\frac{4860 - 4500}{4500} \times 100 = 8\%$.
 
-$$\frac{4860 - 4500}{4500} \times 100 = 8%$$
+Method 2: Ratio route: $\frac{4860}{4500} = 1.08$.
 
-Method 2: Ratio route.
-
-$$\frac{4860}{4500} = 1.08$$
-
-Method 3: Fraction route: $\frac{360}{4500} = \frac{2}{25}$.
-
-$$\frac{2}{25} \times 100 = 8%$$
+Method 3: Fraction route: $\frac{360}{4500} = \frac{2}{25}$, so $\frac{2}{25} \times 100 = 8\%$.
 
 Method 4: Assume the old value is $100$: the new value becomes $108$, a change of $8$ on base $100$.
 
@@ -434,7 +362,7 @@ D. 527
 
 Method 1: New price is $80\%$ of $655$.
 
-Method 2: $$655 \times \frac{80}{100} = 524$$
+Method 2: $655 \times \frac{80}{100} = 524$.
 
 Method 3: Cut $= 655/5 = 131$ (since $20\% = 1/5$); $655 - 131 = 524$.
 
@@ -460,7 +388,7 @@ D. 21%
 
 Method 1: Maximum marks first: $16\%$ of maximum $= 448 + 64 = 512$.
 
-Method 2: $$M = 512 \div \frac{16}{100} = 3200 \qquad \frac{672}{3200} \times 100 = 21\%$$
+Method 2: $M = 512 \div \frac{16}{100} = 3200$, $\frac{672}{3200} \times 100 = 21\%$.
 
 Method 3: Fraction: $16\% = 4/25$, so $M = 512 \times 25/4 = 3200$.
 
@@ -486,7 +414,7 @@ D. 70%
 
 Method 1: Maximum marks first: $46\%$ of maximum $= 448 + 81 = 529$.
 
-Method 2: $$M = 529 \div \frac{46}{100} = 1150 \qquad \frac{805}{1150} \times 100 = 70\%$$
+Method 2: $M = 529 \div \frac{46}{100} = 1150$, $\frac{805}{1150} \times 100 = 70\%$.
 
 Method 3: Fraction: $46\% = 23/50$, so $M = 529 \times 50/23 = 1150$.
 
@@ -512,7 +440,7 @@ D. 480
 
 Method 1: Fraction: $37.5\% = 3/8$.
 
-Method 2: $$960 \times \frac{3}{8} = 360$$
+Method 2: $960 \times \frac{3}{8} = 360$.
 
 Method 3: Decimal: $0.375 \times 960 = 360$.
 
@@ -538,7 +466,7 @@ D. 22
 
 Method 1: $36\%$ of $50$ equals $50\%$ of $36$.
 
-Method 2: $$50 \times \frac{36}{100} = 18$$
+Method 2: $50 \times \frac{36}{100} = 18$.
 
 Method 3: Direct: $\frac{50 \times 36}{100} = 18$.
 
@@ -564,21 +492,13 @@ D. 10.25%
 
 **D — 10.25%.**
 
-Method 1: Net-change formula (signs carried).
+Method 1: Net-change formula (signs carried): $5 + (5) + \frac{(5)(5)}{100} = 10.25\%$.
 
-$$5 + (5) + \frac{(5)(5)}{100} = 10.25\%$$
+Method 2: Stepwise on base $100$, so $100 \to 105 \to 110.25$.
 
-Method 2: Stepwise on base $100$.
+Method 3: Multipliers: $\frac{105}{100} \times \frac{105}{100} = 1.1025$.
 
-$$100 \to 105 \to 110.25$$
-
-Method 3: Multipliers.
-
-$$\frac{105}{100} \times \frac{105}{100} = 1.1025$$
-
-Method 4: Reverse check: divide the end value by both multipliers.
-
-$$110.25 \div \frac{105}{100} \div \frac{105}{100} = 100$$
+Method 4: Reverse check: divide the end value by both multipliers: $110.25 \div \frac{105}{100} \div \frac{105}{100} = 100$.
 
 Method 5: Plug back: a net change of $10.25\%$ on $100$ gives $110.25$, matching the chain.
 
@@ -598,21 +518,13 @@ D. 21%
 
 **C — 19%.**
 
-Method 1: Net-change formula (signs carried).
+Method 1: Net-change formula (signs carried): $-10 + (-10) + \frac{(-10)(-10)}{100} = -19\%$.
 
-$$-10 + (-10) + \frac{(-10)(-10)}{100} = -19\%$$
+Method 2: Stepwise on base $100$, so $100 \to 90 \to 81$.
 
-Method 2: Stepwise on base $100$.
+Method 3: Multipliers: $\frac{90}{100} \times \frac{90}{100} = 0.81$.
 
-$$100 \to 90 \to 81$$
-
-Method 3: Multipliers.
-
-$$\frac{90}{100} \times \frac{90}{100} = 0.81$$
-
-Method 4: Reverse check: divide the end value by both multipliers.
-
-$$81 \div \frac{90}{100} \div \frac{90}{100} = 100$$
+Method 4: Reverse check: divide the end value by both multipliers: $81 \div \frac{90}{100} \div \frac{90}{100} = 100$.
 
 Method 5: Plug back: a net change of $-19\%$ on $100$ gives $81$, matching the chain.
 
@@ -632,21 +544,13 @@ D. 1.32% decrease
 
 **A — 1.2% increase.**
 
-Method 1: Net-change formula (signs carried).
+Method 1: Net-change formula (signs carried): $15 + (-12) + \frac{(15)(-12)}{100} = 1.2\%$.
 
-$$15 + (-12) + \frac{(15)(-12)}{100} = 1.2\%$$
+Method 2: Stepwise on base $100$, so $100 \to 115 \to 101.2$.
 
-Method 2: Stepwise on base $100$.
+Method 3: Multipliers: $\frac{115}{100} \times \frac{88}{100} = 1.012$.
 
-$$100 \to 115 \to 101.2$$
-
-Method 3: Multipliers.
-
-$$\frac{115}{100} \times \frac{88}{100} = 1.012$$
-
-Method 4: Reverse check: divide the end value by both multipliers.
-
-$$101.2 \div \frac{115}{100} \div \frac{88}{100} = 100$$
+Method 4: Reverse check: divide the end value by both multipliers: $101.2 \div \frac{115}{100} \div \frac{88}{100} = 100$.
 
 Method 5: Plug back: a net change of $1.2\%$ on $100$ gives $101.2$, matching the chain.
 
@@ -666,25 +570,15 @@ D. ₹60,000
 
 **A — ₹58,000.**
 
-Method 1: Net-change formula (signs carried).
+Method 1: Net-change formula (signs carried): $25 + (-20) + \frac{(25)(-20)}{100} = 0\%$.
 
-$$25 + (-20) + \frac{(25)(-20)}{100} = 0\%$$
+Method 2: Stepwise on base $100$, so $100 \to 125 \to 100$.
 
-Method 2: Stepwise on base $100$.
+Method 3: Multipliers: $\frac{125}{100} \times \frac{80}{100} = 1$.
 
-$$100 \to 125 \to 100$$
+Method 4: Stepwise in money: $58000 \to 72500 \to 58000$.
 
-Method 3: Multipliers.
-
-$$\frac{125}{100} \times \frac{80}{100} = 1$$
-
-Method 4: Stepwise in money.
-
-$$58000 \to 72500 \to 58000$$
-
-Method 5: Net percent applied to the base.
-
-$$58000 \times \frac{100}{100} = 58000$$
+Method 5: Net percent applied to the base: $58000 \times \frac{100}{100} = 58000$.
 
 </details>
 
@@ -702,25 +596,15 @@ D. ₹570
 
 **A — ₹540.**
 
-Method 1: Net-change formula (signs carried).
+Method 1: Net-change formula (signs carried): $20 + (-25) + \frac{(20)(-25)}{100} = -10\%$.
 
-$$20 + (-25) + \frac{(20)(-25)}{100} = -10\%$$
+Method 2: Stepwise on base $100$, so $100 \to 120 \to 90$.
 
-Method 2: Stepwise on base $100$.
+Method 3: Multipliers: $\frac{120}{100} \times \frac{75}{100} = 0.9$.
 
-$$100 \to 120 \to 90$$
+Method 4: Stepwise in money: $600 \to 720 \to 540$.
 
-Method 3: Multipliers.
-
-$$\frac{120}{100} \times \frac{75}{100} = 0.9$$
-
-Method 4: Stepwise in money.
-
-$$600 \to 720 \to 540$$
-
-Method 5: Net percent applied to the base.
-
-$$600 \times \frac{90}{100} = 540$$
+Method 5: Net percent applied to the base: $600 \times \frac{90}{100} = 540$.
 
 </details>
 
@@ -738,25 +622,15 @@ D. ₹714
 
 **B — ₹644.**
 
-Method 1: Net-change formula (signs carried).
+Method 1: Net-change formula (signs carried): $-30 + (15) + \frac{(-30)(15)}{100} = -19.5\%$.
 
-$$-30 + (15) + \frac{(-30)(15)}{100} = -19.5\%$$
+Method 2: Stepwise on base $100$, so $100 \to 70 \to 80.5$.
 
-Method 2: Stepwise on base $100$.
+Method 3: Multipliers: $\frac{70}{100} \times \frac{115}{100} = 0.805$.
 
-$$100 \to 70 \to 80.5$$
+Method 4: Stepwise in money: $800 \to 560 \to 644$.
 
-Method 3: Multipliers.
-
-$$\frac{70}{100} \times \frac{115}{100} = 0.805$$
-
-Method 4: Stepwise in money.
-
-$$800 \to 560 \to 644$$
-
-Method 5: Net percent applied to the base.
-
-$$800 \times \frac{80.5}{100} = 644$$
+Method 5: Net percent applied to the base: $800 \times \frac{80.5}{100} = 644$.
 
 </details>
 
@@ -774,25 +648,15 @@ D. No change
 
 **B — 4% decrease.**
 
-Method 1: Net-change formula (signs carried).
+Method 1: Net-change formula (signs carried): $20 + (-20) + \frac{(20)(-20)}{100} = -4\%$.
 
-$$20 + (-20) + \frac{(20)(-20)}{100} = -4\%$$
+Method 2: Stepwise on base $100$, so $100 \to 120 \to 96$.
 
-Method 2: Stepwise on base $100$.
+Method 3: Multipliers: $\frac{120}{100} \times \frac{80}{100} = 0.96$.
 
-$$100 \to 120 \to 96$$
+Method 4: Stepwise in money: $500 \to 600 \to 480$.
 
-Method 3: Multipliers.
-
-$$\frac{120}{100} \times \frac{80}{100} = 0.96$$
-
-Method 4: Stepwise in money.
-
-$$500 \to 600 \to 480$$
-
-Method 5: Net percent applied to the base.
-
-$$500 \times \frac{96}{100} = 480$$
+Method 5: Net percent applied to the base: $500 \times \frac{96}{100} = 480$.
 
 </details>
 
@@ -810,21 +674,13 @@ D. 23.17%
 
 **D — 23.17%.**
 
-Method 1: Net-change formula (signs carried).
+Method 1: Net-change formula (signs carried): $9 + (13) + \frac{(9)(13)}{100} = 23.17\%$.
 
-$$9 + (13) + \frac{(9)(13)}{100} = 23.17\%$$
+Method 2: Stepwise on base $100$, so $100 \to 109 \to 123.17$.
 
-Method 2: Stepwise on base $100$.
+Method 3: Multipliers: $\frac{109}{100} \times \frac{113}{100} = 1.2317$.
 
-$$100 \to 109 \to 123.17$$
-
-Method 3: Multipliers.
-
-$$\frac{109}{100} \times \frac{113}{100} = 1.2317$$
-
-Method 4: Reverse check: divide the end value by both multipliers.
-
-$$123.17 \div \frac{109}{100} \div \frac{113}{100} = 100$$
+Method 4: Reverse check: divide the end value by both multipliers: $123.17 \div \frac{109}{100} \div \frac{113}{100} = 100$.
 
 Method 5: Plug back: a net change of $23.17\%$ on $100$ gives $123.17$, matching the chain.
 
@@ -846,19 +702,13 @@ D. 15%
 
 **D — 15%.**
 
-Method 1: Multiply all the factors.
+Method 1: Multiply all the factors: $\frac{125}{100} \times \frac{80}{100} \times \frac{115}{100} = 1.15$.
 
-$$\frac{125}{100} \times \frac{80}{100} \times \frac{115}{100} = 1.15$$
-
-Method 2: Stepwise on base $100$.
-
-$$100 \to 125 \to 100 \to 115$$
+Method 2: Stepwise on base $100$, so $100 \to 125 \to 100 \to 115$.
 
 Method 3: Pairwise net changes: combine then -20\%: 0; combine then 15\%: 15.
 
-Method 4: Reverse check: divide the end value by every factor.
-
-$$115 \div \frac{125}{100} \div \frac{80}{100} \div \frac{115}{100} = 100$$
+Method 4: Reverse check: divide the end value by every factor: $115 \div \frac{125}{100} \div \frac{80}{100} \div \frac{115}{100} = 100$.
 
 Method 5: Plug back: net $15\%$ on $100$ gives $115$.
 
@@ -878,19 +728,13 @@ D. 1% decrease
 
 **D — 1% decrease.**
 
-Method 1: Multiply all the factors.
+Method 1: Multiply all the factors: $\frac{120}{100} \times \frac{75}{100} \times \frac{110}{100} = 0.99$.
 
-$$\frac{120}{100} \times \frac{75}{100} \times \frac{110}{100} = 0.99$$
-
-Method 2: Stepwise on base $100$.
-
-$$100 \to 120 \to 90 \to 99$$
+Method 2: Stepwise on base $100$, so $100 \to 120 \to 90 \to 99$.
 
 Method 3: Pairwise net changes: combine then -25\%: -10; combine then 10\%: -1.
 
-Method 4: Reverse check: divide the end value by every factor.
-
-$$99 \div \frac{120}{100} \div \frac{75}{100} \div \frac{110}{100} = 100$$
+Method 4: Reverse check: divide the end value by every factor: $99 \div \frac{120}{100} \div \frac{75}{100} \div \frac{110}{100} = 100$.
 
 Method 5: Plug back: net $-1\%$ on $100$ gives $99$.
 
@@ -910,19 +754,13 @@ D. 26.2% increase
 
 **C — 24.2% increase.**
 
-Method 1: Multiply all the factors.
+Method 1: Multiply all the factors: $\frac{120}{100} \times \frac{90}{100} \times \frac{115}{100} = 1.242$.
 
-$$\frac{120}{100} \times \frac{90}{100} \times \frac{115}{100} = 1.242$$
-
-Method 2: Stepwise on base $100$.
-
-$$100 \to 120 \to 108 \to 124.2$$
+Method 2: Stepwise on base $100$, so $100 \to 120 \to 108 \to 124.2$.
 
 Method 3: Pairwise net changes: combine then -10\%: 8; combine then 15\%: 24.2.
 
-Method 4: Reverse check: divide the end value by every factor.
-
-$$124.2 \div \frac{120}{100} \div \frac{90}{100} \div \frac{115}{100} = 100$$
+Method 4: Reverse check: divide the end value by every factor: $124.2 \div \frac{120}{100} \div \frac{90}{100} \div \frac{115}{100} = 100$.
 
 Method 5: Plug back: net $24.2\%$ on $100$ gives $124.2$.
 
@@ -942,19 +780,13 @@ D. 9.2% increase
 
 **D — 9.2% increase.**
 
-Method 1: Multiply all the factors.
+Method 1: Multiply all the factors: $\frac{70}{100} \times \frac{130}{100} \times \frac{120}{100} = 1.092$.
 
-$$\frac{70}{100} \times \frac{130}{100} \times \frac{120}{100} = 1.092$$
-
-Method 2: Stepwise on base $100$.
-
-$$100 \to 70 \to 91 \to 109.2$$
+Method 2: Stepwise on base $100$, so $100 \to 70 \to 91 \to 109.2$.
 
 Method 3: Pairwise net changes: combine then 30\%: -9; combine then 20\%: 9.2.
 
-Method 4: Reverse check: divide the end value by every factor.
-
-$$109.2 \div \frac{70}{100} \div \frac{130}{100} \div \frac{120}{100} = 100$$
+Method 4: Reverse check: divide the end value by every factor: $109.2 \div \frac{70}{100} \div \frac{130}{100} \div \frac{120}{100} = 100$.
 
 Method 5: Plug back: net $9.2\%$ on $100$ gives $109.2$.
 
@@ -974,13 +806,9 @@ D. 77.48%
 
 **D — 77.48%.**
 
-Method 1: Multiply all the factors.
+Method 1: Multiply all the factors: $\frac{45}{100} \times \frac{65}{100} \times \frac{55}{100} \times \frac{140}{100} = 0.225225$.
 
-$$\frac{45}{100} \times \frac{65}{100} \times \frac{55}{100} \times \frac{140}{100} = 0.225225$$
-
-Method 2: Stepwise on base $100$.
-
-$$100 \to 45 \to 29.25 \to 16.0875 \to 22.5225$$
+Method 2: Stepwise on base $100$, so $100 \to 45 \to 29.25 \to 16.0875 \to 22.5225$.
 
 Method 3: Pairwise net changes: combine then -35\%: -70.75; combine then -45\%: -83.9125; combine then 40\%: -77.4775.
 
@@ -1006,21 +834,13 @@ D. 10% increase
 
 **B — 5% increase.**
 
-Method 1: Net-change formula (signs carried).
+Method 1: Net-change formula (signs carried): $-30 + (50) + \frac{(-30)(50)}{100} = 5\%$.
 
-$$-30 + (50) + \frac{(-30)(50)}{100} = 5\%$$
+Method 2: Stepwise on base $100$, so $100 \to 70 \to 105$.
 
-Method 2: Stepwise on base $100$.
+Method 3: Multipliers: $\frac{70}{100} \times \frac{150}{100} = 1.05$.
 
-$$100 \to 70 \to 105$$
-
-Method 3: Multipliers.
-
-$$\frac{70}{100} \times \frac{150}{100} = 1.05$$
-
-Method 4: Reverse check: divide the end value by both multipliers.
-
-$$105 \div \frac{70}{100} \div \frac{150}{100} = 100$$
+Method 4: Reverse check: divide the end value by both multipliers: $105 \div \frac{70}{100} \div \frac{150}{100} = 100$.
 
 Method 5: Plug back: a net change of $5\%$ on $100$ gives $105$, matching the chain.
 
@@ -1040,25 +860,15 @@ D. 5200
 
 **A — 5400.**
 
-Method 1: Net-change formula (signs carried).
+Method 1: Net-change formula (signs carried): $-10 + (20) + \frac{(-10)(20)}{100} = 8\%$.
 
-$$-10 + (20) + \frac{(-10)(20)}{100} = 8\%$$
+Method 2: Stepwise on base $100$, so $100 \to 90 \to 108$.
 
-Method 2: Stepwise on base $100$.
+Method 3: Multipliers: $\frac{90}{100} \times \frac{120}{100} = 1.08$.
 
-$$100 \to 90 \to 108$$
+Method 4: Stepwise in money: $5000 \to 4500 \to 5400$.
 
-Method 3: Multipliers.
-
-$$\frac{90}{100} \times \frac{120}{100} = 1.08$$
-
-Method 4: Stepwise in money.
-
-$$5000 \to 4500 \to 5400$$
-
-Method 5: Net percent applied to the base.
-
-$$5000 \times \frac{108}{100} = 5400$$
+Method 5: Net percent applied to the base: $5000 \times \frac{108}{100} = 5400$.
 
 </details>
 
@@ -1078,21 +888,15 @@ D. 2,00,000
 
 **D — 2,00,000.**
 
-Method 1: Divide by the multipliers.
-
-$$\frac{187000}{\frac{187}{200}} = 200000$$
+Method 1: Divide by the multipliers: $\frac{187000}{\frac{187}{200}} = 200000$.
 
 Method 2: Assume the start is $100$: forwards gives $93.5$. Scale $= 187000/93.5 = 2000$; start $= 100 \times 2000 = 200000$.
 
-Method 3: Inverted fraction multipliers.
-
-$$187000 \times \frac{10}{11} \times \frac{20}{17}$$
+Method 3: Inverted fraction multipliers: $187000 \times \frac{10}{11} \times \frac{20}{17} = 200000$.
 
 Method 4: Plug back: starting from $200000$ and applying $+10\%, -15\%$ returns $187000$.
 
-Method 5: Algebra.
-
-$$x \times \frac{187}{200} = 187000$$
+Method 5: Algebra: $x \times \frac{187}{200} = 187000$.
 
 </details>
 
@@ -1110,21 +914,15 @@ D. 1050
 
 **C — 1000.**
 
-Method 1: Divide by the multipliers.
-
-$$\frac{1045}{\frac{209}{200}} = 1000$$
+Method 1: Divide by the multipliers: $\frac{1045}{\frac{209}{200}} = 1000$.
 
 Method 2: Assume the start is $100$: forwards gives $104.5$. Scale $= 1045/104.5 = 10$; start $= 100 \times 10 = 1000$.
 
-Method 3: Inverted fraction multipliers.
-
-$$1045 \times \frac{10}{11} \times \frac{20}{19}$$
+Method 3: Inverted fraction multipliers: $1045 \times \frac{10}{11} \times \frac{20}{19} = 1000$.
 
 Method 4: Plug back: starting from $1000$ and applying $+10\%, -5\%$ returns $1045$.
 
-Method 5: Algebra.
-
-$$x \times \frac{209}{200} = 1045$$
+Method 5: Algebra: $x \times \frac{209}{200} = 1045$.
 
 </details>
 
@@ -1142,21 +940,15 @@ D. 2,00,000
 
 **A — 1,98,000.**
 
-Method 1: The two changes net to a factor of $1.008$, an excess of $0.8\%$.
-
-$$\frac{1584}{0.8} \times 100 = 198000$$
+Method 1: The two changes net to a factor of $1.008$, an excess of $0.8\%$, so $\frac{1584}{0.8} \times 100 = 198000$.
 
 Method 2: Assume the start is $100$: forwards gives $100.8$, an excess of $0.8$. Scale $= 1584/0.8 = 1980$; start $= 100 \times 1980 = 198000$.
 
-Method 3: Inverted fraction multipliers.
-
-$$1584 \times \frac{25}{28} \times \frac{10}{9}$$
+Method 3: Combined-factor inversion: $1584 \div 0.008 = 1584 \times \frac{1000}{8} = 198000$.
 
 Method 4: Plug back: starting from $198000$ applies the chain to an excess of $1584$ over the start.
 
-Method 5: Algebra.
-
-$$x \times \frac{126}{125} - x = 1584$$
+Method 5: Algebra: $x \times \frac{126}{125} - x = 1584$.
 
 </details>
 
@@ -1174,21 +966,15 @@ D. ₹2,125
 
 **D — ₹2,125.**
 
-Method 1: Divide by the multipliers.
-
-$$\frac{1938}{\frac{114}{125}} = 2125$$
+Method 1: Divide by the multipliers: $\frac{1938}{\frac{114}{125}} = 2125$.
 
 Method 2: Assume the start is $100$: forwards gives $91.2$. Scale $= 1938/91.2 = 21.25$; start $= 100 \times 21.25 = 2125$.
 
-Method 3: Inverted fraction multipliers.
-
-$$1938 \times \frac{5}{6} \times \frac{25}{19}$$
+Method 3: Inverted fraction multipliers: $1938 \times \frac{5}{6} \times \frac{25}{19} = 2125$.
 
 Method 4: Plug back: starting from $2125$ and applying $+20\%, -24\%$ returns $1938$.
 
-Method 5: Algebra.
-
-$$x \times \frac{114}{125} = 1938$$
+Method 5: Algebra: $x \times \frac{114}{125} = 1938$.
 
 </details>
 
@@ -1206,21 +992,15 @@ D. ₹1,200
 
 **A — ₹1,000.**
 
-Method 1: The two changes net to a factor of $1.04$, an excess of $4\%$.
-
-$$\frac{40}{4} \times 100 = 1000$$
+Method 1: The two changes net to a factor of $1.04$, an excess of $4\%$, so $\frac{40}{4} \times 100 = 1000$.
 
 Method 2: Assume the start is $100$: forwards gives $104$, an excess of $4$. Scale $= 40/4 = 10$; start $= 100 \times 10 = 1000$.
 
-Method 3: Inverted fraction multipliers.
-
-$$40 \times \frac{10}{13} \times \frac{5}{4}$$
+Method 3: Combined-factor inversion: $40 \div 0.04 = 40 \times \frac{100}{4} = 1000$.
 
 Method 4: Plug back: starting from $1000$ applies the chain to an excess of $40$ over the start.
 
-Method 5: Algebra.
-
-$$x \times \frac{26}{25} - x = 40$$
+Method 5: Algebra: $x \times \frac{26}{25} - x = 40$.
 
 </details>
 
@@ -1240,9 +1020,7 @@ D. 25%
 
 **C — 20%.**
 
-Method 1: The fall is taken on the new, larger base.
-
-$$\frac{25}{125} \times 100 = 20\%$$
+Method 1: The fall is taken on the new, larger base: $\frac{25}{125} \times 100 = 20\%$.
 
 Method 2: On base $100$: rise to $125$. Fall back $= 25$ on base $125$.
 
@@ -1250,9 +1028,7 @@ Method 3: Fraction: $\frac{25}{125} = \frac{1}{5}$, and $\frac{1}{5} \times 100 
 
 Method 4: Plug back: $20\%$ of $125$ is $25$, returning to $100$.
 
-Method 5: Algebra: fall $f\%$ on the new base restores it.
-
-$$125\left(1 - \frac{f}{100}\right) = 100$$
+Method 5: Algebra: fall $f\%$ on the new base restores it: $125\left(1 - \frac{f}{100}\right) = 100$.
 
 </details>
 
@@ -1270,9 +1046,7 @@ D. 1.7%
 
 **A — 2.9%.**
 
-Method 1: The fall is taken on the new, larger base.
-
-$$\frac{3}{103} \times 100 = 2.9126\%$$
+Method 1: The fall is taken on the new, larger base: $\frac{3}{103} \times 100 = 2.9126\%$.
 
 Method 2: On base $100$: rise to $103$. Fall back $= 3$ on base $103$.
 
@@ -1280,9 +1054,7 @@ Method 3: Fraction: $\frac{3}{103} = \frac{3}{103}$, and $\frac{3}{103} \times 1
 
 Method 4: Plug back: $2.9126\%$ of $103$ is $3$, returning to $100$.
 
-Method 5: Algebra: fall $f\%$ on the new base restores it.
-
-$$103\left(1 - \frac{f}{100}\right) = 100$$
+Method 5: Algebra: fall $f\%$ on the new base restores it: $103\left(1 - \frac{f}{100}\right) = 100$.
 
 </details>
 
@@ -1302,7 +1074,7 @@ D. 30.67%
 
 Method 1: Distance fixed, so time is the reciprocal of speed: new speed $= 75\%$ of old.
 
-Method 2: $$\frac{1}{0.75} - 1 = 33.33\%$$ more time.
+Method 2: $\frac{1}{0.75} - 1 = 33.33\%$ more time.
 
 Method 3: On distance $100$: old speed $100$ (time $1$), new speed $75$ (time $100/75 = 4/3$).
 
@@ -1326,9 +1098,7 @@ D. 33.33%
 
 **C — 25%.**
 
-Method 1: The rise is taken on the new, smaller base.
-
-$$\frac{20}{80} \times 100 = 25\%$$
+Method 1: The rise is taken on the new, smaller base: $\frac{20}{80} \times 100 = 25\%$.
 
 Method 2: On base $100$: fall to $80$. Rise back $= 20$ on base $80$.
 
@@ -1336,9 +1106,7 @@ Method 3: Fraction: $\frac{20}{80} = \frac{1}{4}$, and $\frac{1}{4} \times 100 =
 
 Method 4: Plug back: $25\%$ of $80$ is $20$, returning to $100$.
 
-Method 5: Algebra: rise $r\%$ on the new base restores it.
-
-$$80\left(1 + \frac{r}{100}\right) = 100$$
+Method 5: Algebra: rise $r\%$ on the new base restores it: $80\left(1 + \frac{r}{100}\right) = 100$.
 
 </details>
 
@@ -1360,7 +1128,7 @@ D. Savings increase by 50%
 
 Method 1: Rebuild everything on income $100$: spend $70$, save $30$. New income $125$, new spend $77$, new savings $48$.
 
-Method 2: $$\frac{48 - 30}{30} \times 100 = 60\%$$
+Method 2: $\frac{48 - 30}{30} \times 100 = 60\%$.
 
 Method 3: Algebra in $x$: savings $= 30\%$ of $x$ becomes $\frac{48}{100}x$ after the changes; the $x$ cancels in the ratio.
 
@@ -1386,11 +1154,11 @@ D. 25% increase
 
 Method 1: Rebuild everything on income $100$: spend $75$, save $25$. New income $120$, new spend $82.5$, new savings $37.5$.
 
-Method 2: $$\frac{37.5 - 25}{25} \times 100 = 50\%$$
+Method 2: $\frac{37.5 - 25}{25} \times 100 = 50\%$.
 
 Method 3: Algebra in $x$: savings $= 25\%$ of $x$ becomes $\frac{37.5}{100}x$ after the changes; the $x$ cancels in the ratio.
 
-Method 4: Assume income $1000$: savings $250$ become $37.50$; same percentage rise.
+Method 4: Assume income $1000$: savings $250$ become $375$; same percentage rise.
 
 Method 5: Plug back: $50\%$ rise on savings $25$ gives $37.5$.
 
@@ -1412,7 +1180,7 @@ D. ₹6,400
 
 Method 1: New income $= 45000 \times 1.10 = 49500$; new expenditure $= 36000 \times 1.20 = 43200$.
 
-Method 2: $$49500 - 43200 = 6300$$
+Method 2: $49500 - 43200 = 6300$.
 
 Method 3: Change view: income rises $4500$, expenditure rises $7200$; savings fall $2700$ from $9000$ to $6300$.
 
@@ -1440,7 +1208,7 @@ Method 1: Let salary be $100$: expenditure $65$, savings $35$. New salary $110$,
 
 Method 2: Savings rise $44 - 35 = 9$ per $100$ of salary. Scale $= 3150/9 = 350$.
 
-Method 3: $$\text{old salary} = 100 \times 350 = 35000 \qquad \text{present} = 110 \times 350 = 38500$$
+Method 3: $\text{old salary} = 100 \times 350 = 35000$, $\text{present} = 110 \times 350 = 38500$.
 
 Method 4: Algebra: savings go from $0.35S$ to $0.40 \times 1.10S = 0.44S$; rise $0.09S = 3150$, so $S = 35000$.
 
@@ -1464,9 +1232,7 @@ D. 12%
 
 Method 1: Take gross income $100$ and tax rate $r\%$: tax $= r$, net $= 100 - r$.
 
-Method 2: Extra tax $= 18\%$ of $r$ equals the $2\%$ fall of net income.
-
-$$0.18r = 0.02(100 - r) \Rightarrow r = 10$$
+Method 2: Extra tax $= 18\%$ of $r$ equals the $2\%$ fall of net income: $0.18r = 0.02(100 - r) \Rightarrow r = 10$.
 
 Method 3: Ratio shortcut: tax/net $= 2/18 = 1/9$, so rate on gross $= 1/(9+1) = 10\%$.
 
@@ -1492,21 +1258,13 @@ D. decrease of 9.6%
 
 **C — increase of 11.6%.**
 
-Method 1: Revenue is price $\times$ quantity, so the factors multiply.
+Method 1: Revenue is price $\times$ quantity, so the factors multiply: $\frac{93}{100} \times \frac{120}{100} = 1.116$.
 
-$$\frac{93}{100} \times \frac{120}{100} = 1.116$$
+Method 2: On base $100$, so $100 \to 93 \to 111.6$.
 
-Method 2: On base $100$.
+Method 3: Pair formula with signs: $-7 + (20) + \frac{(-7)(20)}{100} = 11.6\%$.
 
-$$100 \to 93 \to 111.6$$
-
-Method 3: Pair formula with signs.
-
-$$-7 + (20) + \frac{(-7)(20)}{100} = 11.6\%$$
-
-Method 4: Reverse check: divide the receipts factor by both factors to recover $1$.
-
-$$1.116 \div \frac{93}{100} \div \frac{120}{100} = 1$$
+Method 4: Reverse check: divide the receipts factor by both factors to recover $1$, so $1.116 \div \frac{93}{100} \div \frac{120}{100} = 1$.
 
 Method 5: Plug back: net $11.6\%$ on receipts of $100$ gives $111.6$.
 
@@ -1526,21 +1284,13 @@ D. 2.16% decrease
 
 **C — 1.08% increase.**
 
-Method 1: Revenue is price $\times$ quantity, so the factors multiply.
+Method 1: Revenue is price $\times$ quantity, so the factors multiply: $\frac{76}{100} \times \frac{133}{100} = 1.0108$.
 
-$$\frac{76}{100} \times \frac{133}{100} = 1.0108$$
+Method 2: On base $100$, so $100 \to 76 \to 101.08$.
 
-Method 2: On base $100$.
+Method 3: Pair formula with signs: $-24 + (33) + \frac{(-24)(33)}{100} = 1.08\%$.
 
-$$100 \to 76 \to 101.08$$
-
-Method 3: Pair formula with signs.
-
-$$-24 + (33) + \frac{(-24)(33)}{100} = 1.08\%$$
-
-Method 4: Reverse check: divide the receipts factor by both factors to recover $1$.
-
-$$1.0108 \div \frac{76}{100} \div \frac{133}{100} = 1$$
+Method 4: Reverse check: divide the receipts factor by both factors to recover $1$, so $1.0108 \div \frac{76}{100} \div \frac{133}{100} = 1$.
 
 Method 5: Plug back: net $1.08\%$ on receipts of $100$ gives $101.08$.
 
@@ -1560,21 +1310,13 @@ D. No change
 
 **B — 1% decrease.**
 
-Method 1: Revenue is price $\times$ quantity, so the factors multiply.
+Method 1: Revenue is price $\times$ quantity, so the factors multiply: $\frac{110}{100} \times \frac{90}{100} = 0.99$.
 
-$$\frac{110}{100} \times \frac{90}{100} = 0.99$$
+Method 2: On base $100$, so $100 \to 110 \to 99$.
 
-Method 2: On base $100$.
+Method 3: Pair formula with signs: $10 + (-10) + \frac{(10)(-10)}{100} = -1\%$.
 
-$$100 \to 110 \to 99$$
-
-Method 3: Pair formula with signs.
-
-$$10 + (-10) + \frac{(10)(-10)}{100} = -1\%$$
-
-Method 4: Reverse check: divide the receipts factor by both factors to recover $1$.
-
-$$0.99 \div \frac{110}{100} \div \frac{90}{100} = 1$$
+Method 4: Reverse check: divide the receipts factor by both factors to recover $1$, so $0.99 \div \frac{110}{100} \div \frac{90}{100} = 1$.
 
 Method 5: Plug back: net $-1\%$ on receipts of $100$ gives $99$.
 
@@ -1598,7 +1340,7 @@ D. ₹1,896
 
 Method 1: Successive discounts multiply: $3000$ at $15\%$ off, then $25\%$ off.
 
-Method 2: $$3000 \times \frac{85}{100} \times \frac{75}{100} = 1912.50$$
+Method 2: $3000 \times \frac{85}{100} \times \frac{75}{100} = 1912.50$.
 
 Method 3: Stepwise in money: $3000 \to 2550$ ($-15\%$), then $2550 - 637.50 = 1912.50$ ($-25\%$).
 
@@ -1626,7 +1368,7 @@ D. 26.9%
 
 Method 1: Three successive $10\%$ discounts multiply by $0.90$ three times.
 
-Method 2: $$1 - \left(\frac{90}{100}\right)^3 = 1 - \frac{729}{1000} = 27.1\%$$
+Method 2: $1 - \left(\frac{90}{100}\right)^3 = 1 - \frac{729}{1000} = 27.1\%$.
 
 Method 3: Stepwise on $100$: $100 \to 90 \to 81 \to 72.9$; single discount $= 27.1\%$.
 
@@ -1652,21 +1394,13 @@ D. 30%
 
 **C — 28%.**
 
-Method 1: Net-change formula (signs carried).
+Method 1: Net-change formula (signs carried): $-10 + (-20) + \frac{(-10)(-20)}{100} = -28\%$.
 
-$$-10 + (-20) + \frac{(-10)(-20)}{100} = -28\%$$
+Method 2: Stepwise on base $100$, so $100 \to 90 \to 72$.
 
-Method 2: Stepwise on base $100$.
+Method 3: Multipliers: $\frac{90}{100} \times \frac{80}{100} = 0.72$.
 
-$$100 \to 90 \to 72$$
-
-Method 3: Multipliers.
-
-$$\frac{90}{100} \times \frac{80}{100} = 0.72$$
-
-Method 4: Reverse check: divide the end value by both multipliers.
-
-$$72 \div \frac{90}{100} \div \frac{80}{100} = 100$$
+Method 4: Reverse check: divide the end value by both multipliers: $72 \div \frac{90}{100} \div \frac{80}{100} = 100$.
 
 Method 5: Plug back: a net change of $-28\%$ on $100$ gives $72$, matching the chain.
 
@@ -1674,7 +1408,7 @@ Method 5: Plug back: a net change of $-28\%$ on $100$ gives $72$, matching the c
 
 ### Q54 · RRB NTPC UG 2025 (CEN 07/2025) · Set 12 Q10 · 14 Jun 2026
 
-**The original price of a refrigerator was $1,500. During a clearance sale, it was initially discounted by 30%, followed by an additional 10% discount on the reduced price. What is the total percentage discount applied to the refrigerator?**
+**The original price of a refrigerator was 1,500 dollars. During a clearance sale, it was initially discounted by 30%, followed by an additional 10% discount on the reduced price. What is the total percentage discount applied to the refrigerator?**
 
 A. 30%
 B. 37%
@@ -1686,21 +1420,13 @@ D. 35%
 
 **B — 37%.**
 
-Method 1: Net-change formula (signs carried).
+Method 1: Net-change formula (signs carried): $-30 + (-10) + \frac{(-30)(-10)}{100} = -37\%$.
 
-$$-30 + (-10) + \frac{(-30)(-10)}{100} = -37\%$$
+Method 2: Stepwise on base $100$, so $100 \to 70 \to 63$.
 
-Method 2: Stepwise on base $100$.
+Method 3: Multipliers: $\frac{70}{100} \times \frac{90}{100} = 0.63$.
 
-$$100 \to 70 \to 63$$
-
-Method 3: Multipliers.
-
-$$\frac{70}{100} \times \frac{90}{100} = 0.63$$
-
-Method 4: Reverse check: divide the end value by both multipliers.
-
-$$63 \div \frac{70}{100} \div \frac{90}{100} = 100$$
+Method 4: Reverse check: divide the end value by both multipliers: $63 \div \frac{70}{100} \div \frac{90}{100} = 100$.
 
 Method 5: Plug back: a net change of $-37\%$ on $100$ gives $63$, matching the chain.
 
@@ -1724,7 +1450,7 @@ Method 1: Work per $2000$ g of rice received: $1900$ g paid at $15\%$ off, $100$
 
 Method 2: Pay $= 1900 \times 0.85 = 1615$ (in 100-g units) against value $2000$.
 
-Method 3: $$\text{discount} = \frac{2000 - 1615}{2000} \times 100 = 19.25\%$$
+Method 3: $\text{discount} = \frac{2000 - 1615}{2000} \times 100 = 19.25\%$.
 
 Method 4: Two factors: value factor $1900/2000 = 0.95$ times price factor $0.85$ gives $0.8075$ paid, discount $19.25\%$.
 
@@ -1748,7 +1474,7 @@ D. ₹38.30
 
 Method 1: Pay for $4$ pens plus half price for the fifth: $4 \times 47 + 23.50 = 211.50$ for $5$ pens.
 
-Method 2: $$\frac{211.50}{5} = 42.30$$
+Method 2: $\frac{211.50}{5} = 42.30$.
 
 Method 3: Fraction of marked price paid: $(4 + 0.5)/5 = 0.90$; $47 \times 0.90 = 42.30$.
 
@@ -1774,19 +1500,13 @@ D. 50.2
 
 **A — 52.6.**
 
-Method 1: Weighted average.
-
-$$\frac{60 \times 51 + 40 \times 55}{100} = 52.6$$
+Method 1: Weighted average: $\frac{60 \times 51 + 40 \times 55}{100} = 52.6$.
 
 Method 2: Assume $100$ members: age-sums are $60 \times 51 = 3060$ and $40 \times 55 = 2200$; total $5260$, average $52.6$.
 
-Method 3: Deviation from the women’s average ($55$): men are $-4$ higher for $60\%$ of members.
+Method 3: Deviation from the women’s average ($55$): men are $4$ lower for $60\%$ of members: $55 - 4 \times \frac{60}{100} = 52.6$.
 
-$$55 + -4 \times \frac{60}{100} = 52.6$$
-
-Method 4: Deviation from the men’s average ($51$): women are $-4$ lower for $40\%$ of members.
-
-$$51 - -4 \times \frac{40}{100} = 52.6$$
+Method 4: Deviation from the men’s average ($51$): women are $4$ higher for $40\%$ of members: $51 + 4 \times \frac{40}{100} = 52.6$.
 
 Method 5: Plug back: $100 \times 52.6 = 5260$, the total age-sum split above.
 
@@ -1806,19 +1526,13 @@ D. 44.9
 
 **B — 50.7.**
 
-Method 1: Weighted average.
-
-$$\frac{58 \times 57 + 42 \times 42}{100} = 50.7$$
+Method 1: Weighted average: $\frac{58 \times 57 + 42 \times 42}{100} = 50.7$.
 
 Method 2: Assume $100$ members: age-sums are $58 \times 57 = 3306$ and $42 \times 42 = 1764$; total $5070$, average $50.7$.
 
-Method 3: Deviation from the women’s average ($42$): men are $15$ higher for $58\%$ of members.
+Method 3: Deviation from the women’s average ($42$): men are $15$ higher for $58\%$ of members: $42 + 15 \times \frac{58}{100} = 50.7$.
 
-$$42 + 15 \times \frac{58}{100} = 50.7$$
-
-Method 4: Deviation from the men’s average ($57$): women are $15$ lower for $42\%$ of members.
-
-$$57 - 15 \times \frac{42}{100} = 50.7$$
+Method 4: Deviation from the men’s average ($57$): women are $15$ lower for $42\%$ of members: $57 - 15 \times \frac{42}{100} = 50.7$.
 
 Method 5: Plug back: $100 \times 50.7 = 5070$, the total age-sum split above.
 
@@ -1842,7 +1556,7 @@ D. 10% increase
 
 Method 1: Take each subject as $100$ marks; total $200$ becomes $120 + 90 = 210$.
 
-Method 2: $$\frac{210 - 200}{200} \times 100 = 5\%$$
+Method 2: $\frac{210 - 200}{200} \times 100 = 5\%$.
 
 Method 3: Equal bases average the two percents: $(+20 - 10)/2 = +5\%$.
 
@@ -1868,7 +1582,7 @@ D. 40%
 
 Method 1: Salary $100$: let expenditure be $x$, savings $100 - x$.
 
-Method 2: $$x = 2\big((100 - x) - x\big) \Rightarrow x = 40$$
+Method 2: $x = 2\big((100 - x) - x\big) \Rightarrow x = 40$.
 
 Method 3: Ratio: expenditure : savings $= 2 : 1$ from the doubling condition, so expenditure is $2/5 = 40\%$ of salary.
 
@@ -1894,9 +1608,7 @@ D. 21.93
 
 Method 1: Factors first: $1.15 \times 1.20 = 1.38$, i.e. price $138$ per $100$.
 
-Method 2: Target factor $1.05$: fall $= 33$ on base $138$.
-
-$$\frac{33}{138} \times 100 = 23.91\%$$
+Method 2: Target factor $1.05$: fall $= 33$ on base $138$, so $\frac{33}{138} \times 100 = 23.91\%$.
 
 Method 3: Fraction: $33/138 = 11/46 = 23.91\%$.
 
@@ -1922,7 +1634,7 @@ D. 17.5
 
 Method 1: Take the original price as $100$: $100 \to 120$, then $-x\%$ of $120$, then $+10$ (which is $10\%$ of the original).
 
-Method 2: $$120 - 1.2x + 10 = 100 \Rightarrow x = 25$$
+Method 2: $120 - 1.2x + 10 = 100 \Rightarrow x = 25$.
 
 Method 3: In fractions on the original: $1.20 - 1.20 \times x/100 + 0.10 = 1$, so $x/100 = 0.25$.
 
@@ -1948,21 +1660,15 @@ D. 3,200
 
 **B — 4,000.**
 
-Method 1: Margin percent $= 70\% - 30\% = 40\%$ of valid votes.
-
-$$\frac{1600}{40} \times 100 = 4000$$
+Method 1: Margin percent $= 70\% - 30\% = 40\%$ of valid votes: $\frac{1600}{40} \times 100 = 4000$.
 
 Method 2: Assume $100$ valid votes: margin $40$. Scale $= 1600/40 = 40$; valid votes $= 4000$.
 
-Method 3: Fraction: margin $= \frac{2}{5}$ of valid votes.
-
-$$\frac{2}{5} \times 1600 = 4000$$
+Method 3: Fraction: margin $= \frac{2}{5}$ of valid votes: $\frac{2}{5} \times 1600 = 4000$.
 
 Method 4: Plug back: winner $2800$, loser $1200$, difference $1600$.
 
-Method 5: Algebra.
-
-$$\frac{40}{100}V = 1600$$
+Method 5: Algebra: $\frac{40}{100}V = 1600$.
 
 </details>
 
@@ -1980,21 +1686,15 @@ D. 6,000
 
 **C — 4,000.**
 
-Method 1: Margin percent $= 65\% - 35\% = 30\%$ of valid votes.
-
-$$\frac{1200}{30} \times 100 = 4000$$
+Method 1: Margin percent $= 65\% - 35\% = 30\%$ of valid votes: $\frac{1200}{30} \times 100 = 4000$.
 
 Method 2: Assume $100$ valid votes: margin $30$. Scale $= 1200/30 = 40$; valid votes $= 4000$.
 
-Method 3: Fraction: margin $= \frac{3}{10}$ of valid votes.
-
-$$\frac{3}{10} \times 1200 = 4000$$
+Method 3: Fraction: margin $= \frac{3}{10}$ of valid votes: $\frac{3}{10} \times 1200 = 4000$.
 
 Method 4: Plug back: winner $2600$, loser $1400$, difference $1200$.
 
-Method 5: Algebra.
-
-$$\frac{30}{100}V = 1200$$
+Method 5: Algebra: $\frac{30}{100}V = 1200$.
 
 </details>
 
@@ -2012,9 +1712,7 @@ D. 46%
 
 **B — 15%.**
 
-Method 1: Points first, then relative to the old percent.
-
-$$\frac{6}{40} \times 100 = 15\%$$
+Method 1: Points first, then relative to the old percent: $\frac{6}{40} \times 100 = 15\%$.
 
 Method 2: Fraction: $\frac{6}{40} = \frac{3}{20} = 15\%$.
 
@@ -2022,9 +1720,7 @@ Method 3: Scale the old percent to $100$: new percent becomes $115$, a rise of $
 
 Method 4: Plug back: $15\%$ of $40$ is $6$, and $40 + 6 = 46$.
 
-Method 5: Ratio route.
-
-$$\frac{46}{40} - 1 = 0.15$$
+Method 5: Ratio route: $\frac{46}{40} - 1 = 0.15$.
 
 </details>
 
@@ -2042,9 +1738,7 @@ D. 16.67%
 
 **C — 20%.**
 
-Method 1: Points first, then relative to the old percent.
-
-$$\frac{6}{30} \times 100 = 20\%$$
+Method 1: Points first, then relative to the old percent: $\frac{6}{30} \times 100 = 20\%$.
 
 Method 2: Fraction: $\frac{6}{30} = \frac{1}{5} = 20\%$.
 
@@ -2052,9 +1746,7 @@ Method 3: Scale the old percent to $100$: new percent becomes $120$, a rise of $
 
 Method 4: Plug back: $20\%$ of $30$ is $6$, and $30 + 6 = 36$.
 
-Method 5: Ratio route.
-
-$$\frac{36}{30} - 1 = 0.2$$
+Method 5: Ratio route: $\frac{36}{30} - 1 = 0.2$.
 
 </details>
 
@@ -2072,13 +1764,9 @@ D. 12.5%
 
 **B — 10%.**
 
-Method 1: Error is taken on the true value.
+Method 1: Error is taken on the true value: $\frac{25}{250} \times 100 = 10\%$.
 
-$$\frac{25}{250} \times 100 = 10\%$$
-
-Method 2: Ratio route.
-
-$$\frac{275}{250} = 1.1$$
+Method 2: Ratio route: $\frac{275}{250} = 1.1$.
 
 Method 3: Fraction: $\frac{25}{250} = \frac{1}{10} = 10\%$.
 
@@ -2102,13 +1790,9 @@ D. 8.33%
 
 **C — 10%.**
 
-Method 1: Error is taken on the true value.
+Method 1: Error is taken on the true value: $\frac{48}{480} \times 100 = 10\%$.
 
-$$\frac{48}{480} \times 100 = 10\%$$
-
-Method 2: Ratio route.
-
-$$\frac{432}{480} = 0.9$$
+Method 2: Ratio route: $\frac{432}{480} = 0.9$.
 
 Method 3: Fraction: $\frac{48}{480} = \frac{1}{10} = 10\%$.
 
