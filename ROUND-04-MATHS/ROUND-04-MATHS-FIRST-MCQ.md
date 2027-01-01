@@ -442,6 +442,8 @@ Method 2: Rate algebra: savings go from $0.35S$ to $0.40\times1.10S=0.44S$; rise
 
 Method 3: Present-salary anchor: with present salary $y$, old savings $=0.35\times\frac{y}{1.1}=\frac{7y}{22}$ and new savings $=\frac{2y}{5}$; difference $\frac{9y}{110}=3150$ gives $y=38500$.
 
+Method 4: Multiple check from options: per $100$ of old salary savings rise $35\to44$, i.e. $9$ on present-salary parts $110$, so present salary $=110\times(3150/9)=110\times350$, a multiple of $110$; only $38500$ ( $=110\times350$) fits ✓.
+
 </details>
 
 ### Q19 · RRB NTPC UG 2025 (CEN 07/2025) · Set 16 Q11 · 15 Jun 2026
@@ -611,6 +613,8 @@ Method 1: Total marked value $25\times3000=75000$; both discounts give paid fact
 Method 2: Per-item stepwise money: $3000\to2700$ after $10$%, then $\to2565$ after extra $5$%; $2565\times25=64125$.
 
 Method 3: Combined discount: $1-0.855=14.5$% saved; saving $=14.5$% of $75000=10875$; pay $=75000-10875=64125$.
+
+Method 4: Unit-digit and range check: per item $3000\times0.90\times0.95=2565$ ends in $5$, so the $25$-item total ends in $25$ — eliminates $72543$ and $25650$; approx. $2565\times25\approx64000$ — eliminates $26125$; only $64125$ remains ✓.
 
 </details>
 
