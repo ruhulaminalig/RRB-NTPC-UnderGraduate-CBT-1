@@ -364,55 +364,58 @@ D. Bengali cinema
 
 ## Summits: the leaders' city
 
-### Q16 · RRB NTPC UG 2025 (CEN 07/2025) · Set 2 Q26 · 07 May 2026
+### Q16 · Exam-style MCQ · RRB NTPC UG level · September 2026 current affairs
 
-**In early July 2025, the 17th BRICS Leaders’ Summit convened in which city?**
+**The 18th BRICS Leaders' Summit in September 2026 was held in which city?**
 
-A. Shanghai
+A. Rio de Janeiro
 B. New Delhi
-C. Rio de Janeiro
-D. Johannesburg
+C. Johannesburg
+D. Shanghai
 
 <details>
 <summary>Answer</summary>
 
-**C — Rio de Janeiro.** The 17th BRICS Leaders' Summit met in Rio de Janeiro, Brazil, in July 2025.
+**B — New Delhi.** The 18th BRICS Summit met in New Delhi in September 2026; Rio de Janeiro hosted the 2025 edition.
 
-![BRICS leaders at the 17th Summit in Rio de Janeiro, 2025](assets/photos/q16-brics-summit-rio.jpg)
+![BRICS leaders at Bharat Mandapam, New Delhi, September 2026](assets/photos/q16-brics-new-delhi.jpg)
 
-*Photo: BRICS leaders together in Rio de Janeiro — the host city of the 17th summit in July 2025.*
+*Photo: BRICS leaders in New Delhi — India hosted the 18th summit in September 2026.*
 
-![Christ the Redeemer above Rio de Janeiro](assets/photos/q16-rio-landmark.jpg)
+![Bharat Mandapam, New Delhi](assets/photos/q16-bharat-mandapam.jpg)
 
-*Photo: Christ the Redeemer over Rio — this Brazilian city hosted BRICS in 2025.*
+*Photo: Bharat Mandapam, New Delhi — the 2026 summit venue.*
 
 </details>
+
 
 ## Awards and honours: the 2025–2026 names
 
-### Q17 · RRB NTPC UG 2025 (CEN 07/2025) · Set 20 Q9 · 16 Jun 2026
+### Q17 · Exam-style MCQ · RRB NTPC UG level · October 2026 current affairs
 
-**Susumu Kitagawa, Richard Robson and Omar M. Yaghi were awarded with Nobel Prize in 2025 for their contributions in which field?**
+**Henri B. Kagan and Kenso Soai were awarded the Nobel Prize in 2026 for their contributions in which field?**
 
 A. Chemistry
 B. Physics
-C. Economic Sciences
-D. Medicine
+C. Medicine
+D. Economic Sciences
 
 <details>
 <summary>Answer</summary>
 
-**A — Chemistry.** Kitagawa, Robson and Yaghi won the 2025 Nobel Prize in Chemistry.
+**A — Chemistry.** Kagan and Soai won the 2026 Nobel Prize in Chemistry.
 
-![Illustrated portraits of Kitagawa, Robson and Yaghi, Nobel Chemistry laureates 2025](assets/photos/q17-nobel-chemistry-trio.jpg)
+![Henri Kagan and Kenso Soai portraits at the Nobel Chemistry announcement, Stockholm](assets/photos/q17-kagan-soai-nobel.jpg)
 
-*Illustration: Kitagawa, Robson and Yaghi — the 2025 trio whose field is Chemistry.*
+*Photo: Kagan and Soai at the 2026 Chemistry announcement in Stockholm.*
 
-![Diagram of a metal-organic framework's cage-like cavities](assets/photos/q17-mof-structure.jpg)
+![Diagram of a molecule and its mirror image](assets/photos/q17-mirror-molecules.jpg)
 
-*Diagram: a metal–organic framework — regular cages with vast empty space inside.*
+*Diagram: a molecule and its mirror image — the asymmetry at the heart of their prize work.*
 
 </details>
+
+
 ### Q18 · Exam-style MCQ · RRB NTPC UG level · November 2026 current affairs
 
 **Who won the Booker Prize 2026 for the novel The End of Everything?**
@@ -462,57 +465,59 @@ D. Bukayo Saka and Charlyn Corral
 
 ## Defence exercises: the coast
 
-### Q20 · RRB NTPC UG 2025 (CEN 07/2025) · Set 30 Q15 · 20 Jun 2026
+### Q20 · Exam-style MCQ · RRB NTPC UG level · October 2026 current affairs
 
-**India and Russia conducted 14th Edition of Maritime Bilateral Exercise INDRA 2025 on which of the following coasts?**
+**Exercise INDRA 2026 between India and Russia took place off which city?**
 
-A. Kochi
-B. Chennai
-C. Vishakhapatnam
-D. Mangaluru
+A. Chennai
+B. Vladivostok
+C. Kochi
+D. Visakhapatnam
 
 <details>
 <summary>Answer</summary>
 
-**B — Chennai.** Exercise INDRA 2025 took place off the Chennai coast.
+**B — Vladivostok.** INDRA 2026 was held off Vladivostok, Russia; Chennai hosted the 2025 edition.
 
-![Indian and Russian warships at sea during Exercise INDRA 2025](assets/photos/q20-indra-fleet.jpg)
+![INS Sahyadri crew on deck at Vladivostok during INDRA 2026](assets/photos/q20-sahyadri-vladivostok.jpg)
 
-*Photo: Indian and Russian warships at sea — INDRA 2025 was held off Chennai.*
+*Photo: INS Sahyadri's crew at Vladivostok — INDRA 2026's host port.*
 
-![A warship in harbour during Exercise INDRA 2025](assets/photos/q20-indra-harbour.jpg)
+![Indian and Russian personnel together on deck during INDRA 2026](assets/photos/q20-indra-deck-group.jpg)
 
-*Photo: A warship in Chennai harbour during the exercise.*
+*Photo: Indian and Russian personnel together on deck at Vladivostok.*
 
 </details>
+
 
 ## Space missions: the vehicle
 
-### Q21 · RRB NTPC UG 2025 (CEN 07/2025) · Set 11 Q22 · 13 Jun 2026
+### Q21 · Exam-style MCQ · RRB NTPC UG level · September 2026 current affairs
 
-**Which Indian launch vehicle successfully launched the CMS-03 communication satellite on 2nd November 2025?**
+**Which launch vehicle carried India's EOS-05 earth-observation satellite in September 2026?**
 
 A. PSLV
 B. GSLV
-C. Agni
-D. LVM3
+C. LVM3
+D. Agni
 
 <details>
 <summary>Answer</summary>
 
-**D — LVM3.** CMS-03 flew on ISRO's LVM3.
+**B — GSLV.** EOS-05 flew on GSLV-F17 in September 2026.
 
-![LVM3 lifting off with the CMS-03 satellite](assets/photos/q21-cms03-liftoff.jpg)
+![GSLV-F17 lifting off with EOS-05](assets/photos/q21-gslv-eos05-liftoff.jpg)
 
-*Photo: LVM3 lifting off with CMS-03 in November 2025.*
+*Photo: GSLV-F17 lifting off with EOS-05 in September 2026.*
 
-![The LVM3 vehicle on its launch pad at dusk](assets/photos/q21-lvm3-pad.jpg)
+![The GSLV vehicle on its launch pad at night](assets/photos/q21-gslv-pad-night.jpg)
 
-*Photo: The LVM3 on its pad before the CMS-03 flight.*
+*Photo: The GSLV on its pad before the EOS-05 flight.*
 
 </details>
 
-## Appointments: the body and the service chief
+
+## Appointments: regulator, air chief, cricket chief
 
 ### Q22 · RRB NTPC UG 2025 (CEN 07/2025) · Set 9 Q33 · 09 May 2026
 
@@ -553,27 +558,26 @@ D. Air Chief Marshal R.K.S. Bhadauria
 
 </details>
 
-## Persons in the news: the party
+### Q24 · Exam-style MCQ · RRB NTPC UG level · November 2026 current affairs
 
-### Q24 · RRB NTPC UG 2025 (CEN 07/2025) · Set 6 Q33 · 08 May 2026
+**Who was reappointed as ICC Chairman for a second term in November 2026?**
 
-**V.S. Achuthanandan, who passed away in July 2025, was a prominent leader of which political party in India?**
-
-A. All India Trinamool Congress
-B. Indian National Congress
-C. Communist Party of India (Marxist)
-D. Bharatiya Janata Party
+A. Greg Barclay
+B. Jay Shah
+C. Richard Thompson
+D. Tavengwa Mukuhlani
 
 <details>
 <summary>Answer</summary>
 
-**C — Communist Party of India (Marxist).** V.S. Achuthanandan was a Communist Party of India (Marxist) leader and a former Kerala Chief Minister.
+**B — Jay Shah.** Jay Shah was reappointed ICC Chairman for a second term in November 2026.
 
-![VS Achuthanandan, former Kerala Chief Minister](assets/photos/q24-achuthanandan.jpg)
+![Jay Shah before the ICC logo](assets/photos/q24-jay-shah-icc.jpg)
 
-*Photo: V.S. Achuthanandan — Kerala's former chief minister and CPM veteran.*
+*Photo: Jay Shah — reappointed ICC Chairman in November 2026.*
 
 </details>
+
 
 ## Multi-sport events: India's tally
 
