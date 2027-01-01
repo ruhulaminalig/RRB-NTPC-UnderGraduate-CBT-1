@@ -190,6 +190,12 @@ Q37-Q39 use fresh numbers, re-derived and checked.
       B $=18900$) - each printed only where the MATHS-filtered pool has no pure form
       (keyword sweep over all 960 MATHS stems: componendo = 0, inversely = 0);
       arithmetic verified independently.
+- [x] Logical-deduction pass (user-requested): Method 5 on every proportional-family
+      question (Q1-Q9, Q21, Q24, Q26-Q28) now opens by deducing the words first
+      (proportion = two equal ratios in four seats; third/mean/fourth/continued by
+      seat-counting and the shared-hinge repetition), cements the forced equation
+      (why the hinge squares / why the near pair multiplies), and only then
+      eliminates options - reconstruction over memorisation.
 - [x] Gate = Q1-Q2 unaided; seed identity (Set 1 Q3) preserved from the Round 4 model.
 
 ## 6. Sampling limits
