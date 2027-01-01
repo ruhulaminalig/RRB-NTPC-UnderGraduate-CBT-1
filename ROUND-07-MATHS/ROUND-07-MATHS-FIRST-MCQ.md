@@ -26,7 +26,7 @@ Method 3: Ratio scale: $5:10=1:2$, and the next step keeps the same ratio, $10:x
 
 Method 4: Option test: $5:10=10:20$ (both $1:2$) verifies B; A $30$ gives $5:10\ne10:30$, eliminated.
 
-Method 5: Logical fallback: first deduce the words. 'Proportion' means two ratios are equal — four seats $a:b::c:d$ with $a/b=c/d$, which cross-multiplies to $a\times d=b\times c$. 'Third' means the unknown $x$ is the third term of a continued chain whose first two terms are $5$ and $10$: the consecutive ratios are $5:10$ and $10:x$, so $10$ is the shared hinge and must be written twice, closing the first ratio and opening the second. Cement: $5/10=10/x$ forces $5x=10\times10$ — the second number is squared BECAUSE it does double duty in both ratios, and $x=100/5=20$ BECAUSE $5$ is the lone term left on the other side. Check by steps: $5\to10\to20$ multiplies by $2$ each time, while $30$ would need steps $\times2$ then $\times3$, breaking the equal-ratio rule — so the third proportional is $20$.
+Method 5: Logical fallback: deduce the words in order, then ask why each seat is filled as it is. 'Proportion' is an equality of two ratios (two couplets), so it needs four seats $a:b::c:d$ — with only the two given quantities $5$ and $10$ plus the sought $x$ (three quantities), one quantity MUST repeat to fill the fourth seat. 'Third' counts quantities, not seats: $5$ is quantity one, $10$ is quantity two, so the sought $x$ is quantity three — hence LAST in the chain, after both givens, because seats one and two of the chain are already occupied by the givens in the order named. Why does $10$ repeat and not $5$? Because the repeated quantity must be consequent of the first couplet and antecedent of the second (the chain continues through it): couplet one is fixed by the givens in order as $5:10$, so its consequent is $10$, and $10$ must open couplet two as $10:x$. $5$ cannot hinge — it is the antecedent of couplet one, and reusing it would restart the chain instead of continuing it (forcing $x=10$, a mere copy). Cement: $5/10=10/x$, cleared by cross-multiplication (multiply both sides by $10x$), gives $5x=10\times10$ — $10$ squared BECAUSE the hinge sits in both couplets — and $x=100/5=20$ BECAUSE $5$ is the lone remaining extreme. Check by steps: $5\to10\to20$ multiplies by $2$ each time; $30$ needs $\times2$ then $\times3$ — eliminated.
 
 </details>
 
@@ -54,7 +54,7 @@ Method 3: Ratio scale: $5:15=1:3$, so $25:x=1:3$ and $x=3\times25=75$.
 
 Method 4: Unitary step: the first pair scales by $15/5=3$; applying the same scale to $25$ gives $3\times25=75$.
 
-Method 5: Logical fallback: deduce the words first. 'Proportion' means two equal ratios filling four seats $a:b::c:k$. 'Fourth' means the unknown $k$ is the fourth seat, after the three given numbers $5, 15, 25$ fill seats one to three — nothing repeats and no number does double duty. Cement: $5/15=25/k$ cross-multiplies to $5k=15\times25$, the two middle seats multiplied together, so $k=375/5=75$ BECAUSE the first seat $5$ is the lone term doing the dividing. Check: $5\times75=375$ exactly matches $15\times25$, while $90$ gives $450$ — eliminated, leaving $k=75$.
+Method 5: Logical fallback: deduce by counting again. 'Proportion' needs four seats (two equal couplets $a:b::c:k$). 'Fourth' counts quantities: the three givens $5, 15, 25$ are quantities one to three, and the sought $k$ is quantity four — hence it sits LAST, in seat four, because no earlier quantity-seat is free. Why is there no repeated hinge here, unlike third/mean? Because four distinct quantities exactly fill the four seats — nothing needs to double-duty; couplet one ($5:15$) and couplet two ($25:k$) are independent givens set equal, not one continued chain with a shared middle term. Cement: $5/15=25/k$; equal fractions cleared by multiplying both sides by $15k$ give extremes = means, $5k=15\times25$ (the two middle seats multiply), so $k=375/5=75$ BECAUSE lone extreme $5$ does the dividing. Check: $5\times75=375$ exactly matches $15\times25$; $90$ gives $450$ — eliminated, leaving $k=75$.
 
 </details>
 
@@ -82,7 +82,7 @@ Method 3: Factor ladder: $4\to20$ is $\times5$, so $m=20\times5=100$; then $50$ 
 
 Method 4: Cross-multiplying twice: $4m=20^{2}$ gives $m=100$, and $100n=50^{2}$ gives $n=2500/100=25$.
 
-Method 5: Logical fallback: deduce 'third' once, then apply it twice in a chain. 'Third' means the unknown closes a three-term continued chain, so the second given number repeats as the shared hinge: for $4, 20, m$ the ratios are $4:20$ and $20:m$ with $20$ written twice, forcing $4m=20^{2}=400$ and $m=100$ — $20$ is squared BECAUSE it hinges both ratios. Cement the second step identically: $n$ is the third term after $m=100$ and $50$, ratios $100:50$ and $50:n$ with $50$ repeated, forcing $100n=50^{2}=2500$, so $n=25$. The near option $24$ would need $100\times24=2400\ne2500$ — eliminated, leaving $25$.
+Method 5: Logical fallback: apply the seat-count twice, in a chain. A proportion needs four seats but a 'third proportional' names only three quantities, so one quantity must repeat as hinge — consequent of couplet one and antecedent of couplet two. Why quantity two? Because couplet one ends in quantity two and the chain continues from its end, while quantity one only opens couplet one and quantity three closes couplet two. Step one: quantities are $4$ (one), $20$ (two), $m$ (three — sought, hence last in its chain); the hinge must be quantity two, $20$, because couplet one $4:20$ ends in $20$ and the chain continues from its end: $4:20::20:m$, forcing $4m=20^{2}=400$ BECAUSE the hinge occupies both middle seats, so $m=100$. Step two identically: quantities $m=100$ (one), $50$ (two), $n$ (three, last); hinge is quantity two, $50$, because couplet one $100:50$ ends in $50$: $100:50::50:n$, forcing $100n=50^{2}=2500$ BECAUSE $50$ hinges both couplets, so $n=25$. Option $24$ would need $100\times24=2400\ne2500$ — eliminated, leaving $25$.
 
 </details>
 
@@ -110,7 +110,7 @@ Method 3: Scale to integers: multiply both numbers by $10000$ to get $16$ and $4
 
 Method 4: Equation: let the mean be $x$; $x^{2}=0.16\times0.49=0.0784$, and $0.28^{2}=0.0784$, so $x=0.28$.
 
-Method 5: Logical fallback: deduce 'mean' before touching the numbers. 'Mean' names a position, not an average: $x$ is the middle term inserted between $0.16$ and $0.49$, making the continued chain $0.16, x, 0.49$ with ratios $0.16:x$ and $x:0.49$ — $x$ is the shared hinge, written twice. Cement: $0.16/x=x/0.49$ forces $x^{2}=0.16\times0.49=0.0784$ — $x$ is squared BECAUSE it appears in both ratios — and $0.28^{2}=0.0784$ exactly, while $0.24^{2}=0.0576$ fails the product, so the mean proportional is $0.28$.
+Method 5: Logical fallback: 'mean' is the repeated quantity itself. A proportion needs four seats (two couplets); with quantities $0.16$ and $0.49$ plus the sought $x$ (three quantities), one quantity must repeat — and the word 'mean/between' tells us the sought IS that repeated middle quantity, sitting between the other two: chain $0.16, x, 0.49$, couplets $0.16:x$ and $x:0.49$. Why does $x$ hinge rather than $0.16$ or $0.49$? Because the hinge must be consequent of couplet one AND antecedent of couplet two — the only quantity adjacent to both others in the chain; $0.16$ touches only $x$ and $0.49$ touches only $x$, so neither can serve both couplets. Cement: $0.16/x=x/0.49$ forces $x^{2}=0.16\times0.49=0.0784$ BECAUSE the hinge multiplies by itself across the two couplets; $0.28^{2}=0.0784$ exactly, while $0.24^{2}=0.0576$ fails — so the mean proportional is $0.28$.
 
 </details>
 
@@ -138,7 +138,7 @@ Method 3: Sum route: $(a-b)^{2}+4ab=45^{2}+4\times900=2025+3600=5625=75^{2}$, so
 
 Method 4: Quadratic: $y^{2}+45y-900=0$ factors as $(y+60)(y-15)=0$; the positive root is $y=15$.
 
-Method 5: Logical fallback: deduce 'mean proportional' as a position first: the given $30$ is the middle term of the continued chain $a:30::30:b$, so the hinge $30$ is written twice and $30^{2}=a\times b=900$ BECAUSE the middle term does double duty. Now 'differ by $45$' pins the two outer terms: among factor pairs of $900$ differing by $45$, only $15\times60$ fits ($60-15=45$). Cement the ask: the stem wants the smaller outer term, which is $15$ — the other options pair to products $1386, 1134, 684$, none equal to $900$, eliminated.
+Method 5: Logical fallback: the given $30$ is a mean proportional, so by the repetition rule it is the repeated middle quantity: chain $a, 30, b$ with couplets $a:30$ and $30:b$. Why does $30$ hinge? Three quantities must fill four seats, and the filler must close couplet one and open couplet two — the middle quantity by chain position ($a$ opens couplet one only, $b$ closes couplet two only). Cement: $a/30=30/b$ gives $a\times b=30^{2}=900$ BECAUSE the hinge occupies both middle seats (extremes = means). 'Differ by $45$' now selects the outer pair: factor pairs of $900$ differing by $45$ — only $15\times60$ fits ($60-15=45$). The stem asks the smaller outer term: $15$ (the other options pair to products $1386, 1134, 684\ne900$ — eliminated).
 
 </details>
 
@@ -166,7 +166,7 @@ Method 3: Cross-multiplying $2:x::x:18$ gives $x^{2}=36$, hence $x=6$.
 
 Method 4: Option test: B $9$ gives $2:9\ne9:18$ ($1:4.5$ against $1:2$), eliminated; A $6$ gives $2:6=6:18=1:3$, verified at $6$.
 
-Method 5: Logical fallback: deduce 'continued' first: it means consecutive pairs of one chain all carry the same ratio value, here $2:x$ and $x:18$ — so $x$ is the shared hinge written twice, closing the first ratio and opening the second, which is exactly the middle-term ('mean') position. Cement: $2/x=x/18$ forces $x^{2}=2\times18=36$ BECAUSE the hinge multiplies by itself, so $x=6$. Verify by steps: $2\to6\to18$ multiplies by $3$ each time, while option $9$ would need steps $\times4.5$ then $\times2$ — unequal, eliminated, leaving $6$.
+Method 5: Logical fallback: deduce 'continued' first: it means every consecutive pair of one chain carries the same ratio value, here couplets $2:x$ and $x:18$. Why does $x$ repeat as hinge? A proportion needs four seats from three quantities, and the repeated filler must be consequent of couplet one ($2:x$) and antecedent of couplet two ($x:18$) — that is $x$ by chain position, the middle quantity (exactly the 'mean proportional' seat); $2$ touches only $x$, $18$ touches only $x$. Cement: $2/x=x/18$ forces $x^{2}=2\times18=36$ BECAUSE the hinge appears in both couplets, so $x=6$. Verify by steps: $2\to6\to18$ multiplies by $3$ each time, while option $9$ needs $\times4.5$ then $\times2$ — unequal, eliminated, leaving $6$.
 
 </details>
 
@@ -194,7 +194,7 @@ Method 3: Identity route: $(x+y)(x-y)=x^{2}-y^{2}$, and the mean is the square r
 
 Method 4: Let the mean be $m$: $m^{2}=(x+y)^{2}(x-y)^{2}$ with $m>0$ gives $m=(x+y)(x-y)=x^{2}-y^{2}$.
 
-Method 5: Logical fallback: deduce 'mean' as a position, not a size: $m$ is the middle term of the continued chain $(x+y)^{2} : m :: m : (x-y)^{2}$, so $m$ is the shared hinge written twice and $m^{2}=(x+y)^{2}(x-y)^{2}$ BECAUSE the hinge multiplies by itself. Cement: with $m$ positive (since $x>y$), $m=(x+y)(x-y)=x^{2}-y^{2}$. Sanity-check with numbers $x=3, y=1$: the terms are $16$ and $4$, mean $8$, and only $x^{2}-y^{2}=8$ matches — any option carrying a cross term or a sum cannot arise from this product, leaving $x^{2}-y^{2}$.
+Method 5: Logical fallback: 'mean proportional between $(x+y)^{2}$ and $(x-y)^{2}$' names the sought $m$ as the repeated middle quantity of a three-quantity proportion: chain $(x+y)^{2}, m, (x-y)^{2}$, couplets $(x+y)^{2}:m$ and $m:(x-y)^{2}$. Why does $m$ hinge? Four seats must be filled by three quantities, and the filler must close couplet one and open couplet two — the middle quantity by chain position, since each given square touches only $m$. Cement: $(x+y)^{2}/m=m/(x-y)^{2}$ gives $m^{2}=[(x+y)(x-y)]^{2}$ BECAUSE the hinge multiplies by itself; with $m$ positive ($x>y$), $m=(x+y)(x-y)=x^{2}-y^{2}$. Numbers check $x=3, y=1$: terms $16$ and $4$, mean $8=9-1$ ✓ — a sum or a cross-term cannot arise from this product, leaving $x^{2}-y^{2}$.
 
 </details>
 
@@ -222,7 +222,7 @@ Method 3: Substitution: put $t=3-x$; then $(t+2)^{2}=8t$ gives $t^{2}-4t+4=0$, $
 
 Method 4: Perfect-square check: $x^{2}-2x+1=(x-1)^{2}=0$ forces $x=1$ directly.
 
-Method 5: Logical fallback: deduce 'third proportional' with the shifted numbers still symbolic: $8$ is the third term of the continued chain $(3-x), (5-x), 8$, so the ratios are $(3-x):(5-x)$ and $(5-x):8$ — the second resulting number $(5-x)$ is the shared hinge written twice. Cement: equality forces $(5-x)^{2}=8(3-x)$ — the hinge is squared BECAUSE it does double duty. Expanding gives $x^{2}-2x+1=0$, i.e. $(x-1)^{2}=0$, forcing $x=1$. Cement-check: $x=2$ gives third proportional $9/1=9\ne8$ (eliminated, and negative options shift the wrong way), while $x=1$ gives $4^{2}/2=8$ exactly — so the smallest number to subtract is $1$.
+Method 5: Logical fallback: read the resulting numbers in chain order: quantity one $u=3-x$, quantity two $v=5-x$, and $8$ is named as their third proportional — 'third' counts quantities, so $8$ is quantity three, hence LAST in the chain $u, v, 8$ (the two resulting numbers already occupy quantity-seats one and two). Why does $v$ hinge? Three quantities must fill four proportion seats, and the repeated filler is consequent of couplet one ($u:v$) and antecedent of couplet two ($v:8$) — $v$, the middle quantity; $u$ cannot hinge because it only opens couplet one. Cement: $u/v=v/8$ forces $v^{2}=8u$ BECAUSE the hinge occupies both middle seats: $(5-x)^{2}=8(3-x)$, expanding to $(x-1)^{2}=0$, so $x=1$. Check: $x=2$ gives $9/1=9\ne8$, eliminated; $x=1$ gives $4^{2}/2=8$ exactly — the smallest number to subtract is $1$.
 
 </details>
 
@@ -250,7 +250,7 @@ Method 3: Simplify first: $8:6=4:3$, so $16:(d-4)=4:3$ gives $d-4=16\times3/4=12
 
 Method 4: Ratio-value route: the left ratio is $8/6=4/3$; setting $16/(d-4)=4/3$ gives $d-4=12$, so $d=16$.
 
-Method 5: Logical fallback: deduce 'proportion' straight from the stem's seats: $(a+2):(b-2)::(c+4):(d-4)$ is two ratios set equal, four seats in order, so 'proportion' means the fractions are equal after substitution: $(6+2)/(8-2)=(12+4)/(d-4)$, i.e. $8/6=16/(d-4)$ — no seat repeats here because all four expressions are distinct. Cement: equal fractions cross-multiply to $8(d-4)=6\times16=96$, so $d-4=12$ and $d=16$ BECAUSE the unknown seat's partner $(d-4)$ is isolated by dividing. Check: $d=14$ gives $16:10=1.6\ne8/6$ — eliminated, leaving $d=16$.
+Method 5: Logical fallback: deduce 'proportion' by seats: two couplets set equal, four seats $(a+2), (b-2), (c+4), (d-4)$ in stem order. Why is there no hinge/repeat here? Because the stem already supplies four distinct seat-expressions — four distinct quantities fill four seats exactly, so nothing double-duties (contrast third/mean, where three quantities force a repeat). Cement: proportion means the two fractions are EQUAL, here $(6+2)/(8-2)=(12+4)/(d-4)$, i.e. $8/6=16/(d-4)$; clearing denominators (multiply both sides by $6$ and by $(d-4)$) gives $8(d-4)=96$, so $d-4=12$ and $d=16$ BECAUSE the unknown couplet's consequent is isolated by that division. Check: $d=14$ gives $16:10=1.6\ne8/6$ — eliminated, leaving $d=16$.
 
 </details>
 
@@ -586,7 +586,7 @@ Method 3: Equation: $16:x=x:25$ gives $x^{2}=400$, so $x=20$ m.
 
 Method 4: Option test: C $21$ gives $16\times25=400\ne21^{2}=441$, eliminated; D $20$ gives $20^{2}=400$, verified.
 
-Method 5: Logical fallback: deduce 'mean proportional' as the middle seat: the new square's side $x$ must sit inside the continued chain $16:x::x:25$, so $x$ is the shared hinge written twice. Cement: $16/x=x/25$ forces $x^{2}=16\times25=400$ BECAUSE the hinge multiplies by itself — root each outside first, $\sqrt{16}\times\sqrt{25}=4\times5=20$, so $x=20$ m. Bound-check: the mean proportional must lie below the arithmetic mean $20.5$ of $16$ and $25$; $21$ fails both that bound and the square test ($441\ne400$) — eliminated, leaving $20$ m.
+Method 5: Logical fallback: the new garden's side $x$ is asked as a mean proportional, meaning $x$ is the repeated middle quantity between $16$ and $25$: chain $16, x, 25$, couplets $16:x$ and $x:25$. Why must $x$ repeat (hinge)? Four seats, three quantities — the filler must be consequent of couplet one and antecedent of couplet two, which by chain position is the middle quantity $x$ ($16$ and $25$ each touch only $x$). Cement: $16/x=x/25$ forces $x^{2}=16\times25=400$ BECAUSE the hinge multiplies by itself; rooting the outsides separately, $4\times5=20$, so $x=20$ m. ($21$ also breaks the bound $x<20.5$ and $21^{2}=441\ne400$ — eliminated.)
 
 </details>
 
@@ -670,7 +670,7 @@ Method 3: Ratio scale: $16:32=1:2$, so $a:16=1:2$ and $a=16/2=8$.
 
 Method 4: Option test: C $8$ gives third proportional $16^{2}/8=32$ verified; B $6$ gives $256/6\ne32$, eliminated.
 
-Method 5: Logical fallback: deduce 'third proportional' by seats even though the unknown comes first: the ladder is $x:16::16:32$ — $x$ occupies seat one, the given middle number $16$ is the shared hinge written twice in seats two and three, and $32$ closes seat four. Cement: $x/16=16/32$ forces $32x=16\times16=256$ — the hinge $16$ is squared BECAUSE it appears in both ratios — so $x=256/32=8$. Read as steps: $8\to16\to32$ doubles each time; option $6$ breaks the equal step, eliminated, leaving the first number $8$.
+Method 5: Logical fallback: the name fixes the ladder shape before we ask which seat is unknown. 'Third proportional is $32$, second number is $16$': quantities in order are first $=x$ (sought), second $=16$, third $=32$ — 'third' counts quantities, so $32$ is quantity three, last in the chain $x, 16, 32$ (given here, but its quantity-seat is still last). Why does $16$ hinge even though the unknown moved to seat one? The hinge is fixed by chain position, not by which term is unknown: four seats from three quantities, filler $=$ consequent of couplet one ($x:16$) and antecedent of couplet two ($16:32$) — the middle quantity, $16$. Cement: $x/16=16/32$ forces $32x=16^{2}$ BECAUSE the hinge sits in both middle seats, so $x=256/32=8$. Steps $8\to16\to32$ double equally; option $6$ breaks the step — eliminated, leaving the first number $8$.
 
 </details>
 
@@ -726,7 +726,7 @@ Method 3: Factor pairs of $576$ with difference $20$: $16\times36=576$ and $36-1
 
 Method 4: Quadratic: $y^{2}+20y-576=0$ factors as $(y+36)(y-16)=0$; the positive root $y=16$ gives the pair $16,36$ with sum $52$.
 
-Method 5: Logical fallback: deduce 'mean proportional' as the middle seat again: $24$ is the hinge of the continued chain $a:24::24:b$, written twice, so $a\times b=24^{2}=576$ BECAUSE the hinge squares itself. 'Differ by $20$' now fixes which pair: factor pairs of $576$ that are $20$ apart — $16\times36=576$ with $36-16=20$ is the only fit. Cement the ask: the stem wants the SUM of the two outer terms, $16+36=52$ (equivalently $(a+b)^{2}=(a-b)^{2}+4ab=400+2304=2704=52^{2}$). The pair behind $50$ multiplies to $525\ne576$ — eliminated, leaving $52$.
+Method 5: Logical fallback: $24$ is given as a mean proportional, so it is the repeated middle quantity: chain $a, 24, b$, couplets $a:24$ and $24:b$. Why does $24$ hinge? Three quantities must fill four seats; the filler closes couplet one and opens couplet two — the middle quantity by chain position ($a$ touches only $24$, $b$ touches only $24$). Cement: $a/24=24/b$ gives $a\times b=24^{2}=576$ BECAUSE the hinge squares itself (extremes = means). 'Differ by $20$' selects the outer pair: $16\times36=576$ with $36-16=20$ is the unique fit. The ask is the outer SUM: $16+36=52$, cemented by $(a+b)^{2}=(a-b)^{2}+4ab=400+2304=2704=52^{2}$. The pair behind $50$ multiplies to $525\ne576$ — eliminated, leaving $52$.
 
 </details>
 
@@ -754,7 +754,7 @@ Method 3: Option test upward: $x=2$ gives $23^{2}/11=529/11\ne49$, eliminated; $
 
 Method 4: Difference form: $v-u=12$ is fixed, so with $u=v-12$ the condition $v^{2}=49u$ becomes $v^{2}-49v+588=0$, $(v-21)(v-28)=0$; $v=21$ gives $x=25-21=4$.
 
-Method 5: Logical fallback: count the seats to deduce the ladder. A proportion needs four seats, but the stem names only three distinct values — the two resulting numbers $u=13-x$ and $v=25-x$, plus $49$ — so one value must do double duty as the shared hinge. Which one? $49$ is named last, as the value the proportion ends on, so the hinge is the second resulting number $v$: the ladder is $u:v::v:49$, i.e. $49$ occupies the third-proportional seat after $u$ and $v$. Cement: $u/v=v/49$ forces $v^{2}=49u$ — $v$ is squared BECAUSE it closes the first ratio and opens the second. Now test the natural values: $x=5$ gives $20^{2}/8=50$ (near miss, eliminated); $x=4$ gives $21^{2}/9=441/9=49$ exactly — so the smallest natural number is $x=4$.
+Method 5: Logical fallback: count seats to deduce the ladder, then justify the hinge choice. A proportion needs four seats (two couplets); the stem names three distinct values $u=13-x$ (quantity one), $v=25-x$ (quantity two), $49$ (quantity three — named last, as the value the proportion ends on). One value must repeat to fill seat four. Why must the repeater be $v$, not $u$? The repeated filler must be consequent of couplet one and antecedent of couplet two, i.e. the middle quantity by chain position; $u$ opens couplet one only, and if $u$ repeated ($u:v::u:49$) then $49$ would follow $u$ directly, skipping $v$ and breaking the chain order $u\to v\to49$. So the ladder is $u:v::v:49$ — $49$ in the third-proportional (last-quantity) seat. Cement: $u/v=v/49$ forces $v^{2}=49u$ BECAUSE $v$ hinges both middle seats. Test: $x=5$ gives $20^{2}/8=50$ (near miss, eliminated); $x=4$ gives $21^{2}/9=441/9=49$ exactly — so the smallest natural number is $x=4$.
 
 </details>
 
@@ -782,7 +782,7 @@ Method 3: Scale argument: with $x=1$ the fourth proportional would be $3$; the n
 
 Method 4: Option test: $x=4$ gives fourth proportional $3\times16=48\ne27$, eliminated; $x=3$ gives $3\times9=27$, matching the third proportional, verified at $x=3$.
 
-Method 5: Logical fallback: deduce each name by its seats, separately. 'Third proportional to $75$ and $45$' puts the unknown third: ladder $75:45::45:t$ with $45$ as shared hinge written twice, forcing $75t=45^{2}$, so $t=27$ BECAUSE the hinge squares itself. 'Fourth proportional to $10, 5x, 6x$' puts the unknown fourth: ladder $10:5x::6x:y$ with no repetition, forcing $10y=5x\times6x=30x^{2}$, so $y=3x^{2}$ BECAUSE the two middle seats multiply. Cement the equality the stem states: $3x^{2}=27$, $x^{2}=9$, $x=3$ (positive). Bracket-check: $x=2$ gives $12$ and $x=4$ gives $48$, both missing $27$ — eliminated, leaving $x=3$.
+Method 5: Logical fallback: deduce each name by quantity-counting, separately, because the stem equates two DIFFERENT ladder shapes. Left: 'third proportional to $75$ and $45$' — quantities $75$ (one), $45$ (two), $t$ (three, sought hence last); three quantities fill four seats, so quantity two repeats as hinge (consequent of $75:45$, antecedent of $45:t$): $75t=45^{2}$ BECAUSE the hinge occupies both middle seats, so $t=27$. Right: 'fourth proportional to $10, 5x, 6x$' — four quantities, sought $y$ is quantity/seat four, hence last; four quantities fill four seats exactly, so NO hinge/repeat — why: couplets $10:5x$ and $6x:y$ are independent givens set equal, not one continued chain with a shared middle term. Cement right: $10y=5x\times6x$ (means' product, BECAUSE equal fractions clear to extremes = means), so $y=3x^{2}$. Cement the stated equality: $3x^{2}=27$, $x^{2}=9$, $x=3$. Bracket: $x=2\to12$, $x=4\to48$ miss $27$ — eliminated, leaving $x=3$.
 
 </details>
 

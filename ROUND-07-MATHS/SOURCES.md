@@ -144,7 +144,7 @@ Set 19 Q8, likewise noted, not printed.
   the difference across two epochs (the Radha/Rani item). Chunk 2 is a sine-rule
   geometry digression - sampled, no ratio technique taken from it.
 - **V5 — Tricky No.1 M, "Ratio and Proportion maths full Chapter Marathon"**
-  (`KPFPdvhNaFY`; chunks 0-1 of 10 read this round). Techniques mined:
+  (`KPFPdvhNaFY`; chunks 0-2 of 10 read; chunk 2 sampled this round is drill continuation — add/subtract-$x$ quadratics and mean-of-derived-pair composites, procedure only, no new why taken from it). Techniques mined:
   price-one-part reading of a ratio change (fare rising $11\to18$ parts with the
   original $550$ pricing one part at $50$, increase $7\times50=350$ - the same
   part-pricing engine behind Q15, Q31 and Q32 methods); option-testing for "add a
@@ -157,6 +157,21 @@ Set 19 Q8, likewise noted, not printed.
   methods; composite two-step items (boys:girls $4:1$ of $150$ students, then the
   mean proportional of the two counts, $60$) noted as a variant not separately
   printed.
+
+- **V6 — Math10, Ratio and Proportion (modern page, fetched chunks 0-2;
+  classic seat-law formulation surfaced via the same site's older page).**
+  Key derivations mined for the why-layer: a proportion is an equation of two
+  equal ratios in four seats (extremes outer, means inner); cross-multiplication
+  (extremes = means) is PROVED by multiplying both sides by the product of the
+  denominators, not asserted; continued proportion $a:b=b:c=\cdots$ has "the
+  middle number is the mean proportional between the other two, and the last
+  number is the third proportional to the first two" — i.e. third counts
+  quantities (hence last in chain) while the proportion itself needs four seats,
+  forcing the middle quantity (consequent of couplet one, antecedent of couplet
+  two) to repeat as hinge; fourth proportional needs no repeat because four
+  quantities fill four seats. These are exactly the justifications now written
+  into Method 5 (Q1-Q9, Q21, Q24, Q26-Q28). Search also surfaced CK-12 and Fermi
+  notes stating the same seat logic (leads only, not relied upon).
 
 ## 4. Secondary formulae check
 
@@ -195,7 +210,15 @@ Q37-Q39 use fresh numbers, re-derived and checked.
       (proportion = two equal ratios in four seats; third/mean/fourth/continued by
       seat-counting and the shared-hinge repetition), cements the forced equation
       (why the hinge squares / why the near pair multiplies), and only then
-      eliminates options - reconstruction over memorisation.
+      eliminates options - reconstruction over memorisation. Why-layer (second pass, user-requested):
+      every hinge/position choice is now justified inside Method 5 itself — the
+      four-seat law (a proportion is two couplets, so three quantities force one
+      repeat; the repeater must be consequent of couplet one and antecedent of
+      couplet two, i.e. the middle quantity by chain position), ordinal counting
+      (third/fourth count quantities, placing the sought term last; mean/between
+      places it middle), and why fourth needs no repeat (four quantities fill four
+      seats) — following Newton's bring-three-terms-into-proportion framing (V3)
+      and the Math10 seat derivation (V6).
 - [x] Gate = Q1-Q2 unaided; seed identity (Set 1 Q3) preserved from the Round 4 model.
 
 ## 6. Sampling limits
@@ -206,5 +229,6 @@ Q37-Q39 use fresh numbers, re-derived and checked.
   mean+third recovery, sampled in the additions round).
 - Gagan Pratap ratio class: chunks 0-2 of 21 read (chunk 2 is a sine-rule geometry
   digression - sampled, no ratio technique taken).
-- Tricky No.1 marathon: chunks 0-1 of 10 read.
+- Tricky No.1 marathon: chunks 0-2 of 10 read (chunk 2 drills only).
+- Math10 ratio pages: modern page chunks 0-2 fetched; classic seat-law wording via search snippet of the same site (formulations cross-checked against the fetched modern definitions).
 - Nothing unfetched is cited; the remaining chunks of V4/V5 are sampled only.
