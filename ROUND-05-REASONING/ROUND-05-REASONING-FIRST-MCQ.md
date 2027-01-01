@@ -170,11 +170,9 @@ D. 50
 <details>
 <summary>Solution</summary>
 
-**Hint:** The plain sums ( $51$ and $54$) miss their codes by different amounts ( $0$ and $6$), so no single plain-sum rule can work — try counting positions from the $Z$ end ( $Z=1$, $Y=2$, … ) instead, and look for one fixed gap there.
-
 **A — 57.**
 
-Method 1: Count positions from the $Z$ end (a letter's reverse value is $27$ minus its ordinary position): $JCPV$ gives $17+24+11+5=57$ against code $51$, and $DYSF$ gives $23+2+8+21=54$ against code $48$; both codes sit $6$ below the reverse sum. $HTOB$ gives $19+7+12+25=63$, and $63-6=57$.
+Method 1: Plain sums fail first: $JCPV$ plain-sums to $51$ (code $51$, gap $0$) but $DYSF$ plain-sums to $54$ (code $48$, gap $6$) — no single plain gap works, so count from the $Z$ end ( $Z=1$, $Y=2$, …; each reverse value is $27$ minus the ordinary position): $JCPV$ gives $17+24+11+5=57$ against code $51$, and $DYSF$ gives $23+2+8+21=54$ against code $48$; both codes sit $6$ below the reverse sum. $HTOB$ gives $19+7+12+25=63$, and $63-6=57$.
 
 Method 2: A reverse-position sum and an ordinary position sum for a four-letter word always add to $27\times4=108$. The ordinary sum of $HTOB$ is $8+20+15+2=45$, so the reverse sum is $108-45=63$; the examples show the code is $6$ below the reverse sum, giving $63-6=57$.
 
