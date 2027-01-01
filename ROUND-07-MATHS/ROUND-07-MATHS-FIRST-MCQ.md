@@ -701,3 +701,395 @@ Method 4: Option test: B $18000$ leaves $54000$ for $A:B=4:5$, giving $24000:300
 Method 5: Logical fallback: a sleeping partner is paid as if a working partner on half the capital, so C's effective weight is $3$, not $6$; of the $12$ effective parts C takes $3$, i.e. $3/12$ of $72000=18000$.
 
 </details>
+
+## Mean proportional with difference, sum asked
+
+### Q26 · RRB NTPC UG 2025 (CEN 07/2025) · Set 17 Q1 · 15 Jun 2026
+
+**Two positive numbers differ by 20. The mean proportional between these two numbers is 24. What is the sum of these two numbers?**
+
+A. 53
+B. 51
+C. 52
+D. 50
+
+<details>
+<summary>Solution</summary>
+
+**C — 52.**
+
+Method 1: Sum-square identity: $(a+b)^{2}=(a-b)^{2}+4ab=20^{2}+4\times24^{2}=400+2304=2704=52^{2}$, so the sum is $52$.
+
+Method 2: Let the smaller number be $y$: $y(y+20)=24^{2}=576$; $y=16$ works since $16\times36=576$, and the sum is $16+36=52$.
+
+Method 3: Factor pairs of $576$ with difference $20$: $16\times36=576$ and $36-16=20$; sum $16+36=52$.
+
+Method 4: Quadratic: $y^{2}+20y-576=0$ factors as $(y+36)(y-16)=0$; the positive root $y=16$ gives the pair $16,36$ with sum $52$.
+
+Method 5: Logical fallback: the sum must exceed twice the mean, $2\times24=48$; testing the options, only $52$ gives a pair ($36,16$) whose product is $576$ - for $50$ the pair $35,15$ multiplies to $525$, eliminated, leaving $52$.
+
+</details>
+
+## Subtracted numbers, proportion value 49
+
+### Q27 · RRB NTPC UG 2025 (CEN 07/2025) · Set 31 Q14 · 20 Jun 2026
+
+**What is the smallest natural number ‘x’ that needs to be subtracted from 13 and 25 so that the fourth proportional of the resulting numbers is 49?**
+
+A. 3
+B. 4
+C. 2
+D. 5
+
+<details>
+<summary>Solution</summary>
+
+**B — 4.**
+
+Method 1: Let $u=13-x$ and $v=25-x$; continued proportion $u:v::v:49$ gives $v^{2}=49u$: $(25-x)^{2}=49(13-x)$ expands to $x^{2}-x-12=0$, $(x-4)(x+3)=0$, so $x=4$.
+
+Method 2: Substitute $t=13-x$: $(t+12)^{2}=49t$ gives $t^{2}-25t+144=0$, $(t-9)(t-16)=0$; $t=9$ gives $x=4$ (the other root gives $x=-3$, rejected).
+
+Method 3: Option test upward: $x=2$ gives $23^{2}/11=529/11\ne49$, eliminated; $x=3$ gives $484/10=48.4$, eliminated; $x=4$ gives $21^{2}/9=441/9=49$, verified at $x=4$.
+
+Method 4: Difference form: $v-u=12$ is fixed, so with $u=v-12$ the condition $v^{2}=49u$ becomes $v^{2}-49v+588=0$, $(v-21)(v-28)=0$; $v=21$ gives $x=25-21=4$.
+
+Method 5: Logical fallback: $49$ must follow $25-x$ in an equal-step ladder; $x=5$ gives $20^{2}/8=50$, a near miss that is eliminated, while $x=4$ gives the exact ladder $9:21:49$ with step $7:3$, so $x=4$.
+
+</details>
+
+## Third proportional equals fourth proportional
+
+### Q28 · RRB NTPC UG 2025 (CEN 07/2025) · Set 10 Q4 · 13 Jun 2026
+
+**The third proportional to 75 and 45 is the same as the fourth proportional to 10, 5x and 6x. Find the value of x.**
+
+A. 3
+B. 5
+C. 4
+D. 2
+
+<details>
+<summary>Solution</summary>
+
+**A — 3.**
+
+Method 1: Compute both: third proportional $=45^{2}/75=2025/75=27$; fourth proportional $=(5x\times6x)/10=3x^{2}$; equating, $3x^{2}=27$, $x^{2}=9$, so $x=3$.
+
+Method 2: Cross-multiply the fourth-proportional form $10:5x::6x:27$: $10\times27=5x\times6x$ gives $270=30x^{2}$, so $x^{2}=9$ and $x=3$.
+
+Method 3: Scale argument: with $x=1$ the fourth proportional would be $3$; the needed value $27$ is $9$ times larger, and the fourth proportional grows with $x^{2}$, so $x^{2}=9$ and $x=3$.
+
+Method 4: Option test: $x=4$ gives fourth proportional $3\times16=48\ne27$, eliminated; $x=3$ gives $3\times9=27$, matching the third proportional, verified at $x=3$.
+
+Method 5: Logical fallback: $3x^{2}$ must equal $27$ exactly; $x=2$ gives $12$ (too small) and $x=4$ gives $48$ (too large), so the positive integral value between them is $x=3$.
+
+</details>
+
+## Ascending order of ratios
+
+### Q29 · RRB NTPC UG 2025 (CEN 07/2025) · Set 14 Q3 · 14 Jun 2026
+
+**What is the correct ascending order of the following ratios? 11:15, 23:55, 32:33, 4:11, 26:35**
+
+A. 4:11, 11:15, 23:55, 26:35, 32:33
+B. 4:11, 23:55, 11:15, 26:35, 32:33
+C. 4:11, 26:35, 11:15, 23:55, 32:33
+D. 4:11, 23:55, 26:35, 11:15, 32:33
+
+<details>
+<summary>Solution</summary>
+
+**B — 4:11, 23:55, 11:15, 26:35, 32:33.**
+
+Method 1: Decimals: $4/11\approx0.364$, $23/55\approx0.418$, $11/15\approx0.733$, $26/35\approx0.743$, $32/33\approx0.970$; ascending order is $4:11, 23:55, 11:15, 26:35, 32:33$.
+
+Method 2: Gap-to-one route: $1-\text{ratio}$ equals $7/11, 32/55, 4/15, 9/35, 1/33$; the largest gap marks the smallest ratio, and reversing the gap order gives $4:11, 23:55, 11:15, 26:35, 32:33$.
+
+Method 3: Duel chain by cross multiplication: $4:11<23:55$ ($220<253$), $23:55<11:15$ ($345<605$), $11:15<26:35$ ($385<390$), $26:35<32:33$; ascending order $4:11, 23:55, 11:15, 26:35, 32:33$.
+
+Method 4: Option elimination: every option opens with $4:11$ and closes with $32:33$; A misplaces $11:15$ before $23:55$ ($605>345$), C puts $26:35$ second ($390>385$), D swaps the middle pair against $385<390$ - leaving $4:11, 23:55, 11:15, 26:35, 32:33$.
+
+Method 5: Logical fallback: cross multiplication never changes the order of two fractions, and the closest duel, $11:15$ against $26:35$ at $385$ against $390$, fixes the middle; with the extremes fixed at $0.364$ and $0.970$ the ascending order is $4:11, 23:55, 11:15, 26:35, 32:33$.
+
+</details>
+
+## Highest proportion, batch comparison
+
+### Q30 · RRB NTPC UG 2025 (CEN 07/2025) · Set 5 Q24 · 08 May 2026
+
+**In a college, the ratio of science to arts students is different for each of its three batches. In Batch A, the ratio is 5:8, in Batch B it is 7:11, and in Batch C it is 3:5. Which batch has the highest proportion of science students?**
+
+A. Batch B
+B. All have the same proportion
+C. Batch A
+D. Batch C
+
+<details>
+<summary>Solution</summary>
+
+**A — Batch B.**
+
+Method 1: Science shares $a/(a+b)$: Batch A $5/13\approx0.385$, Batch B $7/18\approx0.389$, Batch C $3/8=0.375$ - the highest is Batch B.
+
+Method 2: As percentages A is about 38.5 percent, B about 38.9 percent, C 37.5 percent; Batch B carries the highest science proportion.
+
+Method 3: Cross-multiplication duels: B against A, $7\times13=91>5\times18=90$; B against C, $7\times8=56>3\times18=54$; Batch B beats both, so Batch B is highest.
+
+Method 4: Complement route: arts shares are $8/13\approx0.615$, $11/18\approx0.611$, $5/8=0.625$; the smallest arts share means the largest science share, which is Batch B.
+
+Method 5: Logical fallback: do not rank by the raw ratios $5:8, 7:11, 3:5$ - rank the shares; the deciding duel is B against A at $91$ against $90$, a single unit, so Batch B has the highest science proportion.
+
+</details>
+
+## Ratio and LCM, sum asked
+
+### Q31 · RRB NTPC UG 2025 (CEN 07/2025) · Set 2 Q7 · 07 May 2026
+
+**Two numbers are in the ratio 4 : 5. If their LCM is 240, what is the sum of the two numbers?**
+
+A. 96
+B. 108
+C. 120
+D. 100
+
+<details>
+<summary>Solution</summary>
+
+**B — 108.**
+
+Method 1: Terms $4,5$ are coprime, so HCF $=240/(4\times5)=12$; the numbers are $48$ and $60$, sum $108$.
+
+Method 2: Let the numbers be $4k,5k$: their LCM is $20k=240$, so $k=12$; sum $=(4+5)k=9\times12=108$.
+
+Method 3: Scale route: sum $=$ HCF $\times(4+5)=12\times9=108$.
+
+Method 4: Option test: sum $108$ gives $k=12$, numbers $48,60$ with LCM $240$, verified; sum $120$ gives $k=120/9$, not an integer, eliminated.
+
+Method 5: Logical fallback: both numbers are multiples of the HCF $k$ with coprime multipliers $4$ and $5$, forcing their LCM to be $20k=240$; hence $k=12$ and the sum is $108$.
+
+</details>
+
+## Ratio and HCF, LCM asked
+
+### Q32 · RRB NTPC UG 2025 (CEN 07/2025) · Set 25 Q4 · 18 Jun 2026
+
+**If the ratio of two numbers is 4 : 1, and their HCF is 47, then their LCM is:**
+
+A. 188
+B. 376
+C. 406
+D. 412
+
+<details>
+<summary>Solution</summary>
+
+**A — 188.**
+
+Method 1: Coprime terms: LCM $=$ HCF $\times$ product of terms $=47\times4\times1=188$.
+
+Method 2: Write the numbers: $4\times47=188$ and $1\times47=47$; since $47$ divides $188$, LCM$(188,47)=188$.
+
+Method 3: Parts route: the LCM multiplier is the product of the coprime parts, $4\times1=4$ parts at $47$ each, giving $4\times47=188$.
+
+Method 4: Option test: $229$ is not a multiple of $47$, eliminated; $376=2\times188$ is a common multiple but not the least, eliminated; $188$ is exact.
+
+Method 5: Logical fallback: the LCM must be a multiple of the larger number $188$ and of $47$; the least such value among the options is $188$ itself, since $47$ divides it, giving $188$.
+
+</details>
+
+## Sum of squares in ratio
+
+### Q33 · RRB NTPC UG 2025 (CEN 07/2025) · Set 31 Q19 · 20 Jun 2026
+
+**Three positive numbers are in the ratio 3:5:7. If the sum of their squares is 2075, then the middle number is:**
+
+A. 20
+B. 30
+C. 25
+D. 15
+
+<details>
+<summary>Solution</summary>
+
+**C — 25.**
+
+Method 1: Let the numbers be $3k,5k,7k$: squares sum to $(9+25+49)k^{2}=83k^{2}=2075$, so $k^{2}=25$, $k=5$, and the middle number is $5k=25$.
+
+Method 2: Divide first: $2075/83=25=k^{2}$, so $k=5$ and the middle number $5k=25$.
+
+Method 3: Share route: the middle square is $25/83$ of the total $2075$, i.e. $625$; the middle number is $\sqrt{625}=25$.
+
+Method 4: Option test: middle $25$ gives $k=5$ and squares sum $83\times25=2075$, verified; middle $20$ gives $k=4$ and sum $83\times16=1328$, eliminated.
+
+Method 5: Logical fallback: $2075/83=25$ is an exact perfect square, forcing $k=5$; the remaining options give $k=4,6,3$ with sums $1328, 2988, 747$, none equal to $2075$, leaving the middle number $25$.
+
+</details>
+
+## Adding water, milk unchanged
+
+### Q34 · RRB NTPC UG 2025 (CEN 07/2025) · Set 32 Q11 · 20 Jun 2026
+
+**A mixture contains milk and water in the ratio 5:3. If 48 liters of water is added, the ratio becomes 5:5. Find the initial quantity of milk.**
+
+A. 115 liters
+B. 120 liters
+C. 110 liters
+D. 125 liters
+
+<details>
+<summary>Solution</summary>
+
+**B — 120 liters.**
+
+Method 1: Milk anchor: milk stays at $5$ parts while water rises $3\to5$ parts; the gain of $2$ parts is $48$ litres, so $1$ part is $24$ and milk $=5\times24=120$ litres.
+
+Method 2: Equation: with initial quantities $5x,3x$, $(3x+48)$ makes water equal to milk: $5x=3x+48$, $x=24$, so milk $=5x=120$ litres.
+
+Method 3: Total route: initial total $8x$; after adding, milk $5x$ is half the new total $(8x+48)/2$: $10x=8x+48$, $x=24$, milk $=120$ litres.
+
+Method 4: Option test: milk $120$ gives initial water $120\times3/5=72$; $72+48=120$ makes the ratio $5:5$, verified; milk $110$ gives water $66+48=114\ne110$, eliminated.
+
+Method 5: Logical fallback: only water changed, so compare in milk-parts - water gained exactly $2$ parts for $48$ litres, pricing each part at $24$ litres and milk at $5\times24=120$ litres.
+
+</details>
+
+## Two prices, quantity ratio
+
+### Q35 · RRB NTPC UG 2025 (CEN 07/2025) · Set 20 Q11 · 16 Jun 2026
+
+**A shopkeeper buys two types of rice costing ₹32 per kg and ₹40 per kg. He buys a total of 45 kg of rice for ₹1600. The ratio of the quantity (in kg) of rice costing ₹32 per kg to that costing ₹40 per kg is**
+
+A. 5:4
+B. 3:2
+C. 4:5
+D. 2:3
+
+<details>
+<summary>Solution</summary>
+
+**A — 5:4.**
+
+Method 1: Alligation: mean price $=1600/45$; cheap : dear $=(40-1600/45):(1600/45-32)=(40/9):(32/9)=5:4$.
+
+Method 2: System: $x+y=45$ and $32x+40y=1600$; subtracting $32\times45=1440$ gives $8y=160$, $y=20$, $x=25$, ratio $25:20=5:4$.
+
+Method 3: Deficit method: all at $₹32$ costs $32\times45=1440$; the shortfall against $1600$ is $160$; each dear kilogram adds $₹8$, so $20$ kg are dear and $25$ kg cheap, ratio $5:4$.
+
+Method 4: Option test: $5:4$ means $25$ kg at $₹32$ ($800$) plus $20$ kg at $₹40$ ($800$), totalling $1600$, verified; $4:5$ gives $20\times32+25\times40=1640$, eliminated.
+
+Method 5: Logical fallback: the mean price $1600/45\approx35.56$ lies closer to $₹32$ than to $₹40$, so cheap rice exceeds dear; the exact gaps $4.44:3.56$ simplify to $5:4$.
+
+</details>
+
+## Partnership, simple division
+
+### Q36 · RRB NTPC UG 2025 (CEN 07/2025) · Set 26 Q17 · 18 Jun 2026
+
+**Amit and Raghav invest in a business in the ratio 5 : 7. If the total profit is ₹48,000, what is Raghav’s share?**
+
+A. ₹30,000
+B. ₹32,000
+C. ₹28,000
+D. ₹26,000
+
+<details>
+<summary>Solution</summary>
+
+**C — ₹28,000.**
+
+Method 1: Share formula: Raghav $=7/(5+7)\times48000=7/12\times48000=28000$.
+
+Method 2: Unit route: $12$ parts $=48000$, so $1$ part $=4000$; Raghav takes $7\times4000=28000$.
+
+Method 3: Complement route: Amit takes $5\times4000=20000$; Raghav $=48000-20000=28000$.
+
+Method 4: Option test: ₹28,000 leaves ₹20,000, and $20000:28000=5:7$, verified; ₹30,000 leaves ₹18,000 in ratio $3:5$, eliminated.
+
+Method 5: Logical fallback: both shares must be whole multiples of the $4000$ part-value with multipliers $5$ and $7$ summing to $48000$; $7$ parts give $28000$.
+
+</details>
+
+## Inverse proportion, workers and days
+
+### Q37 · Exam-style MCQ
+
+**15 workers can finish a job in 12 days. How many days will 18 workers take to finish the same job at the same rate?**
+
+A. 10 days
+B. 14 days
+C. 9 days
+D. 15 days
+
+<details>
+<summary>Solution</summary>
+
+**A — 10 days.**
+
+Method 1: Worker-days are constant: $15\times12=180$ worker-days; $18$ workers need $180/18=10$ days.
+
+Method 2: Unitary method: one worker would need $180$ days; $18$ workers need $180/18=10$ days.
+
+Method 3: Inverse proportion setup: $15\times12=18d$ gives $d=180/18=10$ days.
+
+Method 4: Option test: $18\times10=180$ matches $15\times12=180$, verified; $18\times14=252$ exceeds the fixed work, eliminated.
+
+Method 5: Logical fallback: more workers must finish in fewer than $12$ days, eliminating $14$ and $15$ days; between $9$ ($162$ worker-days) and $10$ ($180$), only $10$ matches the exact total work, giving $10$ days.
+
+</details>
+
+## Componendo-dividendo
+
+### Q38 · Exam-style MCQ
+
+**If $(a+b)/(a-b) = \frac{7}{2}$, find $a : b$.**
+
+A. 5 : 9
+B. 9 : 5
+C. 7 : 2
+D. 2 : 7
+
+<details>
+<summary>Solution</summary>
+
+**B — 9 : 5.**
+
+Method 1: Componendo-dividendo: $(2a)/(2b)=(7+2)/(7-2)=9/5$, so $a:b=9:5$.
+
+Method 2: Clear fractions: $2(a+b)=7(a-b)$ gives $2a+2b=7a-7b$, $9b=5a$, so $a:b=9:5$.
+
+Method 3: Dummy values for $9:5$: $a=9, b=5$ gives $(9+5)/(9-5)=14/4=7/2$, verified; the reversed $5:9$ makes $a-b$ negative and is eliminated.
+
+Method 4: Componendo alone: adding numerator and denominator, $2a/(a-b)=9/2$; cross-multiplying, $4a=9a-9b$, $5a=9b$, so $a:b=9:5$.
+
+Method 5: Logical fallback: the value $7/2$ exceeds $1$, so $a>b$, eliminating $5:9$ and $2:7$; option $7:2$ merely repeats the given fraction unchanged, leaving $9:5$.
+
+</details>
+
+## Partnership, withdrawal mid-year
+
+### Q39 · Exam-style MCQ
+
+**A and B invest in a business in the ratio 5 : 7. After 8 months, A withdraws 40% of his capital and continues with the remaining capital for the remaining 4 months, while B keeps his full capital throughout the year. If the total profit at the end of the year is ₹30,600, find B's share.**
+
+A. ₹17,850
+B. ₹18,900
+C. ₹19,350
+D. ₹11,700
+
+<details>
+<summary>Solution</summary>
+
+**B — ₹18,900.**
+
+Method 1: Scale capitals to $10:14$ so that forty percent of A is integral ($4$): month-products are $A=10\times8+6\times4=104$ and $B=14\times12=168$, ratio $13:21$; $B=21/34\times30600=18900$.
+
+Method 2: Unit capitals $5:7$: $A=5\times8+3\times4=52$ (the remaining sixty percent of $5$ is $3$) and $B=7\times12=84$; ratio $52:84=13:21$, so $B=21/34\times30600=18900$.
+
+Method 3: Cancel first: products $104:168$ divide by $8$ to $13:21$ before pricing the profit; unit $=30600/34=900$, so $B=21\times900=18900$.
+
+Method 4: Option test: B $=18900$ leaves A $=11700$, and $11700:18900=13:21$ matches the month-products, verified; $17850$ is exactly $7/12\times30600$, the split with no withdrawal, eliminated.
+
+Method 5: Logical fallback: the withdrawal cuts A's weight below the original $5:7$, so B must receive more than $7/12$ of the profit, eliminating $17850$; $11700$ is A's own share, and $19350$ fails the exact unit $30600/34=900$, leaving $18900$.
+
+</details>
