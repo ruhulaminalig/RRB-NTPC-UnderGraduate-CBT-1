@@ -4,7 +4,7 @@ Everything referred to, accessed or consulted while preparing
 `ROUND-06-GK-FIRST-MCQ.md`, so every fact and every method in the paper can be
 traced to a source. The paper carries 15 questions: 8 authentic RRB NTPC UG
 2025 (CEN 07/2025) previous-year questions, one per distinct template found in
-the pool, plus 7 exam-style questions on October 2026 current affairs for the
+the pool, plus 7 exam-style questions on October–December 2026 current affairs for the
 8 January 2027 examination window (see §1 and §4).
 
 ## 1 Repository sources
@@ -20,7 +20,7 @@ and tests; economy-linked current affairs including monetary policy; and
 important government and public-sector appointments and organisations. For the
 8 January 2027 examination the highest-priority window is therefore
 mid-2026 to December 2026, which is why the 7 exam-style questions are all
-October 2026 facts while the 8 authentic questions evidence the templates at
+October–December 2026 facts while the 8 authentic questions evidence the templates at
 Undergraduate level.
 
 **S2 — `NINE-DAY-SCHEDULE.md` §6 (programme table, 30 December 2026 row) and
@@ -99,17 +99,17 @@ GA records remain unclassified; many are current-events fact stems without
 G1 keywords, which is why the paper does not claim the classifier's 234 is
 the complete current-events population of the pool.
 
-**S6 — Round 4/5 conventions (`ROUND-04-MATHS/`, `ROUND-05-REASONING/`), adapted for GK.**
-File format, exam-and-year PYQ headings, folded solutions and one question
-per distinct template are retained. The numbered multi-method format of
-Rounds 4–5 is deliberately **not** carried into this recall paper: after the
-first version, the multi-method treatment was judged unacceptable for GK
-facts, where Methods 2–3 repeatedly restated the single recalled fact in
-different words. Each solution here is therefore one answer line, one recall
-anchor giving the exact fact pairing, and one distractor check naming what
-each wrong option actually is. The Round 5 exam-hall rule is retained in
-that form — the one decision cue a solver needs sits inside the solution,
-never as a separate hint line (see §6 audit).
+**S6 — Round 3 PYQ-bank form (`ROUND-03-GK/` Appendix), adapted for GK.**
+File format, exam-and-year PYQ headings, folded answers and one question per
+distinct template are retained. The numbered multi-method format of Rounds
+4–5 is deliberately **not** carried into this recall paper, and neither is
+any labelled sub-structure: each folded answer follows the Round 3
+previous-year bank — the answer, then one or two sentences stating only what
+the examination tests (the pairing asked for, with a wrong option's own
+year, category, launch or function in a closing clause where that is the
+trap). Untested specificity is excluded by design: venue names, programme
+dates beyond those the stem itself gives, margins, vote splits and
+biographical detail do not appear (see §6 audit).
 
 ## 2 Video lecture — cleaned English transcript summary
 
@@ -159,7 +159,7 @@ not be transcribed: both transcript fetches returned HTTP 500. Nothing is
 cited from it, and its February 2026 coverage predates the October 2026
 window in any case. The RBI's own October 2026 policy broadcast
 (`4QDxOfuX-oo`) was located but not transcribed; Q6 rests on the RBI press
-release in §3 instead.
+releases in §3 instead.
 
 ## 3 Web and official sources
 
@@ -172,7 +172,7 @@ an official announcement verbatim. URLs are given as accessed.
   Norwegian Academy of Science and Letters, ceremony in Oslo on 20 May 2025,
   citation for algebraic analysis, D-modules and crystal bases —
   https://abelprize.no/article/2025/japanese-mathematician-masaki-kashiwara-awarded-abel-prize-2025
-- Abel laureate years for the distractors in Q1's distractor check: Wigderson shared
+- Abel laureate years for the distractors in Q1's answer sentence: Wigderson shared
   2021 (with Lovasz), Caffarelli 2023, Uhlenbeck 2019 as first woman laureate —
   https://en.wikipedia.org/wiki/Abel_Prize
   and the Norwegian Government's laureate list —
@@ -198,7 +198,7 @@ an official announcement verbatim. URLs are given as accessed.
   https://www.pib.gov.in/PressReleasePage.aspx?PRID=2243780
   Indicator table 1.3.1 (2016: 22.0, 2019: 24.4, 2022: 48.8, 2025: 64.3) —
   https://www.mospi.gov.in/sites/default/files/publication_reports/Data%20Snapshot%20on%20Sustainable%20Development%20Goals%20%E2%80%93%20National%20Indicator%20Framework,%20Progress%20Report,%202025.pdf
-  Scale cross-check in Q3's distractor check: 64.3% equals about 94.3 crore people;
+  Scale cross-check in Q3's answer sentence: 64.3% equals about 94.3 crore people;
   Phase-I pooling over 34 central schemes; first country to update 2025 data
   in ILOSTAT (PIB, Labour Ministry, 28 June 2025) —
   https://www.pib.gov.in/PressNoteDetails.aspx?id=154784
@@ -207,7 +207,7 @@ an official announcement verbatim. URLs are given as accessed.
   wasting 19.0 (highest in the report), under-five mortality 2.7; warning
   that ranks are not comparable across editions —
   https://www.globalhungerindex.org/india.html
-  Neighbour scores used in Q4's distractor check (Nepal 14.5, Bangladesh 19.2,
+  Neighbour scores used in Q4's answer sentence (Nepal 14.5, Bangladesh 19.2,
   Pakistan 25.5 at 106th; South Asia 23.5, global 18.1; released 14 October
   2026, theme "No Security Without Food Security") —
   https://srishtiias.com/global-hunger-index-2026-india-rank/
@@ -222,26 +222,25 @@ an official announcement verbatim. URLs are given as accessed.
   Succession from Michael Patra (who stepped down in January 2025) reported
   at announcement —
   https://www.financialexpress.com/policy/economy-govt-appoints-poonam-gupta-as-new-rbi-deputy-governor-ahead-of-april-mpc-meeting-3796588/
-- RBI October 2026 MPC (official press release): repo rate increased by
-  25 basis points to 5.50% unanimously; SDF 5.25%, MSF and Bank Rate 5.75%;
-  stance changed to calibrated tightening; CPI 2026–27 projected 5.2%, real
-  GDP growth 7.1% —
+- RBI December 2026 MPC, 64th meeting (official resolution, Press Release
+  2026-2027/1638 dated 4 December 2026): policy repo rate increased by
+  50 basis points to 6.00%, stance of calibrated tightening retained —
+  https://www.corplawupdates.in/updates/rbi-mpc-repo-rate-6-percent-december-2026
+  https://taxguru.in/rbi/rbi-raises-repo-rate-6-percent-december-2026-mpc-meeting.html
+  Q6 was updated to this December decision on review; the October 2026
+  decision now appears inside it as a dated trap. October 2026 MPC (official
+  press release): repo rate increased by 25 basis points to 5.50%, stance
+  changed to calibrated tightening —
   https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=63744
-  Timeline for the same-number trap in Q6's distractor check: hold at 5.50% neutral in
-  October 2025 is the pool record Set 14 Q25 (§1, S4); December 2025 cut by
-  25 basis points to 5.25% with neutral stance (official release, 5 December
-  2025) —
-  https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=61749
-  Stance dissent detail (rate 6–0; stance 4–2, Dr. Nagesh Kumar and Prof.
-  Ram Singh preferring neutral) —
-  https://www.thehindu.com/business/rbi-monetary-policy-meeting-decision-on-repo-rate-live-updates-october-7-2026/article71554262.ece
+  October 2025 hold at 5.50% with neutral stance is the pool record Set 14
+  Q25 (§1, S4).
 
 **Summit host (Q7).**
 
 - World Bank (official venue page): 2026 Annual Meetings, 12–18 October
   2026, Queen Sirikit National Convention Centre, Bangkok —
   https://www.worldbank.org/en/meetings/splash/annual/venue
-- 2025 comparison for the distractor check: the 2025 Annual Meetings sat in the IMF and
+- 2025 comparison for the answer sentence: the 2025 Annual Meetings sat in the IMF and
   World Bank headquarters in Washington DC, 13–18 October 2025 —
   https://meetings.imf.org/en/2025/Annual
 - Bangkok's previous hosting in 1991 (35 years earlier) and the 16 October
@@ -255,7 +254,7 @@ an official announcement verbatim. URLs are given as accessed.
   the Second World War; mutual-assistance and joint-production clauses —
   https://www.aljazeera.com/news/2025/7/17/uk-and-germany-sign-first-bilateral-treaty-since-ww2-with-focus-on-defence
   https://www.forcesnews.com/politics/starmer-and-merz-sign-landmark-treaty-defence-nato-and-migration-first-its-kind-wwii
-- Same-week France confusion in the distractor check: the French presidential state
+- Same-week France confusion in the answer sentence: the French presidential state
   visit and UK–France nuclear-coordination announcement immediately preceded
   the Merz visit (same Al Jazeera report).
 
@@ -275,7 +274,7 @@ an official announcement verbatim. URLs are given as accessed.
   Oldest bilateral trophy, first match 10 March 1879 at Raeburn Place,
   fashioned from 270 silver rupees of the Calcutta Rugby Football Club, and
   the Six Nations umbrella pairings (Millennium Trophy England–Ireland
-  among them) used in the distractor check —
+  among them) used in the answer sentence —
   https://sportqa.net/rugby/what-is-the-calcutta-cup/
 
 **Defence exercise (Q11).**
@@ -303,7 +302,7 @@ an official announcement verbatim. URLs are given as accessed.
   Operationalisation on 3 December 2026 restoring NavIC PNT services with
   four satellites, and the NVS-02 failure context used in Q13's recall anchor —
   https://www.thehindu.com/sci-tech/science/indias-nvs-03-satellite-operationalised-position-navigation-and-timing-services-resorted-gps-navic/article71775827.ece
-  Distractor launch records in Q13's distractor check (EOS-05 on GSLV-F17, 4 September
+  Trap-option launch records in Q13's answer sentence (EOS-05 on GSLV-F17, 4 September
   2026; CMS-03 on LVM3-M5, 2 November 2025 from the same ISRO achievements
   list; BlueBird Block-2 on LVM3-M6, 24 December 2025) —
   https://www.isro.gov.in/Achievements_of_Department_of_Space_2026.html
@@ -337,25 +336,25 @@ A preparation-window summary (last 6–12 months, latest 4–6 months weighted,
 appointments, schemes, sports winners, summits and railway updates) was
 checked against S1 — https://www.practicemock.com/blog/current-affairs-for-rrb-ntpc/
 
-## 4 Mapping — question, template, source, solution basis
+## 4 Mapping — question, template, source, answer basis
 
-| Q | Template (single best instance) | Type | Source | Solution basis |
+| Q | Template (single best instance) | Type | Source | Answer basis |
 |---|---|---|---|---|
-| Q1 | International prize laureate by year | PYQ Set 1 Q14 | Abel Prize official; laureate-year list | Anchor: 2025 laureate; check: distractors are laureates of 2021/2023/2019 |
-| Q2 | Nobel category laureate (Peace 2026) | Exam-style | Nobel 2026 announcements | Anchor: Peace 2026; check: 2025 Peace winner and 2026 wrong-category laureates |
-| Q3 | Report statistic, India indicator series | PYQ Set 1 Q3 | MoSPI/PIB; ILOSTAT note | Anchor: indicator 1.3.1 series to 64.3; check: unpublished/below-series options |
-| Q4 | Global index: India rank and score | Exam-style | globalhungerindex.org | Anchor: 100th/122, 24.1; check: Pakistan's line and neighbour bracket |
-| Q5 | Central-bank appointment (person, post, date) | PYQ Set 6 Q9 | RBI press release | Anchor: appointment and charge dates; check: no other name held that post |
-| Q6 | Monetary policy: rate and stance decision | Exam-style | RBI press release (Oct 2026, Dec 2025) | Anchor: +25bp corridor; check: Oct 2025 hold and Dec 2025 cut own the same numbers |
-| Q7 | Summit host city (rotating meeting) | Exam-style | World Bank venue page; IMF 2025 page | Anchor: Bangkok 2026 venue; check: Washington DC hosted 2025 |
-| Q8 | Bilateral treaty partner country | PYQ Set 3 Q14 | Al Jazeera / Forces News reports | Anchor: Starmer–Merz signing; check: separate France state-visit headline |
-| Q9 | Race winner and team, latest edition | Exam-style | Formula1.com report | Anchor: Antonelli pole-to-win; check: Verstappen won the 2025 edition |
-| Q10 | Sports trophy for a named fixture pairing | PYQ Set 7 Q21 | RFU report; trophy history | Anchor: England–Scotland trophy; check: Millennium Trophy is England–Ireland |
-| Q11 | Tri-service exercise lead service | PYQ Set 6 Q14 | MoD release via ANI | Anchor: Western Naval Command led; check: Coast Guard participated, did not lead |
-| Q12 | Joint mission launch vehicle | PYQ Set 1 Q26 | ISRO release | Anchor: JAXA H3-24L; check: the other three are ISRO vehicles |
-| Q13 | Completed launch: vehicle, date, payload | Exam-style | PIB factsheet; ISRO achievements | Anchor: GSLV-F18/NVS-03; check: each distractor's own earlier launch |
-| Q14 | Flagship scheme under its ministry | PYQ Set 1 Q20 | PIB (Minority Affairs) | Anchor: PMJVK centres; check: functions of PM VIKAS/MANF/NMDFC |
-| Q15 | Obituary: person and field association | Exam-style | BBC; Al Jazeera obituaries | Anchor: Hindi/Marathi works; check: honours earned in those industries (§2 principle) |
+| Q1 | International prize laureate by year | PYQ Set 1 Q14 | Abel Prize official; laureate-year list | Fact: 2025 laureate; trap: distractors are laureates of 2021/2023/2019 |
+| Q2 | Nobel category laureate (Peace 2026) | Exam-style | Nobel 2026 announcements | Fact: Peace 2026; trap: 2025 Peace winner and 2026 wrong-category laureates |
+| Q3 | Report statistic, India indicator series | PYQ Set 1 Q3 | MoSPI/PIB; ILOSTAT note | Fact: indicator 1.3.1 series to 64.3; trap: unpublished/below-series options |
+| Q4 | Global index: India rank and score | Exam-style | globalhungerindex.org | Fact: 100th/122, 24.1; trap: Pakistan's line and neighbour bracket |
+| Q5 | Central-bank appointment (person, post, date) | PYQ Set 6 Q9 | RBI press release | Fact: appointment and charge dates; trap: no other name held that post |
+| Q6 | Monetary policy: rate and stance decision | Exam-style | RBI December 2026 resolution; October 2026 release | Answer: +50bp to 6.00%, tightening retained; Oct 2026 and Oct 2025 decisions own the trap options |
+| Q7 | Summit host city (rotating meeting) | Exam-style | World Bank venue page; IMF 2025 page | Fact: Bangkok 2026 venue; trap: Washington DC hosted 2025 |
+| Q8 | Bilateral treaty partner country | PYQ Set 3 Q14 | Al Jazeera / Forces News reports | Fact: Starmer–Merz signing; trap: separate France state-visit headline |
+| Q9 | Race winner and team, latest edition | Exam-style | Formula1.com report | Fact: Antonelli pole-to-win; trap: Verstappen won the 2025 edition |
+| Q10 | Sports trophy for a named fixture pairing | PYQ Set 7 Q21 | RFU report; trophy history | Fact: England–Scotland trophy; trap: Millennium Trophy is England–Ireland |
+| Q11 | Tri-service exercise lead service | PYQ Set 6 Q14 | MoD release via ANI | Fact: Western Naval Command led; trap: Coast Guard participated, did not lead |
+| Q12 | Joint mission launch vehicle | PYQ Set 1 Q26 | ISRO release | Fact: JAXA H3-24L; trap: the other three are ISRO vehicles |
+| Q13 | Completed launch: vehicle, date, payload | Exam-style | PIB factsheet; ISRO achievements | Fact: GSLV-F18/NVS-03; trap: each distractor's own earlier launch |
+| Q14 | Flagship scheme under its ministry | PYQ Set 1 Q20 | PIB (Minority Affairs) | Fact: PMJVK centres; trap: functions of PM VIKAS/MANF/NMDFC |
+| Q15 | Obituary: person and field association | Exam-style | BBC; Al Jazeera obituaries | Fact: Hindi/Marathi works; trap: honours earned in those industries (§2 principle) |
 
 Gate design: Q1 (seed, Set 1 Abel) and Q2 (unaided variant, Nobel Peace
 2026) form the awards family attempted unaided, per the no-mock rotation —
@@ -369,6 +368,12 @@ preferred where the pool instance and a current instance shared a template,
 because for the 8 January 2027 paper the preceding-twelve-months window
 (S1) makes the October 2026 fact the examinable one.
 
+- **October 2026 MPC decision as a standalone question** — superseded before
+  use by the December 2026 MPC (see §3). Q6 now asks the December decision;
+  the October 2026 hike (+25 basis points to 5.50%, calibrated tightening)
+  and the October 2025 hold (5.50%, neutral) survive as its dated trap
+  options, which is the same one-instance-per-template treatment applied to
+  the Grand Prix and summit-city pairs below.
 - **BRICS summit city (Set 2 Q26, Rio de Janeiro, July 2025)** — same
   summit-host-city template as Q7; the July 2025 summit also falls outside
   the highest-priority window for January 2027. Its template evidence is
@@ -426,11 +431,11 @@ because for the 8 January 2027 paper the preceding-twelve-months window
   2026), Set 3 Q14 (A, 07 May 2026), Set 7 Q21 (C, 09 May 2026), Set 6 Q14
   (A, 08 May 2026), Set 1 Q26 (D, 07 May 2026), Set 1 Q20 (C, 07 May 2026).
   Stems and options are verbatim; nothing else in the paper is labelled PYQ.
-- **Exam-style labelling.** Q2, Q4, Q6, Q7, Q9, Q13, Q15 are headed
+- **Exam-style labelling.** Q2, Q4, Q7, Q9, Q13, Q15 are headed
   "Exam-style MCQ · RRB NTPC UG level · October 2026 current affairs" and
-  make no previous-year claim. Each sits on a pool-evidenced template
-  (§1 S4 counts), so no template enters the paper without Undergraduate-level
-  evidence.
+  Q6 is headed December 2026; none of the seven makes a previous-year
+  claim. Each sits on a pool-evidenced template (§1 S4 counts), so no
+  template enters the paper without Undergraduate-level evidence.
 - **Template uniqueness.** 15 questions, 15 distinct templates as defined in
   §4 — including the two deliberate family pairs (awards Q1–Q2 gated as
   seed plus variant; RBI appointment Q5 versus monetary-policy decision Q6,
@@ -444,24 +449,24 @@ because for the 8 January 2027 paper the preceding-twelve-months window
   RBI appointment release; Kensington signing reports; RFU match report;
   MoD Trishul release; ISRO LUPEX release; PIB PMJVK release). Every
   exam-style key was likewise taken from an official or primary report
-  (World Bank venue page, RBI October 2026 release, Formula 1 report, PIB
+  (World Bank venue page, RBI December 2026 resolution, Formula 1 report, PIB
   NVS-03 factsheet, GHI official India page, combined Nobel announcements,
   BBC/Al Jazeera obituaries).
-- **Solution form (corrected after user review).** The first version of this
-  paper carried 46 numbered "methods" (Method 1/2/3…, logical fallback last,
-  following Rounds 4–5). That format was withdrawn as unacceptable for GK:
-  for single-fact recall questions the extra methods did not solve anything
-  differently — they restated the same fact, invented generic "locks", or
-  offered derivations that could not actually reach the answer (for example
-  bounding Q3's percentage between two values still leaves two options).
-  The paper now has **no methods at all**: each solution is the answer, a
-  recall anchor stating the exact pairing with its identifying details, and
-  a distractor check naming what each wrong option actually is (its own
-  year, category, launch, host year or scheme function), drawn from that
-  question's own options. Genuine arithmetic survives only where it is real
-  content — Q6's corridor step (5.25 + 0.25 = 5.50) and Q3/Q4's published
-  series and neighbour lines sit inside the anchor/check text, not as
-  pseudo-methods. No standalone hint line exists anywhere.
+- **Solution form (Round 3 previous-year bank style, final).** The first
+  version of this paper carried 46 numbered methods in the Rounds 4–5
+  format; that was withdrawn as unacceptable for GK recall questions
+  (Methods 2–3 restated the same fact, and some offered derivations that
+  could not reach the answer). A second version replaced them with labelled
+  recall-anchor/distractor-check paragraphs; that labelling was likewise
+  withdrawn on review, together with untested specificity (the Bangkok
+  venue's name, joining and charge-taking dates, victory margins, vote
+  splits, publication and ceremony details). Every folded answer is now
+  exactly the Round 3 bank form: **answer**, then one or two plain
+  sentences stating only what the examination tests — the pairing the stem
+  asks for, plus a closing clause giving a trap option's own year, category,
+  launch or function where that is what makes it wrong. Nothing else is
+  written. There are no methods, no sub-labels and no standalone hints
+  anywhere in the paper.
 - **Rendering.** The paper contains no math delimiters and no percent sign
   inside any such delimiter (percent signs appear only as plain text beside
   figures), so the Round 4 closing-delimiter truncation failure mode cannot
@@ -469,13 +474,19 @@ because for the 8 January 2027 paper the preceding-twelve-months window
   be read as a delimiter; amounts are written in full ("Rs 27.16 crore").
 - **Dates and window.** Authentic questions carry their shift dates in the
   heading (May 2026 shifts of the CEN 07/2025 cycle). Exam-style questions
-  are all October 2026 announcements, inside the most-recent-six-months
-  priority band for the 8 January 2027 examination (S1).
+  are October 2026 announcements, with Q6 updated to the December 2026 MPC,
+  inside the most-recent-six-months priority band for the 8 January 2027
+  examination (S1). December 2026 was re-checked for superseded facts across
+  all fifteen questions: only Q6 had been overtaken (October MPC); the
+  remaining December developments (the 2026 Formula 1 champion's crowning
+  on 12 December, Gaganyaan G1 orbital-module environmental tests completed
+  27 December, Dr. Gupta confirmed still Deputy Governor in the December
+  MPC minutes) change no keyed answer.
 - **No-mock compliance.** The paper is issued folded, question by question,
   with the Q1–Q2 unaided gate and the standard report format
   (`GK — option; time; confidence (0–10)`). No mock pattern, no unlabelled
   past-paper claim, and no theory outside the folded solutions (the §2
-  lecture principles appear only inside the anchor/distractor text).
+  lecture principles appear only inside the answer sentences).
 
 ## 7 Notes
 
