@@ -361,3 +361,242 @@ D. Bengali cinema
 *Photo: Patekar in Natsamrat — Marathi cinema. Two industries, one actor.*
 
 </details>
+
+## Summits: the leaders' city
+
+### Q16 · RRB NTPC UG 2025 (CEN 07/2025) · Set 2 Q26 · 07 May 2026
+
+**In early July 2025, the 17th BRICS Leaders’ Summit convened in which city?**
+
+A. Shanghai
+B. New Delhi
+C. Rio de Janeiro
+D. Johannesburg
+
+<details>
+<summary>Answer</summary>
+
+**C — Rio de Janeiro.** The 17th BRICS Leaders' Summit met in Rio de Janeiro, Brazil, in July 2025.
+
+![BRICS leaders at the 17th Summit in Rio de Janeiro, 2025](assets/photos/q16-brics-summit-rio.jpg)
+
+*Photo: BRICS leaders together in Rio de Janeiro — the host city of the 17th summit in July 2025.*
+
+![Christ the Redeemer above Rio de Janeiro](assets/photos/q16-rio-landmark.jpg)
+
+*Photo: Christ the Redeemer over Rio — this Brazilian city hosted BRICS in 2025.*
+
+</details>
+
+## Awards and honours: the 2025–2026 names
+
+### Q17 · RRB NTPC UG 2025 (CEN 07/2025) · Set 20 Q9 · 16 Jun 2026
+
+**Susumu Kitagawa, Richard Robson and Omar M. Yaghi were awarded with Nobel Prize in 2025 for their contributions in which field?**
+
+A. Chemistry
+B. Physics
+C. Economic Sciences
+D. Medicine
+
+<details>
+<summary>Answer</summary>
+
+**A — Chemistry.** Kitagawa, Robson and Yaghi won the 2025 Nobel Prize in Chemistry.
+
+![Illustrated portraits of Kitagawa, Robson and Yaghi, Nobel Chemistry laureates 2025](assets/photos/q17-nobel-chemistry-trio.jpg)
+
+*Illustration: Kitagawa, Robson and Yaghi — the 2025 trio whose field is Chemistry.*
+
+![Diagram of a metal-organic framework's cage-like cavities](assets/photos/q17-mof-structure.jpg)
+
+*Diagram: a metal–organic framework — regular cages with vast empty space inside.*
+
+</details>
+### Q18 · Exam-style MCQ · RRB NTPC UG level · November 2026 current affairs
+
+**Who won the Booker Prize 2026 for the novel The End of Everything?**
+
+A. Marlon James
+B. Douglas Stuart
+C. M. John Harrison
+D. Elizabeth Strout
+
+<details>
+<summary>Answer</summary>
+
+**C — M. John Harrison.** M. John Harrison won the Booker Prize 2026 with The End of Everything.
+
+![M John Harrison with the Booker trophy and his novel](assets/photos/q18-harrison-booker.jpg)
+
+*Photo: Harrison with the Booker trophy and his novel in London, November 2026.*
+
+![Cover of The End of Everything by M John Harrison](assets/photos/q18-end-of-everything-cover.jpg)
+
+*Cover: The End of Everything — Harrison's Booker-winning novel.*
+
+</details>
+### Q19 · Exam-style MCQ · RRB NTPC UG level · October 2026 current affairs
+
+**Who won the men's and women's Ballon d'Or awards in 2026?**
+
+A. Harry Kane and Alexia Putellas
+B. Kylian Mbappé and Aitana Bonmatí
+C. Lamine Yamal and Ewa Pajor
+D. Bukayo Saka and Charlyn Corral
+
+<details>
+<summary>Answer</summary>
+
+**A — Harry Kane and Alexia Putellas.** Harry Kane took the men's Ballon d'Or and Alexia Putellas the women's in 2026.
+
+![Harry Kane and Alexia Putellas with their 2026 Ballon d'Or trophies](assets/photos/q19-kane-putellas-trophies.jpg)
+
+*Photo: Kane (men's) and Putellas (women's) with their trophies in London, October 2026.*
+
+![Alexia Putellas holding her women's Ballon d'Or trophy](assets/photos/q19-putellas-ballon.jpg)
+
+*Photo: Putellas with her women's award — her third Ballon d'Or.*
+
+</details>
+
+## Defence exercises: the coast
+
+### Q20 · RRB NTPC UG 2025 (CEN 07/2025) · Set 30 Q15 · 20 Jun 2026
+
+**India and Russia conducted 14th Edition of Maritime Bilateral Exercise INDRA 2025 on which of the following coasts?**
+
+A. Kochi
+B. Chennai
+C. Vishakhapatnam
+D. Mangaluru
+
+<details>
+<summary>Answer</summary>
+
+**B — Chennai.** Exercise INDRA 2025 took place off the Chennai coast.
+
+![Indian and Russian warships at sea during Exercise INDRA 2025](assets/photos/q20-indra-fleet.jpg)
+
+*Photo: Indian and Russian warships at sea — INDRA 2025 was held off Chennai.*
+
+![A warship in harbour during Exercise INDRA 2025](assets/photos/q20-indra-harbour.jpg)
+
+*Photo: A warship in Chennai harbour during the exercise.*
+
+</details>
+
+## Space missions: the vehicle
+
+### Q21 · RRB NTPC UG 2025 (CEN 07/2025) · Set 11 Q22 · 13 Jun 2026
+
+**Which Indian launch vehicle successfully launched the CMS-03 communication satellite on 2nd November 2025?**
+
+A. PSLV
+B. GSLV
+C. Agni
+D. LVM3
+
+<details>
+<summary>Answer</summary>
+
+**D — LVM3.** CMS-03 flew on ISRO's LVM3.
+
+![LVM3 lifting off with the CMS-03 satellite](assets/photos/q21-cms03-liftoff.jpg)
+
+*Photo: LVM3 lifting off with CMS-03 in November 2025.*
+
+![The LVM3 vehicle on its launch pad at dusk](assets/photos/q21-lvm3-pad.jpg)
+
+*Photo: The LVM3 on its pad before the CMS-03 flight.*
+
+</details>
+
+## Appointments: the body and the service chief
+
+### Q22 · RRB NTPC UG 2025 (CEN 07/2025) · Set 9 Q33 · 09 May 2026
+
+**Which body’s Chairperson was appointed on 1 September 2025, with Ajay Seth taking over the role?**
+
+A. Reserve Bank of India (RBI)
+B. Insurance Regulatory and Development Authority of India (IRDAI)
+C. Securities and Exchange Board of India (SEBI)
+D. NITI Aayog
+
+<details>
+<summary>Answer</summary>
+
+**B — Insurance Regulatory and Development Authority of India (IRDAI).** Ajay Seth became IRDAI Chairperson in September 2025.
+
+![Ajay Seth, IRDAI Chairman](assets/photos/q22-ajay-seth.jpg)
+
+*Photo: Ajay Seth — the former finance secretary who became IRDAI Chairman.*
+
+</details>
+### Q23 · Exam-style MCQ · RRB NTPC UG level · October 2026 current affairs
+
+**Who assumed charge as the Chief of the Air Staff in October 2026?**
+
+A. Air Chief Marshal A.P. Singh
+B. Air Chief Marshal Ashutosh Dixit
+C. Air Marshal Inderpal Singh Walia
+D. Air Chief Marshal R.K.S. Bhadauria
+
+<details>
+<summary>Answer</summary>
+
+**B — Air Chief Marshal Ashutosh Dixit.** Dixit assumed charge as Chief of the Air Staff, succeeding A.P. Singh.
+
+![Air Chief Marshal Ashutosh Dixit in uniform](assets/photos/q23-dixit-portrait.jpg)
+
+*Photo: Air Chief Marshal Ashutosh Dixit — India's Air Force chief from October 2026.*
+
+</details>
+
+## Persons in the news: the party
+
+### Q24 · RRB NTPC UG 2025 (CEN 07/2025) · Set 6 Q33 · 08 May 2026
+
+**V.S. Achuthanandan, who passed away in July 2025, was a prominent leader of which political party in India?**
+
+A. All India Trinamool Congress
+B. Indian National Congress
+C. Communist Party of India (Marxist)
+D. Bharatiya Janata Party
+
+<details>
+<summary>Answer</summary>
+
+**C — Communist Party of India (Marxist).** V.S. Achuthanandan was a Communist Party of India (Marxist) leader and a former Kerala Chief Minister.
+
+![VS Achuthanandan, former Kerala Chief Minister](assets/photos/q24-achuthanandan.jpg)
+
+*Photo: V.S. Achuthanandan — Kerala's former chief minister and CPM veteran.*
+
+</details>
+
+## Multi-sport events: India's tally
+
+### Q25 · Exam-style MCQ · RRB NTPC UG level · October 2026 current affairs
+
+**How many medals did India win in all at the 2026 Asian Games?**
+
+A. 107
+B. 85
+C. 62
+D. 100
+
+<details>
+<summary>Answer</summary>
+
+**B — 85 medals.** India won 85 medals in all, 21 of them gold, at the 2026 Asian Games in Aichi-Nagoya.
+
+![Indian shooters Neeru Dhanda and Kynan Chenai with gold medals at Nagoya 2026](assets/photos/q25-india-asian-games-medals.jpg)
+
+*Photo: India's Neeru Dhanda and Kynan Chenai with trap gold medals at Nagoya 2026.*
+
+![Neeru Dhanda holding her individual trap gold medal](assets/photos/q25-neeru-gold.jpg)
+
+*Photo: Dhanda with her individual trap gold — part of India's 85-medal haul.*
+
+</details>
