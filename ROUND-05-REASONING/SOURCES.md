@@ -441,14 +441,17 @@ in the fallbacks.
 | Technique | Source | Questions |
 |---|---|---|
 | Common letters ↔ common digits; leftover digit is the target's code | S3 (all 29 letter–digit items); V1 chunks 3–4 | Q1 M1, Q3 M1 |
-| Unique digit in one code ↔ unique letter in that word (set difference) | V1 chunks 3–4 | Q1 M2, Q3 M2, Q2 M2 (first-word mirror) |
+| Unique digit in one code ↔ unique letter in that word (set difference) | V1 chunks 3–4 | Q1 M2, Q3 M2 |
+| Shared-block strip with cross-check (remove the trio of digits serving the shared letters; verify on the other word's unique digit) | V1 chunks 3–4, tailored to SAFE/FACE | Q2 M2 |
 | Options-first elimination by membership (a digit/token occurring in both codes cannot belong to a letter occurring in only one word) | V2 chunks 0–1; W1 | Q1 M3, Q2 M3, Q3 M3, Q4 M3, Q12 M2, Q13 M3 |
 | Mirror case: target letter in the first word only | S3 (4 pool instances) | Q2 M1–M3, fallback |
 | Common word ↔ common token (two phrases) | S3 (all 26 word–word items); V1 chunk 4; V3 chunks 0–5 | Q4 M1–M2, fallback |
 | Tracking one word through three phrases, incl. cancellation of overlaps | V1 chunk 4; V3 chunks 0–5; V5 chunks 3–4 | Q13 (exam-style) |
 | Position sum ± fixed constant (gap found from examples, verified on both) | S3 (Set 5 Q1); V1 chunks 2–3; V5 chunk 2 (PYR/GAP, POND/HELLO verifications); W7 | Q5 M1 |
 | Position sum × 2, with halving/even-code options check | S3 (Set 9 Q22); V2 chunk 5 | Q6 M2 |
-| Unit-digit options check (last digit of sum → last digit of code) | V2 chunk 5 (units narrowing in SPORT/FOLLOW workings); V5 chunk 2 (single-cell options elimination, MAT/TANKS) | Q5 M3, Q7 M3, Q8 M3 |
+| Options add-back check (restore the constant gap to each option and compare the implied plain sum with the target word's sum) | options-first discipline: V2 chunk 5; verify-the-gap discipline: V5 chunk 2 (PYR/GAP) | Q5 M3 |
+| Anchor-difference check (order the reverse sums; target code = example code ± the sums' difference) | bespoke working for JCPV/HTOB; second-example verification spirit: V5 chunk 2 | Q7 M3 |
+| Complement conversion through ordinary positions (reverse sum = 108 − plain sum for four letters) | arithmetic identity from W3 (each opposite pair sums to 27) | Q8 M3 |
 | Reverse-position sum (27 − position) ± constant | S3 (Set 30 Q24); V1 chunk 3; V2 chunk 5; W3 | Q7 M1 |
 | Reverse-position sum × 2 | S3 (Set 8 Q26); V1 chunk 3; V2 chunk 5 | Q8 M1–M2 |
 | Conversion identity: reverse sum = 27n − plain sum | arithmetic identity; W3 | Q7 M2 |
@@ -553,8 +556,14 @@ of Q9–Q13 is presented as a previous-year question.
   5 exam-style; one question per distinct template, no template repeated with
   changed numbers; 50 methods (37 worked + 13 logical fallbacks, the fallback
   last in every question); method numbering contiguous in every question.
-  Methods added in this pass: Q2 Method 2 (digit-set mirror), Q5 Method 3,
-  Q7 Method 3, Q8 Method 3 (unit-digit options checks). No question added or
+  Methods added in the transcript pass were then rewritten question-tailored
+  in this pass: Q2 Method 2 (shared-block strip with cross-check), Q5
+  Method 3 (options add-back), Q7 Method 3 (anchor-difference with ordering
+  elimination), Q8 Method 3 (complement conversion). Their first versions
+  shared one unit-digit template across Q5/Q7/Q8 and copied Q1's digit-set
+  wording into Q2; templated methods are not audited per question, so all
+  four were replaced with workings derived from each question's own numbers.
+  No question added or
   removed: every candidate new template from the fuller transcripts either
   duplicates an existing paper template or has zero UG-pool evidence (§5).
 - Renderer: 0 `%` characters and 0 double-dollar sequences in the paper;

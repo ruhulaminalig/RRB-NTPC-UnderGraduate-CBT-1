@@ -46,7 +46,7 @@ D. 9
 
 Method 1: Letters common to both words are $A$, $C$ and $E$, and their digits are the ones common to $3698$ and $5398$, namely $3$, $9$ and $8$. $S$ is the only letter used in $SAFE$ alone, and the only digit of $3698$ left over is $6$, so $S$ is coded as $6$.
 
-Method 2: Compare the digit sets instead: $3698$ uses $3,6,9,8$ and $5398$ uses $5,3,9,8$; the digit appearing only in the first code is $6$, and the letter appearing only in the first word is $S$, so $S=6$.
+Method 2: Strip the shared block: $A$, $C$ and $E$ are the letters both words share, and the digits $3$, $9$ and $8$ appear in both codes (just shuffled). Removing that shared trio from $SAFE$'s code $3698$ leaves $6$, and the only letter left unmatched is $S$. Cross-check on the other word: $FACE$'s non-shared digit is $5$, belonging to its unique letter $C$ — consistent.
 
 Method 3: Options $3$, $8$ and $9$ all occur inside the code for $FACE$ as well, so they belong to letters shared by both words; $S$ occurs only in $SAFE$, so its digit must be the one absent from $5398$, namely $6$.
 
@@ -126,7 +126,7 @@ Method 1: Positions: $W=23$, $I=9$, $A=1$, $O=15$ give sum $48$, while the code 
 
 Method 2: The plain position sum of $FXAJ$ is $41$, which is sitting there as option $A$; but both examples sit exactly $8$ below their sums, so the code must be $41-8=33$ rather than the unadjusted sum.
 
-Method 3: Use only the last digit of each code: $48\to40$ and $55\to47$ show the code's last digit is the sum's last digit with $8$ subtracted (wrapping past $0$ to $9$ if needed). $FXAJ$ sums to $41$, so its code must end in $3$; options $41$, $39$ and $30$ end in $1$, $9$ and $0$, leaving $33$.
+Method 3: Test the options backwards: each code sits $8$ below its sum, so adding $8$ to an option restores the sum it claims to come from: $41\to49$, $30\to38$, $39\to47$, $33\to41$. The letters of $FXAJ$ add to $6+24+1+10=41$, and only $33$ restores to $41$.
 
 Method 4: Logical fallback: first turn every letter into its alphabet position ( $A=1$ up to $Z=26$) and add them up; that is the raw material of the code. Then compare with the given code: the code is the sum shifted by one fixed amount, here $8$ less, in both examples. Confirm the shift on the second example before trusting it, then apply the same shift to $FXAJ$ to get $33$.
 
@@ -176,7 +176,7 @@ Method 1: Count positions from the $Z$ end (a letter's reverse value is $27$ min
 
 Method 2: A reverse-position sum and an ordinary position sum for a four-letter word always add to $27\times4=108$. The ordinary sum of $HTOB$ is $8+20+15+2=45$, so the reverse sum is $108-45=63$; the examples show the code is $6$ below the reverse sum, giving $63-6=57$.
 
-Method 3: Use only the last digit of each reverse sum: $57\to51$ and $54\to48$ show the code's last digit is the reverse sum's last digit with $6$ subtracted (wrapping past $0$ if needed). $HTOB$ has reverse sum $63$, so its code must end in $7$; options $49$, $53$ and $50$ end in $9$, $3$ and $0$, leaving $57$.
+Method 3: Order the reverse sums first: $HTOB$'s reverse sum $63$ is $6$ more than $JCPV$'s $57$, and since every code sits $6$ below its reverse sum, $HTOB$'s code must be $6$ more than $JCPV$'s code $51$. That rules out $49$, $53$ and $50$ and gives $51+6=57$.
 
 Method 4: Logical fallback: instead of counting $A=1$ upward, count from the far end so $Z=1$, $Y=2$ and so on; each letter's reverse value is $27$ minus its ordinary position. Add those values, find the fixed adjustment the examples use (here $6$ less than the reverse sum), check it on both examples, then apply it to $HTOB$ to get $57$.
 
@@ -202,7 +202,7 @@ Method 1: Counting from the $Z$ end: $ZCKU$ gives $1+24+16+6=47$, and the code $
 
 Method 2: Doubling always gives an even code, so options $119$ and $127$ cannot be the code, since their halves are not whole numbers. $GXRB$ has reverse-position sum $57$, so its code is $57\times2=114$.
 
-Method 3: Use only the last digit: doubling the reverse sums in the examples gives codes ending in $4$ and $6$ ( $47\to94$, $63\to126$), and $GXRB$ has reverse sum $57$, whose last digit $7$ doubles to a code ending in $4$. Options $119$, $127$ and $120$ end in $9$, $7$ and $0$, leaving $114$.
+Method 3: Convert through the ordinary positions instead: for any four-letter word the reverse sum and the plain sum add to $108$ (check the examples: $61+47=108$ and $45+63=108$, before doubling). $GXRB$'s plain sum is $7+24+18+2=51$, so its reverse sum is $108-51=57$, and doubling gives $114$.
 
 Method 4: Logical fallback: use positions counted from the $Z$ end ( $Z=1$, $Y=2$, and so on), add them for the word, and then spot the relation in the examples: the code is exactly double that reverse sum both times. Double the reverse sum of $GXRB$, which is $57$, to get $114$.
 
