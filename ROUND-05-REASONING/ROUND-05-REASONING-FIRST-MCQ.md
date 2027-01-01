@@ -170,6 +170,8 @@ D. 50
 <details>
 <summary>Solution</summary>
 
+**Hint:** The plain sums ( $51$ and $54$) miss their codes by different amounts ( $0$ and $6$), so no single plain-sum rule can work — try counting positions from the $Z$ end ( $Z=1$, $Y=2$, … ) instead, and look for one fixed gap there.
+
 **A — 57.**
 
 Method 1: Count positions from the $Z$ end (a letter's reverse value is $27$ minus its ordinary position): $JCPV$ gives $17+24+11+5=57$ against code $51$, and $DYSF$ gives $23+2+8+21=54$ against code $48$; both codes sit $6$ below the reverse sum. $HTOB$ gives $19+7+12+25=63$, and $63-6=57$.
