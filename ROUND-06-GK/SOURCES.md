@@ -1,0 +1,484 @@
+# Round 6 · General Awareness (G1 Current Events) — Sources
+
+Everything referred to, accessed or consulted while preparing
+`ROUND-06-GK-FIRST-MCQ.md`, so every fact and every method in the paper can be
+traced to a source. The paper carries 15 questions: 8 authentic RRB NTPC UG
+2025 (CEN 07/2025) previous-year questions, one per distinct template found in
+the pool, plus 7 exam-style questions on October 2026 current affairs for the
+8 January 2027 examination window (see §1 and §4).
+
+## 1 Repository sources
+
+**S1 — `SYLLABUS.md` §6.1 (G1 Current Events of National and International
+Importance).** Indicative 8–13 questions per paper; coverage is the preceding
+12 months with the most recent 6 months at the highest priority. The listed
+sub-topics define the paper's coverage: national and international
+appointments; awards and honours; sports — hosts, winners and records;
+flagship government programmes (scheme, ministry, objective and beneficiaries);
+summits, reports and indices; defence exercises and equipment; space missions
+and tests; economy-linked current affairs including monetary policy; and
+important government and public-sector appointments and organisations. For the
+8 January 2027 examination the highest-priority window is therefore
+mid-2026 to December 2026, which is why the 7 exam-style questions are all
+October 2026 facts while the 8 authentic questions evidence the templates at
+Undergraduate level.
+
+**S2 — `NINE-DAY-SCHEDULE.md` §6 (programme table, 30 December 2026 row) and
+§1 (ladder rule).** Each subject advances independently through its ladder
+(General Awareness G1–G9). Round 3 completed the G2 Polity clusters; the
+schedule's next General Awareness seed is "G1 Current affairs — October 2026".
+Round 6 therefore takes G1, with October 2026 as the current-affairs core, in
+the same rotation order as Rounds 4 (Maths M2) and 5 (Reasoning R2).
+
+**S3 — `PAPERS-ANALYSIS.md`.** Classified G1 frequency in the CEN 07/2025
+papers: mean 7.31 per set, range 5–10, and a declared floor because many
+unclassified fact stems are also current events. Set 1's hand count lists 8
+Classified-G1 questions (§3.3 of that document). The paper teaches the whole
+family; the examination draws roughly eight to thirteen from it per set.
+
+**S4 — `papers/2025-EN/_questions.jsonl` (3,200 records; GA subset 1,280).**
+Running `scripts/classify_questions.py` over the GA subset gives: unclassified
+370, G1 234, G2 169, G4 148, G5 99, G6 88, G7 63, G3 57, G9 45, G8 7. All 234
+G1-classified records carry empty flags. Subtype audit of the 234 by stem
+shape: other/report-like facts dominate, with summit/host 30, report/index 27,
+launch 22, sports 14, award 12, space 8, defence exercise 6, appointment 5,
+first 2, obituary 1, association 1. Year mentions inside G1 stems: 209 stems
+name 2025, 5 name 2026 — the May–June 2026 papers asked chiefly about 2025
+events, confirming the roughly preceding-twelve-months window.
+
+Template evidence counts used to admit exam-style questions (stem regex over
+all 1,280 GA records):
+
+- **Nobel — 3.** Literature winner's country (Set 4 Q24, 2025), Literature
+  winner (Set 7 Q28, 2024) and Chemistry field (Set 20 Q9, 2025). The pool
+  asks Nobel by category, person, country and field; a 2026 Peace-laureate
+  person question (Q2) is the same family at the same level.
+- **Abel Prize — 1** (Set 1 Q14, 2025). Sole instance, chosen as Q1 and seed.
+- **Reserve Bank / MPC — 9.** Deputy Governor appointment (Set 6 Q9), MPC cut
+  by 25 basis points in April 2025 (Set 14 Q2), MPC hold at 5.50% with neutral
+  stance in October 2025 (Set 14 Q25), plus the Governor appointment of
+  December 2024 (Set 19 Q40). Appointment (Q5) and rate-plus-stance decision
+  (Q6) are separate pool templates.
+- **Grand Prix — 1** (Set 7 Q15, October 2025, Verstappen–Red Bull). The 2026
+  edition question (Q9) is the fresher instance of the same template; only
+  one is carried (see §5).
+- **Summit city — multiple.** BRICS city (Set 2 Q26), BIMSTEC Youth Summit
+  venue (Set 2 Q27), UN Commission on the Status of Women venue (Set 1 Q21).
+  The 2026 Annual Meetings host-city question (Q7) is the current instance;
+  the 2025 BRICS instance is excluded as a duplicate template (see §5).
+- **Treaty partner — Kensington asked twice** (Set 3 Q14 and Set 16 Q18, the
+  same fact in reverse wording). Single best instance carried as Q8.
+- **Exercise — 9 hits**, including lead service (Set 6 Q14), ship in SLINEX-25
+  (Set 18 Q30), ship in Malabar (Set 22 Q22) and partner countries in CYCLONE
+  (Set 24 Q1). Lead-service form carried as Q11.
+- **Launch vehicle — 2 distinct asks:** vehicle for Chandrayaan-5 (Set 1 Q26,
+  carried as Q12) and vehicle that launched CMS-03 (Set 11 Q22, excluded as
+  the same vehicle-identification template; its answer LVM3 also appears as a
+  distractor family in Q12). A completed-launch payload question (Q13,
+  NVS-03) asks the reverse pairing — satellite carried by a named vehicle on
+  a named date — and is a distinct template.
+- **Obituary — 1** in the classified G1 pool (Set 6 Q33, V. S. Achuthanandan's
+  party). The person-plus-association form is pool-evidenced and carried,
+  with an October 2026 fact, as Q15.
+- **Scheme under a ministry — multiple**, including Q14's own PMJVK item
+  (Set 1 Q20). Carried verbatim as the flagship-programme instance.
+
+Paper picks (best instance per template): Set 1 Q14 (Abel laureate — seed),
+Set 1 Q3 (SDG NIF statistic), Set 6 Q9 (RBI Deputy Governor), Set 3 Q14
+(Kensington partner), Set 7 Q21 (Calcutta Cup pairing), Set 6 Q14 (Trishul
+lead service), Set 1 Q26 (Chandrayaan-5 vehicle), Set 1 Q20 (PMJVK scheme).
+Stems, options, keyed answers (answers C, D, C, A, C, A, D, C) and shift
+dates are taken verbatim from this file; each keyed answer was re-derived
+against the official source listed in §3 before writing.
+
+**S5 — `scripts/classify_questions.py`, plus pool regex searches.** The
+classifier's G1 rules are keyword-based (year mentions, "awarded", "summit",
+"appointed as", "launch", "index"-family terms), so subtype membership above
+was audited by reading stems rather than trusting the class label alone. 370
+GA records remain unclassified; many are current-events fact stems without
+G1 keywords, which is why the paper does not claim the classifier's 234 is
+the complete current-events population of the pool.
+
+**S6 — Round 4/5 conventions (`ROUND-04-MATHS/`, `ROUND-05-REASONING/`).**
+File format, exam-and-year PYQ headings, folded solutions, genuinely distinct
+methods numbered Method 1, 2, 3…, the detailed logical fallback as the final
+method in each question, one question per distinct template, and the
+exam-hall rule carried over from Round 5 (any decision cue lives inside the
+method the solver will actually use, never as a separate hint line) are all
+retained. Because these are recall questions, "methods" are tailored recall
+routes — direct anchor, option-ownership or series/neighbour cross-check, and
+the logical fallback — never a copied elimination template (see §6 audit).
+
+## 2 Video lecture — cleaned English transcript summary
+
+Access note: the lecture was read via youtubetotranscript.com. Chunks 0 and 1
+of 35 declared chunks were accessed; chunk 2 returned HTTP 500 and no later
+chunk is claimed. The lecture is delivered mainly in Malayalam with English
+proper nouns and question stems; the summary below is in English, teaching
+order preserved. No fact in the paper rests on this lecture alone — every
+paper fact is independently verified in §3 — the lecture contributes only
+presentation principles, which are mapped per question in §4.
+
+### V1 — Teammates Academy, "RRB NTPC 2026 | Current Affairs One Shot Revision | Complete Current Affairs Preparation" (`RzcOZezbmhg`, 24 December 2026; chunks 0–1 of 35 accessed)
+
+Format (chunk 0). A rapid-fire revision marathon: the teacher states that a
+previous five-hour CGL marathon and this NTPC session together cover roughly
+500 questions, that questions already covered in the earlier session are not
+repeated here, and that the class is revision by attempting, not detailed
+teaching — learners answer in the comments before the confirmation. The
+first worked item is an obituary-association question: Padma Shri recipient
+Suryamukhi Devi, described as a Manipuri classical dancer and Padma Shri
+awardee of 2025, "recently passed away — associated with which field?", with
+the explicit instruction to learn the most recent honour alongside a recent
+obituary.
+
+Indices change by year (chunk 1). On the Hurun Global Unicorn Index the
+teacher works India 2025 (3rd, 64 unicorns; USA 1st with about 758, China
+2nd with about 345) against India 2026 (4th, 61 unicorns), warning in terms
+that the 2025 and 2026 figures differ slightly and must not be swapped. The
+same chunk works an obituary item on Ramdardarsh Mishra (died November 2025),
+answered as literature — poet and writer from Uttar Pradesh — with his
+honours ladder stated in order: Padma Shri 2025, Saraswati Samman 2021,
+Sahitya Akademi Award 2015. It then opens a Pro Kabaddi League Season 12
+winner item.
+
+Principles taken into the paper: (a) attempt first, confirm second — the
+paper's folded solutions preserve that order; (b) year-lock every index and
+rank figure, because the same index's next edition changes the number —
+built into Q3 (report-year series) and Q4 (2026 rank with its own
+denominator); (c) pair every obituary with the person's most recent honours
+and signature works — built into Q15; (d) learn the winners of the latest
+completed edition of a repeating event, not the previous edition — built
+into Q9 (2026 United States Grand Prix, not the 2025 winner).
+
+A second lecture found in search, "RRB NTPC 2026 | Complete Current Affairs
+One Shot | 15 Important Questions" (`9L4e2jx_kqs`, 20 February 2026), could
+not be transcribed: both transcript fetches returned HTTP 500. Nothing is
+cited from it, and its February 2026 coverage predates the October 2026
+window in any case. The RBI's own October 2026 policy broadcast
+(`4QDxOfuX-oo`) was located but not transcribed; Q6 rests on the RBI press
+release in §3 instead.
+
+## 3 Web and official sources
+
+Official sources were preferred; newspapers are used only where they report
+an official announcement verbatim. URLs are given as accessed.
+
+**Awards (Q1, Q2).**
+
+- Abel Prize (official): Masaki Kashiwara awarded the Abel Prize 2025 by the
+  Norwegian Academy of Science and Letters, ceremony in Oslo on 20 May 2025,
+  citation for algebraic analysis, D-modules and crystal bases —
+  https://abelprize.no/article/2025/japanese-mathematician-masaki-kashiwara-awarded-abel-prize-2025
+- Abel laureate years for the distractors in Q1 Method 2: Wigderson shared
+  2021 (with Lovasz), Caffarelli 2023, Uhlenbeck 2019 as first woman laureate —
+  https://en.wikipedia.org/wiki/Abel_Prize
+  and the Norwegian Government's laureate list —
+  https://www.regjeringen.no/en/topics/research/artikler/science-prizes/the-abel-prize/id2412117/
+- Nobel Prize in Literature 2025 (official facts page, used for the
+  year-swap structure of Q2): Laszlo Krasznahorkai, "compelling and
+  visionary oeuvre", born in Gyula, Hungary —
+  https://www.nobelprize.org/prizes/literature/2025/krasznahorkai/facts/
+- Nobel Peace 2026: Navi Pillay awarded 9 October 2026 "for her efforts to
+  promote peace and international law"; same set of announcements gives
+  Medicine (Deisseroth, Hegemann, Nagel — optogenetics, 5 October), Physics
+  (Francis Halzen — IceCube neutrinos, 6 October), Chemistry (Kagan, Soai —
+  asymmetric synthesis, 7 October) and Literature (Anne Carson, 8 October),
+  with Economics (Hall, Woodford) on 12 October —
+  https://www.britannica.com/topic/2026-Nobel-Prize-winners
+  https://www.thehindu.com/news/international/nobel-prize-2026-date-timings-ist-how-to-watch/article71546193.ece
+
+**Reports and indices (Q3, Q4).**
+
+- SDG NIF Progress Report 2025: social protection coverage "increasing from
+  22.0 percent in 2016 to 64.3 percent in 2025" under Goal 1 highlights
+  (PIB summary of the MoSPI release, 29 June 2025) —
+  https://www.pib.gov.in/PressReleasePage.aspx?PRID=2243780
+  Indicator table 1.3.1 (2016: 22.0, 2019: 24.4, 2022: 48.8, 2025: 64.3) —
+  https://www.mospi.gov.in/sites/default/files/publication_reports/Data%20Snapshot%20on%20Sustainable%20Development%20Goals%20%E2%80%93%20National%20Indicator%20Framework,%20Progress%20Report,%202025.pdf
+  Scale cross-check in Q3 Method 2: 64.3% equals about 94.3 crore people;
+  Phase-I pooling over 34 central schemes; first country to update 2025 data
+  in ILOSTAT (PIB, Labour Ministry, 28 June 2025) —
+  https://www.pib.gov.in/PressNoteDetails.aspx?id=154784
+- Global Hunger Index 2026 (official India page): score 24.1, rank 100th of
+  122, "serious" category; components undernourishment 9.8, stunting 29.3,
+  wasting 19.0 (highest in the report), under-five mortality 2.7; warning
+  that ranks are not comparable across editions —
+  https://www.globalhungerindex.org/india.html
+  Neighbour scores used in Q4 Method 2 (Nepal 14.5, Bangladesh 19.2,
+  Pakistan 25.5 at 106th; South Asia 23.5, global 18.1; released 14 October
+  2026, theme "No Security Without Food Security") —
+  https://srishtiias.com/global-hunger-index-2026-india-rank/
+  https://www.outlookindia.com/national/india-ranks-100th-in-global-hunger-index-behind-bangladesh-and-nepal-but-ahead-of-pakistan
+
+**Appointment and monetary policy (Q5, Q6).**
+
+- RBI Deputy Governor appointment (official press release, 2 May 2025):
+  Dr. Poonam Gupta took charge; Government appointed her on 2 April 2025 for
+  three years; previously Director General, NCAER; portfolios listed —
+  https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=60350
+  Succession from Michael Patra (who stepped down in January 2025) reported
+  at announcement —
+  https://www.financialexpress.com/policy/economy-govt-appoints-poonam-gupta-as-new-rbi-deputy-governor-ahead-of-april-mpc-meeting-3796588/
+- RBI October 2026 MPC (official press release): repo rate increased by
+  25 basis points to 5.50% unanimously; SDF 5.25%, MSF and Bank Rate 5.75%;
+  stance changed to calibrated tightening; CPI 2026–27 projected 5.2%, real
+  GDP growth 7.1% —
+  https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=63744
+  Timeline for the same-number trap in Q6 Method 2: hold at 5.50% neutral in
+  October 2025 is the pool record Set 14 Q25 (§1, S4); December 2025 cut by
+  25 basis points to 5.25% with neutral stance (official release, 5 December
+  2025) —
+  https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=61749
+  Stance dissent detail (rate 6–0; stance 4–2, Dr. Nagesh Kumar and Prof.
+  Ram Singh preferring neutral) —
+  https://www.thehindu.com/business/rbi-monetary-policy-meeting-decision-on-repo-rate-live-updates-october-7-2026/article71554262.ece
+
+**Summit host (Q7).**
+
+- World Bank (official venue page): 2026 Annual Meetings, 12–18 October
+  2026, Queen Sirikit National Convention Centre, Bangkok —
+  https://www.worldbank.org/en/meetings/splash/annual/venue
+- 2025 comparison for Method 2: the 2025 Annual Meetings sat in the IMF and
+  World Bank headquarters in Washington DC, 13–18 October 2025 —
+  https://meetings.imf.org/en/2025/Annual
+- Bangkok's previous hosting in 1991 (35 years earlier) and the 16 October
+  plenary —
+  https://www.chiangraitimes.com/finance/what-the-imf-and-world-bank-meetings-in-thailand-involve/
+
+**Treaty partner (Q8).**
+
+- Kensington Treaty signed 17 July 2025 by Keir Starmer and Friedrich Merz
+  at the Victoria and Albert Museum, London; first bilateral treaty since
+  the Second World War; mutual-assistance and joint-production clauses —
+  https://www.aljazeera.com/news/2025/7/17/uk-and-germany-sign-first-bilateral-treaty-since-ww2-with-focus-on-defence
+  https://www.forcesnews.com/politics/starmer-and-merz-sign-landmark-treaty-defence-nato-and-migration-first-its-kind-wwii
+- Same-week France confusion in Method 2: the French presidential state
+  visit and UK–France nuclear-coordination announcement immediately preceded
+  the Merz visit (same Al Jazeera report).
+
+**Sports (Q9, Q10).**
+
+- Formula 1 (official race report): Kimi Antonelli (Mercedes) won the
+  United States Grand Prix at Austin on 25 October 2026 from pole, his ninth
+  win of the season; Leclerc second at +13.078s, Verstappen third —
+  https://www.formula1.com/en/latest/article/antonelli-surges-to-dominant-victory-in-united-states-grand-prix-ahead-of-leclerc-and-verstappen.6kmBQv9FNTW7LzkDj8S34j
+  Full classification and year contrast with October 2025 (Verstappen won
+  the 2025 United States Grand Prix for Red Bull Racing — the pool record
+  Set 7 Q15 in §1, S4) —
+  https://www.usatoday.com/story/sports/motor/formula1/2026/10/25/2026-f1-united-states-grand-prix-in-austin-results/92422799007/
+- Calcutta Cup (RFU report of the 22 February 2025 match, England 16–15
+  Scotland at Twickenham, first English win since 2020) —
+  https://www.englandrugby.com/follow/news-media/2025-six-nations-england-edge-past-scotland-thriller-win-calcutta-cup
+  Oldest bilateral trophy, first match 10 March 1879 at Raeburn Place,
+  fashioned from 270 silver rupees of the Calcutta Rugby Football Club, and
+  the Six Nations umbrella pairings (Millennium Trophy England–Ireland
+  among them) used in Method 2 —
+  https://sportqa.net/rugby/what-is-the-calcutta-cup/
+
+**Defence exercise (Q11).**
+
+- Trishul led by the Western Naval Command of the Indian Navy, 3–13 November
+  2025, Arabian Sea plus Gujarat/Rajasthan creek and desert sectors;
+  principal formations Western Naval Command, Southern Command and South
+  Western Air Command; Coast Guard and BSF participated —
+  https://aninews.in/news/world/asia/tri-services-exercise-trishul-showcases-integrated-joint-readiness-across-land-sea-and-air20251114174249/
+  Formation and embarkation detail (INS Vikrant, three service chiefs
+  embarked) —
+  https://en.wikipedia.org/wiki/Exercise_Trishul
+
+**Space (Q12, Q13).**
+
+- Chandrayaan-5 / LUPEX (official ISRO release on the May 2025 technical
+  interface meeting): launched by JAXA on its H3-24L vehicle carrying the
+  ISRO-made lander and the Japan-made rover; mission sanctioned 10 March
+  2025; target the lunar south-pole permanently shadowed region —
+  https://www.isro.gov.in/ISRO_JAXA_CH5_Technical_Interface_Meet.html
+- NVS-03 (official PIB factsheet, 1 November 2026): GSLV-F18/NVS-03 mission
+  accomplished 30 October 2026 at 23:51 hours from SDSC Sriharikota, 20th
+  GSLV flight, third second-generation NavIC satellite, slot 111.75° East —
+  https://www.pib.gov.in/FactsheetDetails.aspx?id=151153
+  Operationalisation on 3 December 2026 restoring NavIC PNT services with
+  four satellites, and the NVS-02 failure context used in Q13 Method 3 —
+  https://www.thehindu.com/sci-tech/science/indias-nvs-03-satellite-operationalised-position-navigation-and-timing-services-resorted-gps-navic/article71775827.ece
+  Distractor launch records in Q13 Method 2 (EOS-05 on GSLV-F17, 4 September
+  2026; CMS-03 on LVM3-M5, 2 November 2025 from the same ISRO achievements
+  list; BlueBird Block-2 on LVM3-M6, 24 December 2025) —
+  https://www.isro.gov.in/Achievements_of_Department_of_Space_2026.html
+
+**Scheme (Q14).**
+
+- PMJVK Centres of Excellence (official PIB release, 13 October 2025):
+  Ministry of Minority Affairs support to universities under Pradhan Mantri
+  Jan Vikas Karyakram; Devi Ahilya Vishwavidyalaya Indore Centre for Jain
+  Studies approved at Rs 27.16 crore; existing Mumbai centre for Pali,
+  Prakrit and Avesta–Pahlavi —
+  https://www.pib.gov.in/PressReleasePage.aspx?PRID=2178448
+  Mumbai grant of Rs 49.95 crore sanctioned under PMJVK —
+  https://www.devdiscourse.com/article/education/3629100-union-minister-rijiju-lays-foundation-stone-for-languages-cultural-studies-hub-in-mumbai
+
+**Obituary (Q15).**
+
+- Nana Patekar died aged 75 in Goa on 8 October 2026; debut Gaman (1978);
+  Parinda (1989) breakthrough with first National Film Award; three National
+  Film Awards and the Padma Shri; international recognition through Mira
+  Nair's Salaam Bombay!; Marathi cinema and theatre throughout —
+  https://www.aljazeera.com/news/2026/10/8/acclaimed-indian-actor-nana-patekar-dies-aged-75
+  https://www.bbc.com/news/articles/cj3vqr5rknpeo
+
+**Current-affairs compilations consulted for candidate screening (not cited
+for any paper fact).** A dated October–November 2026 railway current-affairs
+compilation (each item carrying its PIB release reference) was read to screen
+October 2026 candidates and to confirm that the chosen facts were the ones
+being asked in the NTPC window — https://brollyexamprep.com/current-affairs/railways/
+A preparation-window summary (last 6–12 months, latest 4–6 months weighted,
+appointments, schemes, sports winners, summits and railway updates) was
+checked against S1 — https://www.practicemock.com/blog/current-affairs-for-rrb-ntpc/
+
+## 4 Mapping — question, template, source, method basis
+
+| Q | Template (single best instance) | Type | Source | Method basis |
+|---|---|---|---|---|
+| Q1 | International prize laureate by year | PYQ Set 1 Q14 | Abel Prize official; laureate-year list | M1 direct; M2 prior-laureate elimination by year |
+| Q2 | Nobel category laureate (Peace 2026) | Exam-style | Nobel 2026 announcements | M2 two-lock (year × category) over same-year and same-category traps |
+| Q3 | Report statistic, India indicator series | PYQ Set 1 Q3 | MoSPI/PIB; ILOSTAT note | M1 indicator series; M2 scale cross-check |
+| Q4 | Global index: India rank and score | Exam-style | globalhungerindex.org | M2 neighbour bracketing in the same table |
+| Q5 | Central-bank appointment (person, post, date) | PYQ Set 6 Q9 | RBI press release | M1 appointment order; M2 post-to-organisation lock |
+| Q6 | Monetary policy: rate and stance decision | Exam-style | RBI press release (Oct 2026, Dec 2025) | M1 corridor arithmetic; M2 same-number timeline trap; M3 size/meaning elimination |
+| Q7 | Summit host city (rotating meeting) | Exam-style | World Bank venue page; IMF 2025 page | M2 headquarters-versus-host elimination |
+| Q8 | Bilateral treaty partner country | PYQ Set 3 Q14 | Al Jazeera / Forces News reports | M2 same-month France-headline separation |
+| Q9 | Race winner and team, latest edition | Exam-style | Formula1.com report | M2 previous-edition pairing trap |
+| Q10 | Sports trophy for a named fixture pairing | PYQ Set 7 Q21 | RFU report; trophy history | M2 umbrella-trophy pairings |
+| Q11 | Tri-service exercise lead service | PYQ Set 6 Q14 | MoD release via ANI | M2 participation-versus-leadership |
+| Q12 | Joint mission launch vehicle | PYQ Set 1 Q26 | ISRO release | M2 agency split of the options |
+| Q13 | Completed launch: vehicle, date, payload | Exam-style | PIB factsheet; ISRO achievements | M2 triple lock against each distractor's own launch |
+| Q14 | Flagship scheme under its ministry | PYQ Set 1 Q20 | PIB (Minority Affairs) | M2 scheme-function elimination |
+| Q15 | Obituary: person and field association | Exam-style | BBC; Al Jazeera obituaries | M2 honours-and-works pairing (lecture principle, §2) |
+
+Gate design: Q1 (seed, Set 1 Abel) and Q2 (unaided variant, Nobel Peace
+2026) form the awards family attempted unaided, per the no-mock rotation —
+one question, its family, one unaided variant, then rotate. The remaining
+questions rotate through the other G1 sub-topics of §6.1 in turn.
+
+## 5 Rejected candidates and duplicate templates
+
+One instance per template was carried; the fresher October 2026 instance was
+preferred where the pool instance and a current instance shared a template,
+because for the 8 January 2027 paper the preceding-twelve-months window
+(S1) makes the October 2026 fact the examinable one.
+
+- **BRICS summit city (Set 2 Q26, Rio de Janeiro, July 2025)** — same
+  summit-host-city template as Q7; the July 2025 summit also falls outside
+  the highest-priority window for January 2027. Its template evidence is
+  recorded in §1 S4. The other BRICS asks in the pool (membership of
+  Indonesia, agriculture-ministers' host Brazil) were likewise not carried.
+- **United States Grand Prix winner-team, October 2025 edition (Set 7 Q15,
+  Verstappen–Red Bull Racing)** — identical stem shape to Q9 with the
+  previous year's answer; carried once, as the 2026 edition. The 2025
+  pairing survives inside Q9 as the trap option.
+- **Kensington Treaty reverse wording (Set 16 Q18, "signed between which
+  two countries")** — same fact as Q8 asked backwards; Set 3 Q14 carried as
+  the single best instance.
+- **CMS-03 launch vehicle (Set 11 Q22, answer LVM3)** — same
+  vehicle-identification template as Q12; Chandrayaan-5 carried because its
+  agency-split reasoning (ISRO lander, JAXA rocket) is the richer and more
+  distinctive instance.
+- **Times Higher Education Asia Rankings topper (Set 2 Q34, Tsinghua)** —
+  a third reports/indices question; Q3 (statistic) and Q4 (rank and score)
+  already carry the sub-topic, and the April 2025 ranking is stale for
+  January 2027. Recorded in §1 S4 audit counts only.
+- **Nobel Prize in Literature 2026 (Anne Carson)** — same awards family and
+  same announcement week as Q2; it appears inside Q2 as the same-year,
+  wrong-category trap instead of as a second laureate question.
+- **SDG-related and other 2025 report statistics in the G1 pool** (for
+  example the World Bank tourism contribution item) — superseded by Q4's
+  October 2026 index for the current window.
+- **Financial Services Institutions Bureau chairperson appointment
+  (S. C. L. Das, October 2026)** — screened and rejected: a real October
+  2026 appointment, but of a bureau below the salience the Undergraduate
+  papers evidence for appointments (RBI Deputy Governor, RBI Governor and
+  heads of state are the pool's appointment level, §1 S4). Q5 carries the
+  template at that evidenced level.
+- **India Mobile Congress 2026 (10th edition, Yashobhoomi, theme "Scale
+  Without Boundaries")** — screened from the October compilation in §3; a
+  summit/theme fact, but Q7 already carries the summit-host template with
+  an official host-city source, so this was not duplicated.
+- **EOS-05 (September 2026) and SpaDeX re-entry (October 2026)** — real
+  2026 space facts, but Q12 and Q13 already carry the space-mission
+  sub-topic with two distinct asks (future joint-mission vehicle; completed
+  launch payload). EOS-05 appears inside Q13 as a dated distractor.
+- **Exercise INDRA 2025 coast (Set 30 Q15) and other exercise-ship items** —
+  same defence-exercise family as Q11; the lead-service ask was carried as
+  the single best instance because its participation-versus-leadership
+  distinction is the examinable trap.
+- **SAE India launch city (Set 1 Q24) and Sundarbans microplastics institute
+  (Set 1 Q29)** — single-headline facts with no reusable template beyond
+  their own news line; excluded in favour of templates with a transferable
+  decision structure.
+
+## 6 Audit
+
+- **PYQ verification.** All 8 authentic questions were read back from
+  `papers/2025-EN/_questions.jsonl` filtered by section GA: Set 1 Q14
+  (answer C, 07 May 2026), Set 1 Q3 (D, 07 May 2026), Set 6 Q9 (C, 08 May
+  2026), Set 3 Q14 (A, 07 May 2026), Set 7 Q21 (C, 09 May 2026), Set 6 Q14
+  (A, 08 May 2026), Set 1 Q26 (D, 07 May 2026), Set 1 Q20 (C, 07 May 2026).
+  Stems and options are verbatim; nothing else in the paper is labelled PYQ.
+- **Exam-style labelling.** Q2, Q4, Q6, Q7, Q9, Q13, Q15 are headed
+  "Exam-style MCQ · RRB NTPC UG level · October 2026 current affairs" and
+  make no previous-year claim. Each sits on a pool-evidenced template
+  (§1 S4 counts), so no template enters the paper without Undergraduate-level
+  evidence.
+- **Template uniqueness.** 15 questions, 15 distinct templates as defined in
+  §4 — including the two deliberate family pairs (awards Q1–Q2 gated as
+  seed plus variant; RBI appointment Q5 versus monetary-policy decision Q6,
+  which are separate pool templates with different asks). No two questions
+  differ only in year or context under an identical ask: the paired
+  year-sensitive items (Q7 versus its 2025 Washington predecessor, Q9
+  versus its 2025 winner) are carried once each, with the stale instance
+  demoted to a trap option inside the fresh question.
+- **Answer-key cross-checks.** Every authentic key was re-derived from its
+  official source in §3 (Abel official list; MoSPI indicator 1.3.1 series;
+  RBI appointment release; Kensington signing reports; RFU match report;
+  MoD Trishul release; ISRO LUPEX release; PIB PMJVK release). Every
+  exam-style key was likewise taken from an official or primary report
+  (World Bank venue page, RBI October 2026 release, Formula 1 report, PIB
+  NVS-03 factsheet, GHI official India page, combined Nobel announcements,
+  BBC/Al Jazeera obituaries).
+- **Methods.** 46 methods in total: Q6 carries 4 (corridor arithmetic,
+  same-number timeline trap, size-and-meaning elimination, logical
+  fallback); the other 14 questions carry 3 each (direct anchor; a
+  question-specific cross-check or elimination built from that question's
+  own options, neighbours, series or timeline; logical fallback). The final
+  method of every question is the detailed logical fallback, and no
+  standalone hint line exists anywhere in the paper — the one decision cue
+  a solver needs (read direction and stance together, Q6 Method 2) sits
+  inside the method itself, per the Round 5 exam-hall rule.
+- **Rendering.** The paper contains no math delimiters and no percent sign
+  inside any such delimiter (percent signs appear only as plain text beside
+  figures), so the Round 4 closing-delimiter truncation failure mode cannot
+  occur. The sources file likewise contains no currency symbol that could
+  be read as a delimiter; amounts are written in full ("Rs 27.16 crore").
+- **Dates and window.** Authentic questions carry their shift dates in the
+  heading (May 2026 shifts of the CEN 07/2025 cycle). Exam-style questions
+  are all October 2026 announcements, inside the most-recent-six-months
+  priority band for the 8 January 2027 examination (S1).
+- **No-mock compliance.** The paper is issued folded, question by question,
+  with the Q1–Q2 unaided gate and the standard report format
+  (`GK — option; time; confidence (0–10)`). No mock pattern, no unlabelled
+  past-paper claim, and no theory outside the folded solutions (the §2
+  lecture principles appear only as method descriptions).
+
+## 7 Notes
+
+- Round 6 folder convention follows Rounds 3–5: one folder per round,
+  paper and sources together, no Notion material used for this round.
+- The awaited unaided attempts stand as recorded in the rotation: Maths
+  Round 1 variant, Reasoning variants, and the Round 5 Q1–Q2 gate remain
+  pending alongside this round's Q1–Q2 gate. On completion of the G1 gate,
+  the next General Awareness ladder step per the schedule is G1 November
+  2026 current affairs, then G3 (Science — Biology).
+- Known approximation, stated plainly: the §2 lecture summary rests on
+  chunks 0–1 of 35 (chunk 2 returned HTTP 500 on two attempts). Nothing in
+  the paper depends on unaccessed chunks; the lecture is an inspiration
+  source for method shape only, with all facts verified in §3.
