@@ -1,7 +1,7 @@
 # Round 6 · General Awareness (G1 Current Events) — Sources
 
 Everything referred to, accessed or consulted while preparing
-`ROUND-06-GK-FIRST-MCQ.md`, so every fact and every method in the paper can be
+`ROUND-06-GK-FIRST-MCQ.md`, so every fact in the paper can be
 traced to a source. The paper carries 15 questions: 8 authentic RRB NTPC UG
 2025 (CEN 07/2025) previous-year questions, one per distinct template found in
 the pool, plus 7 exam-style questions on October–December 2026 current affairs for the
@@ -113,15 +113,16 @@ biographical detail do not appear (see §6 audit).
 
 ## 2 Video lecture — cleaned English transcript summary
 
-Access note: the lecture was read via youtubetotranscript.com. Chunks 0 and 1
-of 35 declared chunks were accessed; chunk 2 returned HTTP 500 and no later
-chunk is claimed. The lecture is delivered mainly in Malayalam with English
+Access note: the lecture was read via youtubetotranscript.com. Chunks 0, 1
+and 2 of 35 declared chunks were accessed (chunk 2 succeeded on retry in
+the January 2027 trim pass after two HTTP 500 failures in December); no
+later chunk is claimed. The lecture is delivered mainly in Malayalam with English
 proper nouns and question stems; the summary below is in English, teaching
 order preserved. No fact in the paper rests on this lecture alone — every
 paper fact is independently verified in §3 — the lecture contributes only
 presentation principles, which are mapped per question in §4.
 
-### V1 — Teammates Academy, "RRB NTPC 2026 | Current Affairs One Shot Revision | Complete Current Affairs Preparation" (`RzcOZezbmhg`, 24 December 2026; chunks 0–1 of 35 accessed)
+### V1 — Teammates Academy, "RRB NTPC 2026 | Current Affairs One Shot Revision | Complete Current Affairs Preparation" (`RzcOZezbmhg`, 24 December 2026; chunks 0–2 of 35 accessed)
 
 Format (chunk 0). A rapid-fire revision marathon: the teacher states that a
 previous five-hour CGL marathon and this NTPC session together cover roughly
@@ -144,22 +145,58 @@ honours ladder stated in order: Padma Shri 2025, Saraswati Samman 2021,
 Sahitya Akademi Award 2015. It then opens a Pro Kabaddi League Season 12
 winner item.
 
-Principles taken into the paper: (a) attempt first, confirm second — the
-paper's folded solutions preserve that order; (b) year-lock every index and
-rank figure, because the same index's next edition changes the number —
-built into Q3 (report-year series) and Q4 (2026 rank with its own
-denominator); (c) pair every obituary with the person's most recent honours
-and signature works — built into Q15; (d) learn the winners of the latest
-completed edition of a repeating event, not the previous edition — built
-into Q9 (2026 United States Grand Prix, not the 2025 winner).
+Chunk 2 (accessed on retry). Four more worked items in the same rapid
+form: Pro Kabaddi League Season 12 (champion Dabang Delhi, runner-up
+Puneri Paltan — winner plus runner-up retained); World Para Athletics
+Championships 2025 (India 10th with 22 medals — 6 gold, 9 silver, 7
+bronze — behind Brazil's 44 in first place: rank, total and topper
+retained together); UNESCO Director-General appointment (Khalid El-Enany
+of Egypt, first Arab holder, succeeding Audrey Azoulay: appointee, country
+and predecessor retained); and the Sastra Ramanujan Prize taught as a
+year pair — 2025 Alexander Smith, 2026 Sara Peluso — with an explicit
+warning to learn both years of such awards rather than one. A World Space
+Week item follows.
 
-A second lecture found in search, "RRB NTPC 2026 | Complete Current Affairs
-One Shot | 15 Important Questions" (`9L4e2jx_kqs`, 20 February 2026), could
-not be transcribed: both transcript fetches returned HTTP 500. Nothing is
-cited from it, and its February 2026 coverage predates the October 2026
-window in any case. The RBI's own October 2026 policy broadcast
-(`4QDxOfuX-oo`) was located but not transcribed; Q6 rests on the RBI press
-releases in §3 instead.
+Principles taken into the paper: (a) attempt first, confirm second — the
+paper's folded solutions preserve that order; (b) year-lock every index,
+rank and award figure, because the same name's next edition changes the
+number — built into Q1/Q2 (laureate years), Q3/Q4 (report year, rank and
+score), Q6 (meeting month), Q9 (race year) and Q13 (launch year);
+(c) retain only the tested companions of a fact — runner-up with the
+winner, topper and total with the rank, predecessor with the appointee,
+signature works with the obituary; (d) everything else the teachers
+mention (exact dates, venues, tallies beyond the tested figure, medal
+breakdowns) is dropped. The paper's limit per question is therefore:
+
+| Q | Only this much is retained |
+|---|---|
+| Q1 | Abel 2025 → Kashiwara; the three distractors are 2021/2023/2019 laureates |
+| Q2 | Peace 2026 → Pillay; Machado is Peace 2025, Carson/Halzen are 2026 other-field laureates |
+| Q3 | 22% (2016) → 64.3% (2025), social protection coverage |
+| Q4 | 100th of 122, score 24.1, serious; 106th/25.5 is Pakistan |
+| Q5 | Gupta → RBI Deputy Governor, April 2025 |
+| Q6 | December 2026: +50 basis points to 6.00%, tightening retained; Oct 2026/Oct 2025 own the traps |
+| Q7 | Annual Meetings 2026 → Bangkok; 2025 was Washington DC |
+| Q8 | Kensington Treaty → UK–Germany; France was the same-month separate headline |
+| Q9 | Antonelli–Mercedes, October 2026; Verstappen–Red Bull won 2025 |
+| Q10 | England–Scotland → Calcutta Cup; Millennium Trophy is England–Ireland |
+| Q11 | Trishul → led by the Indian Navy; Coast Guard participated only |
+| Q12 | Chandrayaan-5 → Japanese H3-24L; ISRO lander, JAXA rover and launcher |
+| Q13 | GSLV-F18 → NVS-03 (NavIC); the other payloads flew earlier on other vehicles |
+| Q14 | Heritage-language centres → PMJVK; the other three schemes have other functions |
+| Q15 | Patekar → Hindi and Marathi cinema (Parinda, Krantiveer, Natsamrat) |
+
+Two further lectures found in search could not be transcribed and nothing
+is cited from either: "RRB NTPC 2026 | Complete Current Affairs One Shot"
+(`9L4e2jx_kqs`, 20 February 2026; two transcript fetches returned HTTP 500,
+and its coverage predates the window in any case) and Desire to Learn's
+"RRB NTPC 2026 | TOP 500 Current Affairs | Topic Wise ONE SHOT"
+(`3WZq8EuO_5M`, 19 December 2026; transcript fetch returned HTTP 500).
+The RBI's own October 2026 policy broadcast (`4QDxOfuX-oo`) was located
+but not transcribed; Q6 rests on the RBI press releases in §3 instead.
+The transcript-accessible teaching actually analysed for this round is
+therefore Teammates Academy alone, and the "limited knowledge" table
+above is its retained-content discipline applied per question.
 
 ## 3 Web and official sources
 
@@ -361,6 +398,20 @@ the tested pairing. Source page for each file:
 - Q14 `q14-jain-studies-centre-indore.jpg` — Social News XYZ, Indore, 13 October 2025: https://socialnews.xyz/2025/10/13/centre-for-jain-studies-launched-in-indore-under-minority-affairs-ministrys-scheme
 - Q15 `q15-nana-patekar-parinda.jpg` — Rediff (Patekar in Parinda): https://m.rediff.com/movies/report/nana-patekars-legacy-a-look-back-at-the-iconic-actors-illustrious-career/20261010.htm
 
+Second photographs, added where one frame was not a sufficient visual
+anchor (10 more; 25 photographs in total):
+
+- Q1 `q01-abel-plaque.jpg` — Math-Soc (Kashiwara with the Abel plaque, Oslo 2025): https://math-soc.com/2025/05/21/japanese-mathematician-masaki-kashiwara-awarded-2025-abel-prize/
+- Q3 `q03-ration-shop-queue.jpg` — iStock (ration-shop queue, Burdwan): https://www.istockphoto.com/photos/ration-shop-india
+- Q4 `q04-anganwadi-nutrition.jpg` — UNICEF India (Anganwadi nutrition demonstration): https://www.unicef.org/india/what-we-do/nutrition
+- Q6 `q06-rbi-headquarters.jpg` — Wikimedia Commons (Reserve Bank of India, Mumbai): https://commons.wikimedia.org/wiki/Category:Reserve_Bank_of_India,_Mumbai
+- Q10 `q10-calcutta-cup-trophy.jpg` — Imperial Events (the trophy's silverwork, cobra handles and elephant lid): https://imperial.events/blog/what-is-the-calcutta-cup
+- Q11 `q11-trishul-amphibious.jpg` — DefenceNiti (INS Jalashwa leading the amphibious assault, Trishul 2025): https://defenceniti.com/exercise-trishul-2025-showcases-indias-tri-service-integration
+- Q12 `q12-lupex-model.jpg` — Space Odyssey Hub (quarter-scale LUPEX lander-rover model, Expo 2025): https://spaceodysseyhub.com/moon/landers/lupex-chandrayaan-5
+- Q13 `q13-nvs03-satellite.jpg` — India Today / ISRO (payload prepared for flight): https://www.indiatoday.in/science/story/isro-nvs-03-satellite-launch-live-updates-gslv-f18-mission-sriharikota-3028623-2026-10-30
+- Q14 `q14-davv-main-gate.jpg` — UniversityKart (Devi Ahilya Vishwavidyalaya main gate, Indore): https://universitykart.com/university/universitydetails/devi-ahilya-vishwavidyalaya
+- Q15 `q15-natsamrat-marathi.jpg` — IMDb (Patekar in Natsamrat, 2016): https://www.imdb.com/title/tt5311546/
+
 Captions describe only what is visible and its link to the tested pairing;
 where a photograph shows the vehicle or setting rather than the unlaunched
 mission itself (Q12), the caption says so.
@@ -496,14 +547,26 @@ because for the 8 January 2027 paper the preceding-twelve-months window
   launch or function where that is what makes it wrong. Nothing else is
   written. There are no methods, no sub-labels and no standalone hints
   anywhere in the paper.
-- **Photos.** Fifteen web-sourced photographs, one inside each folded
-  answer, each with a one-line caption naming the person, event or setting
-  shown and tying it to the tested pairing (§3A lists every source page).
-  Images sit only inside the folded solutions, so the attempt-first order
-  and the Q1–Q2 gate are unaffected. Q12's photograph shows an H3 launch
-  from Tanegashima (Chandrayaan-5 itself is unlaunched), and Q3/Q4's are
-  illustrative field photographs for the report subjects; captions state
-  exactly that and claim no more.
+- **Photos.** Twenty-five web-sourced photographs: one inside every folded
+  answer, plus a second frame in the ten questions where a single image was
+  not a sufficient visual anchor (award ceremony beside the portrait,
+  trophy beside the lift, satellite beside its launch, Hindi beside
+  Marathi work). Every caption was rewritten in the January 2027 trim pass
+  as a one-line visual-memory hook naming what is pictured and the tested
+  pairing it stands for (§3A lists every source page). Images sit only
+  inside the folded solutions, so the attempt-first order and the Q1–Q2
+  gate are unaffected. Q12's photographs show an H3 launch and the LUPEX
+  model (Chandrayaan-5 itself is unlaunched), and Q3/Q4's are illustrative
+  field photographs for the report subjects; captions state exactly that
+  and claim no more.
+- **Trim pass (January 2027).** Following the teacher analysis in §2, the
+  paper was re-read for untested specificity and cut again: Q3's indicator
+  number, Q11's conducting-command name, Q12's mission short name, Q13's
+  satellite generation ordinal and its repeated full launch date were
+  removed from the answer sentences. What remains in each answer is only
+  the pairing the stem tests (plus its dated trap where the options turn on
+  it); years stay only where the year itself is the discriminator, and
+  exact days, venues, margins, vote splits and internal detail stay out.
 - **Rendering.** The paper contains no math delimiters and no percent sign
   inside any such delimiter (percent signs appear only as plain text beside
   figures), so the Round 4 closing-delimiter truncation failure mode cannot
@@ -535,6 +598,8 @@ because for the 8 January 2027 paper the preceding-twelve-months window
   the next General Awareness ladder step per the schedule is G1 November
   2026 current affairs, then G3 (Science — Biology).
 - Known approximation, stated plainly: the §2 lecture summary rests on
-  chunks 0–1 of 35 (chunk 2 returned HTTP 500 on two attempts). Nothing in
-  the paper depends on unaccessed chunks; the lecture is an inspiration
-  source for method shape only, with all facts verified in §3.
+  chunks 0–2 of 35; two further lectures located in search returned
+  HTTP 500 on transcription and are cited for nothing. Nothing in the
+  paper depends on unaccessed chunks; the lectures are an inspiration
+  source for retained-content discipline only, with all facts verified
+  in §3.
