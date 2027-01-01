@@ -49,89 +49,6 @@ That single check — *subtract the percents first, the difference is a percent 
 
 ---
 
-## 4. Solutions — student-first: cheapest sufficient computation, then escalate only on collision
-
-### Method A — The gap method (fastest; learn this one)
-
-Both percents act on the **same** number, so they subtract cleanly:
-
-- Gap = 40% − 25% = **15% of the number**
-- 15% = 36 → 1% = 36 ÷ 15 = 2.4 → 100% = **240** ✓
-
-That is the entire solution. No algebra, no fractions needed.
-
-### Method B — Base-100 picture (when the gap is not obvious)
-
-Take the number as 100. Then 40% of it is 40, 25% of it is 25, gap = 15. The real gap is 36, which is 36 ÷ 15 = 2.4 times bigger — so the real number is 100 × 2.4 = **240**. Use this whenever a question gives amounts instead of percents (salary, price, votes): set the base to 100, watch the slices move, scale up once.
-
-### Method C — Fraction equivalents (when percents are "nice")
-
-40% = 2/5 and 25% = 1/4. Gap = 2/5 − 1/4 = 3/20 of the number. 3/20 = 36 → number = 36 × 20/3 = **240**. Reach for this when the percents are 12.5, 37.5, 16.67 and their friends — fractions turn ugly decimals into one multiplication.
-
-### Method D — One-line algebra (the safe fallback)
-
-0.40x − 0.25x = 36 → 0.15x = 36 → x = 36 ÷ 0.15 = **240**. Slower than Method A by one step, but it never lies: when a question mixes percents and amounts in a way the gap trick does not cover (Variant 15, appendix B13), fall back to writing the equation with the base as x.
-
-### Method E — Plug the options back (elimination stack)
-
-Each option must satisfy "15% of it = 36". Test cheaply: 15% of 220 = 33, of 240 = 36 ✓, of 260 = 39, of 280 = 42. Only **240** survives. Even cheaper: the answer must be a multiple of 20 (since 36 ÷ 15 = 2.4 and 100 × 2.4 = 240) — all four options pass that, so go straight to the 15% test. Use this when the arithmetic feels slippery: plugging one option takes five seconds and cannot drift.
-
-### Method F — Successive change (the family's second engine)
-
-Percentages in this paper rarely act once — they act *in sequence*, each on the new base. The net effect of change a followed by change b is:
-
-**a + b + ab/100** (signs carried: decrease is negative)
-
-- +20 then −10: 20 − 10 + (20 × −10)/100 = 20 − 10 − 2 = **+8%**
-- −10 then −10: −10 − 10 + 100/100 = **−19%** (19% depreciation, not 20%)
-- +5 then +5: 5 + 5 + 25/100 = **10.25%**
-
-The cross term ab/100 is the whole point: the second percent acts on a base that already moved. For three changes, multiply the three factors (×1.25 ×0.8 ×1.15) on base 100 — see appendix B9.
-
-### Method G — Reverse, restore and keep-expenditure (one reciprocal family)
-
-Three question shapes, one idea — the base changed, so work with the *new* base:
-
-- **Reverse (find the original):** divide by the multiplier. Population up 10% then down 15% ends at 1,87,000: 1,87,000 ÷ (1.1 × 0.85) = 1,87,000 ÷ 0.935 = **2,00,000**. Never subtract percents to go backwards.
-- **Restore (undo a rise):** price up 25% must fall 25/125 × 100 = **20%** to return. Up 20% → fall 16.67%. The restore percent is always smaller than the rise because it acts on a bigger base.
-- **Keep expenditure fixed:** price up 3% → consumption cut 3/103 × 100 ≈ **2.9%**. Price down 20% → consumption can rise 20/80 × 100 = **25%**. Same fractions as restore, word for word.
-
-### Method H — The twenty-second derivation (so the formula can never be forgotten)
-
-Start with base 100. Rise by a%: now 100 + a. Fall/rise by b%: the second change acts on (100 + a), adding b(100 + a)/100. Final = 100 + a + b + ab/100. Read off against the original 100: **net = a + b + ab/100**. The cross term ab/100 is literally "the percent of the first change, taken again in the second." Thirty seconds of this picture buys permanent memory — and explains why +20/−20 does not cancel (net −4%: the fall acts on 120, not 100).
-
-## 4A. More ways to solve (at a glance) + rough-work layouts
-
-| Way | One-line version |
-|---|---|
-| **Exam-room way** (Method A) | Same base → subtract percents: 15% = 36, ÷15, ×100 = 240. |
-| **Option plug-back** (Method E) | 15% of each option; only 240 gives 36. Five seconds, no drift. |
-| **Base-100 scale** (Method B) | Base 100 → gap 15 → real gap 36 is 2.4× → 240. Best when amounts are given. |
-
-**Rough-work layout 1 — the seed gap (copy this shape):**
-
-![Rough work: exceeds-by gap scale](assets/rough-work/exceeds-by-gap-scale.png)
-
-```text
-40-25=15 (%)
-15% = 36
-1% = 2.4
-100% = 240 ✓ A
-```
-
-**Rough-work layout 2 — successive jumps on base 100:**
-
-![Rough work: successive jumps](assets/rough-work/successive-jumps.png)
-
-```text
-100 --(+20%)--> 120 --(-10% of 120)--> 108
-net +8%  (formula: 20-10-2=8)
-```
-
-In the exam hall, copy the layout first — the formula follows from the layout. Write base, then each jump with its new base named ("10% of 120"), never a bare percent floating without its base.
-
----
-
 ## 3A. Nature first — the five-second identification
 
 Name the shape before computing. Every M2 question in the papers is one of these six shapes:
@@ -146,6 +63,100 @@ Name the shape before computing. Every M2 question in the papers is one of these
 | **Points vs percent** | "pass percentage rose from 30% to 36%" | Points = subtraction; relative % = points ÷ old % |
 
 If two shapes seem to fit, the question is a chain: solve the first shape, its answer becomes the base of the next (appendix B11, B13).
+
+## 4. Solutions — the seed first; every later method enters on a question it actually fits
+
+No method is forced onto a question it does not fit. The seed is one step, so it is solved completely by the methods that work on one step. Successive change, working backwards and remainder percentages do not work on the seed — each enters later, on its own Previous Year Question, solved there first and generalised after.
+
+### The seed, solved completely — Gap subtraction (learn this one)
+
+Both percents act on the **same** number, so they subtract cleanly:
+
+- Gap = 40% − 25% = **15% of the number**
+- 15% = 36 → 1% = 36 ÷ 15 = 2.4 → 100% = **240** ✓
+
+That is the entire solution. No algebra, no fractions needed.
+
+### The seed again — Base-100 picture
+
+Take the number as 100. Then 40% of it is 40, 25% of it is 25, gap = 15. The real gap is 36, which is 36 ÷ 15 = 2.4 times bigger — so the real number is 100 × 2.4 = **240**. Same subtraction, pictured. Reach for this shape when a question gives amounts instead of percents (salary, price, votes): set the base to 100, watch the slices move, scale up once.
+
+### The seed again — Fraction equivalents
+
+40% = 2/5 and 25% = 1/4. Gap = 2/5 − 1/4 = 3/20 of the number. 3/20 = 36 → number = 36 × 20/3 = **240**. Reach for this when the percents are 12.5, 37.5, 16.67 and their friends — fractions turn ugly decimals into one multiplication.
+
+### The seed again — One-line algebra (the safe fallback)
+
+0.40x − 0.25x = 36 → 0.15x = 36 → x = 36 ÷ 0.15 = **240**. Slower by one step, but it never lies: when a later question mixes percents and amounts in a way the gap trick does not cover, writing the base as x and the equation plainly is the route that always works.
+
+### The seed again — Plug the choices back
+
+Each option must satisfy "15% of it = 36". Test cheaply: 15% of 220 = 33, of 240 = 36 ✓, of 260 = 39, of 280 = 42. Only **240** survives. Use this when the arithmetic feels slippery: plugging one option takes five seconds and cannot drift.
+
+### New method, new question — Successive change, on Set 2 Q2 (appendix B1)
+
+The seed had no sequence, so successive change was never used above. It earns its place on a question with one:
+
+**The salary of an employee is increased by 5% in the first year and again by 5% in the second year. What is the overall percentage increase?**
+
+On base 100: 100 → 105 (first 5%) → 105 + 5% of 105 = 110.25. Overall rise = **10.25%** — not 10%, because the second 5% acts on 105, not 100. Generalised, change a followed by change b nets:
+
+**a + b + ab/100** (signs carried: decrease is negative)
+
+- +20 then −10: 20 − 10 − 2 = **+8%** (see the jumps diagram in 4A)
+- −10 then −10: −10 − 10 + 1 = **−19%** (appendix B2: 19% depreciation, not 20%)
+- Three changes: stop using the pair formula — multiply the three factors on base 100 (appendix B9: ×1.25 ×0.8 ×1.15 = 1.15)
+
+### New method, new question — Working backwards: reverse, restore, keep-expenditure, on Set 5 Q14 (appendix B5)
+
+**The population of a town increases by 10% in 2015 and decreases by 15% in 2016. At the end of 2016 it is 1,87,000. Find the population at the beginning of 2015.**
+
+Forwards would be easy; backwards means dividing by the multipliers, never subtracting percents: 1,87,000 ÷ (1.10 × 0.85) = 1,87,000 ÷ 0.935 = **2,00,000**. The same reciprocal idea in its two exam costumes:
+
+- **Restore:** the price rises 25%, by what percent must it fall to return? Fall = 25/125 × 100 = **20%** (appendix B7). Up 20% → fall 16.67%. The restore percent is always *smaller* than the rise, because it acts on a bigger base.
+- **Keep expenditure fixed:** price up 3% → consumption cut 3/103 × 100 ≈ **2.9%** (appendix B12). Price down 20% → consumption may rise 20/80 × 100 = 25%. Same fractions as restore, word for word — one reciprocal pair covers both shapes.
+
+### New method, new question — Percentages of a remainder, on Set 2 Q9 (appendix B3)
+
+**Ravi spends 70% of his income. His income increases by 25% and his expenditure by 10%. By what percentage do his savings increase?**
+
+Neither gap subtraction nor successive change fits — the percents act on different bases, and savings are whatever is *left*. On base 100: spend 70, save 30. New income 125, new spend 77, new savings 48. Rise = 18, but on the savings base of 30 that is **60%**. The method: rebuild the remainder on base 100 first, then take the percent of the remainder. (Election margins in Variant 16 and the tax item in appendix B13 are this same shape.)
+
+### Why the cross term exists — derivation on the +20/−10 example
+
+Start on base 100. Rise by a%: now 100 + a. Then change by b%: the second change adds b% of (100 + a), i.e. b + ab/100. Final = 100 + a + b + ab/100 — read against the original 100, **net = a + b + ab/100**. The cross term ab/100 is literally "the percent of the first change, taken again in the second." It also explains why +20/−20 does not cancel: the fall acts on 120, so it removes 24, leaving 96 — a net −4%.
+
+## 4A. More ways to solve (at a glance) + rough-work layouts
+
+| Way | One-line version |
+|---|---|
+| **Gap subtraction** — the seed’s exam-room way | Same base → subtract percents: 15% = 36, ÷15, ×100 = 240. |
+| **Plug the choices back** | 15% of each option; only 240 gives 36. Five seconds, no drift. |
+| **Base-100 scale** | Base 100 → gap 15 → real gap 36 is 2.4× → 240. Best when amounts are given. |
+
+**Rough-work layout 1 — the seed gap (copy this shape):**
+
+![Rough work: exceeds-by gap scale](assets/rough-work/exceeds-by-gap-scale.png)
+
+```text
+40-25=15 (%)
+15% = 36
+1% = 2.4
+100% = 240 ✓ A
+```
+
+**Rough-work layout 2 — the successive-change example (+20% then −10%, Variant 8) on base 100:**
+
+![Rough work: successive jumps](assets/rough-work/successive-jumps.png)
+
+```text
+100 --(+20%)--> 120 --(-10% of 120)--> 108
+net +8%  (formula: 20-10-2=8)
+```
+
+In the exam hall, copy the layout first — the formula follows from the layout. Write base, then each jump with its new base named ("10% of 120"), never a bare percent floating without its base.
+
+---
 
 ## 5. Family ladder — unaided variants (answers folded)
 
@@ -391,7 +402,7 @@ Sixty seconds, eight questions, no writing beyond one line each. Answers folded 
 | Restore by same percent | Rise 25% "undone" by fall 25% | Fall = p/(100+p): 25% rise needs only 20% fall |
 | Consumption cut = price rise | Price +25% → cut consumption 25% | Cut = p/(100+p) = 20%; the rise-allowed after a fall is the *larger* fraction p/(100−p) |
 | Reversing by subtracting | Final 1045 after +10/−5 "fixed" by adding 5% | Reverse = divide by multipliers: 1045 ÷ 1.045 = 1000 |
-| Wrong base for change % | Rise 250→300 read as 50/300 = 16.67% | Change % always on the *old* value (Method G) |
+| Wrong base for change % | Rise 250→300 read as 50/300 = 16.67% | Change % always on the *old* value (see Working backwards) |
 | Points read as percent | 30% → 36% called "6% increase" | 6 points; relative increase = 6/30 = 20% |
 | Savings on whole income | Savings rise computed on 100 instead of 30 | Remainder questions: percentages of the *remainder* (Variant 15) |
 | Rounding early | 2.9126% rounded to 3% mid-solution | Keep full precision to the last step; round only the final answer (appendix B12) |
@@ -407,7 +418,7 @@ Sixty seconds, eight questions, no writing beyond one line each. Answers folded 
 > - Speed–time is keep-expenditure in disguise: distance fixed, speed down 25% → time up 25/75 = 33.33% (appendix B15).
 > - Marks questions hide the base twice: "short of 16% of maximum" gives maximum first, *then* the friend's percent on that maximum (appendix B8).
 > - Tax/net-income: a percent *of the tax* moves net income by that amount measured against the *net* base (appendix B13).
-> - Successive discounts are Method F with both signs negative: −10, −20 → net −28% (10 + 20 − 2).
+> - Successive discounts are successive change with both signs negative: −10, −20 → net −28% (10 + 20 − 2).
 > - x% of y = y% of x — pick the rounder side before multiplying (Sprint Q6).
 
 ---
@@ -427,7 +438,7 @@ Stack cheap checks until one option survives — instead of computing the full a
 
 1. **Name the shape first** (table in 3A — five seconds, non-negotiable).
 2. **Fix the base.** Write "base = 100" or "base = old value" before any slice. If unsure which base, the question's *first* amount is the base.
-3. Same-base percents → subtract to the gap, scale once (Method A). Sequence → net formula or multipliers on base 100 (Method F). Reverse asked → divide by multipliers (Method G).
+3. Same-base percents → subtract to the gap, scale once. Sequence → net formula or multipliers on base 100. Reverse asked → divide by multipliers.
 4. Percentages acting on a remainder (savings, margin, net income) → rebuild the remainder on base 100 first, then percent *it*.
 5. Options still ambiguous → stack eliminations (table above) until one survives; never guess while a check remains unused.
 6. Round only at the final step, to the places the question asks.
@@ -660,9 +671,9 @@ D. 124
 
 ## 12. Build notes
 
-- Seed: Set 1 Maths Q23 ("40% exceeds 25% by 36"), the first M2-classified question in the Set 1 Mathematics section. Answer A = 240, Methods A–H all verified against it.
+- Seed: Set 1 Maths Q23 ("40% exceeds 25% by 36"), the first M2-classified question in the Set 1 Mathematics section. Answer A = 240. Solution methods are anchored to questions they fit, with no lettered hierarchy: gap-family methods on the seed itself; successive change on appendix B1, working backwards (reverse/restore/keep-expenditure) on B5/B7/B12, remainder percentages on B3 — each solved on its own PYQ before generalising (31 December method-hierarchy correction; companion prompt update deferred until the user asks).
 - Variant ladder V1–V24 written for this round: V1–V6 exceeds-by gaps (V2 is the gate), V7–V9 successive, V10–V12 restore/keep-expenditure, V13–V14 reverse chains, V15–V16 remainders, V17 fraction conversion, V18–V20 base traps, V21 triple change, V22 gap, V23 price×quantity, V24 reverse money. All 24 answers computed independently before writing.
 - Appendix B1–B18 generated from `papers/2025-EN/_questions.jsonl` records (Sets 2, 3, 4, 5, 6, 7, 9, 10, 11, 13, 14, 16, 18, 23, 28, 32), flags empty, stems and options reproduced as converted; check sums: B3 (savings 60%), B8 (maximum 3200 → 21%), B11 (factor 1.04 → ₹1,000), B12 (3/103 ≈ 2.9%), B13 (0.18r = 0.02(100 − r) → r = 10) worked by hand and matched to the printed keys.
-- Rough-work images are typed diagrams generated for this sheet (gap scale; successive jumps on base 100) — visual anchors for Methods A and F, placed at their points of use.
+- Rough-work images are typed diagrams generated for this sheet (gap scale; successive jumps on base 100) — visual anchors for the gap method and the successive-change example, placed at their points of use.
 - Companion prompt: `ROUND-04-MATHS-NOTEBOOKLM-AUDIO-PROMPT.md` — box 4,842 characters (coverage-first design: hard speaking rules kept, content coverage mandated, devices left to NotebookLM).
 - Rotation position: Round 4 follows Round 3 (GK G2 Polity) in the Maths → Reasoning → GK sequence; Round 1 was M1, so this round seeds M2, the next High-priority Maths topic in the schedule.
