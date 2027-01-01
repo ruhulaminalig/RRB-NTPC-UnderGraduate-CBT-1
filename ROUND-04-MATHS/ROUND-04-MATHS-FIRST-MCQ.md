@@ -26,6 +26,8 @@ Method 3: Fractions: $\frac25-\frac14=\frac3{20}$; $\frac3{20}$ of the number eq
 
 Method 4: Parts on denominator $20$: values are $\frac{8}{20}$ and $\frac{5}{20}$ of the number, difference $3$ parts $=36$; $1$ part $=12$, number $=20$ parts $=240$.
 
+Method 5: Logical fallback: both percents are shares of the same number, so they have the same base and the gap between the shares is $15$% of the number. Picture the number split into $100$ equal pieces: the larger share takes $40$ pieces and the smaller $25$, a gap of $15$ pieces. The real gap is $36$, so each piece is worth $36/15=2.4$, and the whole $100$ pieces make $100\times2.4=240$.
+
 </details>
 
 ## Percent change on the old base
@@ -51,6 +53,8 @@ Method 2: Assume the old price is $100$; scaling by $220/200=1.1$ gives new pric
 Method 3: The increase as a fraction of the old price is $\frac{20}{200}=\frac1{10}$, and $\frac1{10}\times100=10$%.
 
 Method 4: Proportion: $200:220::100:x$ gives $x=220\times100/200=110$; increase $=110-100=10$%.
+
+Method 5: Logical fallback: a percent increase is always measured against the price before the change, so the old price $200$ is the base, not the new price. The rise is $220-200=20$ rupees on a $200$ base; halving both amounts to the per-hundred view gives a rise of $10$ rupees per $100$ rupees, which is exactly $10$%.
 
 </details>
 
@@ -78,6 +82,8 @@ Method 3: Assume the original price is $100$: reductions read directly as $30$ a
 
 Method 4: Fractions: $3000/10000=3/10=30$% and $2500/10000=1/4=25$%; difference $=5$.
 
+Method 5: Logical fallback: both reductions are measured on the same original price of $10000$, so their percents can be compared directly. Article M gives $500$ rupees more reduction than Article N, and $500$ out of $10000$ is $5$ out of every $100$, so the percent difference R1 $-$ R2 is $5$.
+
 </details>
 
 ### Q4 · Exam-style MCQ
@@ -102,6 +108,8 @@ Method 3: Base-100 scale: $37.5$% means $37.5$ per $100$; scale factor $960/100=
 
 Method 4: Option elimination by divisibility and bound: $37.5$% $=\frac38$, so the value must be a multiple of $960/8=120$ — eliminates $320$ and $400$; and $37.5$% $<50$%, while $50$% of $960=480$, so value $<480$ — eliminates $480$; only $360$ remains ✓.
 
+Method 5: Logical fallback: percent literally means per hundred, so $37.5$% means $37.5$ taken from every $100$. The number $960$ contains $960/100=9.6$ hundreds, so take $37.5$ from each of those $9.6$ hundreds: $37.5\times9.6=360$.
+
 </details>
 
 ### Q5 · RRB NTPC UG 2025 (CEN 07/2025) · Set 9 Q21 · 09 May 2026
@@ -125,6 +133,8 @@ Method 2: Fraction: $16$% $=\frac4{25}$, so maximum $=512\times\frac{25}{4}=3200
 Method 3: Deviation from pass marks: maximum $=512\div16\times100=3200$; friend is $672-512=160$ above pass, $160/3200=5$%, so $16$% $+5$% $=21$%.
 
 Method 4: Ratio to pass marks: friend/pass $=672/512=\frac{21}{16}$; friend percentage $=16$% $\times\frac{21}{16}=21$%.
+
+Method 5: Logical fallback: Girish is $64$ marks short of the $16$% level, so that level itself is $448+64=512$ marks. Those $512$ marks are sixteen hundredths of the maximum, so one hundredth is $512/16=32$ marks and the full maximum is $100\times32=3200$ marks. His friend's $672$ marks are $672/32=21$ hundredths of the maximum, i.e. $21$%.
 
 </details>
 
@@ -152,6 +162,8 @@ Method 3: Fraction-parts: $+5$% is $\frac1{20}$ (parts $20\to21$); twice gives $
 
 Method 4: Increments on the running value: first rise $5$, second rise $5$% of $105=5.25$; total extra $10.25$ on $100=10.25$%.
 
+Method 5: Logical fallback: follow one hundred rupees of salary through time. The first $5$% rise adds $5$ rupees, giving $105$. The second $5$% now acts on $105$, not on the original $100$, so it adds $5$% of $105=5.25$ rupees. Total extra is $5+5.25=10.25$ on a base of $100$, i.e. $10.25$% — slightly more than $10$% because the second percent's base had already grown.
+
 </details>
 
 ### Q7 · RRB NTPC UG 2025 (CEN 07/2025) · Set 17 Q13 · 15 Jun 2026
@@ -175,6 +187,8 @@ Method 2: Net-change formula: $25-20-\frac{25\times20}{100}=0$%; with no net cha
 Method 3: Hundred-method: $100\to125\to100$; scale factor $58000/100=580$ gives final $100\times580=58000$.
 
 Method 4: Factor product: $1.25\times0.80=1.00$; $58000\times1.00=58000$.
+
+Method 5: Logical fallback: follow the actual money. A $25$% rise on $58000$ adds one quarter of the salary, $14500$, taking it to $72500$. The $20$% fall now acts on this larger amount and removes one fifth of $72500$, which is again $14500$ — the same rupees back. The two money amounts cancel exactly, so the salary returns to $58000$, even though the percents $25$ and $20$ look different.
 
 </details>
 
@@ -200,6 +214,8 @@ Method 3: Fraction-parts: $\times\frac54\times\frac45$ cancel to $1$, then $\tim
 
 Method 4: Increments on $100$: $+25$, then $-20$% of $125=-25$, then $+15$% of $100=+15$; net $+15$ on $100=15$%.
 
+Method 5: Logical fallback: track $100$ rupees step by step. The $25$% rise gives $125$; the $20$% fall then removes $20$% of $125$, which is $25$, bringing the price back to $100$; the final $15$% rise adds $15$ on that restored base, giving $115$. The first two changes cancel in money terms, so only the last $15$% rise survives: $15$% overall.
+
 </details>
 
 ### Q9 · RRB NTPC UG 2025 (CEN 07/2025) · Set 7 Q20 · 09 May 2026
@@ -224,6 +240,8 @@ Method 3: Third-year ratio: third year $=\frac65$ of second year, so the differe
 
 Method 4: Algebra from start price $P$: second year $0.96P$, third year $1.152P$; difference $0.192P=1920$ gives $P=10000$, first-year price $12000$, $40$% of it $4800$.
 
+Method 5: Logical fallback: start with a price of $100$ and walk year by year: $+20$% gives $120$, then $-20$% removes $20$% of $120=24$, giving $96$, then $+20$% adds $20$% of $96=19.2$, giving $115.2$. The year-2 to year-3 gap in this model is $19.2$ per $100$ of starting price; the real gap $1920$ is $100$ times larger, so scale every price by $100$: the first-year price is $120\times100=12000$, and $40$% of it is $4800$.
+
 </details>
 
 ### Q10 · RRB NTPC UG 2025 (CEN 07/2025) · Set 32 Q13 · 20 Jun 2026
@@ -247,6 +265,8 @@ Method 2: Apply $20$% twice (successive formula): $20+20+\frac{20\times20}{100}=
 Method 3: Assume radius $100$: area proportional to $10000$; radius $120$ gives $14400$, rise $4400$ on $10000=44$%.
 
 Method 4: Option elimination by bound: two successive $+20$% rises must net more than $20+20=40$% (the cross term is positive) — eliminates $40$%, $22$% and $20$%; only $44$% remains ✓.
+
+Method 5: Logical fallback: surface area is proportional to radius $\times$ radius, so a $20$% longer radius acts on both factors. With radius $100$ the area measure is $100\times100=10000$; with radius $120$ it is $120\times120=14400$. The increase is $4400$ on a base of $10000$, i.e. $44$%.
 
 </details>
 
@@ -274,6 +294,8 @@ Method 3: Assume start $100$ and run forwards: $100\to110\to93.5$; scale $187000
 
 Method 4: Inverted fraction multipliers: $187000\times\frac{10}{11}=170000$, then $170000\times\frac{20}{17}=200000$.
 
+Method 5: Logical fallback: work backwards, undoing one year at a time. The end-of-2016 population $187000$ is what remains after a $15$% fall, so it is $85$% of the end-of-2015 population: $187000/0.85=220000$. That figure was produced by a $10$% rise, so it is $110$% of the starting population: $220000/1.10=200000$. Division undoes each change because each percent was taken of the earlier year's base.
+
 </details>
 
 ### Q12 · RRB NTPC UG 2025 (CEN 07/2025) · Set 5 Q2 · 08 May 2026
@@ -297,6 +319,8 @@ Method 2: Assume start $100$ and run forwards: $100\to112\to100.8$, excess $0.8$
 Method 3: Algebra: $1.008x-x=1584$, i.e. $0.008x=1584$, so $x=198000$.
 
 Method 4: Excess fraction: combined factor $1.008$ is excess $\frac1{125}$ of the original ( $0.8$% $=\frac1{125}$ ); original $=1584\times125=198000$.
+
+Method 5: Logical fallback: try a salary of $100$ and run it forward: $+12$% gives $112$, then $-10$% removes $11.2$, leaving $100.8$ — only $0.8$ rupees extra per $100$ of original salary. The real extra is $1584$, which is $1980$ times $0.8$, so the real salary is $1980$ times the trial salary: $100\times1980=198000$.
 
 </details>
 
@@ -324,6 +348,8 @@ Method 3: Algebra: $125\left(1-\frac{f}{100}\right)=100$ gives $1-\frac{f}{100}=
 
 Method 4: Factor inverse: undoing $\times1.25$ needs factor $1/1.25=0.8$; cut $=1-0.8=20$%.
 
+Method 5: Logical fallback: take the original price as $100$; after the $25$% rise it is $125$. Returning to the original means removing the same $25$ rupees, but the percent cut is now measured on the new base $125$, and $25$ is one fifth of $125$. One fifth as a percent is $20$%, not $25$%, because the base grew.
+
 </details>
 
 ### Q14 · Exam-style MCQ
@@ -348,6 +374,8 @@ Method 3: Inverse proportion: consumption $\propto 1/\text{price}$, factor $=100
 
 Method 4: Units equation: let new consumption be $q$ units; keeping spend $10000$ at price $125$: $125q=10000$, so $q=80$ units, cut $20$%.
 
+Method 5: Logical fallback: keep the money spent fixed and watch the quantity. Spending $100$ rupees at price $100$ per unit buys $100$ units; at the new price $125$ per unit the same $100$ rupees buys $80$ units. Consumption falls from $100$ units to $80$ units, a cut of $20$ on a base of $100$, i.e. $20$% — expenditure stays at $100$ throughout.
+
 </details>
 
 ### Q15 · RRB NTPC UG 2025 (CEN 07/2025) · Set 23 Q1 · 17 Jun 2026
@@ -371,6 +399,8 @@ Method 2: Reciprocal factor: time multiplies by $1/0.75=\frac43$; increase $=\fr
 Method 3: Ratio: new speed : old speed $=75:100=3:4$, so new time : old time $=4:3$; extra time is $\frac13$ of the old $=33.33$%.
 
 Method 4: Concrete distance $300$: at speed $100$ time is $3$; at speed $75$ time is $4$; increase $1$ on $3=33.33$%.
+
+Method 5: Logical fallback: in the time the old speed takes for the whole distance, the new speed ( $75$% of the old) covers only $75$% of the distance, leaving $25$% still to travel at the slower speed. Covering that remaining $25$% at $75$% speed takes $25/75=1/3$ of the old time extra, so time rises by $33.33$%. The extra time is a third because the leftover distance is being covered at three-quarter speed.
 
 </details>
 
@@ -398,6 +428,8 @@ Method 3: Algebra in income $x$: savings go from $0.30x$ to $1.25x-0.77x=0.48x$;
 
 Method 4: Ratio of savings: new : old savings per $100$ income $=48:30=8:5$; increase $3$ parts on $5=60$%.
 
+Method 5: Logical fallback: rebuild one hundred rupees of income. He spends $70$ and saves $30$. New income is $125$; new spending is $70$ plus $10$% of $70$, i.e. $77$; so new savings are $125-77=48$. Savings rose by $18$, and this rise must be compared with the old savings of $30$ (the base savings grew from), giving $18/30=60$% — a large percent because the savings base is small.
+
 </details>
 
 ### Q17 · RRB NTPC UG 2025 (CEN 07/2025) · Set 28 Q18 · 19 Jun 2026
@@ -419,6 +451,8 @@ Method 1: Recompute both amounts: new income $45000\times1.10=49500$, new expend
 Method 2: Change view: savings start $45000-36000=9000$; income rises $4500$, expenditure rises $7200$, so savings fall $2700$ to $6300$.
 
 Method 3: Income-share scale: expenditure starts as $80$% of income; per $100$ income the new figures are income $110$, expenditure $96$, savings $14$; scale $45000/100=450$ gives $14\times450=6300$.
+
+Method 4: Logical fallback: savings are simply what income leaves behind after expenditure, so compute both new amounts and subtract. New income is $45000\times1.10=49500$ and new expenditure is $36000\times1.20=43200$; the leftover savings are $49500-43200=6300$. The same story in changes: savings start at $9000$, income adds $4500$, expenditure takes away $7200$, net $-2700$, leaving $6300$.
 
 </details>
 
@@ -444,6 +478,8 @@ Method 3: Present-salary anchor: with present salary $y$, old savings $=0.35\tim
 
 Method 4: Multiple check from options: per $100$ of old salary savings rise $35\to44$, i.e. $9$ on present-salary parts $110$, so present salary $=110\times(3150/9)=110\times350$, a multiple of $110$; only $38500$ ( $=110\times350$) fits ✓.
 
+Method 5: Logical fallback: set the old salary at $100$. Expenditure $65$% leaves savings of $35$. The new salary is $110$, and expenditure at $60$% of the new salary is $66$, so new savings are $110-66=44$. Savings therefore grew by $9$ per $100$ of old salary; the real growth $3150$ is $350$ times $9$, so scale the new salary by the same $350$: $110\times350=38500$.
+
 </details>
 
 ### Q19 · RRB NTPC UG 2025 (CEN 07/2025) · Set 16 Q11 · 15 Jun 2026
@@ -465,6 +501,8 @@ Method 1: Gross-100 equation: with tax rate $r$%, extra tax $0.18r$ equals the $
 Method 2: Ratio parts: $18$% of tax $=2$% of net income, so tax : net $=2:18=1:9$; rate on gross $=\frac1{1+9}=10$%.
 
 Method 3: Back-solving from options: test $8$%: extra tax $18$% of $8=1.44$ on net $92$ is $\approx1.57$% of net $\neq2$% ✗ too low, so rate $>8$% (eliminates $5$% too); test $12$%: $2.16$ on $88\approx2.45$% ✗ too high; only $10$% remains ✓.
+
+Method 4: Logical fallback: take gross income as $100$. If the tax rate is $r$%, the tax bill is $r$ rupees; after an $18$% tax increase the bill becomes $1.18r$, so the extra tax taken is $0.18r$ rupees, and every extra rupee of tax comes straight out of net income. This loss must equal the stated $2$% fall of net income, i.e. $2$% of $(100-r)$. Setting $0.18r=0.02(100-r)$ gives $0.20r=2$, so the original rate is $10$%.
 
 </details>
 
@@ -492,6 +530,8 @@ Method 3: Net-change formula: $-7+20+\frac{(-7)(20)}{100}=-7+20-1.4=11.6$%.
 
 Method 4: Increments on $100$ receipts: price effect $-7$; quantity effect $+20$% of the reduced $93=18.6$; net $+11.6$%.
 
+Method 5: Logical fallback: revenue is price $\times$ number sold, so both changes act together. Picture a price of $100$ rupees with $100$ articles sold: revenue is $10000$ rupees. The $7$% price cut makes the price $93$, and the $20$% quantity rise makes sales $120$ articles, so new revenue is $93\times120=11160$ rupees. Revenue gained $1160$ on a base of $10000$, i.e. $11.6$% — the extra sales earn money at the reduced price, which is why the gain is a little less than the $20$% quantity rise alone would suggest.
+
 </details>
 
 ## Successive discounts and schemes
@@ -518,6 +558,8 @@ Method 3: Pairwise formula: two $10$% discounts combine to $10+10-\frac{10\times
 
 Method 4: Fraction paid: $\left(\frac9{10}\right)^3=\frac{729}{1000}$; discount $=\frac{271}{1000}=27.1$%.
 
+Method 5: Logical fallback: apply the discounts to $100$ rupees of price, one after another. The first $10$% off leaves $90$ to pay; the second $10$% acts on $90$ (not on $100$) and leaves $81$; the third acts on $81$ and leaves $72.9$. Total discount is $100-72.9=27.1$%, slightly less than $30$% because each successive discount's base is smaller.
+
 </details>
 
 ### Q22 · RRB NTPC UG 2025 (CEN 07/2025) · Set 11 Q10 · 13 Jun 2026
@@ -542,6 +584,8 @@ Method 3: Effective per-kg price: at marked rate $100$/kg, paying $161.5$ for $2
 
 Method 4: Discount decomposition: free $100$ g is $100/2000=5$% of value; the paid $95$% part then gets $15$% off, adding $95$% $\times15$% $=14.25$%; total discount $=5$% $+14.25$% $=19.25$%.
 
+Method 5: Logical fallback: count what is received and what is paid for, in grams valued at the marked rate. The customer receives $2000$ g of rice but pays only for $1900$ g, and pays $15$% less than marked rate on that part: $1900\times0.85=1615$ units of money against $2000$ units of value received. The saving is $385$ on $2000$, i.e. $19.25$% — the denominator is the full value received, since that is what the discount is measured against.
+
 </details>
 
 ### Q23 · RRB NTPC UG 2025 (CEN 07/2025) · Set 26 Q20 · 18 Jun 2026
@@ -565,6 +609,8 @@ Method 2: Paid fraction: $\frac{4+0.5}{5}=0.90$ of marked price is paid; $47\tim
 Method 3: Assume marked price $100$: total paid $=400+50=450$ for $5$, per pen $90$; scale by $47/100$ gives $42.30$.
 
 Method 4: Discount share: half a pen free out of $5$ pens received is $\frac{0.5}{5}=10$% off marked price; effective price $=47-10$% of $47=42.30$.
+
+Method 5: Logical fallback: add up the money actually paid and share it over the pens actually received. Four pens at full price cost $4\times47=188$, and the fifth at $50$% off costs $23.50$, so total paid is $211.50$ for $5$ pens in hand. The effective price is total paid divided by total received: $211.50/5=42.30$ per pen.
 
 </details>
 
@@ -592,6 +638,8 @@ Method 4: Rank paid fractions only: (C) $0.9167$ is the largest paid fraction, a
 
 Method 5: Elimination: (B) takes over $85$% off, (A) $37.6$% off and (D) $18.18$% off — all beat (C) at about $8.33$% off, leaving (C) as least beneficial.
 
+Method 6: Logical fallback: least beneficial means pays the most for the same $9$ toys, so price every scheme per toy on a marked price of $100$. Scheme A leaves $62.40$ to pay per toy and B only $14.85$; scheme C charges $85$ for each of the first $3$ toys and $95$ for the other $6$, totalling $825$ for $9$ toys, i.e. $91.67$ per toy; scheme D works out at about $81.82$ per toy. The highest payment per toy is scheme C at $91.67$, so C is least beneficial — Scheme C.
+
 </details>
 
 ### Q25 · RRB NTPC UG 2025 (CEN 07/2025) · Set 30 Q5 · 20 Jun 2026
@@ -615,6 +663,8 @@ Method 2: Per-item stepwise money: $3000\to2700$ after $10$%, then $\to2565$ aft
 Method 3: Combined discount: $1-0.855=14.5$% saved; saving $=14.5$% of $75000=10875$; pay $=75000-10875=64125$.
 
 Method 4: Unit-digit and range check: per item $3000\times0.90\times0.95=2565$ ends in $5$, so the $25$-item total ends in $25$ — eliminates $72543$ and $25650$; approx. $2565\times25\approx64000$ — eliminates $26125$; only $64125$ remains ✓.
+
+Method 5: Logical fallback: work out what one item actually costs after both discounts, then multiply by the quantity. Marked price $3000$ with $10$% off becomes $2700$; the extra $5$% for a large order acts on $2700$ and removes $135$, leaving $2565$ per item. For $25$ items the retailer pays $2565\times25=64125$.
 
 </details>
 
@@ -642,6 +692,8 @@ Method 3: Deviation from women's average $55$: men average $4$ lower and are $60
 
 Method 4: Option elimination by range: an average of $51$ and $55$ must lie between them — eliminates $59.7$ and $60.9$ above, and $50.2$ below both; only $52.6$ remains ✓.
 
+Method 5: Logical fallback: an average is total age divided by total people, so rebuild both totals from the percents using $100$ members. The $60$ men contribute $60\times51=3060$ years and the $40$ women contribute $40\times55=2200$ years, a combined $5260$ years for $100$ people. Average age is therefore $5260/100=52.6$ years.
+
 </details>
 
 ### Q27 · RRB NTPC UG 2025 (CEN 07/2025) · Set 1 Q13 · 07 May 2026
@@ -663,6 +715,8 @@ Method 1: Weighted discount: $0.70\times15$% $+0.30\times5$% $=10.5$% $+1.5$% $=
 Method 2: In money: $15$% of $35000$ is $5250$ and $5$% of $15000$ is $750$; total discount $6000$ on $50000=12$%.
 
 Method 3: Deviation from $5$%: the extra $10$% discount applies only to the first $70$% part, adding $7$ points: $5$% $+7$% $=12$%.
+
+Method 4: Logical fallback: convert both discount percents into rupees on their own parts of the price. The first $70$% of $50000$ is $35000$, and $15$% of it is $5250$ saved; the remaining $15000$ at $5$% saves $750$. Total saved is $5250+750=6000$ rupees out of $50000$, and $6000/50000=12$% — the overall percent is the total rupees saved divided by the whole price.
 
 </details>
 
@@ -690,6 +744,8 @@ Method 3: Algebra: each subject $x$ marks; new total $=1.20x+0.90x=2.10x$ agains
 
 Method 4: Option elimination by sign and back-solving: net marks $+20-10=+10$ on $200$ must be an increase — eliminates no-change and $5$% decrease; test $10$% increase: $10$% of $200=20\neq10$ ✗; test $5$% increase: $10$ ✓.
 
+Method 5: Logical fallback: give each subject $100$ original marks, so the total is $200$. Mathematics gains $20$% of its $100$, i.e. $+20$ marks, while Physics loses $10$% of its $100$, i.e. $-10$ marks; because the two original bases are equal, the mark changes add directly to a net $+10$ marks. Measured on the original total of $200$, that net gain is $10/200=5$% — a $5$% increase.
+
 </details>
 
 ### Q29 · RRB NTPC UG 2025 (CEN 07/2025) · Set 31 Q1 · 20 Jun 2026
@@ -711,6 +767,8 @@ Method 1: Salary $100$: let expenditure be $x$, savings $100-x$; difference $=(1
 Method 2: Ratio parts: let the difference be $1$ part; expenditure $=2$ parts, savings $=$ expenditure $+$ difference $=3$ parts; salary $=5$ parts, expenditure share $=\frac25=40$%.
 
 Method 3: Savings multiple: expenditure $=2(\text{savings}-\text{expenditure})$ rearranges to savings $=1.5\times$ expenditure; salary $=2.5\times$ expenditure, so expenditure share $=1/2.5=40$%.
+
+Method 4: Logical fallback: use the identity salary $=$ expenditure $+$ savings, and measure everything in parts. Let the gap between savings and expenditure be $1$ part; expenditure is double that gap, i.e. $2$ parts; savings must then be expenditure plus the gap, i.e. $2+1=3$ parts. Salary is expenditure plus savings, i.e. $2+3=5$ parts, so expenditure's share of salary is $2/5=40$%.
 
 </details>
 
@@ -736,6 +794,8 @@ Method 3: Fraction: $\frac{33}{138}=\frac{11}{46}\approx0.2391=23.91$%.
 
 Method 4: Reverse factor: required factor $=105/138=\frac{35}{46}$; fall $=1-\frac{35}{46}=\frac{11}{46}=23.91$%.
 
+Method 5: Logical fallback: follow $100$ rupees of price. After $+15$% it is $115$; after $+20$% it gains a further $20$% of $115=23$, reaching $138$. The target is only a $5$% overall rise, i.e. $105$, so $33$ rupees must come off the inflated price of $138$. That fall measured on its own base $138$ is $33/138\times100=23.91$%.
+
 </details>
 
 ### Q31 · RRB NTPC UG 2025 (CEN 07/2025) · Set 24 Q11 · 18 Jun 2026
@@ -759,6 +819,8 @@ Method 2: In fractions of the original: $1.20-1.20\times\frac{x}{100}+0.10=1$, s
 Method 3: Assume original $1000$: $1200$ after $+20$%, $+100$ at the end; the middle fall must be $300$ to return to $1000$, and $300/1200=25$%.
 
 Method 4: Required fall amount: the two rises add $20+10=30$ per $100$ of original price, so the middle fall must also be $30$; on the reduced-price base $120$ that is $30/120=25$%.
+
+Method 5: Logical fallback: start from an original price of $100$ and respect each percent's own base. The $20$% rise gives $120$; the final rise is $10$% of the original price, adding $10$ rupees regardless of the middle step. To finish back at $100$, the middle fall must therefore remove $120+10-100=30$ rupees, and $30$ measured on the reduced price's base of $120$ is $30/120\times100=25$, so $x=25$.
 
 </details>
 
@@ -786,6 +848,8 @@ Method 3: Fraction: margin $=\frac25$ of valid votes; valid votes $=1600\times\f
 
 Method 4: Winner-loser parts: ratio $70:30=7:3$, difference $4$ parts $=1600$ votes, so $1$ part $=400$ and valid votes $=10$ parts $=4000$.
 
+Method 5: Logical fallback: picture $100$ valid votes. The winner's $70$% against the loser's $30$% gives a margin of $40$ votes per $100$. The real margin is $1600$, which is $40$ times $40$, so scale the whole picture by $40$: valid votes $=100\times40=4000$.
+
 </details>
 
 ### Q33 · Exam-style MCQ
@@ -808,6 +872,8 @@ Method 2: Scale the old percent to $100$: factor $100/40=2.5$; new percent becom
 
 Method 3: Ratio: $\frac{46}{40}=\frac{23}{20}=1.15$; excess over $1$ is $0.15=15$%.
 
+Method 4: Logical fallback: separate percentage points from relative percent. The arithmetic rise is $46-40=6$ points, but a relative percent compares that rise with where it started, the old $40$%. So the relative increase is $6/40\times100=15$% — the $6$ points are $15$% of the starting $40$, not $6$%.
+
 </details>
 
 ### Q34 · Exam-style MCQ
@@ -829,5 +895,7 @@ Method 1: Error on the true value: $|275-250|/250\times100=25/250\times100=10$%.
 Method 2: Assume true value $100$: measured becomes $275\times100/250=110$; error $10$ on base $100=10$%.
 
 Method 3: Ratio: measured/true $=275/250=1.1$; excess over true is $0.1=10$%.
+
+Method 4: Logical fallback: percentage error compares the error with the true value, because the true value is the reference being measured against. The error is $275-250=25$, and the true value is $250$, so the error percent is $25/250\times100=10$%. Dividing by the measured $275$ instead would answer a different question and give the trap value $9.09$%.
 
 </details>
