@@ -18,15 +18,13 @@ D. 220
 
 **A — 240.**
 
-Method 1: Subtract the percents on the same base: $40\% - 25\% = 15\%$, so $\frac{15}{100} \times N = 36 \Rightarrow N = 240$.
+Method 1: The gap is $40\%-25\%=15\%$, and $15\%$ corresponds to $36$; unitary: $1\%=36/15=2.4$, so $100\%=240$.
 
-Method 2: Fractions: $\frac{2}{5} - \frac{1}{4} = \frac{3}{20}$, so $\frac{3}{20} \times N = 36$.
+Method 2: Assume the number is $100$: the two values are $40$ and $25$, gap $15$; the given gap $36$ is $36/15=2.4$ times this, so number $=100\times2.4=240$.
 
-Method 3: Algebra: $\frac{40}{100}x - \frac{25}{100}x = 36$.
+Method 3: Fractions: $\frac25-\frac14=\frac3{20}$; $\frac3{20}$ of the number equals $36$, so number $=36\times\frac{20}{3}=240$.
 
-Method 4: Assume the number is $100$: the gap part is $15$. Scale factor $= 36/15 = 2.4$; number $= 100 \times 2.4 = 240$.
-
-Method 5: Plug back: $15\%$ of $240$ is $36$. The other options give different gap amounts.
+Method 4: Option test: for $240$, $40\%$ is $96$ and $25\%$ is $60$, difference $36$ ✓; $280$ would give difference $15\%$ of $280=42$, so only $240$ fits.
 
 </details>
 
@@ -46,15 +44,13 @@ D. 10%
 
 **D — 10%.**
 
-Method 1: Percent change is always measured on the old value: $\frac{220 - 200}{200} \times 100 = 10\%$.
+Method 1: Percent change on the old value: $\frac{220-200}{200}\times100=10\%$.
 
-Method 2: Ratio route: $\frac{220}{200} = 1.1$.
+Method 2: Assume the old price is $100$; scaling by $220/200=1.1$ gives new price $110$, a change of $10$ on base $100$, i.e. $10\%$.
 
-Method 3: Fraction route: $\frac{20}{200} = \frac{1}{10}$, so $\frac{1}{10} \times 100 = 10\%$.
+Method 3: The increase as a fraction of the old price is $\frac{20}{200}=\frac1{10}$, and $\frac1{10}\times100=10\%$.
 
-Method 4: Assume the old value is $100$: the new value becomes $110$, a change of $10$ on base $100$.
-
-Method 5: Plug back: $10\%$ of $200$ is $20$, the actual change.
+Method 4: Option test: $10\%$ of $200$ is $20$, and $200+20=220$ ✓; $8\%$ would give only $216$.
 
 </details>
 
@@ -74,15 +70,13 @@ D. 20
 
 **B — 5.**
 
-Method 1: Each reduction is a percent of the same original price $10000$.
+Method 1: Each reduction as a percent of $10000$: R1 $=3000/10000=30\%$, R2 $=2500/10000=25\%$; difference $=30-25=5$.
 
-Method 2: R1 $= 3000/10000 = 30\%$ and R2 $= 2500/10000 = 25\%$. Difference $= 5$.
+Method 2: Difference first: the reductions differ by $3000-2500=500$ on the same base $10000$; $500/10000\times100=5$.
 
-Method 3: Fractions: $3000/10000 = 3/10 = 30\%$; $2500/10000 = 1/4 = 25\%$.
+Method 3: Assume the original price is $100$: reductions read directly as $30$ and $25$, i.e. $30\%$ and $25\%$, difference $5$.
 
-Method 4: Assume original price $100$: reductions are $30$ and $25$; difference scales to $5$ on $10000$.
-
-Method 5: Plug back: $30\%$ of $10000 = 3000$ and $25\%$ of $10000 = 2500$.
+Method 4: Fractions: $3000/10000=3/10=30\%$ and $2500/10000=1/4=25\%$; difference $=5$.
 
 </details>
 
@@ -100,15 +94,13 @@ D. 480
 
 **B — 360.**
 
-Method 1: Fraction: $37.5\% = 3/8$.
+Method 1: Fraction: $37.5\%=\frac38$; $960/8=120$, and $120\times3=360$.
 
-Method 2: $960 \times \frac{3}{8} = 360$.
+Method 2: Chunks: $25\%$ of $960$ is $240$, plus $12.5\%$ ($=1/8$) of $960$ is $120$; total $240+120=360$.
 
-Method 3: Decimal: $0.375 \times 960 = 360$.
+Method 3: Base-$100$ scale: $37.5\%$ means $37.5$ per $100$; scale factor $960/100=9.6$, so value $=37.5\times9.6=360$.
 
-Method 4: Split: $25\%$ of $960 = 240$ plus $12.5\%$ of $960 = 120$; total $360$.
-
-Method 5: Plug back: $360/960 = 3/8 = 37.5\%$.
+Method 4: Plug back: $360/960$ simplifies (divide by $120$) to $3/8=37.5\%$ ✓.
 
 </details>
 
@@ -126,15 +118,13 @@ D. 21%
 
 **D — 21%.**
 
-Method 1: Maximum marks first: $16\%$ of maximum $= 448 + 64 = 512$.
+Method 1: Unitary: $16\%$ of maximum $=448+64=512$; $1\%=512/16=32$ marks, so maximum $=3200$; friend $\%=672/32=21\%$.
 
-Method 2: $M = 512 \div \frac{16}{100} = 3200$, $\frac{672}{3200} \times 100 = 21\%$.
+Method 2: Fraction: $16\%=\frac4{25}$, so maximum $=512\times\frac{25}{4}=3200$; $\frac{672}{3200}=\frac{21}{100}=21\%$.
 
-Method 3: Fraction: $16\% = 4/25$, so $M = 512 \times 25/4 = 3200$.
+Method 3: Deviation from pass marks: maximum $=512\div16\times100=3200$; friend is $672-512=160$ above pass, $160/3200=5\%$, so $16\%+5\%=21\%$.
 
-Method 4: Assume maximum $100$: $16\%$ is $16$; $512$ is $32 \times 16$, so maximum $= 3200$.
-
-Method 5: Plug back: $21\%$ of $3200 = 672$ and $16\%$ of $3200 = 512 = 448 + 64$.
+Method 4: Plug back: $21\%$ of $3200$ is $672$ ✓, and $16\%$ of $3200$ is $512=448+64$ ✓.
 
 </details>
 
@@ -154,15 +144,13 @@ D. 10.25%
 
 **D — 10.25%.**
 
-Method 1: Net-change formula (signs carried): $5 + (5) + \frac{(5)(5)}{100} = 10.25\%$.
+Method 1: Hundred-method stepwise amounts: $100\to105$ after $+5\%$, then $+5\%$ of $105=5.25$ gives $110.25$; increase $=10.25\%$.
 
-Method 2: Stepwise on base $100$, so $100 \to 105 \to 110.25$.
+Method 2: Net-change formula: $5+5+\frac{5\times5}{100}=10.25\%$.
 
-Method 3: Multipliers: $\frac{105}{100} \times \frac{105}{100} = 1.1025$.
+Method 3: Fraction-parts: $+5\%$ is $\frac1{20}$ (parts $20\to21$); twice gives $\frac{21}{20}\times\frac{21}{20}=\frac{441}{400}$, increase $\frac{41}{400}=10.25\%$.
 
-Method 4: Reverse check: divide the end value by both multipliers: $110.25 \div \frac{105}{100} \div \frac{105}{100} = 100$.
-
-Method 5: Plug back: a net change of $10.25\%$ on $100$ gives $110.25$, matching the chain.
+Method 4: Increments on the running value: first rise $5$, second rise $5\%$ of $105=5.25$; total extra $10.25$ on $100=10.25\%$.
 
 </details>
 
@@ -180,15 +168,13 @@ D. ₹60,000
 
 **A — ₹58,000.**
 
-Method 1: Net-change formula (signs carried): $25 + (-20) + \frac{(25)(-20)}{100} = 0\%$.
+Method 1: Stepwise in money: $58000\times1.25=72500$; then $-20\%$ of $72500=14500$, leaving $72500-14500=58000$.
 
-Method 2: Stepwise on base $100$, so $100 \to 125 \to 100$.
+Method 2: Net-change formula: $25-20-\frac{25\times20}{100}=0\%$; with no net change the final salary equals the initial $58000$.
 
-Method 3: Multipliers: $\frac{125}{100} \times \frac{80}{100} = 1$.
+Method 3: Hundred-method: $100\to125\to100$; scale factor $58000/100=580$ gives final $100\times580=58000$.
 
-Method 4: Stepwise in money: $58000 \to 72500 \to 58000$.
-
-Method 5: Net percent applied to the base: $58000 \times \frac{100}{100} = 58000$.
+Method 4: Factor product: $1.25\times0.80=1.00$; $58000\times1.00=58000$.
 
 </details>
 
@@ -206,15 +192,13 @@ D. 15%
 
 **D — 15%.**
 
-Method 1: Multiply all the factors: $\frac{125}{100} \times \frac{80}{100} \times \frac{115}{100} = 1.15$.
+Method 1: Pairwise combine: $+25\%$ and $-20\%$ net to $25-20-\frac{25\times20}{100}=0\%$; combine $0\%$ with $+15\%$ to get net $+15\%$.
 
-Method 2: Stepwise on base $100$, so $100 \to 125 \to 100 \to 115$.
+Method 2: Hundred-method: $100\to125\to100\to115$; net change $=+15\%$.
 
-Method 3: Pairwise net changes: combine then -20\%: 0; combine then 15\%: 15.
+Method 3: Fraction-parts: $\times\frac54\times\frac45$ cancel to $1$, then $\times\frac{23}{20}=\frac{23}{20}$; increase $=\frac3{20}=15\%$.
 
-Method 4: Reverse check: divide the end value by every factor: $115 \div \frac{125}{100} \div \frac{80}{100} \div \frac{115}{100} = 100$.
-
-Method 5: Plug back: net $15\%$ on $100$ gives $115$.
+Method 4: Increments on $100$: $+25$, then $-20\%$ of $125=-25$, then $+15\%$ of $100=+15$; net $+15$ on $100=15\%$.
 
 </details>
 
@@ -232,15 +216,13 @@ D. ₹3,200
 
 **C — ₹4,800.**
 
-Method 1: Factors from the start price $P$: $1.20$, then $0.96$, then $1.152$; difference $0.192P=1920$ gives $P=10000$, first-year price $12000$, and $40\%$ of it is $4800$.
+Method 1: Hundred-method with scaling: $100\to120\to96\to115.2$; year-2-to-3 difference is $19.2$ per $100$ of start, scale $1920/19.2=100$, first-year price $120\times100=12000$, and $40\%$ of it is $4800$.
 
-Method 2: Assume the start price is $100$: prices run $100\to120\to96\to115.2$; the year-2-to-3 difference is $19.2$, scale factor $1920/19.2=100$, first-year price $12000$, $40\%$ of it $4800$.
+Method 2: First-year anchor: let first-year price be $x$; second year $0.80x$, third year $0.96x$; difference $0.16x=1920$ gives $x=12000$, and $40\%$ of it is $4800$.
 
-Method 3: From the first-year price $x$: second year $0.80x$, third year $0.96x$; difference $0.16x=1920$ gives $x=12000$, and $40\%$ of it is $4800$.
+Method 3: Third-year ratio: third year $=\frac65$ of second year, so the difference $1920$ is $\frac15$ of the second-year price $9600$; first-year price $=9600/0.8=12000$, $40\%$ of it $4800$.
 
-Method 4: Algebra: $(1.152-0.96)P=1920$, so $0.192P=1920$ and $P=10000$; first-year price $1.20P=12000$.
-
-Method 5: Plug back: claimed $4800$ means first-year price $12000$, start $10000$; years run $12000\to9600\to11520$, difference $1920$.
+Method 4: Option test: $4800$ as $40\%$ means first-year price $12000$, start $10000$; chain $12000\to9600\to11520$ has difference $1920$ ✓.
 
 </details>
 
@@ -258,15 +240,13 @@ D. 20%
 
 **A — 44%.**
 
-Method 1: Surface area is proportional to $r^2$, so the factor is $1.20^2=1.44$, a $44\%$ increase.
+Method 1: Area is proportional to $r^2$: factor $=1.20^2=1.44$, so increase $=44\%$.
 
-Method 2: Assume radius $100$: area proportional to $10000$; new radius $120$ gives $14400$, rise $4400$ on $10000$.
+Method 2: Apply $20\%$ twice (successive formula): $20+20+\frac{20\times20}{100}=44\%$.
 
-Method 3: Apply $20\%$ twice (successive formula): $20+20+\frac{20\times20}{100}=44\%$.
+Method 3: Assume radius $100$: area proportional to $10000$; radius $120$ gives $14400$, rise $4400$ on $10000=44\%$.
 
-Method 4: Assume radius $10$: area $400\pi$ becomes $576\pi$ at radius $12$; ratio $576/400=1.44$.
-
-Method 5: Plug back: $44\%$ increase means factor $1.44$, and $1.44=1.20^2$ exactly.
+Method 4: Option test: the factor must be $1.20^2=1.44$; $44\%$ gives factor $1.44$ ✓, while $40\%$ would need $1.40\neq1.44$.
 
 </details>
 
@@ -286,15 +266,13 @@ D. 2,00,000
 
 **D — 2,00,000.**
 
-Method 1: Divide by the multipliers: $\frac{187000}{\frac{187}{200}} = 200000$.
+Method 1: Undo the chain: $187000\div0.85=220000$, then $220000\div1.10=200000$.
 
-Method 2: Assume the start is $100$: forwards gives $93.5$. Scale $= 187000/93.5 = 2000$; start $= 100 \times 2000 = 200000$.
+Method 2: Ratio scale: present : original $=93.5:100=187:200$; $187000$ is $187$ parts, scale $1000$, so original $=200\times1000=200000$.
 
-Method 3: Inverted fraction multipliers: $187000 \times \frac{10}{11} \times \frac{20}{17} = 200000$.
+Method 3: Assume start $100$ and run forwards: $100\to110\to93.5$; scale $187000/93.5=2000$, so start $=100\times2000=200000$.
 
-Method 4: Plug back: starting from $200000$ and applying $+10\%, -15\%$ returns $187000$.
-
-Method 5: Algebra: $x \times \frac{187}{200} = 187000$.
+Method 4: Inverted fraction multipliers: $187000\times\frac{10}{11}=170000$, then $170000\times\frac{20}{17}=200000$.
 
 </details>
 
@@ -312,15 +290,13 @@ D. 2,00,000
 
 **A — 1,98,000.**
 
-Method 1: The two changes net to a factor of $1.008$, an excess of $0.8\%$, so $\frac{1584}{0.8} \times 100 = 198000$.
+Method 1: Combined factor $1.12\times0.90=1.008$, excess $0.8\%$ over the original; original $=1584/0.8\times100=198000$.
 
-Method 2: Assume the start is $100$: forwards gives $100.8$, an excess of $0.8$. Scale $= 1584/0.8 = 1980$; start $= 100 \times 1980 = 198000$.
+Method 2: Assume start $100$ and run forwards: $100\to112\to100.8$, excess $0.8$; scale $1584/0.8=1980$, so start $=100\times1980=198000$.
 
-Method 3: Combined-factor inversion: $1584 \div 0.008 = 1584 \times \frac{1000}{8} = 198000$.
+Method 3: Algebra: $1.008x-x=1584$, i.e. $0.008x=1584$, so $x=198000$.
 
-Method 4: Plug back: starting from $198000$ applies the chain to an excess of $1584$ over the start.
-
-Method 5: Algebra: $x \times \frac{126}{125} - x = 1584$.
+Method 4: Plug back: $198000\times1.12=221760$, then $\times0.90=199584$; excess over $198000$ is $1584$ ✓.
 
 </details>
 
@@ -340,15 +316,13 @@ D. 25%
 
 **C — 20%.**
 
-Method 1: The fall is taken on the new, larger base: $\frac{25}{125} \times 100 = 20\%$.
+Method 1: New-base hundred: original $100\to125$ after $+25\%$; the cut of $25$ is measured on $125$: $25/125\times100=20\%$.
 
-Method 2: On base $100$: rise to $125$. Fall back $= 25$ on base $125$.
+Method 2: Fraction-parts: $+25\%=\frac14$ (parts $4\to5$); to return from $5$ parts to $4$ cut $\frac15=20\%$.
 
-Method 3: Fraction: $\frac{25}{125} = \frac{1}{5}$, and $\frac{1}{5} \times 100 = 20\%$.
+Method 3: Algebra: $125\left(1-\frac{f}{100}\right)=100$ gives $1-\frac{f}{100}=\frac45$, so $f=20\%$.
 
-Method 4: Plug back: $20\%$ of $125$ is $25$, returning to $100$.
-
-Method 5: Algebra: fall $f\%$ on the new base restores it: $125\left(1 - \frac{f}{100}\right) = 100$.
+Method 4: Plug back: $20\%$ of $125$ is $25$, and $125-25=100$ ✓ back to the original.
 
 </details>
 
@@ -366,15 +340,13 @@ D. 22%
 
 **B — 20%.**
 
-Method 1: The cut is taken on the new, higher price: $\frac{25}{125}\times100=20\%$.
+Method 1: Price-expenditure ratio: price side $125$, expenditure side $100$, ratio $5:4$; consumption falls from $5$ parts to $4$, a cut of $\frac15=20\%$.
 
-Method 2: On base $100$: price $100\to125$; spending $125$ at the new price buys $80$ units, a cut of $20$.
+Method 2: Hundred-method units: spending $100$ buys $100$ units at price $100$; at price $125$ the same $100$ buys $80$ units, a cut of $20\%$.
 
-Method 3: Fraction: $\frac{25}{125}=\frac{1}{5}=20\%$.
+Method 3: Inverse proportion: consumption $\propto 1/\text{price}$, factor $=100/125=\frac45$; cut $=1-\frac45=20\%$.
 
-Method 4: Algebra: $125\left(1-\frac{c}{100}\right)=100$ gives $c=20$.
-
-Method 5: Plug back: $20\%$ of $125$ is $25$, exactly the price rise on base $100$.
+Method 4: Plug back: $80$ units at $125$ costs $10000$, exactly the original $100\times100$ spend ✓, so consumption is down $20\%$.
 
 </details>
 
@@ -392,15 +364,13 @@ D. 30.67%
 
 **B — 33.33%.**
 
-Method 1: Distance fixed, so time is the reciprocal of speed: new speed $= 75\%$ of old.
+Method 1: Distance-$100$ table: speeds $100\to75$; times are $100/100=1$ and $100/75=\frac43$; rise $=\frac13=33.33\%$ more time.
 
-Method 2: $\frac{1}{0.75} - 1 = 33.33\%$ more time.
+Method 2: Reciprocal factor: time multiplies by $1/0.75=\frac43$; increase $=\frac43-1=33.33\%$.
 
-Method 3: On distance $100$: old speed $100$ (time $1$), new speed $75$ (time $100/75 = 4/3$).
+Method 3: Ratio: new speed : old speed $=75:100=3:4$, so new time : old time $=4:3$; extra time is $\frac13$ of the old $=33.33\%$.
 
-Method 4: Fraction: time multiplies by $4/3$, a rise of $1/3 = 33.33\%$.
-
-Method 5: Plug back: time $\times 4/3$ with speed $\times 3/4$ leaves distance unchanged.
+Method 4: Plug back: time $\times\frac43$ with speed $\times\frac34$ leaves distance unchanged, and $\frac43-1=33.33\%$ ✓.
 
 </details>
 
@@ -420,15 +390,13 @@ D. Savings increase by 50%
 
 **A — Savings increase by 60%.**
 
-Method 1: Rebuild everything on income $100$: spend $70$, save $30$. New income $125$, new spend $77$, new savings $48$.
+Method 1: Hundred-method rebuild: income $100$, spends $70$, saves $30$; new income $125$, new spend $70\times1.10=77$, new savings $48$; rise $=18/30=60\%$.
 
-Method 2: $\frac{48 - 30}{30} \times 100 = 60\%$.
+Method 2: Increment view: income rises $25$ per $100$, expenditure rises $10\%$ of $70=7$; savings rise $25-7=18$ on base $30=60\%$.
 
-Method 3: Algebra in $x$: savings $= 30\%$ of $x$ becomes $\frac{48}{100}x$ after the changes; the $x$ cancels in the ratio.
+Method 3: Algebra in income $x$: savings go from $0.30x$ to $1.25x-0.77x=0.48x$; ratio $0.48/0.30=1.6$, increase $60\%$.
 
-Method 4: Assume income $1000$: savings $300$ become $480$; same percentage rise.
-
-Method 5: Plug back: $60\%$ rise on savings $30$ gives $48$.
+Method 4: Option test: $60\%$ rise needs savings $30\times1.6=48$ per $100$ income, matching the rebuild ✓; $40\%$ would need only $42$.
 
 </details>
 
@@ -446,15 +414,13 @@ D. ₹6,400
 
 **B — ₹6,300.**
 
-Method 1: New income $= 45000 \times 1.10 = 49500$; new expenditure $= 36000 \times 1.20 = 43200$.
+Method 1: Recompute both amounts: new income $45000\times1.10=49500$, new expenditure $36000\times1.20=43200$; savings $=49500-43200=6300$.
 
-Method 2: $49500 - 43200 = 6300$.
+Method 2: Change view: savings start $45000-36000=9000$; income rises $4500$, expenditure rises $7200$, so savings fall $2700$ to $6300$.
 
-Method 3: Change view: income rises $4500$, expenditure rises $7200$; savings fall $2700$ from $9000$ to $6300$.
+Method 3: Income-share scale: expenditure starts as $80\%$ of income; per $100$ income the new figures are income $110$, expenditure $96$, savings $14$; scale $45000/100=450$ gives $14\times450=6300$.
 
-Method 4: Base-$100$ view: expenditure starts at $80\%$ of income. New income $110$, new expenditure $96$, savings $14$ per $110$; scale by $45000/100$: $450 \times 14 = 6300$.
-
-Method 5: Algebra: savings $= 1.10x - 1.20(36000)$ with $x = 45000$ gives $6300$ directly.
+Method 4: Option reconstruction: savings $6300$ would need expenditure $49500-6300=43200=1.20\times36000$ ✓ and income $49500=1.10\times45000$ ✓.
 
 </details>
 
@@ -472,15 +438,13 @@ D. 37,500
 
 **A — 38,500.**
 
-Method 1: Let salary be $100$: expenditure $65$, savings $35$. New salary $110$, expenditure $60\%$ of $110 = 66$, savings $44$.
+Method 1: Hundred-method salary: savings $35\to44$ (new salary $110$, expenditure $60\%$ of $110=66$), rise $9$ per $100$ of old salary; scale $3150/9=350$, present salary $=110\times350=38500$.
 
-Method 2: Savings rise $44 - 35 = 9$ per $100$ of salary. Scale $= 3150/9 = 350$.
+Method 2: Rate algebra: savings go from $0.35S$ to $0.40\times1.10S=0.44S$; rise $0.09S=3150$ gives $S=35000$, present $=38500$.
 
-Method 3: $\text{old salary} = 100 \times 350 = 35000$, $\text{present} = 110 \times 350 = 38500$.
+Method 3: Present-salary anchor: with present salary $y$, old savings $=0.35\times\frac{y}{1.1}=\frac{7y}{22}$ and new savings $=\frac{2y}{5}$; difference $\frac{9y}{110}=3150$ gives $y=38500$.
 
-Method 4: Algebra: savings go from $0.35S$ to $0.40 \times 1.10S = 0.44S$; rise $0.09S = 3150$, so $S = 35000$.
-
-Method 5: Plug back: present $38500$ gives old savings $0.35 \times 35000 = 12250$ and new savings $0.44 \times 35000 = 15400$; rise $3150$.
+Method 4: Option test: present $38500$ gives old savings $0.35\times35000=12250$ and new savings $0.44\times35000=15400$; rise $3150$ ✓.
 
 </details>
 
@@ -498,15 +462,11 @@ D. 12%
 
 **C — 10%.**
 
-Method 1: Take gross income $100$ and tax rate $r\%$: tax $= r$, net $= 100 - r$.
+Method 1: Gross-$100$ equation: with tax rate $r\%$, extra tax $0.18r$ equals the $2\%$ fall of net income: $0.18r=0.02(100-r)$, so $0.20r=2$ and $r=10\%$.
 
-Method 2: Extra tax $= 18\%$ of $r$ equals the $2\%$ fall of net income: $0.18r = 0.02(100 - r) \Rightarrow r = 10$.
+Method 2: Ratio parts: $18\%$ of tax $=2\%$ of net income, so tax : net $=2:18=1:9$; rate on gross $=\frac1{1+9}=10\%$.
 
-Method 3: Ratio shortcut: tax/net $= 2/18 = 1/9$, so rate on gross $= 1/(9+1) = 10\%$.
-
-Method 4: Assume gross $1000$: at $10\%$ tax is $100$, net $900$; $18\%$ more tax is $18 = 2\%$ of $900$.
-
-Method 5: Option test: $r = 8$ gives extra tax $1.44$ on net $92$, about $1.57\%$, not $2\%$.
+Method 3: Option test: $10\%$ gives extra tax $18\%$ of $10=1.8$ on net $90$, exactly $2\%$ ✓; $8\%$ gives $1.44$ on $92\approx1.57\%$ ✗ and $12\%$ gives $2.16$ on $88\approx2.45\%$ ✗.
 
 </details>
 
@@ -526,15 +486,13 @@ D. decrease of 9.6%
 
 **C — increase of 11.6%.**
 
-Method 1: Revenue is price $\times$ quantity, so the factors multiply: $\frac{93}{100} \times \frac{120}{100} = 1.116$.
+Method 1: Factor product: receipts factor $=0.93\times1.20=1.116$; increase $=11.6\%$.
 
-Method 2: On base $100$, so $100 \to 93 \to 111.6$.
+Method 2: Hundred-method receipts: $100\to93$ after the price cut, then $93\times1.20=111.6$ after the quantity rise; net $+11.6\%$.
 
-Method 3: Pair formula with signs: $-7 + (20) + \frac{(-7)(20)}{100} = 11.6\%$.
+Method 3: Net-change formula: $-7+20+\frac{(-7)(20)}{100}=-7+20-1.4=11.6\%$.
 
-Method 4: Reverse check: divide the receipts factor by both factors to recover $1$, so $1.116 \div \frac{93}{100} \div \frac{120}{100} = 1$.
-
-Method 5: Plug back: net $11.6\%$ on receipts of $100$ gives $111.6$.
+Method 4: Increments on $100$ receipts: price effect $-7$; quantity effect $+20\%$ of the reduced $93=18.6$; net $+11.6\%$.
 
 </details>
 
@@ -554,17 +512,13 @@ D. 26.9%
 
 **C — 27.1%.**
 
-Method 1: Three successive $10\%$ discounts multiply by $0.90$ three times.
+Method 1: Hundred-method amounts: $100\to90\to81\to72.9$; single equivalent discount $=100-72.9=27.1\%$.
 
-Method 2: $1 - \left(\frac{90}{100}\right)^3 = 1 - \frac{729}{1000} = 27.1\%$.
+Method 2: Paid-factor product: paid fraction $=0.90^3=0.729$; discount $=1-0.729=27.1\%$.
 
-Method 3: Stepwise on $100$: $100 \to 90 \to 81 \to 72.9$; single discount $= 27.1\%$.
+Method 3: Pairwise formula: two $10\%$ discounts combine to $10+10-\frac{10\times10}{100}=19\%$; combine $19\%$ with the third: $19+10-\frac{19\times10}{100}=27.1\%$.
 
-Method 4: Pair formula twice: $-10 - 10 + 1 = -19\%$, then $-19 - 10 + 1.9 = -27.1\%$.
-
-Method 5: Fraction: paid fraction $= (9/10)^3 = 729/1000$, so discount $= 271/1000 = 27.1\%$.
-
-Method 6: Plug back: $27.1\%$ off $100$ leaves $72.9$, matching the chain.
+Method 4: Fraction paid: $\left(\frac9{10}\right)^3=\frac{729}{1000}$; discount $=\frac{271}{1000}=27.1\%$.
 
 </details>
 
@@ -582,15 +536,13 @@ D. 20.00%
 
 **B — 19.25%.**
 
-Method 1: Work per $2000$ g of rice received: $1900$ g paid at $15\%$ off, $100$ g free.
+Method 1: Unit economics per $2$ kg received: pay for $1900$ g at $15\%$ off $=1900\times0.85=1615$ (in $100$-g units) against value $2000$; discount $=385/2000=19.25\%$.
 
-Method 2: Pay $= 1900 \times 0.85 = 1615$ (in 100-g units) against value $2000$.
+Method 2: Two-factor paid fraction: quantity paid fraction $\frac{1900}{2000}=0.95$ times price factor $0.85$ gives $0.8075$ paid; discount $=19.25\%$.
 
-Method 3: $\text{discount} = \frac{2000 - 1615}{2000} \times 100 = 19.25\%$.
+Method 3: Effective per-kg price: at marked rate $100$/kg, paying $161.5$ for $2$ kg received is $80.75$/kg $=80.75\%$ of marked, so discount $=19.25\%$.
 
-Method 4: Two factors: value factor $1900/2000 = 0.95$ times price factor $0.85$ gives $0.8075$ paid, discount $19.25\%$.
-
-Method 5: Plug back: $19.25\%$ of $2000$ is $385 = 2000 - 1615$.
+Method 4: Plug back: $19.25\%$ off a $2000$-unit value is $385$; $2000-385=1615$, the amount actually charged ✓.
 
 </details>
 
@@ -608,15 +560,13 @@ D. ₹38.30
 
 **C — ₹42.30.**
 
-Method 1: Pay for $4$ pens plus half price for the fifth: $4 \times 47 + 23.50 = 211.50$ for $5$ pens.
+Method 1: Total money: pay $4\times47+23.50=211.50$ for $5$ pens; per pen $=211.50/5=42.30$.
 
-Method 2: $\frac{211.50}{5} = 42.30$.
+Method 2: Paid fraction: $\frac{4+0.5}{5}=0.90$ of marked price is paid; $47\times0.90=42.30$.
 
-Method 3: Fraction of marked price paid: $(4 + 0.5)/5 = 0.90$; $47 \times 0.90 = 42.30$.
+Method 3: Assume marked price $100$: total paid $=400+50=450$ for $5$, per pen $90$; scale by $47/100$ gives $42.30$.
 
-Method 4: Assume marked price $100$: effective price $= (400 + 50)/5 = 90$; scale by $47/100$: $42.30$.
-
-Method 5: Plug back: $42.30 \times 5 = 211.50 = 4 \times 47 + 23.50$.
+Method 4: Plug back: $42.30\times5=211.50=4\times47+23.50$ ✓.
 
 </details>
 
@@ -634,15 +584,15 @@ D. A
 
 **B — Scheme C.**
 
-Method 1: Paid fraction of marked price: (A) $0.65\times0.96=0.624$; (B) $0.55\times0.54\times0.50=0.1485$; (C) $8.25/9\approx0.9167$; (D) $9/11\approx0.8182$.
+Method 1: Paid fractions of marked price: (A) $0.65\times0.96=0.624$; (B) $0.55\times0.54\times0.50=0.1485$; (C) $8.25/9\approx0.9167$; (D) $9/11\approx0.8182$.
 
-Method 2: Effective discounts $=1-\text{paid fraction}$: (A) $37.6\%$; (B) $85.15\%$; (C) $8.33\%$; (D) $18.18\%$ — smallest is (C).
+Method 2: Per toy on marked price $100$: (A) pays $62.40$; (B) pays $14.85$; (C) pays $91.67$; (D) pays $81.82$ — most under (C) ✓.
 
-Method 3: Per toy on marked price $100$: (A) pays $62.40$; (B) pays $14.85$; (C) pays $91.67$; (D) pays $81.82$ — most under (C).
+Method 3: Effective discounts $=1-\text{paid fraction}$: (A) $37.6\%$; (B) $85.15\%$; (C) $8.33\%$; (D) $18.18\%$ — smallest discount is (C).
 
-Method 4: Rank paid fractions only: (C) $0.9167$ is the largest paid fraction, so (C) gives the least benefit.
+Method 4: Rank paid fractions only: (C) $0.9167$ is the largest paid fraction, and least beneficial means pays most, so (C).
 
-Method 5: Eliminate: (B) takes over $85\%$ off and (A) $37.6\%$ off, both beating (C) at about $8.33\%$ off; (D) at $18.18\%$ off also beats (C).
+Method 5: Elimination: (B) takes over $85\%$ off, (A) $37.6\%$ off and (D) $18.18\%$ off — all beat (C) at about $8.33\%$ off, leaving (C) as least beneficial.
 
 </details>
 
@@ -660,15 +610,13 @@ D. ₹64,125
 
 **D — ₹64,125.**
 
-Method 1: Marked total $25\times3000=75000$; with both discounts the paid factor is $0.90\times0.95=0.855$, giving $64125$.
+Method 1: Total marked value $25\times3000=75000$; both discounts give paid factor $0.90\times0.95=0.855$; pay $=75000\times0.855=64125$.
 
-Method 2: Per item stepwise: $3000\to2700$ after $10\%$, then $2565$ after the extra $5\%$; $2565\times25=64125$.
+Method 2: Per-item stepwise money: $3000\to2700$ after $10\%$, then $\to2565$ after extra $5\%$; $2565\times25=64125$.
 
-Method 3: Assume marked price $100$ per item: paid $100\times0.90\times0.95=85.5$; scale by $30$ to $2565$ per item.
+Method 3: Combined discount: $1-0.855=14.5\%$ saved; saving $=14.5\%$ of $75000=10875$; pay $=75000-10875=64125$.
 
-Method 4: Combined discount $=1-0.855=14.5\%$; saving $14.5\%$ of $75000$ is $10875$, and $75000-10875=64125$.
-
-Method 5: Plug back: $64125/25=2565$, and $3000\times0.90\times0.95=2565$.
+Method 4: Plug back: $64125/25=2565$ per item, and $3000\times0.90\times0.95=2565$ ✓.
 
 </details>
 
@@ -688,15 +636,13 @@ D. 50.2
 
 **A — 52.6.**
 
-Method 1: Weighted average: $\frac{60 \times 51 + 40 \times 55}{100} = 52.6$.
+Method 1: Weighted average: $\frac{60\times51+40\times55}{100}=\frac{3060+2200}{100}=52.6$.
 
-Method 2: Assume $100$ members: age-sums are $60 \times 51 = 3060$ and $40 \times 55 = 2200$; total $5260$, average $52.6$.
+Method 2: Assume $100$ members: age-sums are $60\times51=3060$ and $40\times55=2200$; total $5260$, average $52.6$.
 
-Method 3: Deviation from the women’s average ($55$): men are $4$ lower for $60\%$ of members: $55 - 4 \times \frac{60}{100} = 52.6$.
+Method 3: Deviation from women's average $55$: men average $4$ lower and are $60\%$ of members: $55-4\times\frac{60}{100}=55-2.4=52.6$.
 
-Method 4: Deviation from the men’s average ($51$): women are $4$ higher for $40\%$ of members: $51 + 4 \times \frac{40}{100} = 52.6$.
-
-Method 5: Plug back: $100 \times 52.6 = 5260$, the total age-sum split above.
+Method 4: Plug back: $100\times52.6=5260=3060+2200$, the two age-sums ✓.
 
 </details>
 
@@ -716,13 +662,11 @@ D. 11%
 
 Method 1: Weighted discount: $0.70\times15\%+0.30\times5\%=10.5\%+1.5\%=12\%$.
 
-Method 2: In money: $15\%$ of $35000$ is $5250$ and $5\%$ of $15000$ is $750$; $6000/50000=12\%$.
+Method 2: In money: $15\%$ of $35000$ is $5250$ and $5\%$ of $15000$ is $750$; total discount $6000$ on $50000=12\%$.
 
-Method 3: Assume a price of $100$: discounts are $10.5$ on the first part and $1.5$ on the rest, total $12$ on $100$.
+Method 3: Deviation from $5\%$: the extra $10\%$ discount applies only to the first $70\%$ part, adding $7$ points: $5\%+7\%=12\%$.
 
-Method 4: Deviation from $5\%$: the extra $10\%$ applies to the first $70\%$ part, adding $7$ points; $5\%+7\%=12\%$.
-
-Method 5: Plug back: $12\%$ of $50000$ is $6000=5250+750$.
+Method 4: Plug back: $12\%$ of $50000$ is $6000=5250+750$ ✓.
 
 </details>
 
@@ -742,15 +686,13 @@ D. 10% increase
 
 **B — 5% increase.**
 
-Method 1: Take each subject as $100$ marks; total $200$ becomes $120 + 90 = 210$.
+Method 1: Each subject $100$ marks: total $200$ becomes $120+90=210$; change $=10/200=5\%$.
 
-Method 2: $\frac{210 - 200}{200} \times 100 = 5\%$.
+Method 2: Equal bases average the percents: $\frac{+20-10}{2}=+5\%$ on the total.
 
-Method 3: Equal bases average the two percents: $(+20 - 10)/2 = +5\%$.
+Method 3: Algebra: each subject $x$ marks; new total $=1.20x+0.90x=2.10x$ against $2x$; rise $=0.10x/2x=5\%$.
 
-Method 4: Algebra: each subject $x$; new total $= 1.20x + 0.90x = 2.10x$ against $2x$.
-
-Method 5: Plug back: $5\%$ of $200 = 10$, exactly the net $+20 - 10$.
+Method 4: Plug back: $5\%$ of $200$ is $10$, exactly the net $+20-10$ marks ✓.
 
 </details>
 
@@ -768,15 +710,11 @@ D. 40%
 
 **D — 40%.**
 
-Method 1: Salary $100$: let expenditure be $x$, savings $100 - x$.
+Method 1: Salary $100$: let expenditure be $x$, savings $100-x$; difference $=(100-x)-x=100-2x$; condition $x=2(100-2x)$ gives $5x=200$, so $x=40\%$ of salary.
 
-Method 2: $x = 2\big((100 - x) - x\big) \Rightarrow x = 40$.
+Method 2: Ratio parts: let the difference be $1$ part; expenditure $=2$ parts, savings $=$ expenditure $+$ difference $=3$ parts; salary $=5$ parts, expenditure share $=\frac25=40\%$.
 
-Method 3: Ratio: expenditure : savings $= 2 : 1$ from the doubling condition, so expenditure is $2/5 = 40\%$ of salary.
-
-Method 4: Assume salary $1000$: expenditure $400$, savings $600$; difference $200$, doubled $= 400$.
-
-Method 5: Option test: $44\%$ would leave savings $56$; difference $12$, doubled $24 \ne 44$.
+Method 3: Option test: $40\%$ leaves savings $60$, difference $20$, doubled $40$ ✓; $44\%$ leaves $56$, difference $12$, doubled $24\neq44$ ✗.
 
 </details>
 
@@ -794,15 +732,13 @@ D. 21.93
 
 **B — 23.91.**
 
-Method 1: Factors first: $1.15 \times 1.20 = 1.38$, i.e. price $138$ per $100$.
+Method 1: Factors first: $1.15\times1.20=1.38$, i.e. price $138$ per $100$; target $105$ needs a fall of $33$ on base $138$: $33/138\times100=23.91\%$.
 
-Method 2: Target factor $1.05$: fall $= 33$ on base $138$, so $\frac{33}{138} \times 100 = 23.91\%$.
+Method 2: Algebra: $138\left(1-\frac{f}{100}\right)=105$ gives $1-\frac{f}{100}=\frac{105}{138}$, so $\frac{f}{100}=\frac{33}{138}$ and $f=23.91\%$.
 
-Method 3: Fraction: $33/138 = 11/46 = 23.91\%$.
+Method 3: Fraction: $\frac{33}{138}=\frac{11}{46}\approx0.2391=23.91\%$.
 
-Method 4: Algebra: $138(1 - f/100) = 105$ gives $f = 23.91$.
-
-Method 5: Plug back: $138 \times (1 - 0.2391) \approx 105$, the required $5\%$ overall rise.
+Method 4: Plug back: a $23.91\%$ fall gives $138\times0.7609\approx105$ ✓, the required $5\%$ overall rise on $100$.
 
 </details>
 
@@ -820,15 +756,13 @@ D. 17.5
 
 **A — 25.**
 
-Method 1: Take the original price as $100$: $100 \to 120$, then $-x\%$ of $120$, then $+10$ (which is $10\%$ of the original).
+Method 1: Hundred-method chain in $x$: $100\to120$, then $-x\%$ of $120$ is $-1.2x$, then $+10$ (=$10\%$ of the original $100$); restoring: $120-1.2x+10=100$, so $1.2x=30$ and $x=25$.
 
-Method 2: $120 - 1.2x + 10 = 100 \Rightarrow x = 25$.
+Method 2: In fractions of the original: $1.20-1.20\times\frac{x}{100}+0.10=1$, so $\frac{1.2x}{100}=0.30$ and $x=25$.
 
-Method 3: In fractions on the original: $1.20 - 1.20 \times x/100 + 0.10 = 1$, so $x/100 = 0.25$.
+Method 3: Assume original $1000$: $1200$ after $+20\%$, $+100$ at the end; the middle fall must be $300$ to return to $1000$, and $300/1200=25\%$.
 
-Method 4: Assume original price $1000$: $1200 - 300 + 100 = 1000$ when the fall is $25\%$ of $1200$.
-
-Method 5: Plug back: $25\%$ of $120$ is $30$; $120 - 30 + 10 = 100$.
+Method 4: Plug back: $25\%$ of $120$ is $30$; $120-30+10=100$ ✓.
 
 </details>
 
@@ -848,15 +782,13 @@ D. 3,200
 
 **B — 4,000.**
 
-Method 1: Margin percent $= 70\% - 30\% = 40\%$ of valid votes: $\frac{1600}{40} \times 100 = 4000$.
+Method 1: Margin percent $=70\%-30\%=40\%$ of valid votes; valid votes $=1600/40\times100=4000$.
 
-Method 2: Assume $100$ valid votes: margin $40$. Scale $= 1600/40 = 40$; valid votes $= 4000$.
+Method 2: Assume $100$ valid votes: margin is $40$; scale $1600/40=40$, so valid votes $=100\times40=4000$.
 
-Method 3: Fraction: margin $= \frac{2}{5}$ of valid votes: $\frac{2}{5} \times 1600 = 4000$.
+Method 3: Fraction: margin $=\frac25$ of valid votes; valid votes $=1600\times\frac52=4000$.
 
-Method 4: Plug back: winner $2800$, loser $1200$, difference $1600$.
-
-Method 5: Algebra: $\frac{40}{100}V = 1600$.
+Method 4: Plug back: winner $70\%$ of $4000=2800$, loser $30\%$ of $4000=1200$; difference $1600$ ✓ and total is $4000$.
 
 </details>
 
@@ -874,15 +806,13 @@ D. 46%
 
 **B — 15%.**
 
-Method 1: Points first, then relative to the old percent: $\frac{6}{40} \times 100 = 15\%$.
+Method 1: Points first, then relative: rise is $46-40=6$ points on old base $40$: $6/40\times100=15\%$.
 
-Method 2: Fraction: $\frac{6}{40} = \frac{3}{20} = 15\%$.
+Method 2: Scale the old percent to $100$: factor $100/40=2.5$; new percent becomes $46\times2.5=115$, a rise of $15$ on base $100=15\%$.
 
-Method 3: Scale the old percent to $100$: new percent becomes $115$, a rise of $15$ on base $100$.
+Method 3: Ratio: $\frac{46}{40}=\frac{23}{20}=1.15$; excess over $1$ is $0.15=15\%$.
 
-Method 4: Plug back: $15\%$ of $40$ is $6$, and $40 + 6 = 46$.
-
-Method 5: Ratio route: $\frac{46}{40} - 1 = 0.15$.
+Method 4: Plug back: $15\%$ of old $40$ is $6$, and $40+6=46$ ✓.
 
 </details>
 
@@ -900,14 +830,12 @@ D. 12.5%
 
 **B — 10%.**
 
-Method 1: Error is taken on the true value: $\frac{25}{250} \times 100 = 10\%$.
+Method 1: Error on the true value: $|275-250|/250\times100=25/250\times100=10\%$.
 
-Method 2: Ratio route: $\frac{275}{250} = 1.1$.
+Method 2: Assume true value $100$: measured becomes $275\times100/250=110$; error $10$ on base $100=10\%$.
 
-Method 3: Fraction: $\frac{25}{250} = \frac{1}{10} = 10\%$.
+Method 3: Ratio: measured/true $=275/250=1.1$; excess over true is $0.1=10\%$.
 
-Method 4: Assume true value $100$: measured becomes $110$, error $10$ on base $100$.
-
-Method 5: Plug back: $10\%$ of the true value $250$ is $25$.
+Method 4: Plug back: $10\%$ of true $250$ is $25$, and $250+25=275$ ✓.
 
 </details>
