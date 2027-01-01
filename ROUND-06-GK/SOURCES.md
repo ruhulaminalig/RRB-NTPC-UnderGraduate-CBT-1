@@ -336,6 +336,35 @@ A preparation-window summary (last 6–12 months, latest 4–6 months weighted,
 appointments, schemes, sports winners, summits and railway updates) was
 checked against S1 — https://www.practicemock.com/blog/current-affairs-for-rrb-ntpc/
 
+## 3A Photo sources
+
+One web-sourced photograph is embedded in every folded answer in
+`ROUND-06-GK-FIRST-MCQ.md` (folder `assets/photos/`, resized to at most
+1,000 pixels on the longest side), each with a caption tying the image to
+the tested pairing. Source page for each file:
+
+- Q1 `q01-abel-kashiwara.jpg` — official Abel Prize laureate portrait:
+  https://abelprize.no/abel-prize-laureates/2025
+- Q2 `q02-nobel-peace-pillay.jpg` — Reuters via Al Jazeera, Oslo, 9 December 2026:
+  https://www.aljazeera.com/news/2026/12/10/navi-pillay-defends-gaza-genocide-report-as-she-accepts-nobel-peace-prize
+- Q3 `q03-social-protection-ration.jpg` — Al Jazeera (ration card / PDS): https://www.aljazeera.com/news/2021/9/6/india-poor-ration-card-food-grains-pds-poverty
+- Q4 `q04-global-hunger-index-children.jpg` — IndiaSpend (child malnutrition): https://www.indiaspend.com/health/why-india-needs-village-level-data-to-target-malnutrition-in-children-752252
+- Q5 `q05-poonam-gupta-rbi.jpg` — Republic World profile: https://www.republicworld.com/business/who-is-poonam-gupta-rbi-s-new-deputy-governor-taking-over-ahead-of-mpc-profile-bio
+- Q6 `q06-rbi-mpc-december-2026.jpg` — Social News XYZ gallery, Mumbai, 4 December 2026: https://socialnews.xyz/2026/12/04/mumbai-rbi-governor-sanjay-malhotra-announces-monetary-policy-gallery
+- Q7 `q07-imf-world-bank-bangkok-2026.jpg` — IMF Media Center: http://mediacenter.imf.org/news/imf-and-world-bank-2026-annual-meetings-in-bangkok/s/fe1b9b47-34de-4dbb-90fb-cd52f63d9026
+- Q8 `q08-kensington-treaty-signing.jpg` — Guardian, V&A Museum signing, 17 July 2025: https://www.theguardian.com/politics/live/2025/jul/17/keir-starmer-labour-rebels-friedrich-merz-germany-kemi-badenoch-conservatives-reform-nigel-farage-uk-politics-live-news
+- Q9 `q09-antonelli-us-grand-prix-2026.jpg` — CarNews (Antonelli celebrates, Austin): https://carnews.co.ke/2026-united-states-grand-prix-antonelli-wins
+- Q10 `q10-calcutta-cup-2025.jpg` — Guardian live report, Twickenham, 22 February 2025: https://www.theguardian.com/sport/live/2025/feb/22/england-scotland-six-nations-rugby-union-live
+- Q11 `q11-trishul-ins-vikrant.jpg` — Social News XYZ gallery, INS Vikrant, 13 November 2025: https://socialnews.xyz/2025/11/13/tri-service-exercise-2025-review-on-ins-vikrant-gallery
+- Q12 `q12-h3-launch-tanegashima.jpg` — CNN (H3 lifts off, Tanegashima): https://www.cnn.com/2024/02/16/asia/japan-h3-rocket-launch-intl-hnk/index.html
+- Q13 `q13-gslv-f18-nvs03-launch.jpg` — NationPath India (GSLV-F18 launch): https://nationpathindia.com/news/technology/isro-gslv-f18-launch-nvs-03-satellite-navic
+- Q14 `q14-jain-studies-centre-indore.jpg` — Social News XYZ, Indore, 13 October 2025: https://socialnews.xyz/2025/10/13/centre-for-jain-studies-launched-in-indore-under-minority-affairs-ministrys-scheme
+- Q15 `q15-nana-patekar-parinda.jpg` — Rediff (Patekar in Parinda): https://m.rediff.com/movies/report/nana-patekars-legacy-a-look-back-at-the-iconic-actors-illustrious-career/20261010.htm
+
+Captions describe only what is visible and its link to the tested pairing;
+where a photograph shows the vehicle or setting rather than the unlaunched
+mission itself (Q12), the caption says so.
+
 ## 4 Mapping — question, template, source, answer basis
 
 | Q | Template (single best instance) | Type | Source | Answer basis |
@@ -467,6 +496,14 @@ because for the 8 January 2027 paper the preceding-twelve-months window
   launch or function where that is what makes it wrong. Nothing else is
   written. There are no methods, no sub-labels and no standalone hints
   anywhere in the paper.
+- **Photos.** Fifteen web-sourced photographs, one inside each folded
+  answer, each with a one-line caption naming the person, event or setting
+  shown and tying it to the tested pairing (§3A lists every source page).
+  Images sit only inside the folded solutions, so the attempt-first order
+  and the Q1–Q2 gate are unaffected. Q12's photograph shows an H3 launch
+  from Tanegashima (Chandrayaan-5 itself is unlaunched), and Q3/Q4's are
+  illustrative field photographs for the report subjects; captions state
+  exactly that and claim no more.
 - **Rendering.** The paper contains no math delimiters and no percent sign
   inside any such delimiter (percent signs appear only as plain text beside
   figures), so the Round 4 closing-delimiter truncation failure mode cannot
