@@ -26,7 +26,7 @@ Method 3: Ratio scale: $5:10=1:2$, and the next step keeps the same ratio, $10:x
 
 Method 4: Option test: $5:10=10:20$ (both $1:2$) verifies B; A $30$ gives $5:10\ne10:30$, eliminated.
 
-Method 5: Logical fallback: in continued proportion each step multiplies by the same factor. Here $5\to10$ is $\times2$, so the next step is $10\to20$ by the same $\times2$, giving $20$; any other option breaks the equal-step rule.
+Method 5: Logical fallback: first deduce the words. 'Proportion' means two ratios are equal — four seats $a:b::c:d$ with $a/b=c/d$, which cross-multiplies to $a\times d=b\times c$. 'Third' means the unknown $x$ is the third term of a continued chain whose first two terms are $5$ and $10$: the consecutive ratios are $5:10$ and $10:x$, so $10$ is the shared hinge and must be written twice, closing the first ratio and opening the second. Cement: $5/10=10/x$ forces $5x=10\times10$ — the second number is squared BECAUSE it does double duty in both ratios, and $x=100/5=20$ BECAUSE $5$ is the lone term left on the other side. Check by steps: $5\to10\to20$ multiplies by $2$ each time, while $30$ would need steps $\times2$ then $\times3$, breaking the equal-ratio rule — so the third proportional is $20$.
 
 </details>
 
@@ -54,7 +54,7 @@ Method 3: Ratio scale: $5:15=1:3$, so $25:x=1:3$ and $x=3\times25=75$.
 
 Method 4: Unitary step: the first pair scales by $15/5=3$; applying the same scale to $25$ gives $3\times25=75$.
 
-Method 5: Logical fallback: in a proportion the product of the extremes equals the product of the means, so $5x$ must equal $15\times25=375$; only $75$ satisfies $5\times75=375$, while $90$ gives $450$ and is eliminated, leaving $75$.
+Method 5: Logical fallback: deduce the words first. 'Proportion' means two equal ratios filling four seats $a:b::c:k$. 'Fourth' means the unknown $k$ is the fourth seat, after the three given numbers $5, 15, 25$ fill seats one to three — nothing repeats and no number does double duty. Cement: $5/15=25/k$ cross-multiplies to $5k=15\times25$, the two middle seats multiplied together, so $k=375/5=75$ BECAUSE the first seat $5$ is the lone term doing the dividing. Check: $5\times75=375$ exactly matches $15\times25$, while $90$ gives $450$ — eliminated, leaving $k=75$.
 
 </details>
 
@@ -82,7 +82,7 @@ Method 3: Factor ladder: $4\to20$ is $\times5$, so $m=20\times5=100$; then $50$ 
 
 Method 4: Cross-multiplying twice: $4m=20^{2}$ gives $m=100$, and $100n=50^{2}$ gives $n=2500/100=25$.
 
-Method 5: Logical fallback: $n$ must satisfy $m:50=50:n$ with $m=100$, i.e. $100:n=50:50$ scaled down gives $n=25$; option B $24$ would need $100\times24=2400\ne2500$, eliminated, leaving $25$.
+Method 5: Logical fallback: deduce 'third' once, then apply it twice in a chain. 'Third' means the unknown closes a three-term continued chain, so the second given number repeats as the shared hinge: for $4, 20, m$ the ratios are $4:20$ and $20:m$ with $20$ written twice, forcing $4m=20^{2}=400$ and $m=100$ — $20$ is squared BECAUSE it hinges both ratios. Cement the second step identically: $n$ is the third term after $m=100$ and $50$, ratios $100:50$ and $50:n$ with $50$ repeated, forcing $100n=50^{2}=2500$, so $n=25$. The near option $24$ would need $100\times24=2400\ne2500$ — eliminated, leaving $25$.
 
 </details>
 
@@ -110,7 +110,7 @@ Method 3: Scale to integers: multiply both numbers by $10000$ to get $16$ and $4
 
 Method 4: Equation: let the mean be $x$; $x^{2}=0.16\times0.49=0.0784$, and $0.28^{2}=0.0784$, so $x=0.28$.
 
-Method 5: Logical fallback: the mean $x$ must make $0.16:x=x:0.49$ with both ratios equal; squaring option C $0.24$ gives $0.0576\ne0.0784$, eliminated, while $0.28^{2}=0.0784$ fits exactly, giving $0.28$.
+Method 5: Logical fallback: deduce 'mean' before touching the numbers. 'Mean' names a position, not an average: $x$ is the middle term inserted between $0.16$ and $0.49$, making the continued chain $0.16, x, 0.49$ with ratios $0.16:x$ and $x:0.49$ — $x$ is the shared hinge, written twice. Cement: $0.16/x=x/0.49$ forces $x^{2}=0.16\times0.49=0.0784$ — $x$ is squared BECAUSE it appears in both ratios — and $0.28^{2}=0.0784$ exactly, while $0.24^{2}=0.0576$ fails the product, so the mean proportional is $0.28$.
 
 </details>
 
@@ -138,7 +138,7 @@ Method 3: Sum route: $(a-b)^{2}+4ab=45^{2}+4\times900=2025+3600=5625=75^{2}$, so
 
 Method 4: Quadratic: $y^{2}+45y-900=0$ factors as $(y+60)(y-15)=0$; the positive root is $y=15$.
 
-Method 5: Logical fallback: the mean proportional $30$ lies between the two numbers, nearer the smaller one; testing the options, only $15$ pairs with $60$ (difference $45$) to give product $900=30^{2}$, while $21,18,12$ give products $1386,1134,684$, all eliminated, leaving $15$.
+Method 5: Logical fallback: deduce 'mean proportional' as a position first: the given $30$ is the middle term of the continued chain $a:30::30:b$, so the hinge $30$ is written twice and $30^{2}=a\times b=900$ BECAUSE the middle term does double duty. Now 'differ by $45$' pins the two outer terms: among factor pairs of $900$ differing by $45$, only $15\times60$ fits ($60-15=45$). Cement the ask: the stem wants the smaller outer term, which is $15$ — the other options pair to products $1386, 1134, 684$, none equal to $900$, eliminated.
 
 </details>
 
@@ -166,7 +166,7 @@ Method 3: Cross-multiplying $2:x::x:18$ gives $x^{2}=36$, hence $x=6$.
 
 Method 4: Option test: B $9$ gives $2:9\ne9:18$ ($1:4.5$ against $1:2$), eliminated; A $6$ gives $2:6=6:18=1:3$, verified at $6$.
 
-Method 5: Logical fallback: in continued proportion the middle term is the mean proportional, so its square must equal the product of the outer terms, $2\times18=36$; only $6$ squares to $36$ among the options, giving $6$.
+Method 5: Logical fallback: deduce 'continued' first: it means consecutive pairs of one chain all carry the same ratio value, here $2:x$ and $x:18$ — so $x$ is the shared hinge written twice, closing the first ratio and opening the second, which is exactly the middle-term ('mean') position. Cement: $2/x=x/18$ forces $x^{2}=2\times18=36$ BECAUSE the hinge multiplies by itself, so $x=6$. Verify by steps: $2\to6\to18$ multiplies by $3$ each time, while option $9$ would need steps $\times4.5$ then $\times2$ — unequal, eliminated, leaving $6$.
 
 </details>
 
@@ -194,7 +194,7 @@ Method 3: Identity route: $(x+y)(x-y)=x^{2}-y^{2}$, and the mean is the square r
 
 Method 4: Let the mean be $m$: $m^{2}=(x+y)^{2}(x-y)^{2}$ with $m>0$ gives $m=(x+y)(x-y)=x^{2}-y^{2}$.
 
-Method 5: Logical fallback: the product of the two given squares is itself a perfect square, $[ (x+y)(x-y) ]^{2}$, so the mean must be the difference-of-squares form; options A and B contain cross terms $xy$ that a symmetric product cannot produce, and D is a sum where a difference is forced, leaving C $x^{2}-y^{2}$.
+Method 5: Logical fallback: deduce 'mean' as a position, not a size: $m$ is the middle term of the continued chain $(x+y)^{2} : m :: m : (x-y)^{2}$, so $m$ is the shared hinge written twice and $m^{2}=(x+y)^{2}(x-y)^{2}$ BECAUSE the hinge multiplies by itself. Cement: with $m$ positive (since $x>y$), $m=(x+y)(x-y)=x^{2}-y^{2}$. Sanity-check with numbers $x=3, y=1$: the terms are $16$ and $4$, mean $8$, and only $x^{2}-y^{2}=8$ matches — any option carrying a cross term or a sum cannot arise from this product, leaving $x^{2}-y^{2}$.
 
 </details>
 
@@ -222,7 +222,7 @@ Method 3: Substitution: put $t=3-x$; then $(t+2)^{2}=8t$ gives $t^{2}-4t+4=0$, $
 
 Method 4: Perfect-square check: $x^{2}-2x+1=(x-1)^{2}=0$ forces $x=1$ directly.
 
-Method 5: Logical fallback: subtracting shrinks the smaller number proportionally more, so option A $-2$ (adding) makes the third proportional $49/5$, far from $8$, and B $2$ overshoots to $9$; only $x=1$ lands exactly on $8$, giving $1$.
+Method 5: Logical fallback: deduce 'third proportional' with the shifted numbers still symbolic: $8$ is the third term of the continued chain $(3-x), (5-x), 8$, so the ratios are $(3-x):(5-x)$ and $(5-x):8$ — the second resulting number $(5-x)$ is the shared hinge written twice. Cement: equality forces $(5-x)^{2}=8(3-x)$ — the hinge is squared BECAUSE it does double duty. Expanding gives $x^{2}-2x+1=0$, i.e. $(x-1)^{2}=0$, forcing $x=1$. Cement-check: $x=2$ gives third proportional $9/1=9\ne8$ (eliminated, and negative options shift the wrong way), while $x=1$ gives $4^{2}/2=8$ exactly — so the smallest number to subtract is $1$.
 
 </details>
 
@@ -250,7 +250,7 @@ Method 3: Simplify first: $8:6=4:3$, so $16:(d-4)=4:3$ gives $d-4=16\times3/4=12
 
 Method 4: Ratio-value route: the left ratio is $8/6=4/3$; setting $16/(d-4)=4/3$ gives $d-4=12$, so $d=16$.
 
-Method 5: Logical fallback: both sides of the proportion must have the same value $8/6$; option B $14$ gives $16:10=1.6\ne1.33$, eliminated, and only $d=16$ makes $16:12=4:3$ match, giving $16$.
+Method 5: Logical fallback: deduce 'proportion' straight from the stem's seats: $(a+2):(b-2)::(c+4):(d-4)$ is two ratios set equal, four seats in order, so 'proportion' means the fractions are equal after substitution: $(6+2)/(8-2)=(12+4)/(d-4)$, i.e. $8/6=16/(d-4)$ — no seat repeats here because all four expressions are distinct. Cement: equal fractions cross-multiply to $8(d-4)=6\times16=96$, so $d-4=12$ and $d=16$ BECAUSE the unknown seat's partner $(d-4)$ is isolated by dividing. Check: $d=14$ gives $16:10=1.6\ne8/6$ — eliminated, leaving $d=16$.
 
 </details>
 
@@ -586,7 +586,7 @@ Method 3: Equation: $16:x=x:25$ gives $x^{2}=400$, so $x=20$ m.
 
 Method 4: Option test: C $21$ gives $16\times25=400\ne21^{2}=441$, eliminated; D $20$ gives $20^{2}=400$, verified.
 
-Method 5: Logical fallback: the new side must sit geometrically between $16$ and $25$ - below their arithmetic mean $20.5$ - and only $20$ squares to the product $400$, giving $20$ m.
+Method 5: Logical fallback: deduce 'mean proportional' as the middle seat: the new square's side $x$ must sit inside the continued chain $16:x::x:25$, so $x$ is the shared hinge written twice. Cement: $16/x=x/25$ forces $x^{2}=16\times25=400$ BECAUSE the hinge multiplies by itself — root each outside first, $\sqrt{16}\times\sqrt{25}=4\times5=20$, so $x=20$ m. Bound-check: the mean proportional must lie below the arithmetic mean $20.5$ of $16$ and $25$; $21$ fails both that bound and the square test ($441\ne400$) — eliminated, leaving $20$ m.
 
 </details>
 
@@ -670,7 +670,7 @@ Method 3: Ratio scale: $16:32=1:2$, so $a:16=1:2$ and $a=16/2=8$.
 
 Method 4: Option test: C $8$ gives third proportional $16^{2}/8=32$ verified; B $6$ gives $256/6\ne32$, eliminated.
 
-Method 5: Logical fallback: the third proportional $32$ is double the middle term $16$, so the first term must be half the middle term to keep the equal-step ladder $8\to16\to32$ with step $\times2$, giving $8$.
+Method 5: Logical fallback: deduce 'third proportional' by seats even though the unknown comes first: the ladder is $x:16::16:32$ — $x$ occupies seat one, the given middle number $16$ is the shared hinge written twice in seats two and three, and $32$ closes seat four. Cement: $x/16=16/32$ forces $32x=16\times16=256$ — the hinge $16$ is squared BECAUSE it appears in both ratios — so $x=256/32=8$. Read as steps: $8\to16\to32$ doubles each time; option $6$ breaks the equal step, eliminated, leaving the first number $8$.
 
 </details>
 
@@ -726,7 +726,7 @@ Method 3: Factor pairs of $576$ with difference $20$: $16\times36=576$ and $36-1
 
 Method 4: Quadratic: $y^{2}+20y-576=0$ factors as $(y+36)(y-16)=0$; the positive root $y=16$ gives the pair $16,36$ with sum $52$.
 
-Method 5: Logical fallback: the sum must exceed twice the mean, $2\times24=48$; testing the options, only $52$ gives a pair ($36,16$) whose product is $576$ - for $50$ the pair $35,15$ multiplies to $525$, eliminated, leaving $52$.
+Method 5: Logical fallback: deduce 'mean proportional' as the middle seat again: $24$ is the hinge of the continued chain $a:24::24:b$, written twice, so $a\times b=24^{2}=576$ BECAUSE the hinge squares itself. 'Differ by $20$' now fixes which pair: factor pairs of $576$ that are $20$ apart — $16\times36=576$ with $36-16=20$ is the only fit. Cement the ask: the stem wants the SUM of the two outer terms, $16+36=52$ (equivalently $(a+b)^{2}=(a-b)^{2}+4ab=400+2304=2704=52^{2}$). The pair behind $50$ multiplies to $525\ne576$ — eliminated, leaving $52$.
 
 </details>
 
@@ -754,7 +754,7 @@ Method 3: Option test upward: $x=2$ gives $23^{2}/11=529/11\ne49$, eliminated; $
 
 Method 4: Difference form: $v-u=12$ is fixed, so with $u=v-12$ the condition $v^{2}=49u$ becomes $v^{2}-49v+588=0$, $(v-21)(v-28)=0$; $v=21$ gives $x=25-21=4$.
 
-Method 5: Logical fallback: $49$ must follow $25-x$ in an equal-step ladder; $x=5$ gives $20^{2}/8=50$, a near miss that is eliminated, while $x=4$ gives the exact ladder $9:21:49$ with step $7:3$, so $x=4$.
+Method 5: Logical fallback: count the seats to deduce the ladder. A proportion needs four seats, but the stem names only three distinct values — the two resulting numbers $u=13-x$ and $v=25-x$, plus $49$ — so one value must do double duty as the shared hinge. Which one? $49$ is named last, as the value the proportion ends on, so the hinge is the second resulting number $v$: the ladder is $u:v::v:49$, i.e. $49$ occupies the third-proportional seat after $u$ and $v$. Cement: $u/v=v/49$ forces $v^{2}=49u$ — $v$ is squared BECAUSE it closes the first ratio and opens the second. Now test the natural values: $x=5$ gives $20^{2}/8=50$ (near miss, eliminated); $x=4$ gives $21^{2}/9=441/9=49$ exactly — so the smallest natural number is $x=4$.
 
 </details>
 
@@ -782,7 +782,7 @@ Method 3: Scale argument: with $x=1$ the fourth proportional would be $3$; the n
 
 Method 4: Option test: $x=4$ gives fourth proportional $3\times16=48\ne27$, eliminated; $x=3$ gives $3\times9=27$, matching the third proportional, verified at $x=3$.
 
-Method 5: Logical fallback: $3x^{2}$ must equal $27$ exactly; $x=2$ gives $12$ (too small) and $x=4$ gives $48$ (too large), so the positive integral value between them is $x=3$.
+Method 5: Logical fallback: deduce each name by its seats, separately. 'Third proportional to $75$ and $45$' puts the unknown third: ladder $75:45::45:t$ with $45$ as shared hinge written twice, forcing $75t=45^{2}$, so $t=27$ BECAUSE the hinge squares itself. 'Fourth proportional to $10, 5x, 6x$' puts the unknown fourth: ladder $10:5x::6x:y$ with no repetition, forcing $10y=5x\times6x=30x^{2}$, so $y=3x^{2}$ BECAUSE the two middle seats multiply. Cement the equality the stem states: $3x^{2}=27$, $x^{2}=9$, $x=3$ (positive). Bracket-check: $x=2$ gives $12$ and $x=4$ gives $48$, both missing $27$ — eliminated, leaving $x=3$.
 
 </details>
 
