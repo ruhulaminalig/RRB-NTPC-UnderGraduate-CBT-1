@@ -20,7 +20,11 @@ D. Karen Uhlenbeck
 
 ![Masaki Kashiwara, Abel Prize laureate 2025](assets/photos/q01-abel-kashiwara.jpg)
 
-*Photo: Masaki Kashiwara, the 2025 Abel Prize laureate in mathematics.*
+*Photo: Masaki Kashiwara before a blackboard covered in equations — the Abel Prize is mathematics' highest honour.*
+
+![Kashiwara with his Abel Prize plaque in Oslo](assets/photos/q01-abel-plaque.jpg)
+
+*Photo: Kashiwara with his Abel Prize plaque in Oslo, 2025.*
 
 </details>
 
@@ -40,7 +44,7 @@ D. Francis Halzen
 
 ![Navi Pillay at the Nobel Peace Prize announcement in Oslo](assets/photos/q02-nobel-peace-pillay.jpg)
 
-*Photo: Navi Pillay in Oslo ahead of receiving the Nobel Peace Prize, December 2026.*
+*Photo: Navi Pillay before the Nobel Peace Prize backdrop in Oslo — Peace is announced here, not in Stockholm.*
 
 </details>
 
@@ -58,11 +62,15 @@ D. 64.3%
 <details>
 <summary>Answer</summary>
 
-**D — 64.3%.** Social protection coverage under SDG NIF indicator 1.3.1 rose from 22% in 2016 to 64.3% in 2025.
+**D — 64.3%.** Social protection coverage rose from 22% in 2016 to 64.3% in 2025.
 
 ![A ration beneficiary holding her slip in India](assets/photos/q03-social-protection-ration.jpg)
 
-*Photo: A ration beneficiary in India — social protection coverage reached 64.3% in 2025.*
+*Photo: A beneficiary holding her ration slip — more than six in ten Indians now count as socially protected.*
+
+![People queue at a ration shop in India](assets/photos/q03-ration-shop-queue.jpg)
+
+*Photo: The morning ration queue — food grains are the largest face of social protection.*
 
 </details>
 
@@ -82,7 +90,11 @@ D. Rank 100th out of 140, score 24.1
 
 ![Children in a rural Indian village](assets/photos/q04-global-hunger-index-children.jpg)
 
-*Photo: Children in a rural Indian village — India scored 24.1, in the serious category, in the Global Hunger Index 2026.*
+*Photo: Children in a rural Indian village — hunger here is measured in stunting and wasting.*
+
+![Mothers at an Anganwadi nutrition demonstration](assets/photos/q04-anganwadi-nutrition.jpg)
+
+*Photo: At an Anganwadi, a health worker shows mothers what a balanced thali looks like.*
 
 </details>
 
@@ -104,7 +116,7 @@ D. Nidhi Tiwari
 
 ![Dr Poonam Gupta with the Reserve Bank of India seal](assets/photos/q05-poonam-gupta-rbi.jpg)
 
-*Photo: Dr Poonam Gupta, appointed Deputy Governor of the Reserve Bank of India in April 2025.*
+*Photo: Dr Poonam Gupta beside the Reserve Bank seal — person, post and month.*
 
 </details>
 
@@ -124,7 +136,11 @@ D. Repo rate hiked to 6.00%, stance changed to accommodative
 
 ![RBI Governor Sanjay Malhotra at the December 2026 monetary policy announcement](assets/photos/q06-rbi-mpc-december-2026.jpg)
 
-*Photo: RBI Governor Sanjay Malhotra at the December 2026 monetary policy announcement, Mumbai.*
+*Photo: Governor Sanjay Malhotra at the December 2026 policy announcement — rate up, stance unchanged.*
+
+![Reserve Bank of India headquarters building, Mumbai](assets/photos/q06-rbi-headquarters.jpg)
+
+*Photo: The Reserve Bank's Mumbai headquarters — the building from where the repo rate is announced.*
 
 </details>
 
@@ -146,7 +162,7 @@ D. Geneva, Switzerland
 
 ![The IMF–World Bank Annual Meetings plenary hall in Bangkok, 2026](assets/photos/q07-imf-world-bank-bangkok-2026.jpg)
 
-*Photo: The Annual Meetings plenary hall in Bangkok, October 2026.*
+*Photo: A full plenary hall in Bangkok — the Annual Meetings rotate host every year.*
 
 </details>
 
@@ -168,7 +184,7 @@ D. United States
 
 ![Keir Starmer and Friedrich Merz at the Kensington Treaty signing in London](assets/photos/q08-kensington-treaty-signing.jpg)
 
-*Photo: Keir Starmer and Friedrich Merz at the Victoria and Albert Museum, London, where the Kensington Treaty was signed in July 2025.*
+*Photo: Starmer and Merz in London — Kensington is the place, Germany the partner.*
 
 </details>
 
@@ -190,7 +206,7 @@ D. Lando Norris, McLaren
 
 ![Kimi Antonelli celebrating his 2026 United States Grand Prix win](assets/photos/q09-antonelli-us-grand-prix-2026.jpg)
 
-*Photo: Kimi Antonelli celebrates his 2026 United States Grand Prix victory in Austin.*
+*Photo: Antonelli with the Austin trophy — the 2026 win, not Verstappen's 2025 win.*
 
 </details>
 
@@ -210,7 +226,11 @@ D. European Nations Trophy
 
 ![Maro Itoje lifts the Calcutta Cup after England beat Scotland in 2025](assets/photos/q10-calcutta-cup-2025.jpg)
 
-*Photo: Maro Itoje lifts the Calcutta Cup after England's 2025 Six Nations win over Scotland at Twickenham.*
+*Photo: Itoje lifts the cup at Twickenham, 2025.*
+
+![The Calcutta Cup trophy with elephant lid and cobra handles](assets/photos/q10-calcutta-cup-trophy.jpg)
+
+*Photo: The cup itself: silver work with cobra handles and an elephant on the lid — the India link in its name.*
 
 </details>
 
@@ -228,11 +248,15 @@ D. Indian Air Force
 <details>
 <summary>Answer</summary>
 
-**A — Indian Navy.** Exercise Trishul was led by the Indian Navy (Western Naval Command). The Coast Guard participated but did not lead.
+**A — Indian Navy.** Exercise Trishul was led by the Indian Navy. The Coast Guard participated but did not lead.
 
 ![Personnel on the deck of INS Vikrant during Exercise Trishul](assets/photos/q11-trishul-ins-vikrant.jpg)
 
-*Photo: Personnel on the deck of INS Vikrant during Exercise Trishul, November 2025.*
+*Photo: Deck of INS Vikrant — the Navy led this tri-service exercise.*
+
+![Night amphibious landing during Exercise Trishul](assets/photos/q11-trishul-amphibious.jpg)
+
+*Photo: A night amphibious landing in Trishul — ships, landing craft and helicopters together.*
 
 </details>
 
@@ -250,11 +274,15 @@ D. H3-24L
 <details>
 <summary>Answer</summary>
 
-**D — H3-24L.** Chandrayaan-5 (LUPEX) is a joint ISRO–JAXA mission: JAXA provides the H3-24L launch vehicle and the rover, ISRO the lander. PSLV and the GSLV variants are ISRO vehicles.
+**D — H3-24L.** Chandrayaan-5 is a joint ISRO–JAXA mission: JAXA provides the H3-24L launch vehicle and the rover, ISRO the lander. PSLV and the GSLV variants are ISRO vehicles.
 
 ![A JAXA H3 rocket lifts off from Tanegashima](assets/photos/q12-h3-launch-tanegashima.jpg)
 
-*Photo: A JAXA H3 rocket lifts off from Tanegashima — the launch vehicle of Chandrayaan-5.*
+*Photo: An H3 rises from Tanegashima — Japan's rocket, flying India's lander.*
+
+![Scale model of the LUPEX lunar lander and rover](assets/photos/q12-lupex-model.jpg)
+
+*Photo: A scale model of the LUPEX lander and rover at Expo 2025 — the mission before the mission.*
 
 </details>
 
@@ -270,11 +298,15 @@ D. BlueBird Block-2
 <details>
 <summary>Answer</summary>
 
-**C — NVS-03.** GSLV-F18, on 30 October 2026, carried NVS-03, the third second-generation NavIC satellite. EOS-05 flew on GSLV-F17, and CMS-03 and BlueBird Block-2 on LVM3 missions.
+**C — NVS-03.** GSLV-F18 carried NVS-03, a NavIC navigation satellite. EOS-05 flew on GSLV-F17, and CMS-03 and BlueBird Block-2 on LVM3 missions.
 
 ![GSLV-F18 lifts off from Sriharikota carrying NVS-03](assets/photos/q13-gslv-f18-nvs03-launch.jpg)
 
-*Photo: GSLV-F18 lifts off from Sriharikota carrying NVS-03, 30 October 2026.*
+*Photo: GSLV-F18 rises from Sriharikota.*
+
+![NVS-03 satellite being prepared for launch](assets/photos/q13-nvs03-satellite.jpg)
+
+*Photo: NVS-03 in the integration hall, ready for its flight on GSLV-F18.*
 
 </details>
 
@@ -296,7 +328,11 @@ D. Pradhan Mantri Virasat Ka Samvardhan (PM VIKAS)
 
 ![Lamp lighting at the Centre for Jain Studies launch in Indore](assets/photos/q14-jain-studies-centre-indore.jpg)
 
-*Photo: Lamp lighting at the launch of the Centre for Jain Studies, Devi Ahilya Vishwavidyalaya, Indore, under PMJVK.*
+*Photo: The lamp is lit at the launch of the Centre for Jain Studies in Indore.*
+
+![Main gate of Devi Ahilya Vishwavidyalaya, Indore](assets/photos/q14-davv-main-gate.jpg)
+
+*Photo: The main gate of Devi Ahilya Vishwavidyalaya, Indore — home of the new centre.*
 
 </details>
 
@@ -318,6 +354,10 @@ D. Bengali cinema
 
 ![Nana Patekar in the film Parinda](assets/photos/q15-nana-patekar-parinda.jpg)
 
-*Photo: Nana Patekar in Parinda (1989) — the role that made him a household name in Hindi cinema.*
+*Photo: Patekar in Parinda — Hindi cinema.*
+
+![Nana Patekar in Natsamrat](assets/photos/q15-natsamrat-marathi.jpg)
+
+*Photo: Patekar in Natsamrat — Marathi cinema. Two industries, one actor.*
 
 </details>
