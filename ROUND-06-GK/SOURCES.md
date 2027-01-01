@@ -2,10 +2,14 @@
 
 Everything referred to, accessed or consulted while preparing
 `ROUND-06-GK-FIRST-MCQ.md`, so every fact in the paper can be
-traced to a source. The paper carries 15 questions: 8 authentic RRB NTPC UG
-2025 (CEN 07/2025) previous-year questions, one per distinct template found in
-the pool, plus 7 exam-style questions on October–December 2026 current affairs for the
-8 January 2027 examination window (see §1 and §4).
+traced to a source. The paper carries 25 questions: 14 authentic RRB NTPC UG
+2025 (CEN 07/2025) previous-year questions (8 seed questions, one per distinct
+template, plus 6 second-tranche family variants in Q16–Q25), plus 11 exam-style
+questions on October–December 2026 current affairs for the 8 January 2027
+examination window (see §1 and §4). The second tranche was built to the same
+rigour as the seed: verbatim PYQ stems and options, official-source
+verification, exam-only folded answers and a captioned photograph in every
+solution.
 
 ## 1 Repository sources
 
@@ -65,16 +69,17 @@ all 1,280 GA records):
 - **Summit city — multiple.** BRICS city (Set 2 Q26), BIMSTEC Youth Summit
   venue (Set 2 Q27), UN Commission on the Status of Women venue (Set 1 Q21).
   The 2026 Annual Meetings host-city question (Q7) is the current instance;
-  the 2025 BRICS instance is excluded as a duplicate template (see §5).
+  the 2025 BRICS instance joins it in the second tranche as the family variant Q16 (see §5).
 - **Treaty partner — Kensington asked twice** (Set 3 Q14 and Set 16 Q18, the
   same fact in reverse wording). Single best instance carried as Q8.
 - **Exercise — 9 hits**, including lead service (Set 6 Q14), ship in SLINEX-25
   (Set 18 Q30), ship in Malabar (Set 22 Q22) and partner countries in CYCLONE
   (Set 24 Q1). Lead-service form carried as Q11.
 - **Launch vehicle — 2 distinct asks:** vehicle for Chandrayaan-5 (Set 1 Q26,
-  carried as Q12) and vehicle that launched CMS-03 (Set 11 Q22, excluded as
-  the same vehicle-identification template; its answer LVM3 also appears as a
-  distractor family in Q12). A completed-launch payload question (Q13,
+  carried as Q12) and vehicle that launched CMS-03 (Set 11 Q22, carried in
+  the second tranche as Q21; its answer LVM3 also appears as a distractor
+  family in Q12). A completed-launch vehicle ask is the variant, not a
+  duplicate: Q12 tests a future joint mission, Q21 a flown satellite. A completed-launch payload question (Q13,
   NVS-03) asks the reverse pairing — satellite carried by a named vehicle on
   a named date — and is a distinct template.
 - **Obituary — 1** in the classified G1 pool (Set 6 Q33, V. S. Achuthanandan's
@@ -90,6 +95,20 @@ lead service), Set 1 Q26 (Chandrayaan-5 vehicle), Set 1 Q20 (PMJVK scheme).
 Stems, options, keyed answers (answers C, D, C, A, C, A, D, C) and shift
 dates are taken verbatim from this file; each keyed answer was re-derived
 against the official source listed in §3 before writing.
+
+Second-tranche picks (Q16–Q25, same rigour): Set 2 Q26 (BRICS summit city,
+Rio de Janeiro), Set 20 Q9 (Nobel Chemistry field), Set 30 Q15 (INDRA
+coast, Chennai), Set 11 Q22 (CMS-03 vehicle, LVM3), Set 9 Q33 (Ajay Seth's
+body, IRDAI) and Set 6 Q33 (Achuthanandan's party, CPM) verbatim — keyed
+answers C, A, B, D, B, C in question order — plus four exam-style questions
+(Q18 Booker Prize 2026, Q19 Ballon d'Or 2026, Q23 Chief of the Air Staff,
+Q25 Asian Games 2026 India tally) on official October–November 2026
+announcements (§3). Templates for the new exam-style items are pool-evidenced
+families: prize-laureate person (Booker; cf. the Set 23 Q12 shortlist item)
+and sports-award winner (Ballon d'Or; cf. the ICC Sobers Award item, Set 15
+Q2), appointment at heads-of-authority level (Chief of the Air Staff; §5's
+rejected FSIB candidate sets the level), and multi-sport event tally
+(Asian Games; the sports family of Q9–Q10).
 
 **S5 — `scripts/classify_questions.py`, plus pool regex searches.** The
 classifier's G1 rules are keyword-based (year mentions, "awarded", "summit",
@@ -185,6 +204,16 @@ breakdowns) is dropped. The paper's limit per question is therefore:
 | Q13 | GSLV-F18 → NVS-03 (NavIC); the other payloads flew earlier on other vehicles |
 | Q14 | Heritage-language centres → PMJVK; the other three schemes have other functions |
 | Q15 | Patekar → Hindi and Marathi cinema (Parinda, Krantiveer, Natsamrat) |
+| Q16 | 17th BRICS Summit (July 2025) → Rio de Janeiro |
+| Q17 | Kitagawa, Robson, Yaghi → Chemistry 2025 |
+| Q18 | Booker 2026 → Harrison, The End of Everything |
+| Q19 | Ballon d'Or 2026 → Kane (men), Putellas (women) |
+| Q20 | INDRA 2025 → off the Chennai coast |
+| Q21 | CMS-03 → LVM3 |
+| Q22 | Seth → IRDAI Chairperson, September 2025 |
+| Q23 | Dixit → Chief of the Air Staff, October 2026, succeeding A.P. Singh |
+| Q24 | Achuthanandan → CPM; former Kerala Chief Minister |
+| Q25 | Asian Games 2026 → India 85 medals, 21 gold, at Aichi-Nagoya |
 
 Two further lectures found in search could not be transcribed and nothing
 is cited from either: "RRB NTPC 2026 | Complete Current Affairs One Shot"
@@ -373,6 +402,43 @@ A preparation-window summary (last 6–12 months, latest 4–6 months weighted,
 appointments, schemes, sports winners, summits and railway updates) was
 checked against S1 — https://www.practicemock.com/blog/current-affairs-for-rrb-ntpc/
 
+**Second tranche (Q16–Q25).**
+
+- Q16 BRICS summit city: the 17th BRICS Summit declaration was signed in Rio
+  de Janeiro, 6–7 July 2025 (official BRICS Brazil release) —
+  https://brics.br/en/news/brics-summit-signs-historic-commitment-in-rio-for-more-inclusive-and-sustainable-governance
+- Q17 Nobel Chemistry 2025: provisional prize announcement — Kitagawa,
+  Robson and Yaghi "for the development of metal-organic frameworks"
+  (NobelPrize.org press release, 8 October 2025) —
+  https://www.nobelprize.org/prizes/chemistry/2025/press-release/
+- Q18 Booker Prize 2026: M. John Harrison, The End of Everything
+  (Booker Prizes official press release, November 2026) —
+  https://thebookerprizes.com/media-centre/press-releases/the-end-of-everything-by-m-john-harrison-wins-the-booker-prize-2026
+- Q19 Ballon d'Or 2026: Harry Kane (men) and Alexia Putellas (women)
+  (UEFA announcement, 27 October 2026) —
+  https://www.uefa.com/news-media/news/02aa-21ec75ddadcd-43023dfa1670-1000--alexia-putellas-and-harry-kane-win-2026-ballon-d-ortm-awards/
+- Q20 INDRA 2025 coast: 14th edition "off Chennai", harbour phase at Chennai
+  (PIB, Ministry of Defence, 28 March 2025) —
+  https://www.pib.gov.in/PressReleasePage.aspx?PRID=2116181&reg=3&lang=2
+- Q21 CMS-03 vehicle: LVM3-M5 launched CMS-03 on 2 November 2025 (ISRO
+  mission gallery; also the ISRO achievements list in Q13's sources) —
+  https://www.isro.gov.in/Mission_LVM3M5_CMS03_Gallery.html
+- Q22 Seth's body: Ajay Seth assumed charge as IRDAI Chairman on 1 September
+  2025 (IRDAI statement via PTI) —
+  https://www.livemint.com/industry/exfinance-secretary-ajay-seth-takes-charge-as-chairman-of-irdai-11756746977261.html
+  https://www.thehindu.com/news/national/govt-appoints-former-finance-secretary-ajay-seth-as-irdai-chief/article69850142.ece
+- Q23 Chief of the Air Staff: Air Chief Marshal Ashutosh Dixit assumed
+  charge as 29th Chief on 31 October 2026, succeeding A.P. Singh (PIB,
+  Ministry of Defence) —
+  https://www.pib.gov.in/PressReleasePage.aspx?PRID=2330846&reg=48&lang=2
+- Q24 Achuthanandan's party: founding CPI(M) leader, Kerala Chief Minister
+  2006–2011, died 21 July 2025 (The Hindu obituary) —
+  https://www.thehindu.com/news/national/kerala/vs-2-vs-achuthanandan-former-kerala-cm-and-icon-of-communist-movement-passes-away/article69744002.ece
+- Q25 Asian Games 2026 tally: host Aichi-Nagoya, Japan; India 85 medals
+  including 21 gold (PIB factsheet; Indian Olympic Association tally) —
+  https://www.pib.gov.in/FactsheetDetails.aspx?Id=151080&reg=19&lang=4
+  https://olympic.ind.in/asian-games-2026/
+
 ## 3A Photo sources
 
 One web-sourced photograph is embedded in every folded answer in
@@ -412,6 +478,26 @@ anchor (10 more; 25 photographs in total):
 - Q14 `q14-davv-main-gate.jpg` — UniversityKart (Devi Ahilya Vishwavidyalaya main gate, Indore): https://universitykart.com/university/universitydetails/devi-ahilya-vishwavidyalaya
 - Q15 `q15-natsamrat-marathi.jpg` — IMDb (Patekar in Natsamrat, 2016): https://www.imdb.com/title/tt5311546/
 
+Third photo set, for the second tranche (17 photographs; 42 in the paper):
+
+- Q16 `q16-brics-summit-rio.jpg` — UN Photo (BRICS leaders, Rio de Janeiro, July 2025): https://media.un.org/photo/en/asset/oun7/oun71109297
+- Q16 `q16-rio-landmark.jpg` — iStock (Christ the Redeemer above Rio): https://www.istockphoto.com/photos/sugarloaf-mountain-redeemer
+- Q17 `q17-nobel-chemistry-trio.jpg` — ACS Axial (illustrated laureate portraits): https://axial.acs.org/multidisciplinary/nobel-prize-chemistry-2025
+- Q17 `q17-mof-structure.jpg` — The Conversation (framework diagram): https://theconversation.com/metal-organic-frameworks-nobel-winning-tiny-sponge-crystals-with-an-astonishing-amount-of-inner-space-267089
+- Q18 `q18-harrison-booker.jpg` — Frontline/The Hindu (Harrison with trophy and novel, Old Billingsgate): https://frontline.thehindu.com/news/john-harrison-wins-2026-booker-prize-science-fiction-novel/article71685461.ece
+- Q18 `q18-end-of-everything-cover.jpg` — OverDrive (book cover): https://www.overdrive.com/media/13424945/the-end-of-everything
+- Q19 `q19-kane-putellas-trophies.jpg` — Guardian (Kane and Putellas with their trophies, London): https://www.theguardian.com/football/2026/oct/27/harry-kane-ballon-dor-triumph-ceremony-barney-ronay
+- Q19 `q19-putellas-ballon.jpg` — Vanguard (Putellas with the women's award): https://www.vanguardngr.com/2026/10/ballon-dor-2026-alexia-putellas-wins-best-womens-player-award-for-third-time/amp/
+- Q20 `q20-indra-fleet.jpg` — Indian Narrative (warships at sea, INDRA 2025): https://www.indianarrative.com/india-news/india-russia-conclude-14th-edition-of-naval-exercise-indra-2025/
+- Q20 `q20-indra-harbour.jpg` — BharatShakti (warship in harbour, INDRA 2025): https://bharatshakti.in/indian-russian-warships-begin-naval-drills-off-chennai-coast
+- Q21 `q21-cms03-liftoff.jpg` — Space.com (LVM3 liftoff with CMS-03): https://www.space.com/space-exploration/launches-spacecraft/india-lvm3-cms-03-military-communications-satellite-launch
+- Q21 `q21-lvm3-pad.jpg` — ISRO (LVM3 on pad, CMS-03 mission): https://www.isro.gov.in/Mission_LVM3M5_CMS03_Gallery.html
+- Q22 `q22-ajay-seth.jpg` — Times of India (Ajay Seth): https://timesofindia.indiatimes.com/business/india-business/ajay-seth-appointed-new-irdai-chairman/articleshow/122884885.cms
+- Q23 `q23-dixit-portrait.jpg` — WION (Dixit in uniform): https://www.wionews.com/india-news/air-marshal-ashutosh-dixit-named-next-iaf-chief-to-take-charge-on-october-31-1791294119514
+- Q24 `q24-achuthanandan.jpg` — The Statesman (Achuthanandan portrait): https://www.thestatesman.com/india/cpm-leader-vs-achuthanandan-turns-101-1503355704.html
+- Q25 `q25-india-asian-games-medals.jpg` — Outlook India/PTI (Dhanda and Chenai with trap gold medals, Nagoya): https://outlookindia.com/sports/others/closing-ceremony-aichi-nagoya-asian-games-2026-neeru-dhanda-india
+- Q25 `q25-neeru-gold.jpg` — Outlook India/PTI (Dhanda with individual trap gold): https://outlookindia.com/sports/others/closing-ceremony-aichi-nagoya-asian-games-2026-neeru-dhanda-india
+
 Captions describe only what is visible and its link to the tested pairing;
 where a photograph shows the vehicle or setting rather than the unlaunched
 mission itself (Q12), the caption says so.
@@ -435,6 +521,16 @@ mission itself (Q12), the caption says so.
 | Q13 | Completed launch: vehicle, date, payload | Exam-style | PIB factsheet; ISRO achievements | Fact: GSLV-F18/NVS-03; trap: each distractor's own earlier launch |
 | Q14 | Flagship scheme under its ministry | PYQ Set 1 Q20 | PIB (Minority Affairs) | Fact: PMJVK centres; trap: functions of PM VIKAS/MANF/NMDFC |
 | Q15 | Obituary: person and field association | Exam-style | BBC; Al Jazeera obituaries | Fact: Hindi/Marathi works; trap: honours earned in those industries (§2 principle) |
+| Q16 | Summit host city, 2025 edition (family variant of Q7) | PYQ Set 2 Q26 | BRICS Brazil official declaration | Fact: Rio de Janeiro, July 2025; trap: New Delhi hosted the following edition |
+| Q17 | Nobel field by named laureates | PYQ Set 20 Q9 | NobelPrize.org press release | Fact: Chemistry 2025; traps are the other 2025 fields named in Q2's set |
+| Q18 | Literary prize: winner and work | Exam-style | Booker Prizes press release | Fact: Harrison, The End of Everything; traps are fellow 2026 shortlistees |
+| Q19 | Sports award: men's and women's winners | Exam-style | UEFA announcement | Fact: Kane and Putellas; traps are the 2026 runners-up and same-night other-category winners |
+| Q20 | Exercise location: which coast (variant of Q11) | PYQ Set 30 Q15 | PIB (MoD) release | Fact: off Chennai; traps are the other east/south-coast ports |
+| Q21 | Completed launch: satellite to vehicle (variant of Q12) | PYQ Set 11 Q22 | ISRO mission gallery | Fact: CMS-03 on LVM3; traps PSLV/GSLV/Agni |
+| Q22 | Appointment: body from the appointee's name (reverse of Q5) | PYQ Set 9 Q33 | IRDAI statement via PTI; Hindu report | Fact: Seth → IRDAI; traps are the other financial regulators |
+| Q23 | Appointment: person takes a named post | Exam-style | PIB (MoD) release | Fact: Dixit, 29th Chief; predecessor retained as trap and answer clause |
+| Q24 | Obituary: person and party association (variant of Q15) | PYQ Set 6 Q33 | Hindu obituary | Fact: CPM; former Kerala Chief Minister retained as identity clause |
+| Q25 | Multi-sport event: India's medal tally | Exam-style | PIB factsheet; IOA tally | Fact: 85 medals, 21 gold; trap figure is the previous edition's scale |
 
 Gate design: Q1 (seed, Set 1 Abel) and Q2 (unaided variant, Nobel Peace
 2026) form the awards family attempted unaided, per the no-mock rotation —
@@ -443,10 +539,14 @@ questions rotate through the other G1 sub-topics of §6.1 in turn.
 
 ## 5 Rejected candidates and duplicate templates
 
-One instance per template was carried; the fresher October 2026 instance was
-preferred where the pool instance and a current instance shared a template,
-because for the 8 January 2027 paper the preceding-twelve-months window
-(S1) makes the October 2026 fact the examinable one.
+In the 15-question seed, one instance per template was carried; the fresher
+October 2026 instance was preferred where the pool instance and a current
+instance shared a template, because for the 8 January 2027 paper the
+preceding-twelve-months window (S1) makes the October 2026 fact the
+examinable one. The second tranche (Q16–Q25) was then built by carrying the
+family variants below as further questions under distinct asks — the same
+one-best-instance rule applied within each tranche, not a second serving of
+the identical ask. Three entries are amended here to record that.
 
 - **October 2026 MPC decision as a standalone question** — superseded before
   use by the December 2026 MPC (see §3). Q6 now asks the December decision;
@@ -456,8 +556,9 @@ because for the 8 January 2027 paper the preceding-twelve-months window
   the Grand Prix and summit-city pairs below.
 - **BRICS summit city (Set 2 Q26, Rio de Janeiro, July 2025)** — same
   summit-host-city template as Q7; the July 2025 summit also falls outside
-  the highest-priority window for January 2027. Its template evidence is
-  recorded in §1 S4. The other BRICS asks in the pool (membership of
+  the highest-priority window for January 2027, so it is carried only as a
+  second-tranche PYQ variant (Q16), not as current affairs. Its template
+  evidence is recorded in §1 S4. The other BRICS asks in the pool (membership of
   Indonesia, agriculture-ministers' host Brazil) were likewise not carried.
 - **United States Grand Prix winner-team, October 2025 edition (Set 7 Q15,
   Verstappen–Red Bull Racing)** — identical stem shape to Q9 with the
@@ -467,9 +568,10 @@ because for the 8 January 2027 paper the preceding-twelve-months window
   two countries")** — same fact as Q8 asked backwards; Set 3 Q14 carried as
   the single best instance.
 - **CMS-03 launch vehicle (Set 11 Q22, answer LVM3)** — same
-  vehicle-identification template as Q12; Chandrayaan-5 carried because its
-  agency-split reasoning (ISRO lander, JAXA rocket) is the richer and more
-  distinctive instance.
+  vehicle-identification template as Q12; Chandrayaan-5 was carried first
+  because its agency-split reasoning (ISRO lander, JAXA rocket) is the richer
+  and more distinctive instance, and CMS-03 follows in the second tranche as
+  the completed-launch variant (Q21).
 - **Times Higher Education Asia Rankings topper (Set 2 Q34, Tsinghua)** —
   a third reports/indices question; Q3 (statistic) and Q4 (rank and score)
   already carry the sub-topic, and the April 2025 ranking is stale for
@@ -496,8 +598,9 @@ because for the 8 January 2027 paper the preceding-twelve-months window
   launch payload). EOS-05 appears inside Q13 as a dated distractor.
 - **Exercise INDRA 2025 coast (Set 30 Q15) and other exercise-ship items** —
   same defence-exercise family as Q11; the lead-service ask was carried as
-  the single best instance because its participation-versus-leadership
-  distinction is the examinable trap.
+  the first instance because its participation-versus-leadership distinction
+  is the examinable trap, and INDRA's coast ask follows as the second-tranche
+  variant (Q20).
 - **SAE India launch city (Set 1 Q24) and Sundarbans microplastics institute
   (Set 1 Q29)** — single-headline facts with no reusable template beyond
   their own news line; excluded in favour of templates with a transferable
@@ -505,24 +608,36 @@ because for the 8 January 2027 paper the preceding-twelve-months window
 
 ## 6 Audit
 
-- **PYQ verification.** All 8 authentic questions were read back from
+- **PYQ verification.** All 14 authentic questions were read back from
   `papers/2025-EN/_questions.jsonl` filtered by section GA: Set 1 Q14
   (answer C, 07 May 2026), Set 1 Q3 (D, 07 May 2026), Set 6 Q9 (C, 08 May
   2026), Set 3 Q14 (A, 07 May 2026), Set 7 Q21 (C, 09 May 2026), Set 6 Q14
   (A, 08 May 2026), Set 1 Q26 (D, 07 May 2026), Set 1 Q20 (C, 07 May 2026).
   Stems and options are verbatim; nothing else in the paper is labelled PYQ.
+  The six second-tranche PYQs were read back the same way — Set 2 Q26
+  (answer C, 07 May 2026), Set 20 Q9 (A, 16 Jun 2026), Set 30 Q15 (B, 20 Jun
+  2026), Set 11 Q22 (D, 13 Jun 2026), Set 9 Q33 (B, 09 May 2026), Set 6 Q33
+  (C, 08 May 2026) — and are likewise verbatim.
 - **Exam-style labelling.** Q2, Q4, Q7, Q9, Q13, Q15 are headed
   "Exam-style MCQ · RRB NTPC UG level · October 2026 current affairs" and
   Q6 is headed December 2026; none of the seven makes a previous-year
-  claim. Each sits on a pool-evidenced template (§1 S4 counts), so no
-  template enters the paper without Undergraduate-level evidence.
-- **Template uniqueness.** 15 questions, 15 distinct templates as defined in
-  §4 — including the two deliberate family pairs (awards Q1–Q2 gated as
-  seed plus variant; RBI appointment Q5 versus monetary-policy decision Q6,
-  which are separate pool templates with different asks). No two questions
-  differ only in year or context under an identical ask: the paired
-  year-sensitive items (Q7 versus its 2025 Washington predecessor, Q9
-  versus its 2025 winner) are carried once each, with the stale instance
+  claim; the second tranche adds Q18 (November 2026) and Q19, Q23, Q25
+  (October 2026) on the same terms. Each sits on a pool-evidenced template
+  (§1 S4 counts), so no template enters the paper without Undergraduate-level
+  evidence.
+- **Template uniqueness.** 25 questions: the 15-question seed carries 15
+  distinct templates as defined in §4, and the second tranche adds 10 family
+  variants under distinct asks, never the identical ask twice — summit city
+  for a different body (Q16 BRICS/Rio beside Q7 Annual Meetings/Bangkok),
+  Nobel field by laureate names (Q17 beside laureate-by-category Q1–Q2),
+  exercise coast beside lead service (Q20 beside Q11), completed-launch
+  vehicle beside future-mission vehicle (Q21 beside Q12), appointment body
+  from the person's name beside appointment person (Q22 reverse of Q5;
+  Q23 direct), and obituary party beside obituary industry (Q24 beside Q15).
+  The two genuinely new templates (Q18 literary-prize person-and-work,
+  Q25 multi-sport tally) are pool-evidenced families (§1). Within the seed,
+  the paired year-sensitive items (Q7 versus its 2025 Washington predecessor,
+  Q9 versus its 2025 winner) are carried once each, with the stale instance
   demoted to a trap option inside the fresh question.
 - **Answer-key cross-checks.** Every authentic key was re-derived from its
   official source in §3 (Abel official list; MoSPI indicator 1.3.1 series;
@@ -531,7 +646,9 @@ because for the 8 January 2027 paper the preceding-twelve-months window
   exam-style key was likewise taken from an official or primary report
   (World Bank venue page, RBI December 2026 resolution, Formula 1 report, PIB
   NVS-03 factsheet, GHI official India page, combined Nobel announcements,
-  BBC/Al Jazeera obituaries).
+  BBC/Al Jazeera obituaries; second tranche: the Booker Prizes press release,
+  UEFA's Ballon d'Or announcement, and PIB releases for the Air Staff
+  appointment and the Asian Games factsheet).
 - **Solution form (Round 3 previous-year bank style, final).** The first
   version of this paper carried 46 numbered methods in the Rounds 4–5
   format; that was withdrawn as unacceptable for GK recall questions
@@ -547,11 +664,14 @@ because for the 8 January 2027 paper the preceding-twelve-months window
   launch or function where that is what makes it wrong. Nothing else is
   written. There are no methods, no sub-labels and no standalone hints
   anywhere in the paper.
-- **Photos.** Twenty-five web-sourced photographs: one inside every folded
-  answer, plus a second frame in the ten questions where a single image was
-  not a sufficient visual anchor (award ceremony beside the portrait,
-  trophy beside the lift, satellite beside its launch, Hindi beside
-  Marathi work). Every caption was rewritten in the January 2027 trim pass
+- **Photos.** Forty-two web-sourced photographs: one inside every folded
+  answer, plus a second frame in the seventeen questions where a single image
+  was not a sufficient visual anchor (award ceremony beside the portrait,
+  trophy beside the lift, satellite beside its launch, Hindi beside Marathi
+  work; second tranche: summit beside city landmark, laureates beside their
+  framework diagram, winner beside his book's cover, the joint Ballon d'Or
+  pose beside Putellas alone, fleet at sea beside harbour, liftoff beside the
+  pad, medal pair beside the solo champion). Every caption was rewritten in the January 2027 trim pass
   as a one-line visual-memory hook naming what is pictured and the tested
   pairing it stands for (§3A lists every source page). Images sit only
   inside the folded solutions, so the attempt-first order and the Q1–Q2
@@ -577,11 +697,13 @@ because for the 8 January 2027 paper the preceding-twelve-months window
   are October 2026 announcements, with Q6 updated to the December 2026 MPC,
   inside the most-recent-six-months priority band for the 8 January 2027
   examination (S1). December 2026 was re-checked for superseded facts across
-  all fifteen questions: only Q6 had been overtaken (October MPC); the
+  all twenty-five questions: only Q6 had been overtaken (October MPC); the
   remaining December developments (the 2026 Formula 1 champion's crowning
   on 12 December, Gaganyaan G1 orbital-module environmental tests completed
   27 December, Dr. Gupta confirmed still Deputy Governor in the December
-  MPC minutes) change no keyed answer.
+  MPC minutes) change no keyed answer. The second tranche's exam-style
+  additions (Q18, Q19, Q23, Q25) are October–November 2026 announcements
+  checked against the same December position; none is superseded.
 - **No-mock compliance.** The paper is issued folded, question by question,
   with the Q1–Q2 unaided gate and the standard report format
   (`GK — option; time; confidence (0–10)`). No mock pattern, no unlabelled
