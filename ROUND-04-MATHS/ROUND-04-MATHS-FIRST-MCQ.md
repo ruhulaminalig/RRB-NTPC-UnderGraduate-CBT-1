@@ -18,7 +18,7 @@ D. 220
 
 **A — 240.**
 
-Method 1: The gap is $40$%$-25$%$=15$%, and $15$% corresponds to $36$; unitary: $1$%$=36/15=2.4$, so $100$%$=240$.
+Method 1: The gap is $40$% $-25$% $=15$%, and $15$% corresponds to $36$; unitary: $1$% $=36/15=2.4$, so $100$% $=240$.
 
 Method 2: Assume the number is $100$: the two values are $40$ and $25$, gap $15$; the given gap $36$ is $36/15=2.4$ times this, so number $=100\times2.4=240$.
 
@@ -94,11 +94,11 @@ D. 480
 
 **B — 360.**
 
-Method 1: Fraction: $37.5$%$=\frac38$; $960/8=120$, and $120\times3=360$.
+Method 1: Fraction: $37.5$% $=\frac38$; $960/8=120$, and $120\times3=360$.
 
-Method 2: Chunks: $25$% of $960$ is $240$, plus $12.5$% ($=1/8$) of $960$ is $120$; total $240+120=360$.
+Method 2: Chunks: $25$% of $960$ is $240$, plus $12.5$% ( $=1/8$) of $960$ is $120$; total $240+120=360$.
 
-Method 3: Base-$100$ scale: $37.5$% means $37.5$ per $100$; scale factor $960/100=9.6$, so value $=37.5\times9.6=360$.
+Method 3: Base-100 scale: $37.5$% means $37.5$ per $100$; scale factor $960/100=9.6$, so value $=37.5\times9.6=360$.
 
 Method 4: Plug back: $360/960$ simplifies (divide by $120$) to $3/8=37.5$% ✓.
 
@@ -118,11 +118,11 @@ D. 21%
 
 **D — 21%.**
 
-Method 1: Unitary: $16$% of maximum $=448+64=512$; $1$%$=512/16=32$ marks, so maximum $=3200$; friend percentage $=672/32=21$%.
+Method 1: Unitary: $16$% of maximum $=448+64=512$; $1$% $=512/16=32$ marks, so maximum $=3200$; friend percentage $=672/32=21$%.
 
-Method 2: Fraction: $16$%$=\frac4{25}$, so maximum $=512\times\frac{25}{4}=3200$; $\frac{672}{3200}=\frac{21}{100}=21$%.
+Method 2: Fraction: $16$% $=\frac4{25}$, so maximum $=512\times\frac{25}{4}=3200$; $\frac{672}{3200}=\frac{21}{100}=21$%.
 
-Method 3: Deviation from pass marks: maximum $=512\div16\times100=3200$; friend is $672-512=160$ above pass, $160/3200=5$%, so $16$%$+5$%$=21$%.
+Method 3: Deviation from pass marks: maximum $=512\div16\times100=3200$; friend is $672-512=160$ above pass, $160/3200=5$%, so $16$% $+5$% $=21$%.
 
 Method 4: Plug back: $21$% of $3200$ is $672$ ✓, and $16$% of $3200$ is $512=448+64$ ✓.
 
@@ -318,7 +318,7 @@ D. 25%
 
 Method 1: New-base hundred: original $100\to125$ after $+25$%; the cut of $25$ is measured on $125$: $25/125\times100=20$%.
 
-Method 2: Fraction-parts: $+25$%$=\frac14$ (parts $4\to5$); to return from $5$ parts to $4$ cut $\frac15=20$%.
+Method 2: Fraction-parts: $+25$% $=\frac14$ (parts $4\to5$); to return from $5$ parts to $4$ cut $\frac15=20$%.
 
 Method 3: Algebra: $125\left(1-\frac{f}{100}\right)=100$ gives $1-\frac{f}{100}=\frac45$, so $f=20$%.
 
@@ -364,7 +364,7 @@ D. 30.67%
 
 **B — 33.33%.**
 
-Method 1: Distance-$100$ table: speeds $100\to75$; times are $100/100=1$ and $100/75=\frac43$; rise $=\frac13=33.33$% more time.
+Method 1: Distance-100 table: speeds $100\to75$; times are $100/100=1$ and $100/75=\frac43$; rise $=\frac13=33.33$% more time.
 
 Method 2: Reciprocal factor: time multiplies by $1/0.75=\frac43$; increase $=\frac43-1=33.33$%.
 
@@ -462,7 +462,7 @@ D. 12%
 
 **C — 10%.**
 
-Method 1: Gross-$100$ equation: with tax rate $r$%, extra tax $0.18r$ equals the $2$% fall of net income: $0.18r=0.02(100-r)$, so $0.20r=2$ and $r=10$%.
+Method 1: Gross-100 equation: with tax rate $r$%, extra tax $0.18r$ equals the $2$% fall of net income: $0.18r=0.02(100-r)$, so $0.20r=2$ and $r=10$%.
 
 Method 2: Ratio parts: $18$% of tax $=2$% of net income, so tax : net $=2:18=1:9$; rate on gross $=\frac1{1+9}=10$%.
 
@@ -660,11 +660,11 @@ D. 11%
 
 **B — 12%.**
 
-Method 1: Weighted discount: $0.70\times15$%$+0.30\times5$%$=10.5$%$+1.5$%$=12$%.
+Method 1: Weighted discount: $0.70\times15$% $+0.30\times5$% $=10.5$% $+1.5$% $=12$%.
 
 Method 2: In money: $15$% of $35000$ is $5250$ and $5$% of $15000$ is $750$; total discount $6000$ on $50000=12$%.
 
-Method 3: Deviation from $5$%: the extra $10$% discount applies only to the first $70$% part, adding $7$ points: $5$%$+7$%$=12$%.
+Method 3: Deviation from $5$%: the extra $10$% discount applies only to the first $70$% part, adding $7$ points: $5$% $+7$% $=12$%.
 
 Method 4: Plug back: $12$% of $50000$ is $6000=5250+750$ ✓.
 
@@ -756,7 +756,7 @@ D. 17.5
 
 **A — 25.**
 
-Method 1: Hundred-method chain in $x$: $100\to120$, then $-x$% of $120$ is $-1.2x$, then $+10$ (=$10$% of the original $100$); restoring: $120-1.2x+10=100$, so $1.2x=30$ and $x=25$.
+Method 1: Hundred-method chain in $x$: $100\to120$, then $-x$% of $120$ is $-1.2x$, then $+10$ (= $10$% of the original $100$); restoring: $120-1.2x+10=100$, so $1.2x=30$ and $x=25$.
 
 Method 2: In fractions of the original: $1.20-1.20\times\frac{x}{100}+0.10=1$, so $\frac{1.2x}{100}=0.30$ and $x=25$.
 
@@ -782,7 +782,7 @@ D. 3,200
 
 **B — 4,000.**
 
-Method 1: Margin percent $=70$%$-30$%$=40$% of valid votes; valid votes $=1600/40\times100=4000$.
+Method 1: Margin percent $=70$% $-30$% $=40$% of valid votes; valid votes $=1600/40\times100=4000$.
 
 Method 2: Assume $100$ valid votes: margin is $40$; scale $1600/40=40$, so valid votes $=100\times40=4000$.
 
