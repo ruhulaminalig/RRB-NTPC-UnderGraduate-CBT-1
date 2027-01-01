@@ -357,3 +357,41 @@ Previously existing options-based methods and their sources (for completeness):
 *File compiled 1 January 2027 from the sources above. Transcript renderings are cleaned
 English translations of Hindi auto-captions; teaching content and numbers are preserved,
 promotional and conversational filler omitted as stated in the transcript policy.*
+
+---
+
+## 9. Logical fallback methods (added 1 Jan 2027)
+
+At the solver's request (prompted by Q20), every solution now ends with a
+**Logical fallback** method: a meaning-first derivation that needs no memorised
+formula — start from what percent means (per hundred), or from the concrete
+identity behind the question, and derive the answer step by step.
+
+Sources for these derivations (all already in this file):
+
+- **Base-100 concrete stories** (V1, V3 chunk 2, V4 Type 1): percent as
+  "per hundred", scaling a trial 100 to the real quantity. Used in
+  Q1–Q5, Q9, Q12, Q26, Q32.
+- **Money-step tracking** (V2 100-method; V3 chunk 8 route 1): follow rupees
+  through each change, noting each percent's base has moved. Used in
+  Q6–Q8, Q21, Q25, Q30.
+- **Product identities** (V3 chunk 10: "where multiplication appears,
+  successive applies"): revenue = price × number sold (Q20, the prompting
+  question: 93 × 120 = 11160 on a 10000 base); area = radius × radius (Q10);
+  expenditure = price × consumption (Q14).
+- **Residual identities**: savings = income − expenditure (Q16, Q17, Q18);
+  salary = expenditure + savings in parts (Q29); margin = winner − loser
+  shares (Q32); points vs relative percent (Q33); error measured on the
+  true value (Q34).
+- **Undoing in reverse** (V3 chunk 12 reverse sales; V5 chunk 2): divide by
+  each factor in turn (Q11); mixed bases tracked separately (Q31).
+- **Per-toy / per-item unit stories** (V2 route selection; V5 chunk 6
+  remainder chains): Q22 (grams received vs paid), Q23 (total paid ÷ pens
+  received), Q24 (per-toy payments ranked), Q27 (rupee discounts summed,
+  then divided by the whole price).
+
+The Logical fallback arithmetic often retraces an earlier concrete method;
+its value is the reasoning narrative (which base, and why), intended as the
+route to fall back on when every shortcut is forgotten. All 34 fallbacks
+were audited for the renderer rules: no percent inside math, a space before
+every opening math segment, one line per method, answer present in full.
