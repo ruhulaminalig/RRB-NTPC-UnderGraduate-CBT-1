@@ -6,17 +6,13 @@
 
 ---
 
-## 0. Exam toolkit (memorise these first)
+## 0. How every concept enters this sheet — attempt first, concept second
 
-Speed tools for the whole percentage family — memorise before attempting variants:
+There is no notes-only exposition in this sheet. **Every concept below enters through an actual exam-setting question** — an Undergraduate PYQ from the converted papers wherever the papers contain that shape, otherwise a clearly labelled exam-style MCQ at the same Undergraduate difficulty — **then its solution, and only then "what the solution means"**: the rule, stated after you have seen it work.
 
-- **Percent means per hundred.** "40% of a number" is just 40 slices when the whole is taken as 100 slices. Every percentage question is three choices: **which base, which slice, grew or shrank?**
-- **Fraction equivalents (the fastest conversions):** 50% = 1/2 · 33.33% = 1/3 · 25% = 1/4 · 20% = 1/5 · 16.67% = 1/6 · 14.28% ≈ 1/7 · 12.5% = 1/8 · 11.11% = 1/9 · 10% = 1/10 · 37.5% = 3/8 · 40% = 2/5 · 15% = 3/20 · 35% = 7/20 · 75% = 3/4 · 60% = 3/5 · 80% = 4/5.
-- **x% of y = y% of x.** 35% of 80 and 80% of 35 are the same number (28). Use whichever side is rounder.
-- **Successive net change:** a + b + ab/100, signs carried (increase +, decrease −). Plus 20 then minus 10: 20 − 10 − 2 = **8% increase**.
-- **Multiplier language:** up p% → ×(1 + p/100); down p% → ×(1 − p/100). Chains multiply; reversing divides.
-- **Restore rule:** after a rise of p%, fall by p/(100+p) × 100 to return — always *less* than p. After a fall of p%, rise by p/(100−p) × 100 — always *more* than p.
-- **Keep-expenditure rule:** price up p% → consumption must fall p/(100+p) × 100. Price down p% → consumption may rise p/(100−p) × 100. Same fractions as restore — one pair of rules covers both.
+- Attempt the seed in the next section before reading anything else, and report it in the usual format.
+- In each concept section, attempt the opening question first; its solution sits in a folded answer. Open it only after your own attempt.
+- The formula card near the end is compression *after* understanding — write it from memory once the concepts are cold, not before.
 
 ## 1. Exam form
 
@@ -49,114 +45,242 @@ That single check — *subtract the percents first, the difference is a percent 
 
 ---
 
-## 3A. Nature first — the five-second identification
+## 3A. The five-second read — base first, shape second
 
-Name the shape before computing. Every M2 question in the papers is one of these six shapes:
+Before any computation, ask one question: **percent of what?** In the papers the wording decides the base. "15% of his income, 35% of his income" keeps one base throughout; "spends 20% of income, then 70% of the *remaining*" moves the base after the first spend — the classroom example that opens the Careerwill Top-100 class turns entirely on those two words. Then name the shape from the cue words, and jump to its concept: *exceeds by* → 4.1 · *increased/decreased from … to* → 4.2 · *percent of a price/amount* → 4.3 · *then again / successive* → 4.4 · *after the changes it is … find the original* → 4.5 · *back to original / expenditure stays same* → 4.6 · *spends, saves, left with* → 4.7 · *valid votes, wins by* → 4.8 · *short of … maximum marks* → 4.9 · *rose from …% to …%* → 4.10 · *measured … true value* → 4.11 · *price fell, sales rose* → 4.12 · *tax increased, net income reduced* → 4.13.
 
-| Shape | Cue words | First move |
-|---|---|---|
-| **Exceeds-by gap** | "x% exceeds y% by [amount]" | (x − y)% = amount → scale to 100% |
-| **Successive change** | "increased by a%, then decreased by b%" | a + b + ab/100, or multiply factors on base 100 |
-| **Reverse** | "after the changes it is [final]; find the original" | Divide by the multiplier(s) |
-| **Restore / keep-expenditure** | "by what % should it be reduced / consumption cut" | p/(100+p) after a rise; p/(100−p) after a fall |
-| **Small remainder** | spends/saves, valid votes, net income | Percentages act on the *remainder*, not the whole |
-| **Points vs percent** | "pass percentage rose from 30% to 36%" | Points = subtraction; relative % = points ÷ old % |
+## 4. Concepts — each one enters through an exam question
 
-If two shapes seem to fit, the question is a chain: solve the first shape, its answer becomes the base of the next (appendix B11, B13).
+Attempt each opening question before opening its folded solution. The solution introduces what the concept means; the rule is stated only after it has worked once.
 
-## 4. Solutions — the seed first; every later method enters on a question it actually fits
+### 4.1 Exceeds-by gap — the seed (exam form above)
 
-No method is forced onto a question it does not fit. The seed is one step, so it is solved completely by the methods that work on one step. Successive change, working backwards and remainder percentages do not work on the seed — each enters later, on its own Previous Year Question, solved there first and generalised after.
+Attempt the seed in the exam-form section first. Its solution:
 
-### The seed, solved completely — Gap subtraction (learn this one)
+<details><summary>Solution</summary>
 
-Both percents act on the **same** number, so they subtract cleanly:
+Both percents act on the **same** number, so they subtract: gap = 40% − 25% = **15% of the number**. 15% = 36 → 1% = 36 ÷ 15 = 2.4 → 100% = **240** ✓. Plug-back check: 15% of 240 = 36, and no other option gives 36.
 
-- Gap = 40% − 25% = **15% of the number**
-- 15% = 36 → 1% = 36 ÷ 15 = 2.4 → 100% = **240** ✓
+</details>
 
-That is the entire solution. No algebra, no fractions needed.
+**What the solution means:** when two percents share one base, subtract the percents *first* — the gap percent equals the given amount, and one division scales it to the whole. Cue: "x% exceeds y% by [amount]". Watch the options in this seed (220/240/260/280): they are built for estimating; the gap division ends the question in seconds. This is also the shape of appendix B10 and B18.
 
-### The seed again — Base-100 picture
+![Rough work: the seed gap on base 100](assets/rough-work/exceeds-by-gap-scale.png)
 
-Take the number as 100. Then 40% of it is 40, 25% of it is 25, gap = 15. The real gap is 36, which is 36 ÷ 15 = 2.4 times bigger — so the real number is 100 × 2.4 = **240**. Same subtraction, pictured. Reach for this shape when a question gives amounts instead of percents (salary, price, votes): set the base to 100, watch the slices move, scale up once.
+### 4.2 Percent change — on the old base: PYQ Set 26 Q10
 
-### The seed again — Fraction equivalents
+**The price of a book is increased from ₹200 to ₹220. What is the percentage increase in the price?**
 
-40% = 2/5 and 25% = 1/4. Gap = 2/5 − 1/4 = 3/20 of the number. 3/20 = 36 → number = 36 × 20/3 = **240**. Reach for this when the percents are 12.5, 37.5, 16.67 and their friends — fractions turn ugly decimals into one multiplication.
+A. 12%
+B. 8%
+C. 5%
+D. 10%
 
-### The seed again — One-line algebra (the safe fallback)
+<details><summary>Solution</summary>
 
-0.40x − 0.25x = 36 → 0.15x = 36 → x = 36 ÷ 0.15 = **240**. Slower by one step, but it never lies: when a later question mixes percents and amounts in a way the gap trick does not cover, writing the base as x and the equation plainly is the route that always works.
+Rise = 220 − 200 = 20, measured on the **old** price: 20 ÷ 200 × 100 = **10%** ✓ (D).
 
-### The seed again — Plug the choices back
+</details>
 
-Each option must satisfy "15% of it = 36". Test cheaply: 15% of 220 = 33, of 240 = 36 ✓, of 260 = 39, of 280 = 42. Only **240** survives. Use this when the arithmetic feels slippery: plugging one option takes five seconds and cannot drift.
+**What the solution means:** percent change is always (new − old) ÷ **old** × 100. The base is where the change *started*. The twin question in the papers (Set 8 Q4: ₹200 falls to ₹180) runs identically — fall 20 on old base 200 = 10% decrease. Most options in change questions are the other base in disguise: always name the old value before dividing.
 
-### New method, new question — Successive change, on Set 2 Q2 (appendix B1)
+### 4.3 Percent of an amount, and fraction equivalents: PYQ Set 22 Q15
 
-The seed had no sequence, so successive change was never used above. It earns its place on a question with one:
+**Article M is sold at a reduction of ₹3,000 from its original price, and Article N at a reduction of ₹2,500. If the original prices of both articles were ₹10,000, reduction in price of M is R1% and of N is R2%. Find the difference between R1 and R2.**
 
-**The salary of an employee is increased by 5% in the first year and again by 5% in the second year. What is the overall percentage increase?**
+A. 10
+B. 5
+C. 15
+D. 20
 
-On base 100: 100 → 105 (first 5%) → 105 + 5% of 105 = 110.25. Overall rise = **10.25%** — not 10%, because the second 5% acts on 105, not 100. Generalised, change a followed by change b nets:
+<details><summary>Solution</summary>
 
-**a + b + ab/100** (signs carried: decrease is negative)
+R1 = 3,000 ÷ 10,000 × 100 = **30%**. R2 = 2,500 ÷ 10,000 × 100 = **25%**. Difference = 30 − 25 = **5** ✓ (B).
 
-- +20 then −10: 20 − 10 − 2 = **+8%** (see the jumps diagram in 4A)
-- −10 then −10: −10 − 10 + 1 = **−19%** (appendix B2: 19% depreciation, not 20%)
-- Three changes: stop using the pair formula — multiply the three factors on base 100 (appendix B9: ×1.25 ×0.8 ×1.15 = 1.15)
+</details>
 
-### New method, new question — Working backwards: reverse, restore, keep-expenditure, on Set 5 Q14 (appendix B5)
+**What the solution means:** a percent of an amount is just the amount's share of its base — and the fastest way to find shares is the fraction equivalents, memorised *now*, after seeing them work:
 
-**The population of a town increases by 10% in 2015 and decreases by 15% in 2016. At the end of 2016 it is 1,87,000. Find the population at the beginning of 2015.**
+| Fraction | 1/2 | 1/3 | 1/4 | 1/5 | 1/6 | 1/7 | 1/8 | 1/9 | 1/10 | 3/8 | 2/5 | 3/5 | 3/4 | 4/5 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Percent | 50 | 33.33 | 25 | 20 | 16.67 | 14.28 | 12.5 | 11.11 | 10 | 37.5 | 40 | 60 | 75 | 80 |
 
-Forwards would be easy; backwards means dividing by the multipliers, never subtracting percents: 1,87,000 ÷ (1.10 × 0.85) = 1,87,000 ÷ 0.935 = **2,00,000**. The same reciprocal idea in its two exam costumes:
+Two habits ride along: 15% = 3/20 and 35% = 7/20 complete the table the seed used; and **x% of y = y% of x** (35% of 80 = 80% of 35 = 28) — always take the rounder side.
 
-- **Restore:** the price rises 25%, by what percent must it fall to return? Fall = 25/125 × 100 = **20%** (appendix B7). Up 20% → fall 16.67%. The restore percent is always *smaller* than the rise, because it acts on a bigger base.
-- **Keep expenditure fixed:** price up 3% → consumption cut 3/103 × 100 ≈ **2.9%** (appendix B12). Price down 20% → consumption may rise 20/80 × 100 = 25%. Same fractions as restore, word for word — one reciprocal pair covers both shapes.
+### 4.4 Successive change: PYQ Set 2 Q2 (appendix B1)
 
-### New method, new question — Percentages of a remainder, on Set 2 Q9 (appendix B3)
+**The salary of an employee is increased by 5% in the first year and again by 5% in the second year. What is the overall percentage increase in the salary after two years?**
 
-**Ravi spends 70% of his income. His income increases by 25% and his expenditure by 10%. By what percentage do his savings increase?**
+A. 10%
+B. 11%
+C. 11.5%
+D. 10.25%
 
-Neither gap subtraction nor successive change fits — the percents act on different bases, and savings are whatever is *left*. On base 100: spend 70, save 30. New income 125, new spend 77, new savings 48. Rise = 18, but on the savings base of 30 that is **60%**. The method: rebuild the remainder on base 100 first, then take the percent of the remainder. (Election margins in Variant 16 and the tax item in appendix B13 are this same shape.)
+<details><summary>Solution</summary>
 
-### Why the cross term exists — derivation on the +20/−10 example
+On base 100: 100 → 105 (first 5%) → 105 + 5% of 105 = 110.25. Overall rise = **10.25%** ✓ (D). The second 5% acted on 105, not 100 — that is where the extra 0.25 comes from.
 
-Start on base 100. Rise by a%: now 100 + a. Then change by b%: the second change adds b% of (100 + a), i.e. b + ab/100. Final = 100 + a + b + ab/100 — read against the original 100, **net = a + b + ab/100**. The cross term ab/100 is literally "the percent of the first change, taken again in the second." It also explains why +20/−20 does not cancel: the fall acts on 120, so it removes 24, leaving 96 — a net −4%.
+</details>
 
-## 4A. More ways to solve (at a glance) + rough-work layouts
+**What the solution means:** changes acting in sequence each act on the *new* base, so they never simply add. Net change of a then b is **a + b + ab/100**, signs carried (decrease negative): +20 then −10 gives 20 − 10 − 2 = **+8%**; −10 twice gives **−19%** (appendix B2). The cross term ab/100 is "the percent of the first change, taken again in the second" — derive it once on base 100 (100 → 120 → 108 in the diagram below) and it stays memorised. Three changes: multiply the three factors instead (appendix B9: ×1.25 ×0.8 ×1.15 = 1.15). The same engine in discount costume: Set 13 Q20 (₹3,000 with successive discounts 15% and 25%) runs ×0.85 ×0.75 = ×0.6375 → ₹1,912.50; a single 10% discount thrice is ×0.9³ = 0.729, a 27.1% single discount (Set 1 Q25).
 
-| Way | One-line version |
-|---|---|
-| **Gap subtraction** — the seed’s exam-room way | Same base → subtract percents: 15% = 36, ÷15, ×100 = 240. |
-| **Plug the choices back** | 15% of each option; only 240 gives 36. Five seconds, no drift. |
-| **Base-100 scale** | Base 100 → gap 15 → real gap 36 is 2.4× → 240. Best when amounts are given. |
+![Rough work: successive jumps on base 100](assets/rough-work/successive-jumps.png)
 
-**Rough-work layout 1 — the seed gap (copy this shape):**
+### 4.5 Working backwards — find the original: PYQ Set 5 Q14 (appendix B5)
 
-![Rough work: exceeds-by gap scale](assets/rough-work/exceeds-by-gap-scale.png)
+**The population of a town increases by 10% in the year 2015 and decreases by 15% in the year 2016. If the population at the end of 2016 is 1,87,000, find the population at the beginning of 2015.**
 
-```text
-40-25=15 (%)
-15% = 36
-1% = 2.4
-100% = 240 ✓ A
-```
+A. 2,15,000
+B. 1,95,000
+C. 2,10,000
+D. 2,00,000
 
-**Rough-work layout 2 — the successive-change example (+20% then −10%, Variant 8) on base 100:**
+<details><summary>Solution</summary>
 
-![Rough work: successive jumps](assets/rough-work/successive-jumps.png)
+Forwards from an assumed 100: 100 → 110 → 110 − 15% of 110 = 93.5. The end value 1,87,000 is 1,87,000 ÷ 93.5 = 2,000 times the assumed end — so the start was 100 × 2,000 = **2,00,000** ✓ (D). One line: 1,87,000 ÷ (1.10 × 0.85) = 1,87,000 ÷ 0.935 = 2,00,000.
 
-```text
-100 --(+20%)--> 120 --(-10% of 120)--> 108
-net +8%  (formula: 20-10-2=8)
-```
+</details>
 
-In the exam hall, copy the layout first — the formula follows from the layout. Write base, then each jump with its new base named ("10% of 120"), never a bare percent floating without its base.
+**What the solution means:** reversing a change means **dividing by its multiplier** (×1.10, ×0.85), never subtracting the percent. The assumed-100 version above is the classroom scaling route: run the chain forwards on 100, then scale by (real end ÷ assumed end) — with a 25% rise the multipliers are the fraction steps 4→5, 4→5, which is how "population 2 years ago" questions are done in seconds. This shape (enrolment, price, salary given the final figure) is everywhere in the papers (appendix B4, B11).
 
----
+### 4.6 Restore, and keep expenditure fixed: PYQs Set 9 Q18 (B7) and Set 14 Q20 (B12)
+
+**PYQ 1: The price of an article is increased by 25%. By what percentage should the increased price be reduced so that it becomes equal to the original price?** A. 22% · B. 30% · C. 20% · D. 25%
+
+**PYQ 2: The price of sugar is increased by 3%. How much percent must consumption be reduced so as not to increase the expenditure on sugar? (Correct to one decimal place.)** A. 2.9% · B. 1.9% · C. 2.6% · D. 1.7%
+
+<details><summary>Solution</summary>
+
+PYQ 1: on base 100, the rise gives 125. Falling back 25 needs 25 ÷ **125** = **20%** ✓ (C) — the fall acts on the new, bigger base. PYQ 2: price ×1.03, so consumption must divide by 1.03: cut = 3 ÷ **103** × 100 = 2.91… ≈ **2.9%** ✓ (A).
+
+</details>
+
+**What the solution means:** undoing a rise of p% needs a fall of **p/(100+p) × 100** — always *smaller* than p. Keeping expenditure fixed after a price rise is the identical fraction (consumption is the reciprocal side of price). After a price *fall* of p%, the allowed consumption rise is the larger fraction p/(100−p) (down 20% → up 25%). Speed–time is this same shape: distance fixed, speed down 25% → time up 25/75 = 33.33% (appendix B15).
+
+### 4.7 Percentages of a remainder: PYQ Set 2 Q9 (appendix B3)
+
+**Ravi spends 70% of his income. If his income increases by 25% and his expenditure increases by 10%, by what percentage do his savings increase?**
+
+A. Savings increase by 60%
+B. Savings increase by 40%
+C. Savings increase by 30%
+D. Savings increase by 50%
+
+<details><summary>Solution</summary>
+
+On base 100: spend 70, save **30**. New income 125, new spend 70 × 1.10 = 77, new savings = 125 − 77 = **48**. Rise = 18 on the savings base of 30: 18 ÷ 30 × 100 = **60%** ✓ (A).
+
+</details>
+
+**What the solution means:** when percents act on income and spending separately, *savings are the remainder* — rebuild the remainder on base 100 first, then take the percent of the remainder, never of the whole. The five-second read from the shape-spotting section applies here in full: "of his income" keeps one base, "of the remaining" (the opening PYQ pattern of the Top-100 class: spend 20% of income, then 70% of *what remains*) shifts it. Read which one the stem said before touching numbers. Variant 15 and appendix B13 are this shape again.
+
+### 4.8 Election margins: exam-style MCQ
+
+*This shape is named in the syllabus (election-based percentage) but does not occur in the 32 UG sets; this exam-style MCQ is at the same Undergraduate difficulty.*
+
+**A candidate gets 70% of the valid votes and wins by 1,600 votes. How many valid votes were cast?**
+
+A. 3,600
+B. 4,000
+C. 4,800
+D. 3,200
+
+<details><summary>Solution</summary>
+
+Loser gets 30%. Margin = 70 − 30 = **40% of valid votes** = 1,600 → valid votes = 1,600 ÷ 40 × 100 = **4,000** ✓ (B).
+
+</details>
+
+**What the solution means:** an election margin is an exceeds-by gap (4.1) wearing a ballot uniform — winner-minus-loser percent of the *valid* total equals the vote gap. Scale the margin percent to 100% exactly as in the seed. (Variant 16 practises it unaided.)
+
+### 4.9 Marks: short of a percent of the maximum: PYQ Set 9 Q21 (appendix B8)
+
+**Girish scored 448 marks in an examination and was 64 marks short of 16% of maximum marks. His friend scored 672 marks. What is the percentage of marks scored by his friend?**
+
+A. 22%
+B. 19%
+C. 24%
+D. 21%
+
+<details><summary>Solution</summary>
+
+16% of maximum = 448 + 64 = 512 → maximum = 512 ÷ 16 × 100 = 3,200. Friend: 672 ÷ 3,200 × 100 = **21%** ✓ (D).
+
+</details>
+
+**What the solution means:** the maximum is hidden twice — first recover it from the "short of" sentence (the percent amount is score + shortfall), then take both percents on that recovered base. Any "scored x, needed y more to reach z%" stem is this two-step shape.
+
+### 4.10 Percentage points versus percent: exam-style MCQ
+
+*Not present in the 32 UG sets; exam-style MCQ at Undergraduate difficulty.*
+
+**The pass percentage of a school rises from 40% to 46%. What is the relative percentage increase?**
+
+A. 6%
+B. 15%
+C. 11.5%
+D. 46%
+
+<details><summary>Solution</summary>
+
+Rise = 46 − 40 = 6 *points*. Relative increase = 6 ÷ **40** × 100 = **15%** ✓ (B).
+
+</details>
+
+**What the solution means:** when the thing changing is itself a percent, subtraction gives *points*; dividing those points by the old percent gives the *relative* percent change. Option A (6) is the points answer planted as a trap — the question asked for relative increase. (Variant 19 practises it unaided.)
+
+### 4.11 Error percent — always on the true value: exam-style MCQ
+
+*Not present in the 32 UG sets; exam-style MCQ at Undergraduate difficulty.*
+
+**A quantity is measured as 275 when its true value is 250. What is the percentage error?**
+
+A. 9.09%
+B. 10%
+C. 11.1%
+D. 12.5%
+
+<details><summary>Solution</summary>
+
+Error = 275 − 250 = 25. Error percent is taken on the **true** value: 25 ÷ 250 × 100 = **10%** ✓ (B).
+
+</details>
+
+**What the solution means:** error percent is percent change (4.2) with the true value as the old base — the measured value is never the base. Option A is the same 25 taken on the wrong (measured) base. (Variant 20 practises it unaided.)
+
+### 4.12 Price × quantity — revenue effect: PYQ Set 32 Q12 (appendix B17)
+
+**When the cost of an article was decreased by 7%, the number of articles sold was increased by 20%. What was the effect (in percentage) on the revenue?**
+
+A. Increase of 10.4%
+B. Decrease of 10.6%
+C. Increase of 11.6%
+D. Decrease of 9.6%
+
+<details><summary>Solution</summary>
+
+Revenue factor = 0.93 × 1.20 = 1.116 → **increase of 11.6%** ✓ (C). (On base 100: price 93, quantity 120, receipts 111.6.)
+
+</details>
+
+**What the solution means:** revenue is price × quantity, so two simultaneous changes *multiply* — successive change (4.4) without the waiting. Net = (1 ± p/100)(1 ± q/100) − 1, signs deciding direction. The receipts twin (price −24%, sales +33% → ×0.76 ×1.33 = 1.0108, +1.08%) is appendix B14.
+
+### 4.13 Tax rate on net income: PYQ Set 16 Q11 (appendix B13)
+
+**If the income tax is increased by 18%, the net income is reduced by 2%. Find the original rate of income tax.**
+
+A. 8%
+B. 5%
+C. 10%
+D. 12%
+
+<details><summary>Solution</summary>
+
+Take gross income as 100, tax rate r% → tax = r, net = 100 − r. After the rise, tax = 1.18r, so net falls by 0.18r. That fall is 2% of net income: 0.18r = 0.02(100 − r) → 0.20r = 2 → **r = 10** ✓ (C).
+
+</details>
+
+**What the solution means:** a percent *of the tax* moves net income by an amount measured against the *net* base — the remainder shape (4.7) with the tax as the moving part. Write the base-100 equation plainly (one-line algebra) whenever two percents act on two different bases of the same 100.
 
 ## 5. Family ladder — unaided variants (answers folded)
 
@@ -402,12 +526,14 @@ Sixty seconds, eight questions, no writing beyond one line each. Answers folded 
 | Restore by same percent | Rise 25% "undone" by fall 25% | Fall = p/(100+p): 25% rise needs only 20% fall |
 | Consumption cut = price rise | Price +25% → cut consumption 25% | Cut = p/(100+p) = 20%; the rise-allowed after a fall is the *larger* fraction p/(100−p) |
 | Reversing by subtracting | Final 1045 after +10/−5 "fixed" by adding 5% | Reverse = divide by multipliers: 1045 ÷ 1.045 = 1000 |
-| Wrong base for change % | Rise 250→300 read as 50/300 = 16.67% | Change % always on the *old* value (see Working backwards) |
+| Wrong base for change % | Rise 250→300 read as 50/300 = 16.67% | Change % always on the *old* value (concepts 4.2 and 4.6) |
 | Points read as percent | 30% → 36% called "6% increase" | 6 points; relative increase = 6/30 = 20% |
 | Savings on whole income | Savings rise computed on 100 instead of 30 | Remainder questions: percentages of the *remainder* (Variant 15) |
 | Rounding early | 2.9126% rounded to 3% mid-solution | Keep full precision to the last step; round only the final answer (appendix B12) |
 
 ## 8. Formula / error card entry
+
+*This card is compression after the concepts — write it from memory only once the exam questions above are cold unaided.*
 
 > **Same base → subtract percents first. (x − y)% = amount → divide by the gap, multiply by 100.**
 > **Successive: net = a + b + ab/100 (signs carried). Reverse: divide by multipliers. Restore/keep-expenditure: p/(100+p) after a rise, p/(100−p) after a fall.**
@@ -667,7 +793,7 @@ D. 124
 
 1. Converted CEN 07/2025 Undergraduate papers, 32 sets (`papers/2025-EN/`): classified clean M2 Percentage pool = 73 questions of 960 Mathematics (mean 2.41 per paper, range 1–4; see `PAPERS-ANALYSIS.md`). The 18 appendix questions are drawn from this pool, excluding the seed and lookalikes classified to Profit–Loss or Mensuration.
 2. Syllabus topic M2 scope (percentage change; successive change; election-based percentage; population and price–consumption problems; fraction conversion): `SYLLABUS.md`, Mathematics section.
-3. Method cross-checks (multiplier language and the successive-change cross term; restore and keep-expenditure reciprocals): PW Railway percentage questions page and PrepGrind RRB NTPC percentage–ratio guide (accessed 31 December 2026). Frequency evidence above is from the Undergraduate papers only; these pages were used for method phrasing, not for topic counts.
+3. Method and sequencing cross-checks: PW Railway percentage questions page and PrepGrind RRB NTPC percentage–ratio guide (accessed 31 December 2026); Careerwill Railway Exams, "Percentage Top 100 Questions" by Rahul Deshwal Sir (YouTube, transcript chunks 0–1 analysed 31 December 2026) — its class opens directly with PYQs (spends-of-total versus spends-of-remaining base reading; population-ago reverse solved by the 4→5 fraction multiplier and assumed-total scaling), which is the sequencing this sheet now follows: exam question first, solution second, rule last. Frequency evidence above is from the Undergraduate papers only; the video mixes railway exams, so only its teaching sequence and base-reading patterns were taken, never its difficulty or questions.
 
 ## 12. Build notes
 
@@ -675,5 +801,6 @@ D. 124
 - Variant ladder V1–V24 written for this round: V1–V6 exceeds-by gaps (V2 is the gate), V7–V9 successive, V10–V12 restore/keep-expenditure, V13–V14 reverse chains, V15–V16 remainders, V17 fraction conversion, V18–V20 base traps, V21 triple change, V22 gap, V23 price×quantity, V24 reverse money. All 24 answers computed independently before writing.
 - Appendix B1–B18 generated from `papers/2025-EN/_questions.jsonl` records (Sets 2, 3, 4, 5, 6, 7, 9, 10, 11, 13, 14, 16, 18, 23, 28, 32), flags empty, stems and options reproduced as converted; check sums: B3 (savings 60%), B8 (maximum 3200 → 21%), B11 (factor 1.04 → ₹1,000), B12 (3/103 ≈ 2.9%), B13 (0.18r = 0.02(100 − r) → r = 10) worked by hand and matched to the printed keys.
 - Rough-work images are typed diagrams generated for this sheet (gap scale; successive jumps on base 100) — visual anchors for the gap method and the successive-change example, placed at their points of use.
+- Exam-first restructure (31 December 2026, user correction): the abstract memorise-first toolkit and the forced lettered methods were removed. Every concept now enters through an exam-setting question (UG PYQ, or a labelled exam-style MCQ where the 32-set pool has no instance of the shape — election margins, points-versus-percent, error percent: pool counts 0, 0, 0 searched this date), solved in a folded answer, with the rule stated only afterwards as "What the solution means". Formula card retained as end-compression. Companion prompt update still deferred until the user asks.
 - Companion prompt: `ROUND-04-MATHS-NOTEBOOKLM-AUDIO-PROMPT.md` — box 4,842 characters (coverage-first design: hard speaking rules kept, content coverage mandated, devices left to NotebookLM).
 - Rotation position: Round 4 follows Round 3 (GK G2 Polity) in the Maths → Reasoning → GK sequence; Round 1 was M1, so this round seeds M2, the next High-priority Maths topic in the schedule.
