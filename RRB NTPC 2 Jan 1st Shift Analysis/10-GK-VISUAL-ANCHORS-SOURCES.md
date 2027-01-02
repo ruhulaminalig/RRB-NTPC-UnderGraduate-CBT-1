@@ -2,20 +2,23 @@
 
 Companion to `07-GK-MCQs-SOLUTIONS.md`. GK facts are mostly *recall*, not
 computation, so — unlike `05`/`06` — no solving methods are needed here.
-Instead, 65 of the 145 questions now carry a **visual memory anchor**
-inside the dropdown: a locator map (India/world) or a photograph of the
-person, plus a one-line **Memory anchor** caption — the visual hook to
-picture when the fact is asked. This file records where every image
+Instead, 86 of the 145 questions now carry a **visual anchor**
+inside the dropdown: a locator map (India/world), a photograph, or a
+diagram, plus a one-line caption — the visual hook to picture when the
+fact is asked. (Batch 2 dropped the repetitive "Memory anchor:" label
+from every caption; the caption text alone now stands.) This file records where every image
 came from. Nothing in `07`'s questions, options, answers or one-line
 solutions was changed by adding anchors (audit: insertions only).
 
 Assets live in `assets/gk-anchors/`:
-`maps/` (40 SVGs) · `persons/` (22 photographs) · `data/` (trimmed
-boundary GeoJSON) · `generate_gk_maps.py` · `insert_anchors.py`.
+`maps/` (41 SVGs) · `persons/` (30 photographs) · `photos/`
+(18 photographs/diagrams, batch 2) · `data/` (trimmed boundary GeoJSON)
+· `generate_gk_maps.py` · `insert_anchors.py` (batch 1) ·
+`insert_more_anchors.py` (batch 2).
 
 ## Maps — how they were made
 
-All 40 maps are drawn programmatically as SVG (no raster scan or
+All 41 maps are drawn programmatically as SVG (no raster scan or
 AI-generated map used anywhere). Pipeline:
 
 1. **Boundary data**
@@ -50,6 +53,15 @@ AI-generated map used anywhere). Pipeline:
    Every other polygon/pin on every map is real boundary data or a
    real city coordinate.
 
+**Whole-world preview (batch 2, learner request):** every world map now
+uses the full-world frame (−180°…180°, −58°…74°) with the country
+highlighted and the place pinned **in context** — no zoomed country
+crops, so the learner sees where the country actually sits. (Batch 1's
+per-country zoom boxes were removed; Singapore has no separate polygon
+in the simplified Natural Earth data, so its map is carried by the pin
+at the tip of the Malay Peninsula, and the two Congos were matched to
+the data's exact feature names.)
+
 ## Photographs — provenance (each one viewed before use)
 
 Gathered by web image search on 2 January 2027; every file below was
@@ -82,6 +94,14 @@ credited to their publisher here.
 | `g101-shaukat-ali.jpg` | Shaukat Ali (G101) | Wikimedia Commons (`Mshaukat.jpg`) |
 | `g109-nehru.jpg` | Jawaharlal Nehru (G109) | News18 photogallery — 1906 portrait |
 | `g121-naoroji.jpg` | Dadabhai Naoroji (G121) | Wikimedia Commons, `Dadabhai Naoroji, 1892.jpg` |
+| `g33-tilak.jpg` | Bal Gangadhar Tilak (G33) | Vintage lithograph portrait (red turban) via web image search, 2 Jan 2027 |
+| `g36-lord-north.jpg` | Lord North (G36) | Portrait painting (gold-embroidered robes) via web image search |
+| `g37-canning.jpg` | Lord Canning (G37) | Portrait engraving via web image search |
+| `g48-adam-smith.jpg` | Adam Smith (G48) | The Muir portrait via web image search |
+| `g85-gandhi.jpg` | Mahatma Gandhi (G85) | Wikipedia/Wikimedia — B&W studio portrait |
+| `g92-atmaram.jpg` | Dr Atmaram Pandurang (G92) | Archival oval portrait (clean crop) via web image search |
+| `g122-bankim.jpg` | Bankim Chandra Chatterjee (G122) | B&W photograph (striped turban) via web image search |
+| `r17-marshall.jpg` | Chief Justice John Marshall (R17) | Portrait painting via Wikimedia/web image search |
 
 Rejected during selection (honest list): a Getty Nehru portrait
 carrying a visible watermark band (replaced by the clean 1906
@@ -90,6 +110,41 @@ by the first-look portrait still); an Ali-brothers street photo, a
 fan-art wallpaper, and a stock-agency Birsa statue shot; an entire
 first search for Motilal Nehru that returned only Jawaharlal images
 (a retried search found the Commons Motilal portrait).
+
+## Photographs & diagrams — batch 2 (`photos/`)
+
+Same selection rule: every file opened and viewed before use; no
+AI-generated "person" images. `g30-harsha.jpg` is explicitly an
+**artist's depiction** — no authentic likeness of Harshavardhana
+survives, and none is claimed.
+
+| File in `photos/` | Subject (question) | Source |
+|---|---|---|
+| `g13-poshan.jpg` | Schoolchildren at the mid-day meal (G13) | Web image search, 2 Jan 2027 (clean, unwatermarked frame) |
+| `g14-chandrayaan.jpg` | Vikram lander on the Moon (G14) | ISRO — photographed by the Pragyan rover |
+| `g19-samarth.jpg` | ICGS Samarth at sea (G19) | Indian Coast Guard / Wikimedia |
+| `g26-constitution.jpg` | *The Constitution of India* book (G26) | Buddham Publishers, Jaipur (credit printed on the cover itself) |
+| `g27-parliament.jpg` | New Parliament House, aerial (G27) | Web image search (new triangular block; old circular chamber behind) |
+| `g30-harsha.jpg` | Harshavardhana (G30) | Artist's depiction (no contemporary likeness exists) |
+| `g42-gopuram.jpg` | Meenakshi Temple gopuram (G42) | Web image search (clean frame; a watermarked Shutterstock variant was rejected) |
+| `g53-sodium.png` | Na/Li/K jars in kerosene (G53) | teachoo.com labelled diagram |
+| `g58-aryabhatta.webp` | Aryabhata satellite assembly (G58) | Historic 1970s assembly photograph via web image search |
+| `g62-ashoka-chakra.png` | Ashoka Chakra medal, both faces (G62) | Web image search (clean medal PNG) |
+| `g74-unix.jpg` | Thompson & Ritchie at a PDP-11 (G74) | Bell Labs, 1972 (Computer History Museum photo) |
+| `g77-nfa.jpg` | National Film Awards ceremony (G77) | Press Information Bureau (PIB) ceremony photograph |
+| `g95-stomata.jpg` | Leaf stomata micrographs (G95) | University microscopy figure (3 panels) |
+| `g105-rbi.jpg` | RBI tower, Mumbai (G105) | Wikimedia Commons |
+| `g112-concave-lens.jpg` | Concave-lens ray diagram (G112) | OpenStax / LibreTexts textbook figure |
+| `g114-dunagiri.jpg` | INS Dunagiri (F36) at sea (G114) | *Naval News* photograph |
+| `g115-sidhu-kanhu.jpg` | Sidhu–Kanhu statues (G115) | Statues newly unveiled — news photograph via web image search |
+| `g117-tolkappiyam.jpg` | Tolkappiyam palm-leaf manuscript (G117) | Wikimedia Commons |
+
+Batch-2 rejections: a colour Bankim poster carrying text and a
+publisher logo (replaced by the clean B&W photograph above); cartoon
+and AI-style poster illustrations for Harshavardhana (replaced by the
+labelled artist's depiction); a Shutterstock-watermarked Meenakshi
+frame; and modern miniature "portraits" of Todarmal, for which no
+authentic likeness exists — that question stays unanchored by image.
 
 ## Mapping — question → anchor
 
@@ -102,55 +157,79 @@ first search for Motilal Nehru that returned only Jawaharlal images
 | G7 | India map, Delhi pin | `maps/g7-ai-summit-delhi.svg` |
 | G10 | Photo | `persons/g10-anuj-shrivastava.jpg` |
 | G11 | World map (Singapore) + photo | `maps/g11-singapore.svg`, `persons/g11-gukesh.jpg` |
+| G13 | Photo: mid-day meal (PM Poshan) | `photos/g13-poshan.jpg` |
+| G14 | Photo: Chandrayaan-3 lander on the Moon | `photos/g14-chandrayaan.jpg` |
+| G15 | India map, Andhra Pradesh + Rambilli pin | `maps/g15-varsha.svg` |
+| G19 | Photo: ICGS Samarth at sea | `photos/g19-samarth.jpg` |
 | G16, G17 | Photos | `persons/g16-rajkumar-goyal.jpg`, `persons/g17-sanjay-malhotra.jpg` |
 | G18 | India map, Kerala + Kochi pin | `maps/g18-vikrant-kochi.svg` |
 | G24 | India map, Puducherry pin | `maps/g24-puducherry.svg` |
 | G25 | India map, six council states | `maps/g25-council-states.svg` |
+| G26 | Photo: Constitution book (Ambedkar cover) | `photos/g26-constitution.jpg` |
+| G27 | Photo: New Parliament House (aerial) | `photos/g27-parliament.jpg` |
 | G29 | India map, Bihar | `maps/g29-bihar-panchayat.svg` |
+| G30 | Artist's depiction: Harshavardhana | `photos/g30-harsha.jpg` |
+| G33 | Photo: Bal Gangadhar Tilak | `persons/g33-tilak.jpg` |
 | G32 | India map (Pune pin) + photo | `maps/g32-sis-pune.svg`, `persons/g32-gokhale.jpg` |
 | G34 | Photos ×2 | `persons/g34-chittaranjan-das.jpg`, `persons/g34-motilal-nehru.jpg` |
+| G36 | Photo: Lord North | `persons/g36-lord-north.jpg` |
+| G37 | Photo: Lord Canning | `persons/g37-canning.jpg` |
 | G38 | India map, schematic soil belt | `maps/g38-black-soil.svg` |
 | G39 | World map, Sri Lanka | `maps/g39-sri-lanka.svg` |
 | G41 | India map, Western Ghats (schematic) + NE | `maps/g41-evergreen.svg` |
+| G42 | Photo: Meenakshi Temple gopuram | `photos/g42-gopuram.jpg` |
 | G43 | World map, Brazil + Congo | `maps/g43-equator-af.svg` |
 | G44 | India map, Chhattisgarh + Kanger pin | `maps/g44-kanger.svg` |
 | G45 | India map, Andaman & Nicobar | `maps/g45-jarawa.svg` |
 | G46 | India map, Bihar + Hajipur pin | `maps/g46-gandak.svg` |
+| G48 | Photo: Adam Smith | `persons/g48-adam-smith.jpg` |
+| G53 | Diagram: metals in kerosene jars | `photos/g53-sodium.png` |
 | G56 | India map, Jammu & Kashmir | `maps/g56-bhand-jk.svg` |
 | G57 | India map, Tamil Nadu | `maps/g57-tamil-classical.svg` |
+| G58 | Photo: Aryabhata satellite (1970s assembly) | `photos/g58-aryabhatta.webp` |
 | G59 | Photo | `persons/g59-sachin.jpg` |
 | G60 | India map (Bihar) + photo | `maps/g60-dinkar-bihar.svg`, `persons/g60-dinkar.jpg` |
 | G61 | India map (Jharkhand) + photo | `maps/g61-birsa.svg`, `persons/g61-birsa-munda.jpg` |
+| G62 | Photo: Ashoka Chakra medal | `photos/g62-ashoka-chakra.png` |
 | G64 | India map, Uttar Pradesh | `maps/g64-up-agrivoltaic.svg` |
 | G65 | Photo | `persons/g65-tagore.jpg` |
 | G66 | India map, Tamil Nadu + Chidambaram pin | `maps/g66-chidambaram.svg` |
+| G74 | Photo: Thompson & Ritchie with PDP-11 (Unix) | `photos/g74-unix.jpg` |
 | G75 | India map, Bihar | `maps/g75-bihar-density.svg` |
+| G77 | Photo: National Film Awards ceremony | `photos/g77-nfa.jpg` |
 | G78 | Photos ×2 | `persons/g78-mammootty.jpg`, `persons/g78-kartik-aaryan.jpg` |
 | G79, G80, G86 | Photos | `persons/g79-anant-nag.jpg`, `persons/g80-curzon.jpg`, `persons/g86-swaminathan.webp` |
 | G83 | India map, Odisha + Chilika pin | `maps/g83-chilika.svg` |
-| G85 | India map, UP + Gorakhpur pin | `maps/g85-chauri-chaura.svg` |
+| G85 | India map (UP + Gorakhpur pin) + photo | `maps/g85-chauri-chaura.svg`, `persons/g85-gandhi.jpg` |
 | G90 | World map, USA + San Francisco pin | `maps/g90-san-francisco.svg` |
-| G92 | India map, Maharashtra + Mumbai pin | `maps/g92-prarthana-mumbai.svg` |
+| G92 | India map (Maharashtra + Mumbai pin) + photo | `maps/g92-prarthana-mumbai.svg`, `persons/g92-atmaram.jpg` |
 | G94 | India map, HP + Sikkim, 4 pass pins | `maps/g94-passes.svg` |
+| G95 | Micrographs: leaf stomata | `photos/g95-stomata.jpg` |
 | G96 | India map, Buddha-life pins (★ Sarnath) | `maps/g96-buddha-places.svg` |
 | G97, G99, G101 | Photos | `persons/g97-shubhanshu-shukla.jpg`, `persons/g99-malviya.jpg`, `persons/g101-shaukat-ali.jpg` |
 | G103 | India map, Haryana + Panipat pin | `maps/g103-panipat.svg` |
+| G105 | Photo: RBI tower, Mumbai | `photos/g105-rbi.jpg` |
 | G109 | India map (Lahore pin) + photo | `maps/g109-lahore.svg`, `persons/g109-nehru.jpg` |
 | G111 | India map, Godavari course (schematic) | `maps/g111-godavari.svg` |
-| G115 | India map, Jharkhand + Bhognadih pin | `maps/g115-santhal.svg` |
+| G112 | Diagram: concave-lens rays | `photos/g112-concave-lens.jpg` |
+| G114 | Photo: INS Dunagiri at sea | `photos/g114-dunagiri.jpg` |
+| G115 | India map (Jharkhand + Bhognadih pin) + photo | `maps/g115-santhal.svg`, `photos/g115-sidhu-kanhu.jpg` |
+| G117 | Photo: Tolkappiyam palm-leaf manuscript | `photos/g117-tolkappiyam.jpg` |
 | G121 | World map (London) + photo | `maps/g121-london.svg`, `persons/g121-naoroji.jpg` |
+| G122 | Photo: Bankim Chandra Chatterjee | `persons/g122-bankim.jpg` |
 | G125 | India map, Maharashtra | `maps/g125-khelo-maharashtra.svg` |
 | R1 | India map, Bihar + Gaya pin | `maps/r1-gaya.svg` |
 | R3 | India map, Karnataka + Maski pin | `maps/r3-maski.svg` |
 | R5 | India map, Goa | `maps/r5-goa.svg` |
+| R17 | Photo: Chief Justice John Marshall | `persons/r17-marshall.jpg` |
 | R18 | India map extended south, Malé pin | `maps/r18-male.svg` |
 
 Caption-only anchors (no image — verbal hooks for confusable facts):
-G14 (23 Aug = Chandrayaan-3 landing), G21 (61st = 21→18 in one stride),
-G26 (360, the never-used emergency), G47 (Brundtland one-liner),
-G62 (peacetime Ashoka–Kirti–Shaurya), G68/G69/G70 (Ctrl+S / Ctrl+A /
-F12 key mnemonics), G81 (Tocopherol ≈ touch/skin → E),
-G105 (MPC 3+3), R9 (0.01 °C triple point).
+G21 (61st = 21→18 in one stride), G40 (monsoon = the winds reversing
+with the seasons), G47 (Brundtland one-liner), G68/G69/G70 (Ctrl+S /
+Ctrl+A / F12 key mnemonics), G81 (Tocopherol ≈ touch/skin → E),
+R9 (0.01 °C triple point). G14, G26, G62 and G105 were caption-only in
+batch 1; batch 2 added photographs to them (rows above).
 
-**Totals:** 65 anchored questions · 62 images (40 maps + 22 photos) ·
-11 caption-only hooks.
+**Totals:** 86 anchored questions · 89 images (41 maps + 30 person
+photographs + 18 photographs/diagrams) · 8 caption-only hooks.
