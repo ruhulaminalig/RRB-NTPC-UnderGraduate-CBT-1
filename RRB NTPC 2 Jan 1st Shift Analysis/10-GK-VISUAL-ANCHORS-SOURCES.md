@@ -6,10 +6,12 @@ Instead, 86 of the 145 questions now carry a **visual anchor**
 inside the dropdown: a locator map (India/world), a photograph, or a
 diagram, plus a one-line caption — the visual hook to picture when the
 fact is asked. (Batch 2 dropped the repetitive "Memory anchor:" label
-from every caption; the caption text alone now stands.) (Batch 3, GK only: every caption also carries a full Hindi
-(देवनागरी) line beneath it, with key Hindi terms glossed in brackets
-in the English caption — so the memorised anchor matches the exact
-word forms of the Hindi-medium question paper.) This file records where every image
+from every caption; the caption text alone now stands.) (Batch 3, GK only: key Hindi terms inside the English captions carry
+a bracketed Devanagari gloss on first mention — e.g. Chena (चेना) —
+purely as a pronunciation aid matching the word forms of the
+Hindi-medium question paper. Full Hindi caption sentences were tried
+and removed at the learner's direction: the goal is pronunciation of
+the terms, not reading Hindi sentences.) This file records where every image
 came from. Nothing in `07`'s questions, options, answers or one-line
 solutions was changed by adding anchors (audit: insertions only).
 
@@ -17,8 +19,7 @@ Assets live in `assets/gk-anchors/`:
 `maps/` (41 SVGs) · `persons/` (30 photographs) · `photos/`
 (18 photographs/diagrams, batch 2) · `data/` (trimmed boundary GeoJSON)
 · `generate_gk_maps.py` · `insert_anchors.py` (batch 1) ·
-`insert_more_anchors.py` (batch 2) ·
-`insert_hindi_anchors.py` (batch 3, bilingual captions).
+`insert_more_anchors.py` (batch 2).
 
 ## Maps — how they were made
 
