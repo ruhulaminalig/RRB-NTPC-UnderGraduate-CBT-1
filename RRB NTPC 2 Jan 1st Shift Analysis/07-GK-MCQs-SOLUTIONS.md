@@ -1,509 +1,1134 @@
 # 07 · GK-GS MCQs with Solutions
 
-Practice MCQs inferred from the 2 Jan 2027 Shift-1 analysis (see `03-GK-GS-SOURCE.md`).
+Practice MCQs inferred from the 2 Jan 2027 Shift-1 analysis (see `03-GK-GS-SOURCE.md`). Solutions sit in a dropdown under each question — click **Show solution** only after attempting it.
 
 **G1.** The Khelo India Youth Games 2026 (8th edition) were hosted by:
 (A) Bihar  (B) Tamil Nadu  (C) Telangana  (D) Maharashtra
+<details>
+<summary>Show solution</summary>
+
 **Answer: (C) Telangana** — held 11–22 Dec 2026; Bihar hosted the 7th edition (2025), Tamil Nadu the 6th (2024).
+
+</details>
 
 **G2.** The 2026 Asian Games were held at:
 (A) Beijing, China  (B) Aichi–Nagoya, Japan  (C) Doha, Qatar  (D) Bangkok, Thailand
+<details>
+<summary>Show solution</summary>
+
 **Answer: (B) Aichi–Nagoya, Japan** — India won 85 medals (21 gold, 27 silver, 37 bronze) as reported.
+
+</details>
 
 **G3.** The Australian Open 2026 women's singles champion was:
 (A) Aryna Sabalenka  (B) Iga Świątek  (C) Elena Rybakina  (D) Naomi Osaka
+<details>
+<summary>Show solution</summary>
+
 **Answer: (C) Elena Rybakina** — she defeated Sabalenka in the final.
+
+</details>
 
 **G4.** Under PM Rahat, cashless treatment for road-accident victims is covered up to:
 (A) ₹1 lakh  (B) ₹1.5 lakh  (C) ₹2 lakh  (D) ₹5 lakh
+<details>
+<summary>Show solution</summary>
+
 **Answer: (B) ₹1.5 lakh** — ₹5 lakh is the Ayushman PM-JAY cover, a different scheme.
+
+</details>
 
 **G5.** Under Ayushman Bharat PM-JAY, Ayushman cards issued have crossed:
 (A) 40 crore  (B) 45 crore  (C) 50 crore  (D) 55 crore
+<details>
+<summary>Show solution</summary>
+
 **Answer: (C) 50 crore** — eligible families get ₹5 lakh/year health cover.
+
+</details>
 
 **G6.** India's first hydrogen train was developed by:
 (A) Delhi Metro Rail Corporation  (B) Mumbai Metro  (C) Indian Railways  (D) RVNL
+<details>
+<summary>Show solution</summary>
+
 **Answer: (C) Indian Railways** — Jind–Sonipat route was reported.
+
+</details>
 
 **G7.** The Bharat AI Impact Summit 2026 was hosted at:
 (A) Mumbai  (B) New Delhi  (C) Bengaluru  (D) Hyderabad
+<details>
+<summary>Show solution</summary>
+
 **Answer: (B) New Delhi** (Bharat Mandapam) — theme: responsible AI use, innovation and global cooperation.
+
+</details>
 
 **G8.** The theme of the Government of India Calendar 2027 is:
 (A) "Seva, Sushasan aur Garib Kalyan"  (B) "Jan Bhavnaon se Jan Vikas tak"  (C) "Viksit Bharat ka Sankalp"  (D) "Sashakt Bharat, Samriddh Bharat"
+<details>
+<summary>Show solution</summary>
+
 **Answer: (B) "Jan Bhavnaon se Jan Vikas tak"** — released 31 Dec 2026.
+
+</details>
 
 **G9.** In the national HPV vaccination drive, girls aged 14 receive a single dose of:
 (A) Covaxin  (B) Gardasil-4  (C) Covishield  (D) Sputnik V
+<details>
+<summary>Show solution</summary>
+
 **Answer: (B) Gardasil-4** — one dose at age 14.
+
+</details>
 
 **G10.** India's 100th Chess Grandmaster (2026) is:
 (A) R Praggnanandhaa  (B) Arjun Erigaisi  (C) Anuj Shrivastava  (D) D Gukesh
+<details>
+<summary>Show solution</summary>
+
 **Answer: (C) Anuj Shrivastava** — Praggnanandhaa, Erigaisi and Gukesh became GMs earlier.
+
+</details>
 
 **G11.** The World Chess Championship 2024 was held in Singapore, where:
 (A) Ding Liren beat Magnus Carlsen  (B) D Gukesh beat Ding Liren  (C) Arjun Erigaisi beat Ding Liren  (D) Ian Nepomniachtchi won
+<details>
+<summary>Show solution</summary>
+
 **Answer: (B) D Gukesh beat Ding Liren** — Gukesh became the youngest world champion at that time.
+
+</details>
 
 **G12.** PMJDY is related to:
 (A) Housing for the poor  (B) Health insurance  (C) Financial/banking inclusion  (D) Pension security
+<details>
+<summary>Show solution</summary>
+
 **Answer: (C) Financial/banking inclusion** — Jan Dhan accounts bring banking to the unbanked.
+
+</details>
 
 **G13.** The Mid-Day Meal scheme is now known as:
 (A) PM SHRI  (B) PM Poshan  (C) Sarva Shiksha Abhiyan  (D) Beti Bachao Beti Padhao
+<details>
+<summary>Show solution</summary>
+
 **Answer: (B) PM Poshan** — the school nutrition programme.
+
+</details>
 
 **G14.** National Space Day is observed on:
 (A) 22 August  (B) 23 August  (C) 24 August  (D) 14 November
+<details>
+<summary>Show solution</summary>
+
 **Answer: (B) 23 August** — marks the Chandrayaan-3 landing.
+
+</details>
 
 **G15.** Project Varsha is associated with:
 (A) An aircraft carrier  (B) Coastal radar stations  (C) A nuclear-submarine base  (D) A missile test range
+<details>
+<summary>Show solution</summary>
+
 **Answer: (C) A nuclear-submarine base** — strategic submarine infrastructure.
+
+</details>
 
 **G16.** The Chief Information Commissioner (from Dec 2025) is:
 (A) Heeralal Samariya  (B) Rajkumar Goyal  (C) Suresh Mathur  (D) Vineet Joshi
+<details>
+<summary>Show solution</summary>
+
 **Answer: (B) Rajkumar Goyal**.
+
+</details>
 
 **G17.** The 26th RBI Governor (from Dec 2024) is:
 (A) Shaktikanta Das  (B) Urjit Patel  (C) Sanjay Malhotra  (D) Raghuram Rajan
+<details>
+<summary>Show solution</summary>
+
 **Answer: (C) Sanjay Malhotra** — Shaktikanta Das preceded him.
+
+</details>
 
 **G18.** INS Vikrant (commissioned 2 Dec 2022, Cochin Shipyard) is India's first:
 (A) Nuclear submarine  (B) Indigenous aircraft carrier  (C) Destroyer  (D) Amphibious ship
+<details>
+<summary>Show solution</summary>
+
 **Answer: (B) Indigenous aircraft carrier**.
+
+</details>
 
 **G19.** ICGS Samrat (and Samarth/Sarthak) belong to:
 (A) Indian Navy  (B) Border Security Force  (C) Indian Coast Guard  (D) CRPF
+<details>
+<summary>Show solution</summary>
+
 **Answer: (C) Indian Coast Guard** — a Defence force; Samarth is an offshore patrol vessel.
+
+</details>
 
 **G20.** The FRBM Act, aimed at fiscal discipline, was enacted in:
 (A) 2001  (B) 2003  (C) 2005  (D) 2013
+<details>
+<summary>Show solution</summary>
+
 **Answer: (B) 2003** — effective 5 July 2004; reviewed by the N. K. Singh Committee (2016–17).
+
+</details>
 
 **G21.** Voting age was reduced from 21 to 18 years by the:
 (A) 42nd Amendment  (B) 44th Amendment  (C) 61st Amendment  (D) 86th Amendment
+<details>
+<summary>Show solution</summary>
+
 **Answer: (C) 61st Amendment** — Act 1988, in force 28 March 1989; Article 326 amended.
+
+</details>
 
 **G22.** Directive Principles of State Policy (Part IV, Articles 36–51) were borrowed from:
 (A) USA  (B) Canada  (C) Ireland  (D) Australia
+<details>
+<summary>Show solution</summary>
+
 **Answer: (C) Ireland** — Fundamental Rights came from the USA, residuary powers from Canada, Concurrent List from Australia.
+
+</details>
 
 **G23.** Article 39A directs the State to provide:
 (A) Uniform Civil Code  (B) Free legal aid and equal justice  (C) Freedom of religion  (D) Right to education
+<details>
+<summary>Show solution</summary>
+
 **Answer: (B) Free legal aid and equal justice** — for the economically weaker sections.
+
+</details>
 
 **G24.** Besides Delhi and J&K, the Union Territory with its own Legislative Assembly is:
 (A) Chandigarh  (B) Ladakh  (C) Puducherry  (D) Andaman & Nicobar
+<details>
+<summary>Show solution</summary>
+
 **Answer: (C) Puducherry**.
+
+</details>
 
 **G25.** The six states with a Legislative Council are:
 (A) Karnataka, Andhra Pradesh, Telangana, Bihar, Uttar Pradesh, Maharashtra
 (B) Karnataka, Andhra Pradesh, Tamil Nadu, Bihar, Uttar Pradesh, West Bengal
 (C) Karnataka, Kerala, Telangana, Bihar, Punjab, Maharashtra
 (D) Andhra Pradesh, Telangana, Bihar, Uttar Pradesh, Madhya Pradesh, Maharashtra
+<details>
+<summary>Show solution</summary>
+
 **Answer: (A)** — remembered as "KABUTAM"; a bicameral legislature = Assembly + Council.
+
+</details>
 
 **G26.** Article 360 of the Constitution provides for:
 (A) National Emergency  (B) President's Rule  (C) Financial Emergency  (D) Amendment procedure
+<details>
+<summary>Show solution</summary>
+
 **Answer: (C) Financial Emergency** — Article 352 = National Emergency, 356 = President's Rule; 360 has never been imposed.
+
+</details>
 
 **G27.** The Indian Parliament consists of:
 (A) Lok Sabha and Rajya Sabha  (B) President, Lok Sabha and Rajya Sabha  (C) President and Lok Sabha only  (D) Prime Minister, Lok Sabha and Rajya Sabha
+<details>
+<summary>Show solution</summary>
+
 **Answer: (B) President, Lok Sabha and Rajya Sabha**.
+
+</details>
 
 **G28.** Fundamental Duties were added to the Constitution by the:
 (A) 24th Amendment  (B) 42nd Amendment  (C) 44th Amendment  (D) 52nd Amendment
+<details>
+<summary>Show solution</summary>
+
 **Answer: (B) 42nd Amendment (1976)** — Part IV-A, Article 51A.
+
+</details>
 
 **G29.** Article 243D reserves for women in Gram Panchayats:
 (A) One-fourth of seats  (B) One-third of seats  (C) One-half of seats  (D) One-fifth of seats
+<details>
+<summary>Show solution</summary>
+
 **Answer: (B) One-third of seats** — 73rd Amendment (1992); Bihar first raised it to 50% (2006).
+
+</details>
 
 **G30.** After conquering North India, Harshavardhana assumed the title:
 (A) Rajadhiraj  (B) Sakalottarapathanatha  (C) Parameshvara  (D) Dakshinapatheshvara
+<details>
+<summary>Show solution</summary>
+
 **Answer: (B) Sakalottarapathanatha** — "lord of the entire North"; Parameshvara/Dakshinapatheshvara were Pulakeshin II's titles (Aihole inscription).
+
+</details>
 
 **G31.** The Zabti (Dahsala) land-revenue settlement (1580) was introduced by:
 (A) Birbal  (B) Abul Fazl  (C) Todarmal  (D) Man Singh
+<details>
+<summary>Show solution</summary>
+
 **Answer: (C) Todarmal** — tax fixed at one-third of average produce over 10 years.
+
+</details>
 
 **G32.** The Servants of India Society (1905, Pune) was founded by:
 (A) Bal Gangadhar Tilak  (B) Gopal Krishna Gokhale  (C) M. G. Ranade  (D) Surendranath Banerjea
+<details>
+<summary>Show solution</summary>
+
 **Answer: (B) Gopal Krishna Gokhale** — 12 June 1905, to train youth for national service and social reform.
+
+</details>
 
 **G33.** Tilak's Home Rule League was started in:
 (A) April 1915  (B) April 1916  (C) September 1916  (D) 1919
+<details>
+<summary>Show solution</summary>
+
 **Answer: (B) April 1916** — Annie Besant's league followed in September 1916.
+
+</details>
 
 **G34.** The Swaraj Party (1923) was founded by:
 (A) Mahatma Gandhi and Jawaharlal Nehru  (B) Chittaranjan Das and Motilal Nehru  (C) Tilak and Lala Lajpat Rai  (D) Subhas Chandra Bose and Sardar Patel
+<details>
+<summary>Show solution</summary>
+
 **Answer: (B) Chittaranjan Das and Motilal Nehru** — Das was its first president.
+
+</details>
 
 **G35.** Provision for a Public Service Commission was first made in the:
 (A) Government of India Act 1909  (B) Government of India Act 1919  (C) Government of India Act 1935  (D) Indian Councils Act 1892
+<details>
+<summary>Show solution</summary>
+
 **Answer: (B) Government of India Act 1919**.
+
+</details>
 
 **G36.** The Regulating Act 1773 was passed under British Prime Minister:
 (A) Lord Macaulay  (B) Lord North  (C) Lord Curzon  (D) Lord Dalhousie
+<details>
+<summary>Show solution</summary>
+
 **Answer: (B) Lord North** — to control East India Company administration.
+
+</details>
 
 **G37.** The General Service (Enlistment) Act was passed under Governor-General:
 (A) Lord Wellesley  (B) Lord Canning  (C) Lord Auckland  (D) Lord Hardinge
+<details>
+<summary>Show solution</summary>
+
 **Answer: (B) Lord Canning** (1856–57 era).
+
+</details>
 
 **G38.** Cotton grows best on:
 (A) Alluvial soil  (B) Black (Regur) soil  (C) Red soil  (D) Laterite soil
+<details>
+<summary>Show solution</summary>
+
 **Answer: (B) Black (Regur) soil** — Deccan trap basalt, high moisture retention; Maharashtra > Gujarat.
+
+</details>
 
 **G39.** Shifting cultivation is called "Chena" in:
 (A) Brazil  (B) Mexico  (C) Sri Lanka  (D) Indonesia
+<details>
+<summary>Show solution</summary>
+
 **Answer: (C) Sri Lanka** — Jhum in NE India; Milpa in Mexico; Roca in Brazil; Ladang in Indonesia/Malaysia.
+
+</details>
 
 **G40.** The African monsoon is characterised by:
 (A) Permanent winds  (B) Seasonal reversal of winds  (C) Coastal rainfall only  (D) Polar air masses
+<details>
+<summary>Show solution</summary>
+
 **Answer: (B) Seasonal reversal of winds**.
+
+</details>
 
 **G41.** Tropical evergreen forests in India occur mainly in:
 (A) The Thar desert  (B) The Western Ghats and the Northeast  (C) The Punjab plains  (D) The Deccan interior dry tract
+<details>
+<summary>Show solution</summary>
+
 **Answer: (B) The Western Ghats and the Northeast** — rainfall above 200 cm.
+
+</details>
 
 **G42.** The monumental entrance gateway of a Dravidian temple is called:
 (A) Vimana  (B) Shikhara  (C) Gopuram  (D) Torana
+<details>
+<summary>Show solution</summary>
+
 **Answer: (C) Gopuram** — grandest under Pandya/Vijayanagara rule (e.g., Meenakshi Temple, Madurai); Vimana is the tower over the sanctum; Torana is a Buddhist gateway.
+
+</details>
 
 **G43.** Köppen's tropical wet (Af) climate is found mainly:
 (A) Near the poles  (B) In mid-latitude interiors  (C) Near the equator (Amazon/Congo basins)  (D) In hot deserts
+<details>
+<summary>Show solution</summary>
+
 **Answer: (C) Near the equator (Amazon/Congo basins)** — rain all year, negligible temperature range.
+
+</details>
 
 **G44.** Kanger Valley National Park is in:
 (A) Odisha  (B) Chhattisgarh  (C) Madhya Pradesh  (D) Tamil Nadu
+<details>
+<summary>Show solution</summary>
+
 **Answer: (B) Chhattisgarh**.
+
+</details>
 
 **G45.** The Jarawa tribe belongs to:
 (A) Lakshadweep  (B) The Northeast hills  (C) Andaman & Nicobar Islands  (D) Rajasthan desert
+<details>
+<summary>Show solution</summary>
+
 **Answer: (C) Andaman & Nicobar Islands**.
+
+</details>
 
 **G46.** The Gandak river joins the Ganga at:
 (A) Rajmahal  (B) Hajipur/Sonepur (Bihar)  (C) Varanasi  (D) Patna
+<details>
+<summary>Show solution</summary>
+
 **Answer: (B) Hajipur/Sonepur (Bihar)**.
+
+</details>
 
 **G47.** "Sustainable development" means:
 (A) Maximum present consumption  (B) Meeting present needs without compromising future generations  (C) Industrial growth above all else  (D) Zero resource use
+<details>
+<summary>Show solution</summary>
+
 **Answer: (B) Meeting present needs without compromising future generations** — Brundtland Report (1987); Agenda 21 at Rio (1992).
+
+</details>
 
 **G48.** *The Wealth of Nations* (1776) was written by:
 (A) David Ricardo  (B) Karl Marx  (C) Adam Smith  (D) John Maynard Keynes
+<details>
+<summary>Show solution</summary>
+
 **Answer: (C) Adam Smith**.
+
+</details>
 
 **G49.** In the StartupBlink ranking of 2019, India's rank was:
 (A) 14th  (B) 17th  (C) 20th  (D) 27th
+<details>
+<summary>Show solution</summary>
+
 **Answer: (B) 17th**.
+
+</details>
 
 **G50.** A body moves with uniform speed in a straight line. Its velocity is:
 (A) Zero  (B) Constant  (C) Increasing  (D) Changing direction
+<details>
+<summary>Show solution</summary>
+
 **Answer: (B) Constant** — both magnitude (speed) and direction stay fixed.
+
+</details>
 
 **G51.** If only conservative forces act on a particle, its:
 (A) Momentum is conserved  (B) Kinetic energy alone is conserved  (C) Mechanical energy is conserved  (D) Potential energy alone is conserved
+<details>
+<summary>Show solution</summary>
+
 **Answer: (C) Mechanical energy is conserved** — KE + PE stays constant.
+
+</details>
 
 **G52.** Kwashiorkor in children is caused by severe deficiency of:
 (A) Vitamin C  (B) Vitamin B1  (C) Protein  (D) Vitamin D
+<details>
+<summary>Show solution</summary>
+
 **Answer: (C) Protein** — rickets = vitamin D, beriberi = B1, scurvy = vitamin C.
+
+</details>
 
 **G53.** Which metal can be cut easily with a knife?
 (A) Iron  (B) Copper  (C) Sodium  (D) Zinc
+<details>
+<summary>Show solution</summary>
+
 **Answer: (C) Sodium** — soft metal with weak metallic bonding (Z = 11, Group 1, one valence electron); lithium and potassium behave similarly and are stored in kerosene.
+
+</details>
 
 **G54.** Ribosomes are the site of:
 (A) Energy production  (B) Protein synthesis  (C) Digestion  (D) Heredity control
+<details>
+<summary>Show solution</summary>
+
 **Answer: (B) Protein synthesis** — mitochondria = energy; lysosomes = digestion; nucleus = heredity.
+
+</details>
 
 **G55.** Which group is fully biodegradable?
 (A) Plastic bottle, glass pieces, aluminium foil  (B) Fruit/vegetable peels, leftover food, tea leaves  (C) Polythene, DDT, radioactive waste  (D) Glass, metal scrap, plastic
+<details>
+<summary>Show solution</summary>
+
 **Answer: (B) Fruit/vegetable peels, leftover food, tea leaves** — decomposed by microbes; wet waste goes in the green bin, dry in blue.
+
+</details>
 
 **G56.** Bhand (Bhand Pather) is the traditional folk theatre of:
 (A) Uttar Pradesh  (B) Jammu & Kashmir  (C) Odisha  (D) West Bengal
+<details>
+<summary>Show solution</summary>
+
 **Answer: (B) Jammu & Kashmir**.
+
+</details>
 
 **G57.** India's first classical language (declared in 2004) is:
 (A) Sanskrit  (B) Tamil  (C) Telugu  (D) Kannada
+<details>
+<summary>Show solution</summary>
+
 **Answer: (B) Tamil**.
+
+</details>
 
 **G58.** Aryabhatta, India's first satellite, was launched in:
 (A) 1972  (B) 1975  (C) 1980  (D) 1984
+<details>
+<summary>Show solution</summary>
+
 **Answer: (B) 1975** — 19 April 1975.
+
+</details>
 
 **G59.** The cricketer honoured with the Bharat Ratna (2014) is:
 (A) Sachin Tendulkar  (B) MS Dhoni  (C) Virat Kohli  (D) Sunil Gavaskar
+<details>
+<summary>Show solution</summary>
+
 **Answer: (A) Sachin Tendulkar**.
+
+</details>
 
 **G60.** Bihar's "national poet" (Rashtriya Kavi) is:
 (A) Nagarjun  (B) Ramdhari Singh Dinkar  (C) Trilochan  (D) Kedarnath Singh
+<details>
+<summary>Show solution</summary>
+
 **Answer: (B) Ramdhari Singh Dinkar** — Bihar's literacy rate (2011) was reported as 63.82%.
+
+</details>
 
 **G61.** Janjatiya Gaurav Divas (Birsa Munda's birth anniversary) is observed on:
 (A) 14 November  (B) 15 November  (C) 26 January  (D) 9 August
+<details>
+<summary>Show solution</summary>
+
 **Answer: (B) 15 November** — the 150th birth anniversary of Birsa Munda fell in 2025.
+
+</details>
 
 **G62.** The peacetime gallantry awards are:
 (A) Param Vir, Maha Vir, Vir Chakra  (B) Ashoka Chakra, Kirti Chakra, Shaurya Chakra  (C) Ashoka Chakra, Param Vir, Kirti Chakra  (D) Sena Medal, Kirti Chakra, Shaurya Chakra
+<details>
+<summary>Show solution</summary>
+
 **Answer: (B) Ashoka Chakra, Kirti Chakra, Shaurya Chakra** — Param/Maha/Vir Chakra are wartime awards.
+
+</details>
 
 **G63.** Saras Mela is associated with:
 (A) Book fairs  (B) Women self-help groups and rural artisans  (C) Export promotion  (D) Food festivals
+<details>
+<summary>Show solution</summary>
+
 **Answer: (B) Women self-help groups and rural artisans**.
+
+</details>
 
 **G64.** India's first agri-voltaic state is reported to be:
 (A) Rajasthan  (B) Gujarat  (C) Uttar Pradesh  (D) Madhya Pradesh
+<details>
+<summary>Show solution</summary>
+
 **Answer: (C) Uttar Pradesh**.
+
+</details>
 
 **G65.** Rabindranath Tagore won the Nobel Prize in Literature (1913) for:
 (A) Kabuliwala  (B) Chokher Bali  (C) Gitanjali  (D) Gora
+<details>
+<summary>Show solution</summary>
+
 **Answer: (C) Gitanjali** — the first non-European laureate in Literature; Bengali original 1910, Yeats wrote the English introduction.
+
+</details>
 
 **G66.** The Thillai Nataraj Temple, with 108 Bharatanatyam poses carved on its gopurams, is at:
 (A) Madurai  (B) Chidambaram  (C) Rameswaram  (D) Kanchipuram
+<details>
+<summary>Show solution</summary>
+
 **Answer: (B) Chidambaram** (Tamil Nadu) — Natyanjali festival at Mahashivratri; Bharatanatyam's old name was Sadir.
+
+</details>
 
 **G67.** Harshavardhana authored the Sanskrit plays:
 (A) Kadambari and Harshacharita  (B) Ratnavali, Priyadarshika and Nagananda  (C) Abhijnana Shakuntalam  (D) Mudrarakshasa
+<details>
+<summary>Show solution</summary>
+
 **Answer: (B) Ratnavali, Priyadarshika and Nagananda** — Kadambari/Harshacharita are by his court poet Banabhatta.
+
+</details>
 
 **G68.** Ctrl + S is the shortcut to:
 (A) Copy  (B) Paste  (C) Print  (D) Save
+<details>
+<summary>Show solution</summary>
+
 **Answer: (D) Save**.
+
+</details>
 
 **G69.** Ctrl + A is the shortcut to:
 (A) Select all  (B) Undo  (C) New file  (D) Print
+<details>
+<summary>Show solution</summary>
+
 **Answer: (A) Select all**.
+
+</details>
 
 **G70.** F12 / Shift + F12 opens:
 (A) Save  (B) Save As  (C) Open  (D) Help
+<details>
+<summary>Show solution</summary>
+
 **Answer: (B) Save As** — save under a new name or location.
+
+</details>
 
 **G71.** The "kernel" of an operating system:
 (A) Is a browser  (B) Is the core that manages hardware and resources  (C) Is an antivirus  (D) Compiles programmes
+<details>
+<summary>Show solution</summary>
+
 **Answer: (B) Is the core that manages hardware and resources**.
+
+</details>
 
 **G72.** Calling a computer "versatile" means it:
 (A) Works very fast  (B) Is very cheap  (C) Performs many different kinds of tasks  (D) Is easily portable
+<details>
+<summary>Show solution</summary>
+
 **Answer: (C) Performs many different kinds of tasks** — the same machine handles typing, calculation, music, design, etc.
+
+</details>
 
 **G73.** A worksheet is an arrangement of rows and columns used for:
 (A) Presentations  (B) Calculation  (C) Image editing  (D) Web browsing
+<details>
+<summary>Show solution</summary>
+
 **Answer: (B) Calculation** — spreadsheet work.
+
+</details>
 
 **G74.** Unix was developed in 1969 at:
 (A) Microsoft  (B) IBM  (C) AT&T Bell Labs  (D) Sun Microsystems
+<details>
+<summary>Show solution</summary>
+
 **Answer: (C) AT&T Bell Labs** — by Ken Thompson and Dennis Ritchie.
+
+</details>
 
 **G75.** According to Census 2011, which state has the highest population density?
 (A) Uttar Pradesh  (B) Bihar  (C) West Bengal  (D) Kerala
+<details>
+<summary>Show solution</summary>
+
 **Answer: (B) Bihar** — 1,106 persons/km²; West Bengal 1,028 second, Kerala 860 third; lowest Arunachal Pradesh (17); Delhi highest including UTs (11,320); India average 382.
+
+</details>
 
 **G76.** The computer characteristic "gives correct, uniform results over a long time without error or interruption" is:
 (A) Diligence  (B) Accuracy  (C) Reliability  (D) Versatility
+<details>
+<summary>Show solution</summary>
+
 **Answer: (C) Reliability** — diligence = tireless working; accuracy = error-free results on correct input (GIGO otherwise); versatility = many task types.
+
+</details>
 
 **G77.** Which film won Best Feature Film at the 72nd National Film Awards?
 (A) Kalki 2898 AD  (B) Article 370  (C) 12th Fail  (D) Amaran
+<details>
+<summary>Show solution</summary>
+
 **Answer: (B) Article 370** — director Aditya Suhas Jambhale; *12th Fail* won at the 71st Awards.
+
+</details>
 
 **G78.** The Best Actor award at the 72nd National Film Awards was shared by:
 (A) Shah Rukh Khan and Vikrant Massey  (B) Mammootty and Kartik Aaryan  (C) Kartik Aaryan alone  (D) Mammootty alone
+<details>
+<summary>Show solution</summary>
+
 **Answer: (B) Mammootty and Kartik Aaryan** — for *Bramayugam* and *Chandu Champion* respectively (the SRK–Vikrant pair was the 71st Awards).
+
+</details>
 
 **G79.** The Dadasaheb Phalke Award (72nd NFAs) went to:
 (A) Mohanlal  (B) Anant Nag  (C) Amitabh Bachchan  (D) Rajinikanth
+<details>
+<summary>Show solution</summary>
+
 **Answer: (B) Anant Nag** (Kannada actor) — the award began in 1954 (first honour to *Shyamchi Aai*); Best Actress was Yami Gautam and Best Popular Film was *Kalki 2898 AD*.
+
+</details>
 
 **G80.** Who was the Viceroy of India at the partition of Bengal (16 October 1905)?
 (A) Lord Minto  (B) Lord Curzon  (C) Lord Hardinge II  (D) Lord Ripon
+<details>
+<summary>Show solution</summary>
+
 **Answer: (B) Lord Curzon** — the partition was annulled by Hardinge II at the 1911 Delhi Durbar.
+
+</details>
 
 **G81.** "Tocopherol" is the chemical name of vitamin:
 (A) A  (B) D  (C) E  (D) K
+<details>
+<summary>Show solution</summary>
+
 **Answer: (C) E** — the "beauty vitamin"; A (retinol) deficiency → night blindness; D → rickets; K → clotting.
+
+</details>
 
 **G82.** Which part of the Constitution is called the Magna Carta of India?
 (A) Preamble  (B) Fundamental Rights (Part III)  (C) Directive Principles  (D) Fundamental Duties
+<details>
+<summary>Show solution</summary>
+
 **Answer: (B) Fundamental Rights (Part III)** — Articles 12–35, borrowed from the USA; Article 32 is its "heart and soul".
+
+</details>
 
 **G83.** Chilika Lake, India's largest brackish-water lagoon, is in:
 (A) West Bengal  (B) Odisha  (C) Andhra Pradesh  (D) Tamil Nadu
+<details>
+<summary>Show solution</summary>
+
 **Answer: (B) Odisha** — first Indian Ramsar site (1981); largest freshwater lake is Wular (J&K), inland saltwater lake is Sambhar (Rajasthan).
+
+</details>
 
 **G84.** The speed of sound is highest in:
 (A) Air  (B) Water  (C) Vacuum  (D) Solid steel
+<details>
+<summary>Show solution</summary>
+
 **Answer: (D) Solid steel** — sound is a longitudinal mechanical wave and cannot travel in vacuum.
+
+</details>
 
 **G85.** Gandhi withdrew the Non-Cooperation Movement after:
 (A) The Kakori incident  (B) The Chauri Chaura incident  (C) The Jallianwala Bagh massacre  (D) The Bardoli resolution
+<details>
+<summary>Show solution</summary>
+
 **Answer: (B) The Chauri Chaura incident** (4 Feb 1922, Gorakhpur) — the movement had begun 1 Aug 1920.
+
+</details>
 
 **G86.** The father of the Green Revolution in India is:
 (A) Norman Borlaug  (B) Dr M. S. Swaminathan  (C) Verghese Kurien  (D) C. Subramaniam
+<details>
+<summary>Show solution</summary>
+
 **Answer: (B) Dr M. S. Swaminathan** — 1966–67 programme, wheat benefited most; Borlaug is the world father, Kurien the White Revolution father.
+
+</details>
 
 **G87.** When a dilute acid reacts with an active metal, the gas produced that burns with a "pop" sound is:
 (A) Oxygen  (B) Carbon dioxide  (C) Hydrogen  (D) Nitrogen
+<details>
+<summary>Show solution</summary>
+
 **Answer: (C) Hydrogen** — CO₂ is recognised by turning limewater milky.
+
+</details>
 
 **G88.** Which of the following does NOT vote in the election of the President of India?
 (A) Elected MLAs  (B) Elected MPs  (C) Nominated MPs  (D) Elected Delhi MLAs
+<details>
+<summary>Show solution</summary>
+
 **Answer: (C) Nominated MPs** — Article 54: only elected members of Parliament and state/UT assemblies vote; nominated members and MLCs do not.
+
+</details>
 
 **G89.** The greenhouse gas most responsible for global warming is:
 (A) Methane  (B) Carbon dioxide  (C) CFCs  (D) Nitrous oxide
+<details>
+<summary>Show solution</summary>
+
 **Answer: (B) Carbon dioxide** — main greenhouse gases: CO₂, CH₄, N₂O, CFCs, water vapour; Kyoto Protocol adopted in Japan (1997).
+
+</details>
 
 **G90.** The Ghadar Party was founded on 1 November 1913 at:
 (A) San Francisco, USA  (B) London, England  (C) Berlin, Germany  (D) Kabul, Afghanistan
+<details>
+<summary>Show solution</summary>
+
 **Answer: (A) San Francisco, USA** — president Sohan Singh Bhakna, secretary Lala Hardayal; its weekly was named *Gadar*.
+
+</details>
 
 **G91.** ROM (Read-Only Memory) is:
 (A) Volatile memory  (B) Non-volatile (permanent) memory  (C) Cache memory  (D) A CPU register
+<details>
+<summary>Show solution</summary>
+
 **Answer: (B) Non-volatile (permanent) memory** — data survives power-off; BIOS is stored in ROM; RAM is temporary.
+
+</details>
 
 **G92.** Prarthana Samaj (Mumbai, 1867) was founded by:
 (A) Atmaram Pandurang  (B) Keshab Chandra Sen  (C) M. G. Ranade  (D) Swami Dayananda Saraswati
+<details>
+<summary>Show solution</summary>
+
 **Answer: (A) Atmaram Pandurang** — inspired by Keshab Chandra Sen; Brahmo Samaj (1828, Ram Mohan Roy) and Arya Samaj (1875, Dayananda) are the companions.
+
+</details>
 
 **G93.** The "fight or flight" hormone is:
 (A) Insulin  (B) Adrenaline  (C) Thyroxine  (D) Melatonin
+<details>
+<summary>Show solution</summary>
+
 **Answer: (B) Adrenaline** — secreted by the adrenal gland in emergencies; thyroxine deficiency → goitre; melatonin regulates sleep–wake.
+
+</details>
 
 **G94.** Which pass is NOT located in Himachal Pradesh?
 (A) Shipki La  (B) Rohtang  (C) Nathu La  (D) Jalori
+<details>
+<summary>Show solution</summary>
+
 **Answer: (C) Nathu La** — Nathu La and Jelep La are in Sikkim (to Tibet/China); the Sutlej enters India through Shipki La (HP).
+
+</details>
 
 **G95.** In photosynthesis, plants take in ______ and release ______.
 (A) Oxygen, carbon dioxide  (B) Carbon dioxide, oxygen  (C) Nitrogen, oxygen  (D) Carbon dioxide, hydrogen
+<details>
+<summary>Show solution</summary>
+
 **Answer: (B) Carbon dioxide, oxygen** — the released O₂ comes from water decomposition; exchange occurs through stomata.
+
+</details>
 
 **G96.** Gautama Buddha delivered his first sermon at:
 (A) Bodh Gaya  (B) Lumbini  (C) Sarnath  (D) Kushinagar
+<details>
+<summary>Show solution</summary>
+
 **Answer: (C) Sarnath** — the first sermon (Dharmachakra Pravartana); Bodh Gaya is the enlightenment site, Lumbini the birthplace, Kushinagar the mahaparinirvana.
+
+</details>
 
 **G97.** Who received the Ashoka Chakra on the eve of the 77th Republic Day (2026)?
 (A) Capt Shubhanshu Shukla  (B) Wg Cdr Abhinandan Varthaman  (C) Gp Capt Rakesh Sharma  (D) Maj Sandeep Unnikrishnan
+<details>
+<summary>Show solution</summary>
+
 **Answer: (A) Capt Shubhanshu Shukla**.
+
+</details>
 
 **G98.** The ICC Men's T20 World Cup 2026 was won by ______ defeating ______.
 (A) Australia, India  (B) India, New Zealand  (C) England, South Africa  (D) India, Australia
+<details>
+<summary>Show solution</summary>
+
 **Answer: (B) India, New Zealand** — India's third men's title; the women's title was also won by India (over Australia).
+
+</details>
 
 **G99.** "Satyameva Jayate" (from the Mundaka Upanishad) was popularised by:
 (A) Pandit Madan Mohan Malviya  (B) Mahatma Gandhi  (C) Jawaharlal Nehru  (D) Bal Gangadhar Tilak
+<details>
+<summary>Show solution</summary>
+
 **Answer: (A) Pandit Madan Mohan Malviya** — "truth alone triumphs".
+
+</details>
 
 **G100.** The image of an object is formed on the ______ of the human eye.
 (A) Cornea  (B) Iris  (C) Retina  (D) Lens
+<details>
+<summary>Show solution</summary>
+
 **Answer: (C) Retina**.
+
+</details>
 
 **G101.** The Khilafat Movement (1919) was led in India principally by:
 (A) M. A. Jinnah and Shaukat Ali  (B) Mohammad Ali and Shaukat Ali  (C) Gandhi and Maulana Azad  (D) Nehru and Patel
+<details>
+<summary>Show solution</summary>
+
 **Answer: (B) Mohammad Ali and Shaukat Ali** — the Ali brothers, for Hindu–Muslim unity.
+
+</details>
 
 **G102.** Which gland functions as both an endocrine and an exocrine gland?
 (A) Liver  (B) Pancreas  (C) Pituitary  (D) Thyroid
+<details>
+<summary>Show solution</summary>
+
 **Answer: (B) Pancreas** — external digestive enzymes; internal insulin and glucagon.
+
+</details>
 
 **G103.** The Third Battle of Panipat (14 January 1761) was fought between:
 (A) Mughals and Afghans  (B) Ahmad Shah Abdali and the Marathas  (C) Marathas and the British  (D) Sikhs and Afghans
+<details>
+<summary>Show solution</summary>
+
 **Answer: (B) Ahmad Shah Abdali and the Marathas** — Maratha defeat.
+
+</details>
 
 **G104.** URL stands for:
 (A) Uniform Resource Locator  (B) Uniform Resource Link  (C) Universal Record Locator  (D) Uniform Reference Link
+<details>
+<summary>Show solution</summary>
+
 **Answer: (A) Uniform Resource Locator**.
+
+</details>
 
 **G105.** The Monetary Policy Committee (MPC) of the RBI has how many members?
 (A) 5  (B) 6  (C) 7  (D) 12
+<details>
+<summary>Show solution</summary>
+
 **Answer: (B) 6** — three RBI-side (Governor chairs) and three Government nominees.
+
+</details>
 
 **G106.** Cloud formation, rain and storms occur in which atmospheric layer?
 (A) Stratosphere  (B) Troposphere  (C) Mesosphere  (D) Ionosphere
+<details>
+<summary>Show solution</summary>
+
 **Answer: (B) Troposphere** — all weather happens here.
+
+</details>
 
 **G107.** The Attorney General of India is appointed under Article:
 (A) 74  (B) 76  (C) 124  (D) 17
+<details>
+<summary>Show solution</summary>
+
 **Answer: (B) 76** — Article 124 deals with Supreme Court judges; 74 with the Council of Ministers.
+
+</details>
 
 **G108.** The element with the highest electronegativity is:
 (A) Chlorine  (B) Fluorine  (C) Oxygen  (D) Nitrogen
+<details>
+<summary>Show solution</summary>
+
 **Answer: (B) Fluorine**.
+
+</details>
 
 **G109.** Who presided over the 1929 Lahore session of the Congress that passed the Purna Swaraj resolution?
 (A) Mahatma Gandhi  (B) Jawaharlal Nehru  (C) Sardar Patel  (D) Subhas Chandra Bose
+<details>
+<summary>Show solution</summary>
+
 **Answer: (B) Jawaharlal Nehru** — December 1929, on the banks of the Ravi.
+
+</details>
 
 **G110.** Which pair mainly helps in blood clotting?
 (A) Iron and haemoglobin  (B) Calcium and fibrinogen  (C) Sodium and potassium  (D) Zinc and insulin
+<details>
+<summary>Show solution</summary>
+
 **Answer: (B) Calcium and fibrinogen** — fibrinogen is the clotting protein; calcium ions are essential cofactors.
+
+</details>
 
 **G111.** The largest peninsular river of India, called "Dakshin Ganga", is:
 (A) Krishna  (B) Kaveri  (C) Godavari  (D) Narmada
+<details>
+<summary>Show solution</summary>
+
 **Answer: (C) Godavari** — length about 1,465 km.
+
+</details>
 
 **G112.** A person suffering from myopia (near-sightedness) sees clearly with:
 (A) Convex lens  (B) Concave lens  (C) Cylindrical lens  (D) Bifocal lens
+<details>
+<summary>Show solution</summary>
+
 **Answer: (B) Concave lens** — hypermetropia (far-sightedness) uses a convex lens.
+
+</details>
 
 **G113.** In the Sustainable Development Report 2026, India's rank (of 167) is:
 (A) 89  (B) 94  (C) 99  (D) 104
+<details>
+<summary>Show solution</summary>
+
 **Answer: (B) 94** — India was 99th in 2025; Finland tops the index (UN SDSN report).
+
+</details>
 
 **G114.** Which warship was inducted into the Indian Navy in 2026?
 (A) INS Kalvari  (B) INS Vikrant  (C) INS Dunagiri  (D) INS Vikramaditya
+<details>
+<summary>Show solution</summary>
+
 **Answer: (C) INS Dunagiri** — a Project 17A stealth frigate (with Taragiri and Mahendragiri); INS Vikrant (2022), Kalvari (2017) and Vikramaditya (2013) are older inductions.
+
+</details>
 
 **G115.** The Santhal (Hul) rebellion began in:
 (A) 1855  (B) 1857  (C) 1860  (D) 1885
+<details>
+<summary>Show solution</summary>
+
 **Answer: (A) 1855** — from Bhognadih (Sahibganj, Jharkhand), led by Sidhu, Kanhu, Chand and Bhairav against exploitation by landlords and moneylenders ("dikus").
+
+</details>
 
 **G116.** A foreign investor holding 10% or more with management control in an Indian company is classified as:
 (A) FPI  (B) FDI  (C) ECB  (D) ADR
+<details>
+<summary>Show solution</summary>
+
 **Answer: (B) FDI** — Foreign Direct Investment is long-term with control; FPI is minority portfolio buying that can exit quickly.
+
+</details>
 
 **G117.** The chapter on letters (Ezhuthadikaram) is part of which Tamil text?
 (A) Silappadikaram  (B) Manimekalai  (C) Tolkappiyam  (D) Tirukkural
+<details>
+<summary>Show solution</summary>
+
 **Answer: (C) Tolkappiyam** — the oldest Tamil grammar (parts on letter, word and subject matter); *Silappadikaram* is by Ilango Adigal.
+
+</details>
 
 **G118.** Cartilage, found in the nose and ear, is a type of ______ tissue.
 (A) Epithelial  (B) Muscle  (C) Connective  (D) Nervous
+<details>
+<summary>Show solution</summary>
+
 **Answer: (C) Connective** — softer and bendable (chondrocytes); tendon joins muscle to bone, ligament joins bone to bone; blood and bone are also connective tissues.
+
+</details>
 
 **G119.** In an ideal simple machine (no friction):
 (A) Input work is always greater than output work  (B) Input work equals output work  (C) Output work is always greater  (D) Work is lost as sound
+<details>
+<summary>Show solution</summary>
+
 **Answer: (B) Input work equals output work** — efficiency 100%; in real machines output work is always less; work/energy SI unit is the joule.
+
+</details>
 
 **G120.** The velocity of a moving body changes when:
 (A) Only its speed changes  (B) Only its direction changes  (C) Its magnitude or direction (or both) changes  (D) It moves in a straight line
+<details>
+<summary>Show solution</summary>
+
 **Answer: (C) Its magnitude or direction (or both) changes** — velocity is a vector; in uniform circular motion speed stays constant but velocity changes; slope of the distance–time graph gives speed.
+
+</details>
 
 **G121.** The East India Association (London, 1866) was founded by:
 (A) Anand Mohan Bose  (B) Dadabhai Naoroji  (C) Bal Gangadhar Tilak  (D) M. G. Ranade
+<details>
+<summary>Show solution</summary>
+
 **Answer: (B) Dadabhai Naoroji** — of the "drain of wealth" theory; Bose founded the Indian Society (1872) and Tilak a Home Rule League (1916).
+
+</details>
 
 **G122.** Bankim Chandra Chatterjee's novel (1882) containing "Vande Mataram" is:
 (A) Durgeshnandini  (B) Anandamath  (C) Kapalkundala  (D) Vishabriksha
+<details>
+<summary>Show solution</summary>
+
 **Answer: (B) Anandamath** — based on the Sanyasi rebellion; *Durgeshnandini* was his first Bengali novel.
+
+</details>
 
 **G123.** Parliament can create or abolish a state's Legislative Council under Article:
 (A) 168  (B) 169  (C) 170  (D) 171
+<details>
+<summary>Show solution</summary>
+
 **Answer: (B) 169** — Article 168 provides a legislature for every state (all have Assemblies; only some have Councils); MLC term is 6 years, minimum age 30.
+
+</details>
 
 **G124.** The 2026 mission to boost cotton production is:
 (A) Mission Shakti  (B) Kapas Productivity Mission  (C) Kapas Kranti Mission  (D) Rashtriya Krishi Mission
+<details>
+<summary>Show solution</summary>
+
 **Answer: (C) Kapas Kranti Mission** — provision of ₹5,659.22 crore as reported, to raise cotton productivity, quality and output.
+
+</details>
 
 **G125.** Who topped the Khelo India Youth Games 2026 medal tally?
 (A) Haryana  (B) Rajasthan  (C) Maharashtra  (D) Karnataka
+<details>
+<summary>Show solution</summary>
+
 **Answer: (C) Maharashtra** — 143 medals as reported; Haryana second (105), Rajasthan third (57).
+
+</details>
 
 ---
 
@@ -511,80 +1136,180 @@ Practice MCQs inferred from the 2 Jan 2027 Shift-1 analysis (see `03-GK-GS-SOURC
 
 **R1.** The 554 CE inscription associated with Yajnavarman is from:
 (A) Prayagraj  (B) Gaya  (C) Varanasi  (D) Patna
+<details>
+<summary>Show solution</summary>
+
 **Answer: (B) Gaya** — Maitraka-period records; first Maitraka grant (502 CE) was by Dronasinha.
+
+</details>
 
 **R2.** Life expectancy in India at independence (1947) was approximately:
 (A) 27 years  (B) 32 years  (C) 42 years  (D) 52 years
+<details>
+<summary>Show solution</summary>
+
 **Answer: (B) 32 years**.
+
+</details>
 
 **R3.** The Maski Ashoka inscription was discovered by:
 (A) Alexander Cunningham  (B) C. Beadon (1915)  (C) John Marshall  (D) Mortimer Wheeler
+<details>
+<summary>Show solution</summary>
+
 **Answer: (B) C. Beadon (1915)** — Maski (Karnataka) is a key early Ashokan edict site.
+
+</details>
 
 **R4.** The Board of Control under the Charter Act 1793 was headed by:
 (A) Henry Dundas  (B) William Pitt  (C) Warren Hastings  (D) Lord Cornwallis
+<details>
+<summary>Show solution</summary>
+
 **Answer: (A) Henry Dundas**.
+
+</details>
 
 **R5.** According to Census 2011, Goa's Scheduled Tribe sex ratio was:
 (A) 946  (B) 1,004  (C) 1,046  (D) 1,084
+<details>
+<summary>Show solution</summary>
+
 **Answer: (C) 1,046**.
+
+</details>
 
 **R6.** DFCCIL (Dedicated Freight Corridor Corporation of India Ltd.) was incorporated under:
 (A) Companies Act 1956  (B) Companies Act 2013  (C) Companies Act 1947  (D) The Railways Act 1989
+<details>
+<summary>Show solution</summary>
+
 **Answer: (A) Companies Act 1956** — incorporated in October 2006.
+
+</details>
 
 **R7.** The 29th Amendment (1967) related to:
 (A) Election tribunals  (B) Anti-defection  (C) Panchayat reservation  (D) Official language
+<details>
+<summary>Show solution</summary>
+
 **Answer: (A) Election tribunals**.
+
+</details>
 
 **R8.** Earth Summit / Rio Conference of 1992 adopted:
 (A) Kyoto Protocol  (B) Agenda 21  (C) Paris Agreement  (D) Montreal Protocol
+<details>
+<summary>Show solution</summary>
+
 **Answer: (B) Agenda 21** — on sustainable development; Kyoto came in 1997, Paris in 2015.
+
+</details>
 
 **R9.** The triple point of water is at:
 (A) 0 °C  (B) 0.01 °C  (C) 100 °C  (D) 273.15 °C
+<details>
+<summary>Show solution</summary>
+
 **Answer: (B) 0.01 °C** — ice, liquid water and vapour coexist here.
+
+</details>
 
 **R10.** In the Meissner effect, a superconductor:
 (A) Expels the magnetic field (B = 0 inside)  (B) Doubles the field  (C) Stores the field  (D) Loses all charge
+<details>
+<summary>Show solution</summary>
+
 **Answer: (A) Expels the magnetic field (B = 0 inside)**.
+
+</details>
 
 **R11.** A laboratory thermometer typically measures from:
 (A) 0 °C to 100 °C  (B) −10 °C to 110 °C  (C) −20 °C to 80 °C  (D) 10 °C to 120 °C
+<details>
+<summary>Show solution</summary>
+
 **Answer: (B) −10 °C to 110 °C**.
+
+</details>
 
 **R12.** A 10 kg body moves at uniform velocity of 5 m/s. The net force on it is:
 (A) 50 N  (B) 10 N  (C) Zero  (D) 2 N
+<details>
+<summary>Show solution</summary>
+
 **Answer: (C) Zero** — uniform motion means zero acceleration, so F = ma = 0.
+
+</details>
 
 **R13.** The file extension .POTX denotes a:
 (A) Excel workbook  (B) Word document  (C) PowerPoint template  (D) Publisher file
+<details>
+<summary>Show solution</summary>
+
 **Answer: (C) PowerPoint template**.
+
+</details>
 
 **R14.** In Unix/Linux, which command creates a new empty file?
 (A) cp  (B) mv  (C) touch  (D) mkdir
+<details>
+<summary>Show solution</summary>
+
 **Answer: (C) touch** — `rm` removes files (and refuses non-empty directories without -r).
+
+</details>
 
 **R15.** *Ettutokai* refers to:
 (A) The eight anthologies of Sangam literature  (B) Ten long epic poems  (C) Eighteen minor works  (D) Four Vedas
+<details>
+<summary>Show solution</summary>
+
 **Answer: (A) The eight anthologies of Sangam literature**.
+
+</details>
 
 **R16.** The most complex of the Vedic recitation styles (pathas) is:
 (A) Ghana patha  (B) Jata patha  (C) Mala patha  (D) Rekha patha
+<details>
+<summary>Show solution</summary>
+
 **Answer: (A) Ghana patha** — there are eleven patha stages in all.
+
+</details>
 
 **R17.** *Marbury v. Madison* (1803), the landmark of judicial review, was decided by:
 (A) US Supreme Court under Chief Justice John Marshall  (B) US Senate  (C) British Parliament  (D) US President Jefferson
+<details>
+<summary>Show solution</summary>
+
 **Answer: (A) US Supreme Court under Chief Justice John Marshall**.
+
+</details>
 
 **R18.** The 13th BIMSTEC ministerial council meeting (Feb 2025) was held at:
 (A) New Delhi  (B) Dhaka  (C) Malé  (D) Bangkok
+<details>
+<summary>Show solution</summary>
+
 **Answer: (C) Malé** — India held the BIMSTEC chair at that time.
+
+</details>
 
 **R19.** In the IMF's April 2025 World Economic Outlook discussion, geopolitical tensions were estimated to trim India's growth by about:
 (A) −1%  (B) +1%  (C) −3%  (D) No effect
+<details>
+<summary>Show solution</summary>
+
 **Answer: (A) −1%**.
+
+</details>
 
 **R20.** According to the Multidimensional Poverty Index 2023, India's overall poverty headcount was:
 (A) 5.27%  (B) 14.96%  (C) 19.28%  (D) 25.01%
+<details>
+<summary>Show solution</summary>
+
 **Answer: (B) 14.96%** — urban 5.27%, rural 19.28% as reported.
+
+</details>
