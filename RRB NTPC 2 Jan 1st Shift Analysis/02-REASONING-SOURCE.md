@@ -66,3 +66,34 @@ stem is garbled in the transcript. All four are in
   later shifts — Shift-1 absence does not guarantee later absence [MM][Adda].
 - Beware getting stuck in one seating set while calculative maths waits
   (paper is mixed; mark and move) [Deepali][Adda].
+
+---
+
+## Second-wave additions (same day — Wallah, Shivam, Manno, F2F)
+
+- **Puzzle verdict, updated:** standalone puzzle sets remain absent in
+  most reports ([Adda] students, [Manno]'s friend, [RM] no confirmation).
+  Two Shivam-interview students mention "puzzle-type" questions and
+  "trouble with puzzles" — most plausibly seating-arrangement sets
+  described loosely. Seating arrangement is the dominant family:
+  Wallah's ground team counts **5–6 seating questions, all easy**, and
+  student Ricky Gupta independently reports 4 (circular 1 + stair/floor
+  type). Teach seating; do not expect standalone puzzles.
+- **[Wallah] Ricky Gupta:** seating 4; coding-decoding present; **figure
+  series, clock and calendar NOT asked** in his set; number series present.
+- **[F2F] (outlier/conflict):** reports a **very difficult clock
+  question**, a time-consuming blood-relations question, and verbal +
+  non-verbal questions — directly conflicts with Ricky's "no clock".
+  Recorded as a divergent single-channel report (possible set variance).
+- **[Shivam] interviews:** blood relations and **missing numbers**
+  ("number counting") named; coding-decoding and seating arrangement
+  recur; direction named; one student says reasoning "from everything".
+- **[Manno] friend's set:** mathematical operations (BODMAS) 2–3;
+  blood relations; direction 2–3; **logical reasoning not asked;
+  order-ranking not asked** (group-rank month-type absent); seating
+  arrangement yes; coding-decoding yes; number series yes. This
+  strengthens the Adda247 centre-student testimony.
+- **Exact questions R1–R3 are now option-verified** (Eduman's second
+  take states full options: series 218 of 216/218/220/222; rank total 42
+  of 41/42/43/44; direction-from-start East). See
+  `06-REASONING-MCQs-SOLUTIONS.md`.

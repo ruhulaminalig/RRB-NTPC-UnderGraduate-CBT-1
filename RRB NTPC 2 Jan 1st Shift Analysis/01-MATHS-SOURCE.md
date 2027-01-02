@@ -103,3 +103,45 @@ One only — Rana Analysis trigonometry (2 sin x·cos x = 0 type), solved in
 `05-MATHS-MCQs-SOLUTIONS.md`. No other channel stated a maths stem; every
 other maths entry above is a reported topic/count, not a reconstructed
 question.
+
+---
+
+## Second-wave additions (same day — Wallah, Shivam, NCERT, Manno, RP, AM, Sonu, F2F)
+
+- **[Wallah] ground team + student Ricky Gupta:** profit-loss and discount
+  calculative; trigonometry including heights & distances; geometry 3–4
+  advanced questions; SI and CI questions (principal-finding type,
+  successive-rate-change type, SI-to-CI interchange type, and the CI−SI
+  difference asked directly); time & work 2 (easy); speed-distance
+  ratio-based question; LCM asked in an indirect language/pattern form;
+  3D mensuration heavy in his set (volume/sphere type). Ricky also flags
+  3–4 multi-concept calculative questions that were not direct PYQs, and
+  says algebra was absent in HIS set (set variance — see Manno below).
+- **[Shivam] centre interviews:** interest (CI/SI) 4–6 questions per
+  several students — the heaviest single arithmetic topic in this wave;
+  profit-loss, percentage, mensuration also named; "complete arithmetic,
+  focus CI" advice from one student; maths described as balanced,
+  "almost every topic coming" by another.
+- **[Manno] friend's set:** arithmetic 22–23 vs advanced 5–6 questions;
+  **algebra 4–5 questions** (contrasts Ricky's set); trigonometric
+  tan-from-sin/cos type; mensuration direct-value area/volume (easy);
+  time & work, distance, averages, SI, CI, percentage all present.
+- **[NCERTM] exact stems recovered** — solutions in
+  `05-MATHS-MCQs-SOLUTIONS.md`: trigonometric variant
+  2·sin(2x)·cos(x) = 0 (sin x not zero) → cos x = 0; a numerical
+  mean-deviation question on 8 values; big sphere melted into 512 small
+  equal spheres (surface-area increase); hemisphere of radius 49
+  (surface area); algebra x/(2y) + 2y/x = 1 → x³ + 8y³. The algebra stem
+  is independently corroborated by [Aman].
+- **[RP]:** cuboid (mensuration) question recalled; CI–SI difference
+  among 2–3 interest questions; maths calculative but PYQ-patterned.
+- **[AM]:** CI/SI 2–3; mensuration cubes/cuboids purely formula-based;
+  profit-loss, percentage, number system seen.
+- **[Sonu] (short):** hemisphere question; mensuration 2D/3D;
+  trigonometry basic-identity questions; algebra x + 1/x type — all
+  corroborating the first-wave topic map.
+- **[F2F] (outlier):** profit-loss + arithmetic; "paragraph-based"
+  questions and a few LCM/HCF — the paragraph-based remark conflicts
+  with Rail Master's explicit "no DI"; treated as set variance or loose
+  paraphrase of word problems. F2F calls the whole paper
+  moderate-to-hard and time-consuming (see miscellaneous file).
