@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="560" viewBox="0 0 920 560" font-family="DejaVu Sans, Verdana, sans-serif">
+<rect x="0" y="0" width="920" height="560" fill="#fdfcf7"/>
+<text x="26" y="24" font-size="16.5" font-weight="bold" fill="#54451f">Cylinder — volume = πr²h (schematic)</text>
+<ellipse cx="440" cy="405" rx="175" ry="46" fill="#dfe7d2" stroke="#3a3325" stroke-width="2.0"/>
+<line x1="265" y1="165" x2="265" y2="405" stroke="#3a3325" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="615" y1="165" x2="615" y2="405" stroke="#3a3325" stroke-width="2.2" stroke-linecap="round"/>
+<ellipse cx="440" cy="165" rx="175" ry="46" fill="#f4eedd" stroke="#3a3325" stroke-width="2.2"/>
+<line x1="440" y1="165" x2="615" y2="165" stroke="#c0392b" stroke-width="2.4" stroke-linecap="round"/>
+<circle cx="440" cy="165" r="4" fill="#c0392b"/>
+<text x="528" y="153" font-size="16" font-weight="bold" fill="#c0392b" text-anchor="middle">r = 7 cm</text>
+<text x="440" y="107" font-size="14" font-weight="bold" fill="#3a3325" text-anchor="middle">top face</text>
+<line x1="670" y1="165" x2="670" y2="405" stroke="#1d4e7e" stroke-width="2.2" stroke-linecap="round"/>
+<polyline points="670,165 663,179 677,179 670,165" fill="#1d4e7e" stroke="#1d4e7e" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="670,405 663,391 677,391 670,405" fill="#1d4e7e" stroke="#1d4e7e" stroke-width="1.8" stroke-linejoin="round"/>
+<text x="686" y="285" font-size="16" font-weight="bold" fill="#1d4e7e" text-anchor="start">h = 10 cm</text>
+<text x="440" y="483" font-size="17" font-weight="bold" fill="#1d4e7e" text-anchor="middle">V = πr²h = π × 7² × 10</text>
+</svg>

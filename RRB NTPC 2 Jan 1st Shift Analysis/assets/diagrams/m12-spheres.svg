@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="500" viewBox="0 0 920 500" font-family="DejaVu Sans, Verdana, sans-serif">
+<rect x="0" y="0" width="920" height="500" fill="#fdfcf7"/>
+<text x="26" y="24" font-size="16.5" font-weight="bold" fill="#54451f">One sphere melted into 512 small spheres (schematic)</text>
+<circle cx="210" cy="250" r="115" fill="#dceef7" stroke="#1d4e7e" stroke-width="2.2"/>
+<line x1="210" y1="250" x2="291" y2="169" stroke="#c0392b" stroke-width="2.0" stroke-linecap="round"/>
+<circle cx="210" cy="250" r="4" fill="#c0392b"/>
+<text x="262" y="178" font-size="18" font-weight="bold" fill="#c0392b" text-anchor="middle">R</text>
+<text x="210" y="410" font-size="15" font-weight="bold" fill="#3a3325" text-anchor="middle">one big sphere</text>
+<line x1="345" y1="250" x2="445" y2="250" stroke="#3a3325" stroke-width="2.6" stroke-linecap="round"/>
+<polyline points="445,250 430,241 430,259 445,250" fill="#3a3325" stroke="#3a3325" stroke-width="2.0" stroke-linejoin="round"/>
+<text x="395" y="228" font-size="14" font-weight="bold" fill="#3a3325" text-anchor="middle">melted</text>
+<text x="395" y="282" font-size="14" font-weight="bold" fill="#3a3325" text-anchor="middle">&amp; recast</text>
+<circle cx="560" cy="205" r="34" fill="#f7e3c0" stroke="#b35c14" stroke-width="2.0"/>
+<circle cx="644" cy="205" r="34" fill="#f7e3c0" stroke="#b35c14" stroke-width="2.0"/>
+<circle cx="728" cy="205" r="34" fill="#f7e3c0" stroke="#b35c14" stroke-width="2.0"/>
+<circle cx="812" cy="205" r="34" fill="#f7e3c0" stroke="#b35c14" stroke-width="2.0"/>
+<circle cx="560" cy="305" r="34" fill="#f7e3c0" stroke="#b35c14" stroke-width="2.0"/>
+<circle cx="644" cy="305" r="34" fill="#f7e3c0" stroke="#b35c14" stroke-width="2.0"/>
+<circle cx="728" cy="305" r="34" fill="#f7e3c0" stroke="#b35c14" stroke-width="2.0"/>
+<circle cx="812" cy="305" r="34" fill="#f7e3c0" stroke="#b35c14" stroke-width="2.0"/>
+<text x="714" y="410" font-size="15" font-weight="bold" fill="#3a3325" text-anchor="middle">512 small spheres of radius R/8</text>
+<text x="460" y="468" font-size="17" font-weight="bold" fill="#1d4e7e" text-anchor="middle">8³ = 512 → total surface area becomes 8 times</text>
+</svg>

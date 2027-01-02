@@ -197,3 +197,20 @@ unusable transcript are listed at the end, not mined.
   `01`; it is re-used here only for the four method tips it actually
   teaches (ladder, mean-deviation steps, value-putting, 11-multiple
   option check).
+
+## Diagrams (original schematics)
+
+Hand-coded SVG schematics (`assets/generate_maths_diagrams.py` ->
+`assets/diagrams/`), inserted in `05` only where a figure is genuinely
+required. Each is labelled "(schematic)" in its title and was
+render-QA'd before use; insertion points are immediately after the
+question's Answer line (stems/methods untouched).
+
+| File | Question | Shows |
+|---|---|---|
+| `assets/diagrams/m3-triangle.svg` | M3 | 5-12-13 right triangle for cos θ = 5/13 |
+| `assets/diagrams/m4-tower.svg` | M4 | Angle-of-elevation triangle (30°, 30√3 m) |
+| `assets/diagrams/m12-spheres.svg` | M12 | Sphere recast into 512 spheres of radius R/8 |
+| `assets/diagrams/m13-hemisphere.svg` | M13 | Hemisphere dome; CSA = 2πr² |
+| `assets/diagrams/m14-cylinder.svg` | M14 | Cylinder, r = 7 cm, h = 10 cm |
+| `assets/diagrams/m15-cuboid.svg` | M15 | Cuboid 8 × 6 × 4 cm (wireframe) |
