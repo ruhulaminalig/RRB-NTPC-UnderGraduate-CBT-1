@@ -16,8 +16,6 @@ Many questions also carry a **visual memory anchor** — an India/world map or a
 
 Hold the Deccan heartland in mind: Bihar (बिहार) hosted in 2025, Tamil Nadu (तमिलनाडु) in 2024 — the 8th edition went to saffron-marked Telangana (तेलंगाना).
 
-दक्कन के केंद्र को याद रखो: बिहार ने 2025 में और तमिलनाडु ने 2024 में मेज़बानी की — आठवें संस्करण की मेज़बानी तेलंगाना ने की (मानचित्र पर केसरिया चिह्न)।
-
 </details>
 
 **G2.** The 2026 Asian Games were held at:
@@ -32,8 +30,6 @@ Hold the Deccan heartland in mind: Bihar (बिहार) hosted in 2025, Tamil
 
 East Asia's island nation Japan (जापान) — Aichi–Nagoya (आइची–नागोया) hosted the 2026 Asian Games (एशियन गेम्स), where India won 85 medals.
 
-पूर्वी एशिया का द्वीप-देश जापान — आइची–नागोया ने 2026 एशियन गेम्स की मेज़बानी की, जहाँ भारत ने 85 पदक जीते।
-
 </details>
 
 **G3.** The Australian Open 2026 women's singles champion was:
@@ -47,8 +43,6 @@ East Asia's island nation Japan (जापान) — Aichi–Nagoya (आइच�
 ![Elena Rybakina lifting a trophy](assets/gk-anchors/persons/g3-rybakina.jpg)
 
 Rybakina (रीबाकिना), trophy held high — she defeated Sabalenka (साबालेंका) in the Australian Open (ऑस्ट्रेलियन ओपन) 2026 final.
-
-रीबाकिना, ऊँची उठी ट्रॉफी — उन्होंने ऑस्ट्रेलियन ओपन 2026 के फ़ाइनल में साबालेंका को हराया।
 
 </details>
 
@@ -82,8 +76,6 @@ Rybakina (रीबाकिना), trophy held high — she defeated Sabalenka
 
 The first hydrogen train (हाइड्रोजन ट्रेन) chugs in Haryana (हरियाणा), Jind (जिंद) to Sonipat (सोनीपत) — just north of Delhi (दिल्ली).
 
-पहली हाइड्रोजन ट्रेन हरियाणा में चलती है — जिंद से सोनीपत तक, दिल्ली के ठीक उत्तर में।
-
 </details>
 
 **G7.** The Bharat AI Impact Summit 2026 was hosted at:
@@ -97,8 +89,6 @@ The first hydrogen train (हाइड्रोजन ट्रेन) chugs in 
 ![New Delhi pinned on the India map](assets/gk-anchors/maps/g7-ai-summit-delhi.svg)
 
 'New' Delhi (दिल्ली), new-age topic: the AI Impact Summit (AI इम्पैक्ट समिट) met at Bharat Mandapam (भारत मंडपम) in the capital.
-
-'नई' दिल्ली, नए दौर का विषय: AI इम्पैक्ट समिट राजधानी के भारत मंडपम में हुई।
 
 </details>
 
@@ -132,8 +122,6 @@ The first hydrogen train (हाइड्रोजन ट्रेन) chugs in 
 
 Glasses, board, hundred — India’s 100th chess (शतरंज) Grandmaster (ग्रैंडमास्टर) (several reports spell his name 'Shrivatri').
 
-चश्मा, बोर्ड और सौ — भारत का 100वाँ शतरंज ग्रैंडमास्टर (कई रिपोर्टों में उनका नाम 'श्रीवत्री' लिखा मिलता है)।
-
 </details>
 
 **G11.** The World Chess Championship 2024 was held in Singapore, where:
@@ -149,8 +137,6 @@ Glasses, board, hundred — India’s 100th chess (शतरंज) Grandmaster 
 ![D Gukesh at the World Championship board, Singapore 2024](assets/gk-anchors/persons/g11-gukesh.jpg)
 
 Singapore (सिंगापुर) — the tiny island city-state where Gukesh (गुकेश) beat Ding Liren (डिंग लिरेन) in 2024 (below, hands to his face at the winning moment).
-
-सिंगापुर — वह छोटा द्वीप-नगर-राज्य जहाँ गुकेश ने 2024 में डिंग लिरेन को हराया (नीचे, जीत के पल चेहरे पर हाथों के साथ)।
 
 </details>
 
@@ -174,8 +160,6 @@ Singapore (सिंगापुर) — the tiny island city-state where Gukesh
 
 PM Poshan (पोषण) in action — schoolchildren at their mid-day meal. The old name 'Mid-Day Meal (मिड-डे मील)' is now PM Poshan.
 
-PM पोषण क्रियान्वित — स्कूली बच्चे मध्याह्न भोजन लेते हुए। पुराना नाम 'मिड-डे मील' अब PM पोषण है।
-
 </details>
 
 **G14.** National Space Day is observed on:
@@ -191,8 +175,6 @@ PM पोषण क्रियान्वित — स्कूली बच�
 
 23 August — Chandrayaan-3 (चंद्रयान-3) touched down on the 23rd: keep 'two-three' as the date.
 
-23 अगस्त — चंद्रयान-3 23 तारीख़ को उतरा: तारीख़ के लिए 'दो-तीन' याद रखो।
-
 </details>
 
 **G15.** Project Varsha is associated with:
@@ -205,8 +187,6 @@ PM पोषण क्रियान्वित — स्कूली बच�
 ![Map of India with Andhra Pradesh highlighted and Rambilli pinned](assets/gk-anchors/maps/g15-varsha.svg)
 
 Pin the name to the coast: Project Varsha (प्रोजेक्ट वर्षा)'s nuclear-submarine base (INS Varsha (INS वर्षा)) sits at Rambilli (रामबिल्ली), south of Visakhapatnam (विशाखापत्तनम) in Andhra Pradesh (आंध्र प्रदेश).
-
-नाम को तट पर पिन करो: प्रोजेक्ट वर्षा का परमाणु-पनडुब्बी अड्डा (INS वर्षा) आंध्र प्रदेश के विशाखापत्तनम के दक्षिण में रामबिल्ली पर स्थित है।
 
 </details>
 
@@ -222,8 +202,6 @@ Pin the name to the coast: Project Varsha (प्रोजेक्ट वर्
 
 Raj Kumar Goyal (राज कुमार गोयल) — chief of the RTI (सूचना का अधिकार) watchdog from Dec 2025, succeeding Heeralal Samariya (हीरालाल सामरिया).
 
-राज कुमार गोयल — दिसंबर 2025 से RTI आयोग के प्रमुख, हीरालाल सामरिया के उत्तराधिकारी।
-
 </details>
 
 **G17.** The 26th RBI Governor (from Dec 2024) is:
@@ -237,8 +215,6 @@ Raj Kumar Goyal (राज कुमार गोयल) — chief of the RTI (�
 ![Sanjay Malhotra, RBI Governor](assets/gk-anchors/persons/g17-sanjay-malhotra.jpg)
 
 Das → Malhotra: Sanjay Malhotra (संजय मल्होत्रा) took the RBI (भारतीय रिज़र्व बैंक) hot seat in Dec 2024.
-
-दास → मल्होत्रा: संजय मल्होत्रा दिसंबर 2024 में RBI की सबसे बड़ी कुर्सी पर बैठे।
 
 </details>
 
@@ -254,8 +230,6 @@ Das → Malhotra: Sanjay Malhotra (संजय मल्होत्रा) too
 
 India's first home-built carrier floated out of Cochin Shipyard (कोच्चिन शिपयार्ड), Kochi (कोच्चि) — 'Cochin builds the carrier'.
 
-भारत का पहला स्वदेश-निर्मित विमानवाहक पोत कोच्चिन शिपयार्ड, कोच्चि से निकला — 'कोच्चिन वाहक बनाता है'।
-
 </details>
 
 **G19.** ICGS Samrat (and Samarth/Sarthak) belong to:
@@ -268,8 +242,6 @@ India's first home-built carrier floated out of Cochin Shipyard (कोच्च
 ![ICGS Samarth offshore patrol vessel at sea](assets/gk-anchors/photos/g19-samarth.jpg)
 
 ICGS Samarth (ICGS समर्थ) at sea — the Samarth/Sarthak class are Coast Guard (तटरक्षक बल) offshore patrol vessels, not Navy ships.
-
-समुद्र में ICGS समर्थ — समर्थ/सार्थक श्रेणी के जहाज़ नौसेना के नहीं, तटरक्षक बल के अपतटीय गश्ती जहाज़ हैं।
 
 </details>
 
@@ -291,8 +263,6 @@ ICGS Samarth (ICGS समर्थ) at sea — the Samarth/Sarthak class are Coa
 
 
 61st Amendment (संशोधन) — read it as '6-1': voting age dropped from 21 to 18 in one stride.
-
-61वाँ संशोधन — इसे '6-1' पढ़ो: मतदान की आयु एक ही छलाँग में 21 से घटकर 18 हुई।
 
 </details>
 
@@ -326,8 +296,6 @@ ICGS Samarth (ICGS समर्थ) at sea — the Samarth/Sarthak class are Coa
 
 The little coastal UT with its own Assembly (विधानसभा) joins Delhi (दिल्ली) and J&K — Puducherry (पुडुचेरी).
 
-अपनी विधानसभा वाला छोटा तटीय केंद्र-शासित प्रदेश दिल्ली और J&K के साथ जुड़ता है — पुडुचेरी।
-
 </details>
 
 **G25.** The six states with a Legislative Council are:
@@ -345,8 +313,6 @@ The little coastal UT with its own Assembly (विधानसभा) joins Del
 
 Only the saffron six have Councils (परिषदें) — read the map aloud: Karnataka (कर्नाटक), Andhra Pradesh (आंध्र प्रदेश), Telangana (तेलंगाना), Bihar (बिहार), Uttar Pradesh (उत्तर प्रदेश), Maharashtra (महाराष्ट्र) = **KABUTAM**.
 
-केसरिया चिह्नित छह राज्यों के पास ही परिषदें हैं — मानचित्र को ऊँची आवाज़ में पढ़ो: कर्नाटक, आंध्र प्रदेश, तेलंगाना, बिहार, उत्तर प्रदेश, महाराष्ट्र = KABUTAM।
-
 </details>
 
 **G26.** Article 360 of the Constitution provides for:
@@ -359,13 +325,9 @@ Only the saffron six have Councils (परिषदें) — read the map alou
 
 Article 360 (अनुच्छेद 360) is the sleeping emergency (आपातकाल): 352 and 356 make headlines, 360 has never been imposed.
 
-अनुच्छेद 360 सोया हुआ आपातकाल है: 352 और 356 सुर्ख़ियों में रहते हैं, 360 कभी लागू नहीं हुआ।
-
 ![The Constitution of India book, pictured with Dr B. R. Ambedkar](assets/gk-anchors/photos/g26-constitution.jpg)
 
 The Constitution of India (भारत का संविधान), pictured with Dr B. R. Ambedkar (अंबेडकर) — Article 360's financial emergency (वित्तीय आपातकाल) has never been proclaimed, unlike Articles 352/356.
-
-भारत का संविधान, डॉ. बी. आर. अंबेडकर के चित्र सहित — अनुच्छेद 360 का वित्तीय आपातकाल अनुच्छेद 352/356 के विपरीत कभी घोषित नहीं हुआ।
 
 </details>
 
@@ -379,8 +341,6 @@ The Constitution of India (भारत का संविधान), pictured 
 ![New Parliament House, New Delhi (old circular building behind)](assets/gk-anchors/photos/g27-parliament.jpg)
 
 The new Parliament (संसद) House in New Delhi (नई दिल्ली) (the old circular chamber behind it) — Parliament = President (राष्ट्रपति) + Lok Sabha (लोकसभा) + Rajya Sabha (राज्यसभा).
-
-नई दिल्ली का नया संसद भवन (पीछे पुराना गोलाकार कक्ष) — संसद = राष्ट्रपति + लोकसभा + राज्यसभा।
 
 </details>
 
@@ -405,8 +365,6 @@ The new Parliament (संसद) House in New Delhi (नई दिल्ली)
 
 Bihar (बिहार) jumped straight from the one-third rule to one-half women in panchayats (पंचायतें) (2006) — first state to do so.
 
-बिहार एक-तिहाई नियम से सीधे पंचायतों में आधी महिलाओं पर कूद गया (2006) — ऐसा करने वाला पहला राज्य।
-
 </details>
 
 **G30.** After conquering North India, Harshavardhana assumed the title:
@@ -419,8 +377,6 @@ Bihar (बिहार) jumped straight from the one-third rule to one-half wome
 ![Artist's depiction of Emperor Harshavardhana](assets/gk-anchors/photos/g30-harsha.jpg)
 
 An artist's depiction of Harshavardhana (हर्षवर्धन) — crowned 'Sakalottarapathanatha (सकलोत्तरापथनाथ)', lord of the entire North.
-
-हर्षवर्धन का एक कलाकार द्वारा बनाया चित्र — 'सकलोत्तरापथनाथ' की उपाधि, अर्थात पूरे उत्तर के स्वामी।
 
 </details>
 
@@ -447,8 +403,6 @@ An artist's depiction of Harshavardhana (हर्षवर्धन) — crowne
 
 Pune (पुणे), 1905 — Gokhale (गोखले) (right, in shawl) founded the Servants of India Society (सर्वेंट्स ऑफ़ इंडिया सोसाइटी) to train youth for national service.
 
-पुणे, 1905 — गोखले (दाएँ, शॉल में) ने राष्ट्रीय सेवा के लिए युवाओं को प्रशिक्षित करने हेतु सर्वेंट्स ऑफ़ इंडिया सोसाइटी की स्थापना की।
-
 </details>
 
 **G33.** Tilak's Home Rule League was started in:
@@ -461,8 +415,6 @@ Pune (पुणे), 1905 — Gokhale (गोखले) (right, in shawl) founde
 ![Bal Gangadhar Tilak in red turban (vintage lithograph)](assets/gk-anchors/persons/g33-tilak.jpg)
 
 Lokmanya Tilak (तिलक) in his red pagdi (पगड़ी) — his Home Rule League (होम रूल लीग) began in April 1916; Annie Besant (एनी बेसेंट)'s followed that September.
-
-लाल पगड़ी पहने लोकमान्य तिलक — उनकी होम रूल लीग अप्रैल 1916 में शुरू हुई; एनी बेसेंट की उस सितंबर में आई।
 
 </details>
 
@@ -479,8 +431,6 @@ Lokmanya Tilak (तिलक) in his red pagdi (पगड़ी) — his Home Ru
 ![Motilal Nehru portrait](assets/gk-anchors/persons/g34-motilal-nehru.jpg)
 
 Deshbandhu Das (देशबंधु दास) (round glasses) and Motilal Nehru (मोती लाल नेहरू) (the grand moustache) founded the Swaraj Party (स्वराज पार्टी) in 1923 — Das was its first president.
-
-देशबंधु दास (गोल चश्मा) और मोती लाल नेहरू (बड़ी मूँछें) ने 1923 में स्वराज पार्टी की स्थापना की — दास इसके पहले अध्यक्ष थे।
 
 </details>
 
@@ -504,8 +454,6 @@ Deshbandhu Das (देशबंधु दास) (round glasses) and Motilal Neh
 
 Lord North (लॉर्ड नॉर्थ), Britain's prime minister (प्रधानमंत्री) when the Regulating Act (रेग्युलेटिंग एक्ट) passed in 1773 to rein in the East India Company (ईस्ट इंडिया कंपनी).
 
-लॉर्ड नॉर्थ — ब्रिटेन के प्रधानमंत्री, जब 1773 में ईस्ट इंडिया कंपनी पर अंकुश लगाने के लिए रेग्युलेटिंग एक्ट पारित हुआ।
-
 </details>
 
 **G37.** The General Service (Enlistment) Act was passed under Governor-General:
@@ -518,8 +466,6 @@ Lord North (लॉर्ड नॉर्थ), Britain's prime minister (प्�
 ![Lord Canning portrait engraving](assets/gk-anchors/persons/g37-canning.jpg)
 
 Lord Canning (लॉर्ड कैनिंग), Governor-General (गवर्नर-जनरल) in the era of the General Service (Enlistment) Act (जनरल सर्विस एक्ट), 1856–57.
-
-लॉर्ड कैनिंग — जनरल सर्विस (भर्ती) एक्ट, 1856–57 के दौर के गवर्नर-जनरल।
 
 </details>
 
@@ -535,8 +481,6 @@ Lord Canning (लॉर्ड कैनिंग), Governor-General (गवर�
 
 The dashed Deccan (दक्कन) blob sits on basalt lava-rock country; black soil (काली मिट्टी) drinks and holds moisture like a sponge — cotton (कपास)'s favourite soil.
 
-बिंदीदार दक्कन क्षेत्र बेसाल्ट लावा-चट्टान वाले इलाके पर बैठा है; काली मिट्टी स्पंज की तरह नमी सोखकर रखती है — कपास की पसंदीदा मिट्टी।
-
 </details>
 
 **G39.** Shifting cultivation is called "Chena" in:
@@ -551,8 +495,6 @@ The dashed Deccan (दक्कन) blob sits on basalt lava-rock country; black
 
 Just across the Palk Strait (पाक जलडमरूमध्य): Sri Lanka (श्रीलंका) calls its shifting cultivation 'Chena (चेना)' (India's north-east version is Jhum (झूम)).
 
-पाक जलडमरूमध्य के ठीक पार: श्रीलंका अपनी स्थानांतरित खेती को 'चेना' कहता है (भारत के पूर्वोत्तर में इसका रूप झूम है)।
-
 </details>
 
 **G40.** The African monsoon is characterised by:
@@ -563,8 +505,6 @@ Just across the Palk Strait (पाक जलडमरूमध्य): Sri Lank
 **Answer: (B) Seasonal reversal of winds**.
 
 African monsoon (मानसून) = the winds themselves reverse with the seasons (a seasonal wind-shift, not permanent trades).
-
-अफ़्रीकी मानसून = हवाएँ स्वयं ऋतुओं के साथ दिशा बदलती हैं (मौसमी पवन-परिवर्तन, स्थायी व्यापारिक पवनें नहीं)।
 
 </details>
 
@@ -580,8 +520,6 @@ African monsoon (मानसून) = the winds themselves reverse with the sea
 
 Green where rain never really pauses (above 200 cm): the Western Ghats (पश्चिमी घाट) wall plus the whole Northeast (पूर्वोत्तर).
 
-जहाँ वर्षा कभी सचमुच रुकती नहीं (200 सेमी से अधिक): पश्चिमी घाट की दीवार और पूरा पूर्वोत्तर।
-
 </details>
 
 **G42.** The monumental entrance gateway of a Dravidian temple is called:
@@ -594,8 +532,6 @@ Green where rain never really pauses (above 200 cm): the Western Ghats (पश�
 ![The gopuram of Meenakshi Temple, Madurai](assets/gk-anchors/photos/g42-gopuram.jpg)
 
 A Dravidian gopuram (गोपुरम) up close — Meenakshi Temple (मीनाक्षी मंदिर), Madurai (मदुरै). The gopuram is the monumental entrance tower; the vimana (विमान) crowns the sanctum.
-
-करीब से एक द्रविड़ गोपुरम — मदुरै का मीनाक्षी मंदिर। गोपुरम भव्य प्रवेश-द्वार मीनार है; विमान गर्भगृह के ऊपर का शिखर है।
 
 </details>
 
@@ -611,8 +547,6 @@ A Dravidian gopuram (गोपुरम) up close — Meenakshi Temple (मी�
 
 'Af' lives on the equator (भूमध्य रेखा)'s shoulders — the Amazon (अमेज़न) (Brazil (ब्राज़ील)) and Congo (कांगो) basins, with rain in every month.
 
-'Af' भूमध्य रेखा के कंधों पर रहता है — अमेज़न (ब्राज़ील) और कांगो बेसिन, जहाँ हर महीने वर्षा होती है।
-
 </details>
 
 **G44.** Kanger Valley National Park is in:
@@ -626,8 +560,6 @@ A Dravidian gopuram (गोपुरम) up close — Meenakshi Temple (मी�
 ![Chhattisgarh highlighted with Kanger Valley pinned](assets/gk-anchors/maps/g44-kanger.svg)
 
 Kanger Valley (कांगर घाटी) National Park hides in Bastar (बस्तर)'s forested south-east — Chhattisgarh (छत्तीसगढ़).
-
-कांगर घाटी राष्ट्रीय उद्यान बस्तर के वनाच्छादित दक्षिण-पूर्व में छिपा है — छत्तीसगढ़।
 
 </details>
 
@@ -643,8 +575,6 @@ Kanger Valley (कांगर घाटी) National Park hides in Bastar (ब�
 
 Let the eye travel far south-east into the Bay of Bengal (बंगाल की खाड़ी) — Jarawa (जारवा) country is the Andaman & Nicobar (अंडमान और निकोबार) Islands.
 
-आँखों को बंगाल की खाड़ी में दूर दक्षिण-पूर्व तक ले जाओ — जारवा क्षेत्र अंडमान और निकोबार द्वीपसमूह है।
-
 </details>
 
 **G46.** The Gandak river joins the Ganga at:
@@ -659,8 +589,6 @@ Let the eye travel far south-east into the Bay of Bengal (बंगाल की
 
 At Hajipur/Sonepur (हाजीपुर/सोनपुर) the Gandak (गंडक) finishes its long run from Nepal (नेपाल) and pours into the Ganga (गंगा).
 
-हाजीपुर/सोनपुर पर गंडक नेपाल से अपनी लंबी यात्रा समाप्त कर गंगा में मिल जाती है।
-
 </details>
 
 **G47.** "Sustainable development" means:
@@ -672,8 +600,6 @@ At Hajipur/Sonepur (हाजीपुर/सोनपुर) the Gandak (गं
 
 
 Brundtland (ब्रुंडटलैंड) in one line — 'our needs today, their needs tomorrow' (1987; Rio (रियो)'s Agenda 21 (एजेंडा 21) followed in 1992).
-
-ब्रुंडटलैंड एक पंक्ति में — 'आज हमारी ज़रूरतें, कल उनकी ज़रूरतें' (1987; रियो का एजेंडा 21 1992 में आया)।
 
 </details>
 
@@ -687,8 +613,6 @@ Brundtland (ब्रुंडटलैंड) in one line — 'our needs today,
 ![Adam Smith portrait (the Muir portrait)](assets/gk-anchors/persons/g48-adam-smith.jpg)
 
 Adam Smith (एडम स्मिथ) — The Wealth of Nations (वेल्थ ऑफ़ नेशन्स) (1776) founded modern economics (अर्थशास्त्र).
-
-एडम स्मिथ — 'द वेल्थ ऑफ़ नेशन्स' (1776) ने आधुनिक अर्थशास्त्र की नींव रखी।
 
 </details>
 
@@ -739,8 +663,6 @@ Adam Smith (एडम स्मिथ) — The Wealth of Nations (वेल्�
 
 Sodium (सोडियम) (left jar) resting in kerosene (केरोसिन/मिट्टी का तेल) — soft enough to cut with a knife, and kept in oil because it reacts with air and water.
 
-सोडियम (बाएँ जार) केरोसिन में रखा है — चाकू से काटने योग्य नरम, और तेल में इसलिए रखा जाता है क्योंकि यह हवा और पानी से अभिक्रिया करता है।
-
 </details>
 
 **G54.** Ribosomes are the site of:
@@ -773,8 +695,6 @@ Sodium (सोडियम) (left jar) resting in kerosene (केरोसि�
 
 Bhand Pather (भांड पाथेर) is J&K (जम्मू और कश्मीर)'s own traditional folk theatre — pin the name to the northern UT.
 
-भांड पाथेर जम्मू और कश्मीर का अपना पारंपरिक लोक नाट्य है — नाम को उत्तरी केंद्र-शासित प्रदेश पर पिन करो।
-
 </details>
 
 **G57.** India's first classical language (declared in 2004) is:
@@ -789,8 +709,6 @@ Bhand Pather (भांड पाथेर) is J&K (जम्मू और क�
 
 The first classical-language (शास्त्रीय भाषा) crown (2004) went south — to Tamil (तमिल), ahead of Sanskrit (संस्कृत), Telugu (तेलुगु) and Kannada (कन्नड़).
 
-पहला शास्त्रीय-भाषा ताज (2004) दक्षिण गया — तमिल, संस्कृत, तेलुगु और कन्नड़ से आगे।
-
 </details>
 
 **G58.** Aryabhatta, India's first satellite, was launched in:
@@ -803,8 +721,6 @@ The first classical-language (शास्त्रीय भाषा) crown (2
 ![The Aryabhata satellite under assembly in the 1970s](assets/gk-anchors/photos/g58-aryabhatta.webp)
 
 The real Aryabhata (आर्यभट) satellite (उपग्रह) under assembly in the 1970s — launched 19 April 1975, India's first satellite.
-
-1970 के दशक में वास्तविक आर्यभट उपग्रह — 19 अप्रैल 1975 को प्रक्षेपित, भारत का पहला उपग्रह।
 
 </details>
 
@@ -819,8 +735,6 @@ The real Aryabhata (आर्यभट) satellite (उपग्रह) under ass
 ![Sachin Tendulkar batting for India](assets/gk-anchors/persons/g59-sachin.jpg)
 
 Sachin (सचिन) in India blue — the only cricketer (क्रिकेटर) to receive the Bharat Ratna (भारत रत्न) (2014).
-
-भारत की नीली जर्सी में सचिन — भारत रत्न पाने वाले एकमात्र क्रिकेटर (2014)।
 
 </details>
 
@@ -838,8 +752,6 @@ Sachin (सचिन) in India blue — the only cricketer (क्रिके�
 
 Bihar (बिहार)'s national poet is Ramdhari Singh Dinkar (रामधारी सिंह दिनकर) — the state on the map, the poet below.
 
-बिहार के राष्ट्रकवि रामधारी सिंह दिनकर हैं — मानचित्र पर राज्य, नीचे कवि।
-
 </details>
 
 **G61.** Janjatiya Gaurav Divas (Birsa Munda's birth anniversary) is observed on:
@@ -856,8 +768,6 @@ Bihar (बिहार)'s national poet is Ramdhari Singh Dinkar (रामध�
 
 Birsa Munda (बिरसा मुंडा) was born at Ulihatu (उलिहातु) near Ranchi (राँची) (map) — his birthday, 15 November, is Janjatiya Gaurav Divas (जनजातीय गौरव दिवस).
 
-बिरसा मुंडा का जन्म राँची के पास उलिहातु में हुआ (मानचित्र) — उनका जन्मदिन, 15 नवंबर, जनजातीय गौरव दिवस है।
-
 </details>
 
 **G62.** The peacetime gallantry awards are:
@@ -870,13 +780,9 @@ Birsa Munda (बिरसा मुंडा) was born at Ulihatu (उलिह�
 
 Peacetime trio Ashoka–Kirti–Shaurya (अशोक–कीर्ति–शौर्य) all start soft and peaceful; Param/Maha/Vir (परम/महा/वीर) belong to war.
 
-शांति-काल की तिकड़ी अशोक–कीर्ति–शौर्य सभी नरम और शांतिपूर्ण शब्दों से शुरू होती है; परम/महा/वीर युद्ध से जुड़े हैं।
-
 ![Ashoka Chakra medal, obverse and reverse](assets/gk-anchors/photos/g62-ashoka-chakra.png)
 
 The Ashoka Chakra (अशोक चक्र) medal (पदक), obverse and reverse — the highest peacetime gallantry award, above Kirti (कीर्ति) and Shaurya (शौर्य).
-
-अशोक चक्र पदक, अग्रभाग और पृष्ठभाग — सर्वोच्च शांति-कालीन वीरता सम्मान, कीर्ति और शौर्य से ऊपर।
 
 </details>
 
@@ -901,8 +807,6 @@ The Ashoka Chakra (अशोक चक्र) medal (पदक), obverse and rev
 
 Farms and solar panels sharing the same fields — Uttar Pradesh (उत्तर प्रदेश) is reported as the first agri-voltaic (एग्री-वोल्टाइक) state.
 
-खेत और सौर पैनल एक ही भूमि साझा करते हुए — उत्तर प्रदेश को पहला एग्री-वोल्टाइक राज्य बताया गया है।
-
 </details>
 
 **G65.** Rabindranath Tagore won the Nobel Prize in Literature (1913) for:
@@ -917,8 +821,6 @@ Farms and solar panels sharing the same fields — Uttar Pradesh (उत्त�
 
 Tagore (टैगोर) — *Gitanjali (गीतांजलि)* brought him the 1913 Nobel (नोबेल) Prize, the first in Literature for a non-European.
 
-टैगोर — 'गीतांजलि' ने उन्हें 1913 का नोबेल दिलाया, साहित्य में किसी ग़ैर-यूरोपीय के लिए पहला।
-
 </details>
 
 **G66.** The Thillai Nataraj Temple, with 108 Bharatanatyam poses carved on its gopurams, is at:
@@ -932,8 +834,6 @@ Tagore (टैगोर) — *Gitanjali (गीतांजलि)* brought him 
 ![Tamil Nadu highlighted with Chidambaram pinned](assets/gk-anchors/maps/g66-chidambaram.svg)
 
 Chidambaram (चिदंबरम)'s Thillai Nataraj (थिल्लै नटराज) temple — Shiva (शिव) dances here as Nataraja (नटराज), with 108 Bharatanatyam (भरतनाट्यम) poses carved on its gopurams (गोपुरमों).
-
-चिदंबरम का थिल्लै नटराज मंदिर — यहाँ शिव नटराज के रूप में नृत्य करते हैं, और उनके गोपुरमों पर 108 भरतनाट्यम मुद्राएँ उकेरी हैं।
 
 </details>
 
@@ -956,8 +856,6 @@ Chidambaram (चिदंबरम)'s Thillai Nataraj (थिल्लै नट
 
 Ctrl + S: **S** is literally for **S**ave (सेव).
 
-Ctrl + S: **S** का अर्थ सचमुच **S**ave (सेव) है।
-
 </details>
 
 **G69.** Ctrl + A is the shortcut to:
@@ -970,8 +868,6 @@ Ctrl + S: **S** का अर्थ सचमुच **S**ave (सेव) है�
 
 Ctrl + A: **A** is for **A**ll (ऑल) — select everything at once.
 
-Ctrl + A: **A** का अर्थ **A**ll (ऑल) है — एक साथ सब कुछ चुनो।
-
 </details>
 
 **G70.** F12 / Shift + F12 opens:
@@ -983,8 +879,6 @@ Ctrl + A: **A** का अर्थ **A**ll (ऑल) है — एक साथ
 
 
 F12 — think 'File under a new name': Save As (सेव ऐज़).
-
-F12 — 'नए नाम से फ़ाइल रखो' सोचो: Save As (सेव ऐज़)।
 
 </details>
 
@@ -1026,8 +920,6 @@ F12 — 'नए नाम से फ़ाइल रखो' सोचो: Save A
 
 Ken Thompson (केन थॉम्पसन) (standing) with Dennis Ritchie (डेनिस रिची) at a PDP-11 in Bell Labs (बेल लैब्स), 1972 — Unix (यूनिक्स) was created here in 1969.
 
-केन थॉम्पसन (खड़े) डेनिस रिची के साथ 1972 में बेल लैब्स के PDP-11 पर — यूनिक्स 1969 में यहाँ बना।
-
 </details>
 
 **G75.** According to Census 2011, which state has the highest population density?
@@ -1041,8 +933,6 @@ Ken Thompson (केन थॉम्पसन) (standing) with Dennis Ritchie (�
 ![Bihar highlighted as the densest state](assets/gk-anchors/maps/g75-bihar-density.svg)
 
 1,106 people in every square kilometre — Bihar (बिहार) is the densest *state* (only Delhi (दिल्ली), a UT, packs in more).
-
-हर वर्ग किलोमीटर में 1,106 लोग — बिहार सबसे घना *राज्य* है (केवल दिल्ली, एक केंद्र-शासित प्रदेश, अधिक घना है)।
 
 </details>
 
@@ -1066,8 +956,6 @@ Ken Thompson (केन थॉम्पसन) (standing) with Dennis Ritchie (�
 
 The National Film Awards (राष्ट्रीय फ़िल्म पुरस्कार) ceremony, where the President (राष्ट्रपति) presents the honours — at the 72nd awards, Best Feature Film (सर्वश्रेष्ठ फ़ीचर फ़िल्म) went to Article 370 (अनुच्छेद 370).
 
-राष्ट्रीय फ़िल्म पुरस्कार समारोह, जहाँ राष्ट्रपति सम्मान प्रदान करते हैं — 72वें पुरस्कारों में सर्वश्रेष्ठ फ़ीचर फ़िल्म 'अनुच्छेद 370' रही।
-
 </details>
 
 **G78.** The Best Actor award at the 72nd National Film Awards was shared by:
@@ -1084,8 +972,6 @@ The National Film Awards (राष्ट्रीय फ़िल्म पु�
 
 A shared crown: Mammootty (मम्मूट्टी) (*Bramayugam (ब्रह्मायुगम)*) and Kartik Aaryan (कार्तिक आर्यन) (*Chandu Champion (चांडू चैंपियन)*) — two faces, one Best Actor (सर्वश्रेष्ठ अभिनेता) award.
 
-एक साझा ताज: मम्मूट्टी ('ब्रह्मायुगम') और कार्तिक आर्यन ('चांडू चैंपियन') — दो चेहरे, एक सर्वश्रेष्ठ अभिनेता पुरस्कार।
-
 </details>
 
 **G79.** The Dadasaheb Phalke Award (72nd NFAs) went to:
@@ -1099,8 +985,6 @@ A shared crown: Mammootty (मम्मूट्टी) (*Bramayugam (ब्र�
 ![Anant Nag smiling portrait](assets/gk-anchors/persons/g79-anant-nag.jpg)
 
 Anant Nag (अनंत नाग) — Kannada (कन्नड़) cinema's veteran received the Dadasaheb Phalke Award (दादासाहेब फाल्के पुरस्कार) at the 72nd National Film Awards (राष्ट्रीय फ़िल्म पुरस्कार).
-
-अनंत नाग — कन्नड़ सिनेमा के वरिष्ठ अभिनेता को 72वें राष्ट्रीय फ़िल्म पुरस्कारों में दादासाहेब फाल्के पुरस्कार मिला।
 
 </details>
 
@@ -1116,8 +1000,6 @@ Anant Nag (अनंत नाग) — Kannada (कन्नड़) cinema's vet
 
 Curzon (कर्ज़न) in full viceregal dress — the Viceroy (वायसराय) who partitioned Bengal (बंगाल) on 16 October 1905.
 
-पूर्ण वायसराय वेशभूषा में कर्ज़न — 16 अक्टूबर 1905 को बंगाल का विभाजन करने वाले वायसराय।
-
 </details>
 
 **G81.** "Tocopherol" is the chemical name of vitamin:
@@ -1129,8 +1011,6 @@ Curzon (कर्ज़न) in full viceregal dress — the Viceroy (वाय�
 
 
 Tocopherol (टोकोफ़ेरॉल) starts with 'toco', echoing 'touch'/skin (त्वचा) — vitamin E (विटामिन E), the beauty vitamin.
-
-टोकोफ़ेरॉल 'toco' से शुरू होता है, जो 'touch'/त्वचा की प्रतिध्वनि है — विटामिन E, सौंदर्य विटामिन।
 
 </details>
 
@@ -1155,8 +1035,6 @@ Tocopherol (टोकोफ़ेरॉल) starts with 'toco', echoing 'touch'/
 
 Chilika (चिल्का) spreads along Odisha (ओडिशा)'s coast — India's largest brackish-water lagoon (लैगून) and its first Ramsar (रामसर) site (1981).
 
-चिल्का ओडिशा के तट पर फैली है — भारत की सबसे बड़ी खारे पानी की लैगून और पहला रामसर स्थल (1981)।
-
 </details>
 
 **G84.** The speed of sound is highest in:
@@ -1180,13 +1058,9 @@ Chilika (चिल्का) spreads along Odisha (ओडिशा)'s coast — 
 
 Chauri Chaura (चौरी चौरा), Gorakhpur (गोरखपुर) — one violent spark on 4 February 1922, and Gandhi (गांधी) halted the Non-Cooperation Movement (असहयोग आंदोलन).
 
-चौरी चौरा, गोरखपुर — 4 फ़रवरी 1922 को एक हिंसक चिंगारी, और गांधी ने असहयोग आंदोलन रोक दिया।
-
 ![Mahatma Gandhi, 1931 studio portrait](assets/gk-anchors/persons/g85-gandhi.jpg)
 
 Mahatma Gandhi (महात्मा गांधी) — after the Chauri Chaura (चौरी चौरा) incident (4 Feb 1922), he withdrew the Non-Cooperation Movement (असहयोग आंदोलन) altogether.
-
-महात्मा गांधी — चौरी चौरा की घटना (4 फ़रवरी 1922) के बाद उन्होंने असहयोग आंदोलन पूरी तरह वापस ले लिया।
 
 </details>
 
@@ -1201,8 +1075,6 @@ Mahatma Gandhi (महात्मा गांधी) — after the Chauri Chau
 ![M. S. Swaminathan at an agrobiodiversity congress](assets/gk-anchors/persons/g86-swaminathan.webp)
 
 Dr Swaminathan (स्वामीनाथन) at a farm-science congress — father of India's Green Revolution (हरित क्रांति) (wheat (गेहूँ), 1966–67).
-
-कृषि-विज्ञान कांग्रेस में डॉ. स्वामीनाथन — भारत की हरित क्रांति के जनक (गेहूँ, 1966–67)।
 
 </details>
 
@@ -1245,8 +1117,6 @@ Dr Swaminathan (स्वामीनाथन) at a farm-science congress — f
 
 An ocean away from Punjab (पंजाब): the Ghadar Party (ग़दर पार्टी) was founded in San Francisco (सान फ्रांसिस्को) on 1 November 1913.
 
-पंजाब से एक महासागर दूर: ग़दर पार्टी की स्थापना 1 नवंबर 1913 को सान फ्रांसिस्को में हुई।
-
 </details>
 
 **G91.** ROM (Read-Only Memory) is:
@@ -1270,13 +1140,9 @@ An ocean away from Punjab (पंजाब): the Ghadar Party (ग़दर प�
 
 Mumbai (मुंबई), 1867 — Atmaram Pandurang (आत्माराम पांडुरंग)'s Prarthana Samaj (प्रार्थना समाज) prayed and worked for social reform.
 
-मुंबई, 1867 — आत्माराम पांडुरंग का प्रार्थना समाज सामाजिक सुधार के लिए प्रार्थना करता और कार्य करता था।
-
 ![Dr Atmaram Pandurang portrait](assets/gk-anchors/persons/g92-atmaram.jpg)
 
 Dr Atmaram Pandurang (आत्माराम पांडुरंग) — founder of Mumbai (मुंबई)'s Prarthana Samaj (प्रार्थना समाज) (1867).
-
-डॉ. आत्माराम पांडुरंग — मुंबई के प्रार्थना समाज के संस्थापक (1867)।
 
 </details>
 
@@ -1301,8 +1167,6 @@ Dr Atmaram Pandurang (आत्माराम पांडुरंग) — fou
 
 Three passes (दर्रे) huddle in Himachal (हिमाचल) (Shipki La (शिपकी ला), Rohtang (रोहतांग), Jalori (जलोरी)) — Nathu La (नाथू ला) is the far-eastern odd one out, in Sikkim (सिक्किम).
 
-तीन दर्रे हिमाचल में एक-दूसरे के पास जमा हैं (शिपकी ला, रोहतांग, जलोरी) — नाथू ला दूर-पूर्वी अलग-थलग दर्रा है, सिक्किम में।
-
 </details>
 
 **G95.** In photosynthesis, plants take in ______ and release ______.
@@ -1315,8 +1179,6 @@ Three passes (दर्रे) huddle in Himachal (हिमाचल) (Shipki L
 ![Leaf stomata under a microscope, opening and closing](assets/gk-anchors/photos/g95-stomata.jpg)
 
 Stomata (स्टोमेटा/रंध्र) under the microscope (सूक्ष्मदर्शी), opening and closing — plants take in carbon dioxide (कार्बन डाइऑक्साइड) through these pores and release oxygen (ऑक्सीजन).
-
-सूक्ष्मदर्शी के नीचे स्टोमेटा (रंध्र), खुलते और बंद होते हुए — पौधे इन छिद्रों से कार्बन डाइऑक्साइड लेते हैं और ऑक्सीजन छोड़ते हैं।
 
 </details>
 
@@ -1332,8 +1194,6 @@ Stomata (स्टोमेटा/रंध्र) under the microscope (सू�
 
 Walk the life in order: born Lumbini (लुंबिनी), enlightenment Bodh Gaya (बोधगया), star-marked first sermon at Sarnath (सारनाथ) (near Varanasi (वाराणसी)), mahaparinirvana at Kushinagar (कुशीनगर).
 
-जीवन-क्रम में चलो: जन्म लुंबिनी, ज्ञान बोधगया, तारे से चिह्नित पहला उपदेश सारनाथ (वाराणसी के पास), महापरिनिर्वाण कुशीनगर।
-
 </details>
 
 **G97.** Who received the Ashoka Chakra on the eve of the 77th Republic Day (2026)?
@@ -1347,8 +1207,6 @@ Walk the life in order: born Lumbini (लुंबिनी), enlightenment Bodh
 ![Shubhanshu Shukla in his Axiom spacesuit waving](assets/gk-anchors/persons/g97-shubhanshu-shukla.jpg)
 
 Shubhanshu (शुभांशु) in his Axiom (एक्सिओम) suit, waving — India's astronaut (अंतरिक्ष यात्री) on the ISS, honoured with the Ashoka Chakra (अशोक चक्र) (2026), as reported.
-
-अपने Axiom सूट में लहराते शुभांशु — ISS पर भारत के अंतरिक्ष यात्री, जिन्हें अशोक चक्र से सम्मानित किया गया (2026), जैसा बताया गया है।
 
 </details>
 
@@ -1373,8 +1231,6 @@ Shubhanshu (शुभांशु) in his Axiom (एक्सिओम) suit, wa
 
 Malviya (मालवीय) in his white turban (पगड़ी) — 'Satyameva Jayate (सत्यमेव जयते)' owes its fame to him, not to Gandhi (गांधी).
 
-सफ़ेद पगड़ी पहने मालवीय — 'सत्यमेव जयते' अपनी प्रसिद्धि गांधी को नहीं, उन्हें ऋणी है।
-
 </details>
 
 **G100.** The image of an object is formed on the ______ of the human eye.
@@ -1397,8 +1253,6 @@ Malviya (मालवीय) in his white turban (पगड़ी) — 'Satyamev
 ![Maulana Shaukat Ali in a crescent cap](assets/gk-anchors/persons/g101-shaukat-ali.jpg)
 
 Shaukat Ali (शौकत अली) — with his brother Mohammad Ali (मोहम्मद अली) he led the Khilafat Movement (ख़िलाफ़त आंदोलन) for Hindu–Muslim unity.
-
-शौकत अली — अपने भाई मोहम्मद अली के साथ उन्होंने हिंदू-मुस्लिम एकता के लिए ख़िलाफ़त आंदोलन का नेतृत्व किया।
 
 </details>
 
@@ -1423,8 +1277,6 @@ Shaukat Ali (शौकत अली) — with his brother Mohammad Ali (मो�
 
 Panipat (पानीपत) in Haryana (हरियाणा) — Ahmad Shah Abdali (अहमद शाह अब्दाली) crushed the Marathas (मराठे) here on 14 January 1761.
 
-हरियाणा का पानीपत — अहमद शाह अब्दाली ने 14 जनवरी 1761 को यहाँ मराठों को कुचला।
-
 </details>
 
 **G104.** URL stands for:
@@ -1446,13 +1298,9 @@ Panipat (पानीपत) in Haryana (हरियाणा) — Ahmad Shah A
 
 MPC (मौद्रिक नीति समिति) = 6 members: three from the RBI (भारतीय रिज़र्व बैंक) (the Governor (गवर्नर) chairs) plus three Government nominees.
 
-MPC = 6 सदस्य: तीन RBI से (गवर्नर अध्यक्षता करते हैं) और तीन सरकार के नामित सदस्य।
-
 ![Reserve Bank of India tower, Mumbai](assets/gk-anchors/photos/g105-rbi.jpg)
 
 The RBI (भारतीय रिज़र्व बैंक) tower in Mumbai (मुंबई) — its Monetary Policy Committee (मौद्रिक नीति समिति) has six members: three from the RBI (Governor (गवर्नर) chairs) and three from the Government.
-
-मुंबई स्थित RBI टावर — इसकी मौद्रिक नीति समिति में छह सदस्य हैं: तीन RBI से (गवर्नर अध्यक्षता करते हैं) और तीन सरकार से।
 
 </details>
 
@@ -1497,8 +1345,6 @@ The RBI (भारतीय रिज़र्व बैंक) tower in Mumbai 
 
 Lahore (लाहौर) on the Ravi (रावी): in December 1929 young Nehru (नेहरू) (below, in a 1906 portrait) presided here and Purna Swaraj (पूर्ण स्वराज) was declared — today Lahore is in Pakistan (पाकिस्तान).
 
-रावी पर लाहौर: दिसंबर 1929 में युवा नेहरू (नीचे, 1906 के चित्र में) ने यहाँ अध्यक्षता की और पूर्ण स्वराज घोषित हुआ — आज लाहौर पाकिस्तान में है।
-
 </details>
 
 **G110.** Which pair mainly helps in blood clotting?
@@ -1522,8 +1368,6 @@ Lahore (लाहौर) on the Ravi (रावी): in December 1929 young Nehr
 
 Trace the blue line from Trimbak (त्र्यंबक) (Nashik (नाशिक)) to the sea — about 1,465 km, the 'Dakshin Ganga (दक्षिण गंगा)'.
 
-त्र्यंबक (नाशिक) से समुद्र तक नीली रेखा का पीछा करो — लगभग 1,465 किमी, 'दक्षिण गंगा'।
-
 </details>
 
 **G112.** A person suffering from myopia (near-sightedness) sees clearly with:
@@ -1536,8 +1380,6 @@ Trace the blue line from Trimbak (त्र्यंबक) (Nashik (नाश�
 ![Ray diagram through a concave lens (OpenStax)](assets/gk-anchors/photos/g112-concave-lens.jpg)
 
 Rays through a concave lens (अवतल लेंस) (OpenStax diagram): near-sightedness (निकट दृष्टि) (myopia (मायोपिया)) is corrected with a concave lens.
-
-अवतल लेंस से किरणें (OpenStax आरेख): निकट-दृष्टि (मायोपिया) अवतल लेंस से ठीक होती है।
 
 </details>
 
@@ -1561,8 +1403,6 @@ Rays through a concave lens (अवतल लेंस) (OpenStax diagram): near
 
 INS Dunagiri (INS दूनागिरी) (pennant F36) at sea — a Project 17A (प्रोजेक्ट 17A) stealth frigate (स्टील्थ फ्रिगेट) inducted in 2026.
 
-समुद्र में INS दूनागिरी (F36) — 2026 में शामिल एक प्रोजेक्ट 17A स्टील्थ फ्रिगेट।
-
 </details>
 
 **G115.** The Santhal (Hul) rebellion began in:
@@ -1579,8 +1419,6 @@ INS Dunagiri (INS दूनागिरी) (pennant F36) at sea — a Project 1
 ![Newly unveiled statues of Sidhu and Kanhu Murmu](assets/gk-anchors/photos/g115-sidhu-kanhu.jpg)
 
 Bhognadih (भोगनाडीह) in Sahibganj (साहिबगंज), Jharkhand (झारखंड) — Sidhu (सिद्धू) and Kanhu (कान्हू) raised the Santhal Hul (संथाल हुल) here in 1855.
-
-झारखंड के साहिबगंज का भोगनाडीह — सिद्धू और कान्हू ने 1855 में यहाँ संथाल हुल खड़ा किया।
 
 </details>
 
@@ -1603,8 +1441,6 @@ Bhognadih (भोगनाडीह) in Sahibganj (साहिबगंज), Jh
 ![Tamil palm-leaf manuscript of the Tolkappiyam](assets/gk-anchors/photos/g117-tolkappiyam.jpg)
 
 A Tamil palm-leaf manuscript (तमिल ताड़पत्र पांडुलिपि) of the Tolkappiyam (तोलकाप्पियम) — the oldest Tamil grammar (तमिल व्याकरण), in parts on letters, words and subject matter.
-
-तोलकाप्पियम की एक तमिल ताड़पत्र पांडुलिपि — सबसे पुराना तमिल व्याकरण, अक्षरों, शब्दों और विषय-वस्तु वाले भागों में।
 
 </details>
 
@@ -1649,8 +1485,6 @@ A Tamil palm-leaf manuscript (तमिल ताड़पत्र पांड
 
 London (लंदन), 1866: Naoroji (नौरोजी) (below) founded the East India Association (ईस्ट इंडिया एसोसिएशन) in the imperial capital itself.
 
-लंदन, 1866: नौरोजी (नीचे) ने साम्राज्यवादी राजधानी में ही ईस्ट इंडिया एसोसिएशन की स्थापना की।
-
 </details>
 
 **G122.** Bankim Chandra Chatterjee's novel (1882) containing "Vande Mataram" is:
@@ -1663,8 +1497,6 @@ London (लंदन), 1866: Naoroji (नौरोजी) (below) founded the Ea
 ![Bankim Chandra Chatterjee portrait](assets/gk-anchors/persons/g122-bankim.jpg)
 
 Bankim Chandra Chatterjee (बंकिम चंद्र चटर्जी) — his Anandamath (आनंदमठ) (1882) carries 'Vande Mataram (वंदे मातरम)'.
-
-बंकिम चंद्र चटर्जी — उनके 'आनंदमठ' (1882) में 'वंदे मातरम' है।
 
 </details>
 
@@ -1698,8 +1530,6 @@ Bankim Chandra Chatterjee (बंकिम चंद्र चटर्जी) �
 
 **M**aharashtra (महाराष्ट्र) took the **m**aximum — 143 medals (पदक), top of the Khelo (खेलो) 2026 tally.
 
-**म**हाराष्ट्र ने **अ**धिकतम लिया — 143 पदक, खेलो 2026 तालिका में सबसे ऊपर।
-
 </details>
 
 ---
@@ -1717,8 +1547,6 @@ Bankim Chandra Chatterjee (बंकिम चंद्र चटर्जी) �
 ![Bihar highlighted with Gaya pinned](assets/gk-anchors/maps/r1-gaya.svg)
 
 Gaya (गया) in south Bihar (बिहार) — its 554 CE inscription (शिलालेख) is linked to Yajnavarman (यज्ञवर्मन).
-
-दक्षिण बिहार का गया — इसका 554 ई. का शिलालेख यज्ञवर्मन से जुड़ा है।
 
 </details>
 
@@ -1743,8 +1571,6 @@ Gaya (गया) in south Bihar (बिहार) — its 554 CE inscription (�
 
 Maski (मास्की) in Raichur (रायचूर) country, Karnataka (कर्नाटक) — its key Ashoka edict (अशोक शिलालेख) surfaced only in 1915.
 
-कर्नाटक के रायचूर क्षेत्र का मास्की — इसका प्रमुख अशोक शिलालेख 1915 में ही सामने आया।
-
 </details>
 
 **R4.** The Board of Control under the Charter Act 1793 was headed by:
@@ -1767,8 +1593,6 @@ Maski (मास्की) in Raichur (रायचूर) country, Karnataka (�
 ![Goa highlighted](assets/gk-anchors/maps/r5-goa.svg)
 
 Tiny Goa (गोवा), giant ratio: ST (अनुसूचित जनजाति) sex ratio (लिंग अनुपात) 1,046 (Census 2011 (जनगणना 2011)).
-
-छोटा गोवा, बड़ा अनुपात: ST लिंग अनुपात 1,046 (जनगणना 2011)।
 
 </details>
 
@@ -1808,8 +1632,6 @@ Tiny Goa (गोवा), giant ratio: ST (अनुसूचित जनजा�
 
 
 0.01 °C — a whisker above freezing (जमाव बिंदु), the single point where ice, liquid water and vapour coexist.
-
-0.01 °C — जमाव बिंदु से एक बाल ऊपर, वह एकमात्र बिंदु जहाँ बर्फ़, तरल जल और वाष्प एक साथ रहते हैं।
 
 </details>
 
@@ -1887,8 +1709,6 @@ Tiny Goa (गोवा), giant ratio: ST (अनुसूचित जनजा�
 
 Chief Justice John Marshall (मुख्य न्यायाधीश जॉन मार्शल) of the US Supreme Court (अमेरिका का सर्वोच्च न्यायालय) — Marbury v. Madison (मार्बरी बनाम मैडिसन) (1803) made judicial review (न्यायिक पुनरावलोकन) a cornerstone.
 
-अमेरिका के सर्वोच्च न्यायालय के मुख्य न्यायाधीश जॉन मार्शल — 'मार्बरी बनाम मैडिसन' (1803) ने न्यायिक पुनरावलोकन को आधारशिला बनाया।
-
 </details>
 
 **R18.** The 13th BIMSTEC ministerial council meeting (Feb 2025) was held at:
@@ -1902,8 +1722,6 @@ Chief Justice John Marshall (मुख्य न्यायाधीश जॉ�
 ![Malé pinned in the Maldives south of India](assets/gk-anchors/maps/r18-male.svg)
 
 Drop south past Kerala (केरल) to Malé (माले) — BIMSTEC (बिम्सटेक)'s February 2025 ministerial council met in the Maldives (मालदीव).
-
-केरल के आगे दक्षिण में माले तक जाओ — BIMSTEC की फ़रवरी 2025 की मंत्री-परिषद बैठक मालदीव में हुई।
 
 </details>
 
