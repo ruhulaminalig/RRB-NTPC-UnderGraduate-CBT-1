@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="580" viewBox="0 0 920 580" font-family="DejaVu Sans, Verdana, sans-serif">
+<rect x="0" y="0" width="920" height="580" fill="#fdfcf7"/>
+<text x="26" y="24" font-size="16.5" font-weight="bold" fill="#54451f">Cuboid — total surface area = 2(lb + bh + hl) (schematic)</text>
+<rect x="355" y="215" width="320" height="170" rx="0" fill="#eef3e4" stroke="#3a3325" stroke-width="1.8"/>
+<line x1="240" y1="310" x2="355" y2="215" stroke="#3a3325" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="560" y1="310" x2="675" y2="215" stroke="#3a3325" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="560" y1="480" x2="675" y2="385" stroke="#3a3325" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="240" y1="480" x2="355" y2="385" stroke="#3a3325" stroke-width="1.8" stroke-linecap="round"/>
+<rect x="240" y="310" width="320" height="170" rx="0" fill="none" stroke="#3a3325" stroke-width="2.2"/>
+<text x="400" y="508" font-size="16" font-weight="bold" fill="#3a3325" text-anchor="middle">l = 8 cm</text>
+<text x="212" y="400" font-size="16" font-weight="bold" fill="#3a3325" text-anchor="middle">h = 4 cm</text>
+<text x="692" y="196" font-size="16" font-weight="bold" fill="#3a3325" text-anchor="start">b = 6 cm</text>
+<text x="460" y="552" font-size="17" font-weight="bold" fill="#1d4e7e" text-anchor="middle">TSA = 2(8×6 + 6×4 + 4×8) = 208 cm²</text>
+</svg>

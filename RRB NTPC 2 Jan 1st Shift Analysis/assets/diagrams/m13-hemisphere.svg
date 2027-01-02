@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="500" viewBox="0 0 920 500" font-family="DejaVu Sans, Verdana, sans-serif">
+<rect x="0" y="0" width="920" height="500" fill="#fdfcf7"/>
+<text x="26" y="24" font-size="16.5" font-weight="bold" fill="#54451f">Hemisphere — curved surface area = 2πr² (schematic)</text>
+<polyline points="660,360 659,343 657,325 653,308 648,292 641,275 633,260 624,245 613,231 601,219 589,207 575,196 560,187 545,179 528,172 512,167 495,163 477,161 460,160 443,161 425,163 408,167 392,172 375,179 360,187 345,196 331,207 319,219 307,231 296,245 287,260 279,275 272,292 267,308 263,325 261,343 260,360" fill="none" stroke="#b35c14" stroke-width="7.0" stroke-linejoin="round"/>
+<polyline points="660,360 659,343 657,325 653,308 648,292 641,275 633,260 624,245 613,231 601,219 589,207 575,196 560,187 545,179 528,172 512,167 495,163 477,161 460,160 443,161 425,163 408,167 392,172 375,179 360,187 345,196 331,207 319,219 307,231 296,245 287,260 279,275 272,292 267,308 263,325 261,343 260,360" fill="none" stroke="#1d4e7e" stroke-width="2.0" stroke-linejoin="round"/>
+<line x1="260" y1="360" x2="660" y2="360" stroke="#3a3325" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="460" y1="360" x2="660" y2="360" stroke="#c0392b" stroke-width="2.4" stroke-linecap="round"/>
+<circle cx="460" cy="360" r="5" fill="#c0392b"/>
+<text x="560" y="390" font-size="16" font-weight="bold" fill="#c0392b" text-anchor="middle">r = 49 cm</text>
+<text x="460" y="142" font-size="15" font-weight="bold" fill="#b35c14" text-anchor="middle">curved surface (the dome)</text>
+<text x="460" y="440" font-size="16" font-weight="bold" fill="#1d4e7e" text-anchor="middle">CSA = 2πr² = 2 × (22/7) × 49²  (flat base not counted)</text>
+</svg>

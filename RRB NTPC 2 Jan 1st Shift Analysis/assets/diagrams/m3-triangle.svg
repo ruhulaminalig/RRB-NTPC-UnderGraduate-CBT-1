@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="520" viewBox="0 0 920 520" font-family="DejaVu Sans, Verdana, sans-serif">
+<rect x="0" y="0" width="920" height="520" fill="#fdfcf7"/>
+<text x="26" y="24" font-size="16.5" font-weight="bold" fill="#54451f">cos θ = 5/13 — draw the 5-12-13 triangle (schematic)</text>
+<polyline points="250,150 690,400 250,400 250,150" fill="none" stroke="#3a3325" stroke-width="2.4" stroke-linejoin="round"/>
+<polyline points="250,366 284,366 284,400" fill="none" stroke="#3a3325" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M634,400 A56 56 0 0 1 642,372" fill="none" stroke="#c0392b" stroke-width="2.0"/>
+<text x="615" y="378" font-size="20" font-weight="bold" fill="#c0392b" text-anchor="middle">θ</text>
+<text x="234" y="180" font-size="16" font-weight="bold" fill="#3a3325" text-anchor="middle">A</text>
+<text x="708" y="392" font-size="16" font-weight="bold" fill="#3a3325" text-anchor="middle">B</text>
+<text x="232" y="392" font-size="16" font-weight="bold" fill="#3a3325" text-anchor="middle">C</text>
+<text x="170" y="285" font-size="16" font-weight="bold" fill="#3a3325" text-anchor="middle">opposite = 12</text>
+<text x="470" y="432" font-size="16" font-weight="bold" fill="#3a3325" text-anchor="middle">adjacent = 5</text>
+<text x="520" y="240" font-size="16" font-weight="bold" fill="#3a3325" text-anchor="middle">hypotenuse = 13</text>
+<text x="460" y="492" font-size="17" font-weight="bold" fill="#1d4e7e" text-anchor="middle">tan θ = opposite / adjacent = 12 / 5</text>
+</svg>

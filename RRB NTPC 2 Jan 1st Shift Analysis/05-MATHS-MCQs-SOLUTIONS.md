@@ -47,6 +47,10 @@ Method 5 — Logical fallback: unpack $\sin 2x$ from its definition, $\sin 2x = 
 
 **Answer: (B) 12/5**
 
+![Schematic 5-12-13 right triangle with angle theta at B](assets/diagrams/m3-triangle.svg)
+
+Sketch the 5-12-13 triangle first: with cos θ = 5/13 the opposite side is 12, so tan θ = 12/5 (schematic).
+
 Method 1 — 5-12-13 triangle: $\sin\theta = \sqrt{1 - (5/13)^2} = 12/13$, so $\tan\theta = \sin\theta/\cos\theta = (12/13)/(5/13) = 12/5$.
 
 Method 2 — Pythagoras first: $\sin^2\theta = 1 - \frac{25}{169} = \frac{144}{169}$, so $\sin\theta = \frac{12}{13}$ (positive, $\theta$ acute); then $\tan\theta = \frac{12/13}{5/13} = \frac{12}{5}$.
@@ -65,6 +69,10 @@ Method 5 — Logical fallback: cosine means adjacent over hypotenuse, so in a ri
 <summary>Show solution</summary>
 
 **Answer: (A) 30 m**
+
+![Schematic tower with a 30-degree angle of elevation from 30 root 3 metres away](assets/diagrams/m4-tower.svg)
+
+Draw the elevation triangle: tan 30° = height ÷ (30√3 m) (schematic, not to scale).
 
 Method 1 — $\tan 30^\circ = h/(30\sqrt{3}) \Rightarrow h = 30\sqrt{3} \times \frac{1}{\sqrt{3}} = 30$ m.
 
@@ -218,6 +226,10 @@ Method 5 — Logical fallback: a discount is a percent *off the marked price* �
 
 **Answer: (C) 8 times**
 
+![Schematic big sphere recast into small spheres](assets/diagrams/m12-spheres.svg)
+
+Volume is conserved: the radius shrinks to R/8 (since 8³ = 512), yet total surface area becomes 8 times (schematic).
+
 Method 1 — $R^3 = 512r^3 \Rightarrow R = 8r$; old area $= 4\pi R^2 = 256\pi r^2$; new total $= 512 \times 4\pi r^2$; ratio $= 512/64 = 8$.
 
 Method 2 — Shortcut: area multiplier $= (\text{number of pieces})^{1/3} = 512^{1/3} = 8$.
@@ -236,6 +248,10 @@ Method 5 — Logical fallback: melting conserves the metal, so total *volume* is
 <summary>Show solution</summary>
 
 **Answer: (B) 15,092 cm²**
+
+![Schematic hemisphere showing the curved dome surface](assets/diagrams/m13-hemisphere.svg)
+
+For r = 49 cm the curved surface is the dome only: CSA = 2πr² (schematic).
 
 Method 1 — $2\pi r^2 = 2 \times \frac{22}{7} \times 49^2 = 2 \times 22 \times 7 \times 49 = 15092$.
 
@@ -256,6 +272,10 @@ Method 5 — Logical fallback: a hemisphere is half a sphere, so its curved shel
 
 **Answer: (A) 1,538.6 cm³**
 
+![Schematic cylinder with radius 7 cm and height 10 cm](assets/diagrams/m14-cylinder.svg)
+
+Cylinder with r = 7 cm and h = 10 cm: volume = πr²h (schematic).
+
 Method 1 — $V = \pi r^2 h = 3.14 \times 49 \times 10 = 1538.6$.
 
 Method 2 — Base area × height: the circular base is $\pi r^2 = 3.14 \times 49 = 153.86$ cm²; stacking 10 identical layers of 1 cm gives $153.86 \times 10 = 1{,}538.6$ cm³.
@@ -274,6 +294,10 @@ Method 5 — Logical fallback: volume is the space/material a 3D solid holds. A 
 <summary>Show solution</summary>
 
 **Answer: (C) 208 cm²**
+
+![Schematic cuboid wireframe 8 by 6 by 4 cm](assets/diagrams/m15-cuboid.svg)
+
+Cuboid 8 × 6 × 4 cm: total surface area = 2(lb + bh + hl) over all six faces (schematic).
 
 Method 1 — $TSA = 2(lb + bh + hl) = 2(48 + 24 + 32) = 2 \times 104 = 208$.
 
