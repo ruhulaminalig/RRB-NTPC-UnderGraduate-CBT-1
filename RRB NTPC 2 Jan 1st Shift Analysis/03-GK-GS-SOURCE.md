@@ -193,3 +193,103 @@ Goa sex ratio 1046 (2011), IMF GFSR 2025, MPI 2023 figures, *Marbury v
 Madison* 1803, DFCCIL 1956, Art. 342 count, 29th Amendment 1967, triple
 point 0.01 °C, Meissner B = 0, thermometer −10 to 110 °C, `.POTX`,
 `touch`/`rm` commands, Ghana patha, 11 patha stages, Ettutokai.
+
+---
+
+## Second-wave additions (same day — PV, NCERTG, Aman, Josh, Aimers, RP, Wallah, Shivam, Manno, F2F)
+
+All items below are also entered as numbered MCQs (G75 onward) in
+`07-GK-MCQs-SOLUTIONS.md` §J. Source tags per README key.
+
+- **Confirmed at 5+ sources:** 2011 Census density (Bihar 1106 highest
+  state; WB 1028; Kerala 860; Arunachal 17 lowest; Delhi 11320 incl.
+  UTs; India 382) [EM][Josh][NCERTG][Aman][Aimers][Wallah student];
+  reliability definition [EM][Josh][Aman][Aimers]; Ctrl+S [all];
+  FRBM objective/date [Rana][EM][NCERTG][Aman][Aimers];
+  Gopuram [Rana][EM][Josh][NCERTG][Aman][Aimers]; DPSP Ireland
+  [Rana][EM][MDGS][NCERTG][Aman][Aimers]; sodium knife-cut [EM][Josh]
+  [Aman][Aimers]; biodegradable group (fruit/veg peels + leftover food
+  + tea leaves) [EM][Josh][Aman][Aimers]; Thillai Nataraj [EM][Josh]
+  [Aman][Aimers]; sustainable development [Rana][SW][Deepali][Josh]
+  [Aman][Aimers]; 243D one-third [EM][Josh][Aman][Aimers];
+  61st Amendment statements [EM][Josh][NCERTG][Aman][Aimers];
+  Harsha title **Sakalottarapathanatha** [EM][Josh][NCERTG][Aman]
+  [Aimers] (Rana's Rajadhiraj/Shiladitya reconciled: Shiladitya is
+  Harsha's alternate epithet per Aimers/Aman notes — the asked title is
+  Sakalottarapathanatha); Servants of India Society 12 June 1905 Pune
+  [Rana][EM][Aman][Aimers]; cotton black soil + Chena Sri Lanka
+  [Rana][EM][NCERTG][Aman][Aimers]; ICGS Samarth/Samarthak = Coast
+  Guard [Rana][SW][NCERTG][Aimers].
+- **72nd National Film Awards (now fully cross-checked):** Best Feature
+  Film *Article 370* (director Aditya Suhas Jambhale); Best Actress
+  Yami Gautam; **Best Actor JOINT — Mammootty (*Bramayugam*) and Kartik
+  Aaryan (*Chandu Champion*)**; Popular Film *Kalki 2898 AD*; Best Hindi
+  Feature Film *Srikanth* (director Tushar Hiranandani); Dadasaheb
+  Phalke Award — Anant Nag [EM][Josh][NCERTG][Aman][Aimers].
+- **Khelo India Youth Games resolved:** 7th edition 2025 Bihar →
+  **8th edition 2026 Telangana, 11–22 December 2026**, six cities
+  (Hyderabad, Khammam, Karimnagar, Warangal, Mahbubnagar, Nizamabad),
+  29 sports, mascot **Neelamani**, softball debut; Maharashtra topped
+  the 2026 medal tally (143 medals as stated), Haryana second
+  [EM][Aman][NCERTG][Aimers]. MDGS's "2025 Bihar" was the 7th edition.
+- **Pariksha Vision [PV] batch (25+ Qs with options):** Curzon at Bengal
+  partition 1905; Vitamin E = tocopherol; Fundamental Rights = Magna
+  Carta (Part III); Chilika Lake Odisha; sound fastest in steel;
+  Chauri Chaura ended Non-Cooperation; M. S. Swaminathan father of
+  Green Revolution (India); hydrogen pop test; President's electoral
+  college exclusions; CO2 / Kyoto Protocol 1997; Ghadar Party
+  1 Nov 1913 San Francisco; ROM non-volatile; Prarthana Samaj 1867
+  Atmaram Pandurang; adrenaline fight-or-flight; Nathu La not in HP;
+  photosynthesis gases; Article 360 financial emergency (never used);
+  Satyameva Jayate — Madan Mohan Malviya; retina image; Khilafat Ali
+  brothers; pancreas mixed gland; Third Panipat 1761 Abdali vs
+  Marathas; URL expansion; MPC = 6 members; troposphere weather;
+  fluorine electronegativity; Purna Swaraj 1929 Lahore — Nehru;
+  calcium + fibrinogen clotting; Godavari Dakshin Ganga; concave lens
+  for myopia. Two PV keys are presenter errors and flagged in §J
+  (Buddha's first sermon keyed "Bodh Gaya" — correct: Sarnath;
+  Attorney General article spoken as "17" — Article 76).
+- **NCERT GK [NCERTG] batch:** density with option D; **SDG Report 2026
+  India rank 94** (of 167; Finland 1st); 2026 warship inductions
+  (Project 17A frigates, Arnala-class ASW ships, INS Samarthak, INS
+  Sanshodhak — presenter keys INS Kalvari, flagged); Santhal (Hul)
+  rebellion asked (stem recalled vaguely); 86th Amendment Art 21A
+  (2002; RTE Act 2009); musical-instruments matching.
+- **Aimers [Aimers] batch + topic tally:** FDI vs FPI distinction;
+  Tolkappiyam letters chapter; cartilage = connective tissue; ideal
+  simple machine input work = output work; velocity statement set;
+  founder matching (Naoroji/Bose/Tilak-Besant); Bankim Chandra's
+  *Anandamath*; Legislative Council statement question (presenter's
+  explanation muddled — correct law given in §J). Presenter's GS tally:
+  Modern History 4, Geography+Environment 5, Science 4, Polity 4,
+  Economics 3, Ancient/Medieval History 3, Art & Culture 2, Computer 3,
+  Current Affairs 3 (sums to 31 of 40 — indicative only).
+- **[RP] friend's-paper recall:** IPL question; India vs West Indies
+  ODI question; 19th-century revolution history (2); Akbar's reign
+  (1–2, corroborates [SS]); world geography (2); **posthumous Padma
+  Vibhushan recipient question** (names NOT stated on video);
+  municipality question; **CAG article question** (stem not stated).
+- **[Wallah] Ricky Gupta:** appointments questions in CA; nitrogen in
+  food packaging (statement); books/authors question; **no biology
+  question in his set**; history = Sangam + Harshavardhana-linked;
+  geography rivers 2–3; economics 2–3 all statement-based; one garbled
+  "Sadhana scheme launched by NITI Aayog" topic (unusable as stated).
+  He counts only **4–5 CA questions** and 1–2 computer questions in his
+  set — set variance against the 6–12 CA / 3–4 computer consensus.
+- **[Shivam] interviews:** CA from September–December 2026 (one student
+  recalls a **18 December "ban on online gaming for children"**
+  question — authority/name not stated, unverified); Captain/
+  Harshavardhana history named by one student; GS "from everywhere".
+- **[Manno]:** naval ship used in Japan exercise question (stem vague);
+  economy questions based on RBI statements; polity statement-heavy;
+  **no dance questions observed in his friend's set** (contrast [F2F]
+  and [Wallah] dance-form mentions — set variance).
+- **[F2F]:** dance forms question; rivers; state-bordering-state
+  geography questions; articles/constitution questions.
+- **Earlier garbles resolved:** Cotton Mission = **Kapas Kranti
+  Mission, provision ₹5,659.22 crore** [Edu2 with options]; 100th
+  Chess GM = **Anuj Shrivastava** [Edu2 option C]; Ayushman PM-JAY =
+  **50 crore cards** [Edu options in both takes; MDCA's 1.41 crore
+  stands as an unexplained outlier].
+- **CA window tightened:** second wave consistently says **2026 only**
+  (no 2025 CA) [Wallah][RP][AM], including December 2026 items.

@@ -138,3 +138,33 @@ Delhi) — read before your own shift:
   transcript-fetched today; ten-plus Shorts/alternate takes were
   inventoried but not mined — see `README.md` inventory. New uploads may
   still appear during later shifts.
+
+---
+
+## Second-wave additions (same day)
+
+- **Student attempts now span 72–100** across all interviews ([Shivam]:
+  72, 79, 80, 85, 86, 89, 90, 95, 100 reported; typical 80–92 stands).
+- **Outlier difficulty report [F2F]:** "completely moderate — moderate
+  for the prepared, hard for the unprepared; questions asked in depth,
+  time-consuming." Recorded against the consensus; his set may differ.
+- **CA count divergence:** most students 6–12 CA questions, but
+  [Wallah]'s student Ricky Gupta counts only 4–5 CA and 1–2 computer
+  questions in his set, with roughly 4–5 questions per GS subject —
+  treat all counts as set-wise ranges, not paper constants.
+- **2026-only CA confirmed by anchors:** [Wallah] and [RP] both state
+  2025 current affairs was not asked; December 2026 items confirmed
+  [Wallah][Shivam]. The revision window for remaining shifts is
+  effectively January–December 2026, weighted to the last 3–4 months.
+- **[Pankaj] safe-score estimates (presenter predictions, NOT data):**
+  good attempt ≈ 82; UR ≈ 84, OBC ≈ 80, EWS ≈ 76, SC ≈ 70, ST 60–65.
+  He also lists previous-year UG UR cutoffs by zone as stated on video:
+  Ajmer 88, Kolkata 86, Ranchi 85, Patna 84, Chandigarh 84.11,
+  Prayagraj 83, Bilaspur 81, Gorakhpur 81, Bhopal 80, Bengaluru 79,
+  Malda 78, Secunderabad 77, Ahmedabad 76, Guwahati 74, Jammu 72.
+- **[RP] cutoff prediction (presenter inference):** 80–85 overall —
+  tough zones ≈ 84, easiest ≈ 80; advises attempting 85+ with
+  elimination-based guesses only.
+- **Puzzle absence strengthened:** [Manno]'s friend's set and [Adda]'s
+  centre students both report no standalone puzzles and no logical
+  reasoning; see Reasoning source second-wave note.
