@@ -14,7 +14,7 @@ Many questions also carry a **visual memory anchor** — an India/world map or a
 
 ![Map of India with Telangana highlighted — Khelo India Youth Games 2026 host](assets/gk-anchors/maps/g1-khelo-telangana.svg)
 
-**Memory anchor:** Hold the Deccan heartland in mind: Bihar hosted in 2025, Tamil Nadu in 2024 — the 8th edition went to saffron-marked Telangana.
+Hold the Deccan heartland in mind: Bihar hosted in 2025, Tamil Nadu in 2024 — the 8th edition went to saffron-marked Telangana.
 
 </details>
 
@@ -28,7 +28,7 @@ Many questions also carry a **visual memory anchor** — an India/world map or a
 
 ![Japan highlighted with Nagoya pinned — 2026 Asian Games](assets/gk-anchors/maps/g2-nagoya.svg)
 
-**Memory anchor:** East Asia's island nation Japan — Aichi–Nagoya hosted the 2026 Asian Games, where India won 85 medals.
+East Asia's island nation Japan — Aichi–Nagoya hosted the 2026 Asian Games, where India won 85 medals.
 
 </details>
 
@@ -42,7 +42,7 @@ Many questions also carry a **visual memory anchor** — an India/world map or a
 
 ![Elena Rybakina lifting a trophy](assets/gk-anchors/persons/g3-rybakina.jpg)
 
-**Memory anchor:** Rybakina, trophy held high — she defeated Sabalenka in the Australian Open 2026 final.
+Rybakina, trophy held high — she defeated Sabalenka in the Australian Open 2026 final.
 
 </details>
 
@@ -74,7 +74,7 @@ Many questions also carry a **visual memory anchor** — an India/world map or a
 
 ![Haryana highlighted with Jind and Sonipat pinned — first hydrogen train route](assets/gk-anchors/maps/g6-hydrogen-train.svg)
 
-**Memory anchor:** The first hydrogen train chugs in Haryana, Jind to Sonipat — just north of Delhi.
+The first hydrogen train chugs in Haryana, Jind to Sonipat — just north of Delhi.
 
 </details>
 
@@ -88,7 +88,7 @@ Many questions also carry a **visual memory anchor** — an India/world map or a
 
 ![New Delhi pinned on the India map](assets/gk-anchors/maps/g7-ai-summit-delhi.svg)
 
-**Memory anchor:** 'New' Delhi, new-age topic: the AI Impact Summit met at Bharat Mandapam in the capital.
+'New' Delhi, new-age topic: the AI Impact Summit met at Bharat Mandapam in the capital.
 
 </details>
 
@@ -120,7 +120,7 @@ Many questions also carry a **visual memory anchor** — an India/world map or a
 
 ![Anuj Shrivastava at a chess board](assets/gk-anchors/persons/g10-anuj-shrivastava.jpg)
 
-**Memory anchor:** Glasses, board, hundred — India’s 100th chess Grandmaster (several reports spell his name 'Shrivatri').
+Glasses, board, hundred — India’s 100th chess Grandmaster (several reports spell his name 'Shrivatri').
 
 </details>
 
@@ -136,7 +136,7 @@ Many questions also carry a **visual memory anchor** — an India/world map or a
 
 ![D Gukesh at the World Championship board, Singapore 2024](assets/gk-anchors/persons/g11-gukesh.jpg)
 
-**Memory anchor:** Singapore — the tiny island city-state where Gukesh beat Ding Liren in 2024 (below, hands to his face at the winning moment).
+Singapore — the tiny island city-state where Gukesh beat Ding Liren in 2024 (below, hands to his face at the winning moment).
 
 </details>
 
@@ -156,6 +156,10 @@ Many questions also carry a **visual memory anchor** — an India/world map or a
 
 **Answer: (B) PM Poshan** — the school nutrition programme.
 
+![Schoolchildren eating their mid-day meal](assets/gk-anchors/photos/g13-poshan.jpg)
+
+PM Poshan in action — schoolchildren at their mid-day meal. The old name 'Mid-Day Meal' is now PM Poshan.
+
 </details>
 
 **G14.** National Space Day is observed on:
@@ -166,7 +170,10 @@ Many questions also carry a **visual memory anchor** — an India/world map or a
 **Answer: (B) 23 August** — marks the Chandrayaan-3 landing.
 
 
-**Memory anchor:** 23 August — Chandrayaan-3 touched down on the 23rd: keep 'two-three' as the date.
+
+![ISRO's Vikram lander on the Moon, photographed by Pragyan](assets/gk-anchors/photos/g14-chandrayaan.jpg)
+
+23 August — Chandrayaan-3 touched down on the 23rd: keep 'two-three' as the date.
 
 </details>
 
@@ -176,6 +183,10 @@ Many questions also carry a **visual memory anchor** — an India/world map or a
 <summary>Show solution</summary>
 
 **Answer: (C) A nuclear-submarine base** — strategic submarine infrastructure.
+
+![Map of India with Andhra Pradesh highlighted and Rambilli pinned](assets/gk-anchors/maps/g15-varsha.svg)
+
+Pin the name to the coast: Project Varsha's nuclear-submarine base (INS Varsha) sits at Rambilli, south of Visakhapatnam in Andhra Pradesh.
 
 </details>
 
@@ -189,7 +200,7 @@ Many questions also carry a **visual memory anchor** — an India/world map or a
 
 ![Raj Kumar Goyal, Chief Information Commissioner](assets/gk-anchors/persons/g16-rajkumar-goyal.jpg)
 
-**Memory anchor:** Raj Kumar Goyal — chief of the RTI watchdog from Dec 2025, succeeding Heeralal Samariya.
+Raj Kumar Goyal — chief of the RTI watchdog from Dec 2025, succeeding Heeralal Samariya.
 
 </details>
 
@@ -203,7 +214,7 @@ Many questions also carry a **visual memory anchor** — an India/world map or a
 
 ![Sanjay Malhotra, RBI Governor](assets/gk-anchors/persons/g17-sanjay-malhotra.jpg)
 
-**Memory anchor:** Das → Malhotra: Sanjay Malhotra took the RBI hot seat in Dec 2024.
+Das → Malhotra: Sanjay Malhotra took the RBI hot seat in Dec 2024.
 
 </details>
 
@@ -217,7 +228,7 @@ Many questions also carry a **visual memory anchor** — an India/world map or a
 
 ![Kerala highlighted with Kochi pinned — INS Vikrant built at Cochin Shipyard](assets/gk-anchors/maps/g18-vikrant-kochi.svg)
 
-**Memory anchor:** India's first home-built carrier floated out of Cochin Shipyard, Kochi — 'Cochin builds the carrier'.
+India's first home-built carrier floated out of Cochin Shipyard, Kochi — 'Cochin builds the carrier'.
 
 </details>
 
@@ -227,6 +238,10 @@ Many questions also carry a **visual memory anchor** — an India/world map or a
 <summary>Show solution</summary>
 
 **Answer: (C) Indian Coast Guard** — a Defence force; Samarth is an offshore patrol vessel.
+
+![ICGS Samarth offshore patrol vessel at sea](assets/gk-anchors/photos/g19-samarth.jpg)
+
+ICGS Samarth at sea — the Samarth/Sarthak class are Coast Guard offshore patrol vessels, not Navy ships.
 
 </details>
 
@@ -247,7 +262,7 @@ Many questions also carry a **visual memory anchor** — an India/world map or a
 **Answer: (C) 61st Amendment** — Act 1988, in force 28 March 1989; Article 326 amended.
 
 
-**Memory anchor:** 61st Amendment — read it as '6-1': voting age dropped from 21 to 18 in one stride.
+61st Amendment — read it as '6-1': voting age dropped from 21 to 18 in one stride.
 
 </details>
 
@@ -279,7 +294,7 @@ Many questions also carry a **visual memory anchor** — an India/world map or a
 
 ![Puducherry pinned on the south-east coast](assets/gk-anchors/maps/g24-puducherry.svg)
 
-**Memory anchor:** The little coastal UT with its own Assembly joins Delhi and J&K — Puducherry.
+The little coastal UT with its own Assembly joins Delhi and J&K — Puducherry.
 
 </details>
 
@@ -296,7 +311,7 @@ Many questions also carry a **visual memory anchor** — an India/world map or a
 
 ![Six states highlighted: Karnataka, Andhra Pradesh, Telangana, Bihar, Uttar Pradesh, Maharashtra](assets/gk-anchors/maps/g25-council-states.svg)
 
-**Memory anchor:** Only the saffron six have Councils — read the map aloud: Karnataka, Andhra Pradesh, Telangana, Bihar, Uttar Pradesh, Maharashtra = **KABUTAM**.
+Only the saffron six have Councils — read the map aloud: Karnataka, Andhra Pradesh, Telangana, Bihar, Uttar Pradesh, Maharashtra = **KABUTAM**.
 
 </details>
 
@@ -308,7 +323,11 @@ Many questions also carry a **visual memory anchor** — an India/world map or a
 **Answer: (C) Financial Emergency** — Article 352 = National Emergency, 356 = President's Rule; 360 has never been imposed.
 
 
-**Memory anchor:** Article 360 is the sleeping emergency: 352 and 356 make headlines, 360 has never been imposed.
+Article 360 is the sleeping emergency: 352 and 356 make headlines, 360 has never been imposed.
+
+![The Constitution of India book, pictured with Dr B. R. Ambedkar](assets/gk-anchors/photos/g26-constitution.jpg)
+
+The Constitution of India, pictured with Dr B. R. Ambedkar — Article 360's financial emergency has never been proclaimed, unlike Articles 352/356.
 
 </details>
 
@@ -318,6 +337,10 @@ Many questions also carry a **visual memory anchor** — an India/world map or a
 <summary>Show solution</summary>
 
 **Answer: (B) President, Lok Sabha and Rajya Sabha**.
+
+![New Parliament House, New Delhi (old circular building behind)](assets/gk-anchors/photos/g27-parliament.jpg)
+
+The new Parliament House in New Delhi (the old circular chamber behind it) — Parliament = President + Lok Sabha + Rajya Sabha.
 
 </details>
 
@@ -340,7 +363,7 @@ Many questions also carry a **visual memory anchor** — an India/world map or a
 
 ![Bihar highlighted](assets/gk-anchors/maps/g29-bihar-panchayat.svg)
 
-**Memory anchor:** Bihar jumped straight from the one-third rule to one-half women in panchayats (2006) — first state to do so.
+Bihar jumped straight from the one-third rule to one-half women in panchayats (2006) — first state to do so.
 
 </details>
 
@@ -350,6 +373,10 @@ Many questions also carry a **visual memory anchor** — an India/world map or a
 <summary>Show solution</summary>
 
 **Answer: (B) Sakalottarapathanatha** — "lord of the entire North"; Parameshvara/Dakshinapatheshvara were Pulakeshin II's titles (Aihole inscription).
+
+![Artist's depiction of Emperor Harshavardhana](assets/gk-anchors/photos/g30-harsha.jpg)
+
+An artist's depiction of Harshavardhana — crowned 'Sakalottarapathanatha', lord of the entire North.
 
 </details>
 
@@ -374,7 +401,7 @@ Many questions also carry a **visual memory anchor** — an India/world map or a
 
 ![Gopal Krishna Gokhale in shawl and turban](assets/gk-anchors/persons/g32-gokhale.jpg)
 
-**Memory anchor:** Pune, 1905 — Gokhale (right, in shawl) founded the Servants of India Society to train youth for national service.
+Pune, 1905 — Gokhale (right, in shawl) founded the Servants of India Society to train youth for national service.
 
 </details>
 
@@ -384,6 +411,10 @@ Many questions also carry a **visual memory anchor** — an India/world map or a
 <summary>Show solution</summary>
 
 **Answer: (B) April 1916** — Annie Besant's league followed in September 1916.
+
+![Bal Gangadhar Tilak in red turban (vintage lithograph)](assets/gk-anchors/persons/g33-tilak.jpg)
+
+Lokmanya Tilak in his red pagdi — his Home Rule League began in April 1916; Annie Besant's followed that September.
 
 </details>
 
@@ -399,7 +430,7 @@ Many questions also carry a **visual memory anchor** — an India/world map or a
 
 ![Motilal Nehru portrait](assets/gk-anchors/persons/g34-motilal-nehru.jpg)
 
-**Memory anchor:** Deshbandhu Das (round glasses) and Motilal Nehru (the grand moustache) founded the Swaraj Party in 1923 — Das was its first president.
+Deshbandhu Das (round glasses) and Motilal Nehru (the grand moustache) founded the Swaraj Party in 1923 — Das was its first president.
 
 </details>
 
@@ -419,6 +450,10 @@ Many questions also carry a **visual memory anchor** — an India/world map or a
 
 **Answer: (B) Lord North** — to control East India Company administration.
 
+![Lord North portrait](assets/gk-anchors/persons/g36-lord-north.jpg)
+
+Lord North, Britain's prime minister when the Regulating Act passed in 1773 to rein in the East India Company.
+
 </details>
 
 **G37.** The General Service (Enlistment) Act was passed under Governor-General:
@@ -427,6 +462,10 @@ Many questions also carry a **visual memory anchor** — an India/world map or a
 <summary>Show solution</summary>
 
 **Answer: (B) Lord Canning** (1856–57 era).
+
+![Lord Canning portrait engraving](assets/gk-anchors/persons/g37-canning.jpg)
+
+Lord Canning, Governor-General in the era of the General Service (Enlistment) Act, 1856–57.
 
 </details>
 
@@ -440,7 +479,7 @@ Many questions also carry a **visual memory anchor** — an India/world map or a
 
 ![Schematic black-soil belt over the Deccan](assets/gk-anchors/maps/g38-black-soil.svg)
 
-**Memory anchor:** The dashed Deccan blob sits on basalt lava-rock country; black soil drinks and holds moisture like a sponge — cotton's favourite soil.
+The dashed Deccan blob sits on basalt lava-rock country; black soil drinks and holds moisture like a sponge — cotton's favourite soil.
 
 </details>
 
@@ -454,7 +493,7 @@ Many questions also carry a **visual memory anchor** — an India/world map or a
 
 ![Sri Lanka highlighted](assets/gk-anchors/maps/g39-sri-lanka.svg)
 
-**Memory anchor:** Just across the Palk Strait: Sri Lanka calls its shifting cultivation 'Chena' (India's north-east version is Jhum).
+Just across the Palk Strait: Sri Lanka calls its shifting cultivation 'Chena' (India's north-east version is Jhum).
 
 </details>
 
@@ -464,6 +503,8 @@ Many questions also carry a **visual memory anchor** — an India/world map or a
 <summary>Show solution</summary>
 
 **Answer: (B) Seasonal reversal of winds**.
+
+African monsoon = the winds themselves reverse with the seasons (a seasonal wind-shift, not permanent trades).
 
 </details>
 
@@ -477,7 +518,7 @@ Many questions also carry a **visual memory anchor** — an India/world map or a
 
 ![Western Ghats strip and the Northeast highlighted as evergreen-forest zones](assets/gk-anchors/maps/g41-evergreen.svg)
 
-**Memory anchor:** Green where rain never really pauses (above 200 cm): the Western Ghats wall plus the whole Northeast.
+Green where rain never really pauses (above 200 cm): the Western Ghats wall plus the whole Northeast.
 
 </details>
 
@@ -487,6 +528,10 @@ Many questions also carry a **visual memory anchor** — an India/world map or a
 <summary>Show solution</summary>
 
 **Answer: (C) Gopuram** — grandest under Pandya/Vijayanagara rule (e.g., Meenakshi Temple, Madurai); Vimana is the tower over the sanctum; Torana is a Buddhist gateway.
+
+![The gopuram of Meenakshi Temple, Madurai](assets/gk-anchors/photos/g42-gopuram.jpg)
+
+A Dravidian gopuram up close — Meenakshi Temple, Madurai. The gopuram is the monumental entrance tower; the vimana crowns the sanctum.
 
 </details>
 
@@ -500,7 +545,7 @@ Many questions also carry a **visual memory anchor** — an India/world map or a
 
 ![Brazil and the Congo basin highlighted on a world map](assets/gk-anchors/maps/g43-equator-af.svg)
 
-**Memory anchor:** 'Af' lives on the equator's shoulders — the Amazon (Brazil) and Congo basins, with rain in every month.
+'Af' lives on the equator's shoulders — the Amazon (Brazil) and Congo basins, with rain in every month.
 
 </details>
 
@@ -514,7 +559,7 @@ Many questions also carry a **visual memory anchor** — an India/world map or a
 
 ![Chhattisgarh highlighted with Kanger Valley pinned](assets/gk-anchors/maps/g44-kanger.svg)
 
-**Memory anchor:** Kanger Valley National Park hides in Bastar's forested south-east — Chhattisgarh.
+Kanger Valley National Park hides in Bastar's forested south-east — Chhattisgarh.
 
 </details>
 
@@ -528,7 +573,7 @@ Many questions also carry a **visual memory anchor** — an India/world map or a
 
 ![Andaman & Nicobar Islands highlighted in the Bay of Bengal](assets/gk-anchors/maps/g45-jarawa.svg)
 
-**Memory anchor:** Let the eye travel far south-east into the Bay of Bengal — Jarawa country is the Andaman & Nicobar Islands.
+Let the eye travel far south-east into the Bay of Bengal — Jarawa country is the Andaman & Nicobar Islands.
 
 </details>
 
@@ -542,7 +587,7 @@ Many questions also carry a **visual memory anchor** — an India/world map or a
 
 ![Bihar highlighted with Hajipur pinned at the Gandak–Ganga confluence](assets/gk-anchors/maps/g46-gandak.svg)
 
-**Memory anchor:** At Hajipur/Sonepur the Gandak finishes its long run from Nepal and pours into the Ganga.
+At Hajipur/Sonepur the Gandak finishes its long run from Nepal and pours into the Ganga.
 
 </details>
 
@@ -554,7 +599,7 @@ Many questions also carry a **visual memory anchor** — an India/world map or a
 **Answer: (B) Meeting present needs without compromising future generations** — Brundtland Report (1987); Agenda 21 at Rio (1992).
 
 
-**Memory anchor:** Brundtland in one line — 'our needs today, their needs tomorrow' (1987; Rio's Agenda 21 followed in 1992).
+Brundtland in one line — 'our needs today, their needs tomorrow' (1987; Rio's Agenda 21 followed in 1992).
 
 </details>
 
@@ -564,6 +609,10 @@ Many questions also carry a **visual memory anchor** — an India/world map or a
 <summary>Show solution</summary>
 
 **Answer: (C) Adam Smith**.
+
+![Adam Smith portrait (the Muir portrait)](assets/gk-anchors/persons/g48-adam-smith.jpg)
+
+Adam Smith — The Wealth of Nations (1776) founded modern economics.
 
 </details>
 
@@ -610,6 +659,10 @@ Many questions also carry a **visual memory anchor** — an India/world map or a
 
 **Answer: (C) Sodium** — soft metal with weak metallic bonding (Z = 11, Group 1, one valence electron); lithium and potassium behave similarly and are stored in kerosene.
 
+![Sodium, lithium and potassium jars immersed in kerosene oil (labelled)](assets/gk-anchors/photos/g53-sodium.png)
+
+Sodium (left jar) resting in kerosene — soft enough to cut with a knife, and kept in oil because it reacts with air and water.
+
 </details>
 
 **G54.** Ribosomes are the site of:
@@ -640,7 +693,7 @@ Many questions also carry a **visual memory anchor** — an India/world map or a
 
 ![Jammu & Kashmir highlighted](assets/gk-anchors/maps/g56-bhand-jk.svg)
 
-**Memory anchor:** Bhand Pather is J&K's own traditional folk theatre — pin the name to the northern UT.
+Bhand Pather is J&K's own traditional folk theatre — pin the name to the northern UT.
 
 </details>
 
@@ -654,7 +707,7 @@ Many questions also carry a **visual memory anchor** — an India/world map or a
 
 ![Tamil Nadu highlighted](assets/gk-anchors/maps/g57-tamil-classical.svg)
 
-**Memory anchor:** The first classical-language crown (2004) went south — to Tamil, ahead of Sanskrit, Telugu and Kannada.
+The first classical-language crown (2004) went south — to Tamil, ahead of Sanskrit, Telugu and Kannada.
 
 </details>
 
@@ -664,6 +717,10 @@ Many questions also carry a **visual memory anchor** — an India/world map or a
 <summary>Show solution</summary>
 
 **Answer: (B) 1975** — 19 April 1975.
+
+![The Aryabhata satellite under assembly in the 1970s](assets/gk-anchors/photos/g58-aryabhatta.webp)
+
+The real Aryabhata satellite under assembly in the 1970s — launched 19 April 1975, India's first satellite.
 
 </details>
 
@@ -677,7 +734,7 @@ Many questions also carry a **visual memory anchor** — an India/world map or a
 
 ![Sachin Tendulkar batting for India](assets/gk-anchors/persons/g59-sachin.jpg)
 
-**Memory anchor:** Sachin in India blue — the only cricketer to receive the Bharat Ratna (2014).
+Sachin in India blue — the only cricketer to receive the Bharat Ratna (2014).
 
 </details>
 
@@ -693,7 +750,7 @@ Many questions also carry a **visual memory anchor** — an India/world map or a
 
 ![Ramdhari Singh Dinkar, young portrait](assets/gk-anchors/persons/g60-dinkar.jpg)
 
-**Memory anchor:** Bihar's national poet is Ramdhari Singh Dinkar — the state on the map, the poet below.
+Bihar's national poet is Ramdhari Singh Dinkar — the state on the map, the poet below.
 
 </details>
 
@@ -709,7 +766,7 @@ Many questions also carry a **visual memory anchor** — an India/world map or a
 
 ![Birsa Munda, 1912 photograph](assets/gk-anchors/persons/g61-birsa-munda.jpg)
 
-**Memory anchor:** Birsa Munda was born at Ulihatu near Ranchi (map) — his birthday, 15 November, is Janjatiya Gaurav Divas.
+Birsa Munda was born at Ulihatu near Ranchi (map) — his birthday, 15 November, is Janjatiya Gaurav Divas.
 
 </details>
 
@@ -721,7 +778,11 @@ Many questions also carry a **visual memory anchor** — an India/world map or a
 **Answer: (B) Ashoka Chakra, Kirti Chakra, Shaurya Chakra** — Param/Maha/Vir Chakra are wartime awards.
 
 
-**Memory anchor:** Peacetime trio Ashoka–Kirti–Shaurya all start soft and peaceful; Param/Maha/Vir belong to war.
+Peacetime trio Ashoka–Kirti–Shaurya all start soft and peaceful; Param/Maha/Vir belong to war.
+
+![Ashoka Chakra medal, obverse and reverse](assets/gk-anchors/photos/g62-ashoka-chakra.png)
+
+The Ashoka Chakra medal, obverse and reverse — the highest peacetime gallantry award, above Kirti and Shaurya.
 
 </details>
 
@@ -744,7 +805,7 @@ Many questions also carry a **visual memory anchor** — an India/world map or a
 
 ![Uttar Pradesh highlighted](assets/gk-anchors/maps/g64-up-agrivoltaic.svg)
 
-**Memory anchor:** Farms and solar panels sharing the same fields — Uttar Pradesh is reported as the first agri-voltaic state.
+Farms and solar panels sharing the same fields — Uttar Pradesh is reported as the first agri-voltaic state.
 
 </details>
 
@@ -758,7 +819,7 @@ Many questions also carry a **visual memory anchor** — an India/world map or a
 
 ![Rabindranath Tagore portrait](assets/gk-anchors/persons/g65-tagore.jpg)
 
-**Memory anchor:** Tagore — *Gitanjali* brought him the 1913 Nobel Prize, the first in Literature for a non-European.
+Tagore — *Gitanjali* brought him the 1913 Nobel Prize, the first in Literature for a non-European.
 
 </details>
 
@@ -772,7 +833,7 @@ Many questions also carry a **visual memory anchor** — an India/world map or a
 
 ![Tamil Nadu highlighted with Chidambaram pinned](assets/gk-anchors/maps/g66-chidambaram.svg)
 
-**Memory anchor:** Chidambaram's Thillai Nataraj temple — Shiva dances here as Nataraja, with 108 Bharatanatyam poses carved on its gopurams.
+Chidambaram's Thillai Nataraj temple — Shiva dances here as Nataraja, with 108 Bharatanatyam poses carved on its gopurams.
 
 </details>
 
@@ -793,7 +854,7 @@ Many questions also carry a **visual memory anchor** — an India/world map or a
 **Answer: (D) Save**.
 
 
-**Memory anchor:** Ctrl + S: **S** is literally for **S**ave.
+Ctrl + S: **S** is literally for **S**ave.
 
 </details>
 
@@ -805,7 +866,7 @@ Many questions also carry a **visual memory anchor** — an India/world map or a
 **Answer: (A) Select all**.
 
 
-**Memory anchor:** Ctrl + A: **A** is for **A**ll — select everything at once.
+Ctrl + A: **A** is for **A**ll — select everything at once.
 
 </details>
 
@@ -817,7 +878,7 @@ Many questions also carry a **visual memory anchor** — an India/world map or a
 **Answer: (B) Save As** — save under a new name or location.
 
 
-**Memory anchor:** F12 — think 'File under a new name': Save As.
+F12 — think 'File under a new name': Save As.
 
 </details>
 
@@ -855,6 +916,10 @@ Many questions also carry a **visual memory anchor** — an India/world map or a
 
 **Answer: (C) AT&T Bell Labs** — by Ken Thompson and Dennis Ritchie.
 
+![Ken Thompson and Dennis Ritchie at a PDP-11, Bell Labs, 1972](assets/gk-anchors/photos/g74-unix.jpg)
+
+Ken Thompson (standing) with Dennis Ritchie at a PDP-11 in Bell Labs, 1972 — Unix was created here in 1969.
+
 </details>
 
 **G75.** According to Census 2011, which state has the highest population density?
@@ -867,7 +932,7 @@ Many questions also carry a **visual memory anchor** — an India/world map or a
 
 ![Bihar highlighted as the densest state](assets/gk-anchors/maps/g75-bihar-density.svg)
 
-**Memory anchor:** 1,106 people in every square kilometre — Bihar is the densest *state* (only Delhi, a UT, packs in more).
+1,106 people in every square kilometre — Bihar is the densest *state* (only Delhi, a UT, packs in more).
 
 </details>
 
@@ -887,6 +952,10 @@ Many questions also carry a **visual memory anchor** — an India/world map or a
 
 **Answer: (B) Article 370** — director Aditya Suhas Jambhale; *12th Fail* won at the 71st Awards.
 
+![National Film Awards ceremony — honours presented by the President](assets/gk-anchors/photos/g77-nfa.jpg)
+
+The National Film Awards ceremony, where the President presents the honours — at the 72nd awards, Best Feature Film went to Article 370.
+
 </details>
 
 **G78.** The Best Actor award at the 72nd National Film Awards was shared by:
@@ -901,7 +970,7 @@ Many questions also carry a **visual memory anchor** — an India/world map or a
 
 ![Kartik Aaryan as in Chandu Champion](assets/gk-anchors/persons/g78-kartik-aaryan.jpg)
 
-**Memory anchor:** A shared crown: Mammootty (*Bramayugam*) and Kartik Aaryan (*Chandu Champion*) — two faces, one Best Actor award.
+A shared crown: Mammootty (*Bramayugam*) and Kartik Aaryan (*Chandu Champion*) — two faces, one Best Actor award.
 
 </details>
 
@@ -915,7 +984,7 @@ Many questions also carry a **visual memory anchor** — an India/world map or a
 
 ![Anant Nag smiling portrait](assets/gk-anchors/persons/g79-anant-nag.jpg)
 
-**Memory anchor:** Anant Nag — Kannada cinema's veteran received the Dadasaheb Phalke Award at the 72nd National Film Awards.
+Anant Nag — Kannada cinema's veteran received the Dadasaheb Phalke Award at the 72nd National Film Awards.
 
 </details>
 
@@ -929,7 +998,7 @@ Many questions also carry a **visual memory anchor** — an India/world map or a
 
 ![Lord Curzon in viceregal robes, c. 1905](assets/gk-anchors/persons/g80-curzon.jpg)
 
-**Memory anchor:** Curzon in full viceregal dress — the Viceroy who partitioned Bengal on 16 October 1905.
+Curzon in full viceregal dress — the Viceroy who partitioned Bengal on 16 October 1905.
 
 </details>
 
@@ -941,7 +1010,7 @@ Many questions also carry a **visual memory anchor** — an India/world map or a
 **Answer: (C) E** — the "beauty vitamin"; A (retinol) deficiency → night blindness; D → rickets; K → clotting.
 
 
-**Memory anchor:** Tocopherol starts with 'toco', echoing 'touch'/skin — vitamin E, the beauty vitamin.
+Tocopherol starts with 'toco', echoing 'touch'/skin — vitamin E, the beauty vitamin.
 
 </details>
 
@@ -964,7 +1033,7 @@ Many questions also carry a **visual memory anchor** — an India/world map or a
 
 ![Odisha highlighted with Chilika Lake pinned](assets/gk-anchors/maps/g83-chilika.svg)
 
-**Memory anchor:** Chilika spreads along Odisha's coast — India's largest brackish-water lagoon and its first Ramsar site (1981).
+Chilika spreads along Odisha's coast — India's largest brackish-water lagoon and its first Ramsar site (1981).
 
 </details>
 
@@ -987,7 +1056,11 @@ Many questions also carry a **visual memory anchor** — an India/world map or a
 
 ![Uttar Pradesh highlighted with Gorakhpur pinned](assets/gk-anchors/maps/g85-chauri-chaura.svg)
 
-**Memory anchor:** Chauri Chaura, Gorakhpur — one violent spark on 4 February 1922, and Gandhi halted the Non-Cooperation Movement.
+Chauri Chaura, Gorakhpur — one violent spark on 4 February 1922, and Gandhi halted the Non-Cooperation Movement.
+
+![Mahatma Gandhi, 1931 studio portrait](assets/gk-anchors/persons/g85-gandhi.jpg)
+
+Mahatma Gandhi — after the Chauri Chaura incident (4 Feb 1922), he withdrew the Non-Cooperation Movement altogether.
 
 </details>
 
@@ -1001,7 +1074,7 @@ Many questions also carry a **visual memory anchor** — an India/world map or a
 
 ![M. S. Swaminathan at an agrobiodiversity congress](assets/gk-anchors/persons/g86-swaminathan.webp)
 
-**Memory anchor:** Dr Swaminathan at a farm-science congress — father of India's Green Revolution (wheat, 1966–67).
+Dr Swaminathan at a farm-science congress — father of India's Green Revolution (wheat, 1966–67).
 
 </details>
 
@@ -1042,7 +1115,7 @@ Many questions also carry a **visual memory anchor** — an India/world map or a
 
 ![United States highlighted with San Francisco pinned](assets/gk-anchors/maps/g90-san-francisco.svg)
 
-**Memory anchor:** An ocean away from Punjab: the Ghadar Party was founded in San Francisco on 1 November 1913.
+An ocean away from Punjab: the Ghadar Party was founded in San Francisco on 1 November 1913.
 
 </details>
 
@@ -1065,7 +1138,11 @@ Many questions also carry a **visual memory anchor** — an India/world map or a
 
 ![Maharashtra highlighted with Mumbai pinned](assets/gk-anchors/maps/g92-prarthana-mumbai.svg)
 
-**Memory anchor:** Mumbai, 1867 — Atmaram Pandurang's Prarthana Samaj prayed and worked for social reform.
+Mumbai, 1867 — Atmaram Pandurang's Prarthana Samaj prayed and worked for social reform.
+
+![Dr Atmaram Pandurang portrait](assets/gk-anchors/persons/g92-atmaram.jpg)
+
+Dr Atmaram Pandurang — founder of Mumbai's Prarthana Samaj (1867).
 
 </details>
 
@@ -1088,7 +1165,7 @@ Many questions also carry a **visual memory anchor** — an India/world map or a
 
 ![Himachal Pradesh and Sikkim highlighted with Shipki La, Rohtang, Jalori and Nathu La pinned](assets/gk-anchors/maps/g94-passes.svg)
 
-**Memory anchor:** Three passes huddle in Himachal (Shipki La, Rohtang, Jalori) — Nathu La is the far-eastern odd one out, in Sikkim.
+Three passes huddle in Himachal (Shipki La, Rohtang, Jalori) — Nathu La is the far-eastern odd one out, in Sikkim.
 
 </details>
 
@@ -1098,6 +1175,10 @@ Many questions also carry a **visual memory anchor** — an India/world map or a
 <summary>Show solution</summary>
 
 **Answer: (B) Carbon dioxide, oxygen** — the released O₂ comes from water decomposition; exchange occurs through stomata.
+
+![Leaf stomata under a microscope, opening and closing](assets/gk-anchors/photos/g95-stomata.jpg)
+
+Stomata under the microscope, opening and closing — plants take in carbon dioxide through these pores and release oxygen.
 
 </details>
 
@@ -1111,7 +1192,7 @@ Many questions also carry a **visual memory anchor** — an India/world map or a
 
 ![Uttar Pradesh and Bihar highlighted with Lumbini, Bodh Gaya, Sarnath and Kushinagar pinned](assets/gk-anchors/maps/g96-buddha-places.svg)
 
-**Memory anchor:** Walk the life in order: born Lumbini, enlightenment Bodh Gaya, star-marked first sermon at Sarnath (near Varanasi), mahaparinirvana at Kushinagar.
+Walk the life in order: born Lumbini, enlightenment Bodh Gaya, star-marked first sermon at Sarnath (near Varanasi), mahaparinirvana at Kushinagar.
 
 </details>
 
@@ -1125,7 +1206,7 @@ Many questions also carry a **visual memory anchor** — an India/world map or a
 
 ![Shubhanshu Shukla in his Axiom spacesuit waving](assets/gk-anchors/persons/g97-shubhanshu-shukla.jpg)
 
-**Memory anchor:** Shubhanshu in his Axiom suit, waving — India's astronaut on the ISS, honoured with the Ashoka Chakra (2026), as reported.
+Shubhanshu in his Axiom suit, waving — India's astronaut on the ISS, honoured with the Ashoka Chakra (2026), as reported.
 
 </details>
 
@@ -1148,7 +1229,7 @@ Many questions also carry a **visual memory anchor** — an India/world map or a
 
 ![Madan Mohan Malviya in a white turban](assets/gk-anchors/persons/g99-malviya.jpg)
 
-**Memory anchor:** Malviya in his white turban — 'Satyameva Jayate' owes its fame to him, not to Gandhi.
+Malviya in his white turban — 'Satyameva Jayate' owes its fame to him, not to Gandhi.
 
 </details>
 
@@ -1171,7 +1252,7 @@ Many questions also carry a **visual memory anchor** — an India/world map or a
 
 ![Maulana Shaukat Ali in a crescent cap](assets/gk-anchors/persons/g101-shaukat-ali.jpg)
 
-**Memory anchor:** Shaukat Ali — with his brother Mohammad Ali he led the Khilafat Movement for Hindu–Muslim unity.
+Shaukat Ali — with his brother Mohammad Ali he led the Khilafat Movement for Hindu–Muslim unity.
 
 </details>
 
@@ -1194,7 +1275,7 @@ Many questions also carry a **visual memory anchor** — an India/world map or a
 
 ![Haryana highlighted with Panipat pinned](assets/gk-anchors/maps/g103-panipat.svg)
 
-**Memory anchor:** Panipat in Haryana — Ahmad Shah Abdali crushed the Marathas here on 14 January 1761.
+Panipat in Haryana — Ahmad Shah Abdali crushed the Marathas here on 14 January 1761.
 
 </details>
 
@@ -1215,7 +1296,11 @@ Many questions also carry a **visual memory anchor** — an India/world map or a
 **Answer: (B) 6** — three RBI-side (Governor chairs) and three Government nominees.
 
 
-**Memory anchor:** MPC = 6 members: three from the RBI (the Governor chairs) plus three Government nominees.
+MPC = 6 members: three from the RBI (the Governor chairs) plus three Government nominees.
+
+![Reserve Bank of India tower, Mumbai](assets/gk-anchors/photos/g105-rbi.jpg)
+
+The RBI tower in Mumbai — its Monetary Policy Committee has six members: three from the RBI (Governor chairs) and three from the Government.
 
 </details>
 
@@ -1258,7 +1343,7 @@ Many questions also carry a **visual memory anchor** — an India/world map or a
 
 ![Young Jawaharlal Nehru, 1906 portrait](assets/gk-anchors/persons/g109-nehru.jpg)
 
-**Memory anchor:** Lahore on the Ravi: in December 1929 young Nehru (below, in a 1906 portrait) presided here and Purna Swaraj was declared — today Lahore is in Pakistan.
+Lahore on the Ravi: in December 1929 young Nehru (below, in a 1906 portrait) presided here and Purna Swaraj was declared — today Lahore is in Pakistan.
 
 </details>
 
@@ -1281,7 +1366,7 @@ Many questions also carry a **visual memory anchor** — an India/world map or a
 
 ![Godavari river course drawn from Nashik to the Bay of Bengal](assets/gk-anchors/maps/g111-godavari.svg)
 
-**Memory anchor:** Trace the blue line from Trimbak (Nashik) to the sea — about 1,465 km, the 'Dakshin Ganga'.
+Trace the blue line from Trimbak (Nashik) to the sea — about 1,465 km, the 'Dakshin Ganga'.
 
 </details>
 
@@ -1291,6 +1376,10 @@ Many questions also carry a **visual memory anchor** — an India/world map or a
 <summary>Show solution</summary>
 
 **Answer: (B) Concave lens** — hypermetropia (far-sightedness) uses a convex lens.
+
+![Ray diagram through a concave lens (OpenStax)](assets/gk-anchors/photos/g112-concave-lens.jpg)
+
+Rays through a concave lens (OpenStax diagram): near-sightedness (myopia) is corrected with a concave lens.
 
 </details>
 
@@ -1310,6 +1399,10 @@ Many questions also carry a **visual memory anchor** — an India/world map or a
 
 **Answer: (C) INS Dunagiri** — a Project 17A stealth frigate (with Taragiri and Mahendragiri); INS Vikrant (2022), Kalvari (2017) and Vikramaditya (2013) are older inductions.
 
+![INS Dunagiri stealth frigate at sea](assets/gk-anchors/photos/g114-dunagiri.jpg)
+
+INS Dunagiri (pennant F36) at sea — a Project 17A stealth frigate inducted in 2026.
+
 </details>
 
 **G115.** The Santhal (Hul) rebellion began in:
@@ -1322,7 +1415,10 @@ Many questions also carry a **visual memory anchor** — an India/world map or a
 
 ![Jharkhand highlighted with Bhognadih pinned](assets/gk-anchors/maps/g115-santhal.svg)
 
-**Memory anchor:** Bhognadih in Sahibganj, Jharkhand — Sidhu and Kanhu raised the Santhal Hul here in 1855.
+
+![Newly unveiled statues of Sidhu and Kanhu Murmu](assets/gk-anchors/photos/g115-sidhu-kanhu.jpg)
+
+Bhognadih in Sahibganj, Jharkhand — Sidhu and Kanhu raised the Santhal Hul here in 1855.
 
 </details>
 
@@ -1341,6 +1437,10 @@ Many questions also carry a **visual memory anchor** — an India/world map or a
 <summary>Show solution</summary>
 
 **Answer: (C) Tolkappiyam** — the oldest Tamil grammar (parts on letter, word and subject matter); *Silappadikaram* is by Ilango Adigal.
+
+![Tamil palm-leaf manuscript of the Tolkappiyam](assets/gk-anchors/photos/g117-tolkappiyam.jpg)
+
+A Tamil palm-leaf manuscript of the Tolkappiyam — the oldest Tamil grammar, in parts on letters, words and subject matter.
 
 </details>
 
@@ -1383,7 +1483,7 @@ Many questions also carry a **visual memory anchor** — an India/world map or a
 
 ![Dadabhai Naoroji, 1892 photograph](assets/gk-anchors/persons/g121-naoroji.jpg)
 
-**Memory anchor:** London, 1866: Naoroji (below) founded the East India Association in the imperial capital itself.
+London, 1866: Naoroji (below) founded the East India Association in the imperial capital itself.
 
 </details>
 
@@ -1393,6 +1493,10 @@ Many questions also carry a **visual memory anchor** — an India/world map or a
 <summary>Show solution</summary>
 
 **Answer: (B) Anandamath** — based on the Sanyasi rebellion; *Durgeshnandini* was his first Bengali novel.
+
+![Bankim Chandra Chatterjee portrait](assets/gk-anchors/persons/g122-bankim.jpg)
+
+Bankim Chandra Chatterjee — his Anandamath (1882) carries 'Vande Mataram'.
 
 </details>
 
@@ -1424,7 +1528,7 @@ Many questions also carry a **visual memory anchor** — an India/world map or a
 
 ![Maharashtra highlighted](assets/gk-anchors/maps/g125-khelo-maharashtra.svg)
 
-**Memory anchor:** **M**aharashtra took the **m**aximum — 143 medals, top of the Khelo 2026 tally.
+**M**aharashtra took the **m**aximum — 143 medals, top of the Khelo 2026 tally.
 
 </details>
 
@@ -1442,7 +1546,7 @@ Many questions also carry a **visual memory anchor** — an India/world map or a
 
 ![Bihar highlighted with Gaya pinned](assets/gk-anchors/maps/r1-gaya.svg)
 
-**Memory anchor:** Gaya in south Bihar — its 554 CE inscription is linked to Yajnavarman.
+Gaya in south Bihar — its 554 CE inscription is linked to Yajnavarman.
 
 </details>
 
@@ -1465,7 +1569,7 @@ Many questions also carry a **visual memory anchor** — an India/world map or a
 
 ![Karnataka highlighted with Maski pinned](assets/gk-anchors/maps/r3-maski.svg)
 
-**Memory anchor:** Maski in Raichur country, Karnataka — its key Ashoka edict surfaced only in 1915.
+Maski in Raichur country, Karnataka — its key Ashoka edict surfaced only in 1915.
 
 </details>
 
@@ -1488,7 +1592,7 @@ Many questions also carry a **visual memory anchor** — an India/world map or a
 
 ![Goa highlighted](assets/gk-anchors/maps/r5-goa.svg)
 
-**Memory anchor:** Tiny Goa, giant ratio: ST sex ratio 1,046 (Census 2011).
+Tiny Goa, giant ratio: ST sex ratio 1,046 (Census 2011).
 
 </details>
 
@@ -1527,7 +1631,7 @@ Many questions also carry a **visual memory anchor** — an India/world map or a
 **Answer: (B) 0.01 °C** — ice, liquid water and vapour coexist here.
 
 
-**Memory anchor:** 0.01 °C — a whisker above freezing, the single point where ice, liquid water and vapour coexist.
+0.01 °C — a whisker above freezing, the single point where ice, liquid water and vapour coexist.
 
 </details>
 
@@ -1601,6 +1705,10 @@ Many questions also carry a **visual memory anchor** — an India/world map or a
 
 **Answer: (A) US Supreme Court under Chief Justice John Marshall**.
 
+![Chief Justice John Marshall portrait](assets/gk-anchors/persons/r17-marshall.jpg)
+
+Chief Justice John Marshall of the US Supreme Court — Marbury v. Madison (1803) made judicial review a cornerstone.
+
 </details>
 
 **R18.** The 13th BIMSTEC ministerial council meeting (Feb 2025) was held at:
@@ -1613,7 +1721,7 @@ Many questions also carry a **visual memory anchor** — an India/world map or a
 
 ![Malé pinned in the Maldives south of India](assets/gk-anchors/maps/r18-male.svg)
 
-**Memory anchor:** Drop south past Kerala to Malé — BIMSTEC's February 2025 ministerial council met in the Maldives.
+Drop south past Kerala to Malé — BIMSTEC's February 2025 ministerial council met in the Maldives.
 
 </details>
 

@@ -127,7 +127,7 @@ def star_path(cx, cy, r=11):
 def render(fname, title, mode="india", hilite=(), labels=(), pins=(),
            regions=(), rivers=(), bbox=None, footer_src=None):
     if bbox is None:
-        bbox = (67.5, 98.5, 5.5, 38.5) if mode == "india" else (-175, 185, -40, 60)
+        bbox = (67.5, 98.5, 5.5, 38.5) if mode == "india" else (-180, 180, -58, 74)  # whole-world frame
     proj = Proj(*bbox)
     parts = []
     parts.append(
@@ -301,6 +301,12 @@ def main():
             title="INS Vikrant (2022) — built at Cochin Shipyard, Kochi",
             hilite=["KERALA"], labels=["KERALA"],
             pins=[(76.27, 9.97, "Kochi (Cochin Shipyard)")],
+        )),
+        # G15 Project Varsha (Rambilli)
+        ("g15-varsha.svg", I(
+            title="Project Varsha — nuclear-submarine base at Rambilli",
+            hilite=["ANDHRA PRADESH"], labels=["ANDHRA PRADESH"],
+            pins=[(82.57, 17.51, "Rambilli — INS Varsha")],
         )),
         # G24 Puducherry
         ("g24-puducherry.svg", I(
@@ -486,36 +492,30 @@ def main():
         # ---- world locators ----
         ("g2-nagoya.svg", Wm(
             title="2026 Asian Games — Aichi–Nagoya, Japan",
-            bbox=(122, 152, 26, 47),
             hilite=["Japan"],
             pins=[(136.91, 35.18, "Nagoya", {"bold": True})],
         )),
         ("g11-singapore.svg", Wm(
             title="World Chess Championship 2024 — Singapore",
-            bbox=(94, 116, -6, 13),
             hilite=["Singapore"],
             pins=[(103.85, 1.35, "Singapore", {"bold": True, "dx": -9, "anchor": "end"})],
         )),
         ("g39-sri-lanka.svg", Wm(
             title="'Chena' shifting cultivation — Sri Lanka",
-            bbox=(74, 90, 4, 14),
             hilite=["Sri Lanka"],
             pins=[(80.71, 7.87, "Sri Lanka — Chena", {"bold": True})],
         )),
         ("g43-equator-af.svg", Wm(
             title="Tropical wet (Af) climate — Amazon & Congo basins",
-            bbox=(-175, 185, -38, 42),
-            hilite=["Brazil", "Dem. Rep. Congo", "Congo"],
+            hilite=["Brazil", "Democratic Republic of the Congo", "Republic of the Congo"],
         )),
         ("g90-san-francisco.svg", Wm(
             title="Ghadar Party founded (1 Nov 1913) — San Francisco, USA",
-            bbox=(-168, -52, 14, 60),
             hilite=["United States of America"],
             pins=[(-122.42, 37.77, "San Francisco", {"bold": True})],
         )),
         ("g121-london.svg", Wm(
             title="East India Association (1866) — London, Britain",
-            bbox=(-14, 34, 34, 62),
             hilite=["United Kingdom"],
             pins=[(-0.13, 51.51, "London", {"bold": True})],
         )),
