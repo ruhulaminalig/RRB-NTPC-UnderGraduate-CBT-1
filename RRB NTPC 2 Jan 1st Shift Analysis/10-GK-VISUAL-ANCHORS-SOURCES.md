@@ -2,7 +2,7 @@
 
 Companion to `07-GK-MCQs-SOLUTIONS.md`. GK facts are mostly *recall*, not
 computation, so — unlike `05`/`06` — no solving methods are needed here.
-Instead, 86 of the 145 questions now carry a **visual anchor**
+Instead, 101 of the 145 questions now carry a **visual anchor**
 inside the dropdown: a locator map (India/world), a photograph, or a
 diagram, plus a one-line caption — the visual hook to picture when the
 fact is asked. (Batch 2 dropped the repetitive "Memory anchor:" label
@@ -16,14 +16,15 @@ came from. Nothing in `07`'s questions, options, answers or one-line
 solutions was changed by adding anchors (audit: insertions only).
 
 Assets live in `assets/gk-anchors/`:
-`maps/` (41 SVGs) · `persons/` (30 photographs) · `photos/`
-(18 photographs/diagrams, batch 2) · `data/` (trimmed boundary GeoJSON)
+`maps/` (43 SVGs) · `persons/` (31 photographs) · `photos/`
+(28 photographs/diagrams) · `diagrams/` (10 schematic SVGs, batch 4) · `data/` (trimmed boundary GeoJSON)
 · `generate_gk_maps.py` · `insert_anchors.py` (batch 1) ·
-`insert_more_anchors.py` (batch 2).
+`insert_more_anchors.py` (batch 2) · `insert_more_anchors2.py` (batch 4) ·
+`generate_gk_diagrams.py` (batch 4 schematics).
 
 ## Maps — how they were made
 
-All 41 maps are drawn programmatically as SVG (no raster scan or
+All 43 maps are drawn programmatically as SVG (no raster scan or
 AI-generated map used anywhere). Pipeline:
 
 1. **Boundary data**
@@ -65,7 +66,7 @@ crops, so the learner sees where the country actually sits. (Batch 1's
 per-country zoom boxes were removed; Singapore has no separate polygon
 in the simplified Natural Earth data, so its map is carried by the pin
 at the tip of the Malay Peninsula, and the two Congos were matched to
-the data's exact feature names.)
+the data's exact feature names; G40's seasonal wind arrows are hand-drawn schematics, labelled as such.)
 
 ## Photographs — provenance (each one viewed before use)
 
@@ -107,6 +108,7 @@ credited to their publisher here.
 | `g92-atmaram.jpg` | Dr Atmaram Pandurang (G92) | Archival oval portrait (clean crop) via web image search |
 | `g122-bankim.jpg` | Bankim Chandra Chatterjee (G122) | B&W photograph (striped turban) via web image search |
 | `r17-marshall.jpg` | Chief Justice John Marshall (R17) | Portrait painting via Wikimedia/web image search |
+| `g47-brundtland.jpg` | Gro Harlem Brundtland (G47) | SDG Academy (UN) portrait via web image search |
 
 Rejected during selection (honest list): a Getty Nehru portrait
 carrying a visible watermark band (replaced by the clean 1906
@@ -151,6 +153,47 @@ labelled artist's depiction); a Shutterstock-watermarked Meenakshi
 frame; and modern miniature "portraits" of Todarmal, for which no
 authentic likeness exists — that question stays unanchored by image.
 
+Batch-4 photographs (added to `photos/`; each viewed before use):
+
+| File in `photos/` | Subject (question) | Source |
+|---|---|---|
+| `g9-hpv.jpg` | HPV vaccination (G9) | *Cancer World* magazine (in-image credit: Atul Loke) |
+| `g21-evm.jpg` | Inked voting fingers (G21) | Getty Images via web image search |
+| `g35-upsc.jpg` | UPSC building & signboard (G35) | Getty Images via web image search |
+| `g63-saras.png` | Saras Mela stall (G63) | Press Information Bureau (PIB) |
+| `g81-vitamin-e.jpg` | Sunflower seeds (G81) | *Health* magazine (health.com) |
+| `g87-pop-test.png` | Hydrogen pop-test diagram (G87) | SaveMyExams educational diagram |
+| `g124-cotton.jpg` | Cotton picking, Maharashtra (G124) | Getty Images via web image search |
+| `r6-freight.jpg` | DFCCIL freight train (R6) | *Indian Express* (DFCCIL image) |
+| `r10-meissner.jpg` | Magnet levitating over a superconductor (R10) | ScienceNotes.org |
+| `r11-thermometer.jpg` | Laboratory thermometer (R11) | Pexels (free stock) |
+
+Batch-4 rejections: all Ayushman-card candidates (blog sample graphics
+carrying publisher branding, and one garbled AI-style card); all ICC
+T20 trophy shots (visible Getty credit bands); the credit-banded
+Getty and watermarked Dreamstime UPSC frames; worksheet/Scribd pages
+for the hydrogen pop test; a Dreamstime-watermarked thermometer; and
+an AI-art-CDN almonds image for vitamin E.
+
+## Schematic diagrams — batch 4 (`diagrams/`)
+
+Original hand-coded SVG schematics (`generate_gk_diagrams.py`), each
+labelled "(schematic)" in its title; geometry is illustrative, not
+measured. Key Hindi terms in labels carry bracketed Devanagari glosses.
+
+| File in `diagrams/` | Shows (question) |
+|---|---|
+| `g68-ctrl-s.svg` | Ctrl + S keycaps (G68) |
+| `g69-ctrl-a.svg` | Ctrl + A keycaps (G69) |
+| `g70-f12.svg` | F12 keycap (G70) |
+| `r9-triple-point.svg` | Water phase diagram; triple point 0.01 °C (R9) |
+| `g100-eye.svg` | Eye: image forms on the retina (G100) |
+| `g54-ribosome.svg` | Cell with ribosomes (G54) |
+| `g106-troposphere.svg` | Atmosphere layers; weather in the troposphere (G106) |
+| `g71-kernel.svg` | OS layers with the kernel core (G71) |
+| `g73-worksheet.svg` | Worksheet rows × columns; cell C3 (G73) |
+| `g104-url.svg` | Browser address bar; URL highlighted (G104) |
+
 ## Mapping — question → anchor
 
 | Question(s) | Anchor type | File(s) |
@@ -160,12 +203,15 @@ authentic likeness exists — that question stays unanchored by image.
 | G3 | Photo | `persons/g3-rybakina.jpg` |
 | G6 | India map, Haryana + Jind/Sonipat pins | `maps/g6-hydrogen-train.svg` |
 | G7 | India map, Delhi pin | `maps/g7-ai-summit-delhi.svg` |
+| G9 | Photo: HPV vaccination | `photos/g9-hpv.jpg` |
 | G10 | Photo | `persons/g10-anuj-shrivastava.jpg` |
 | G11 | World map (Singapore) + photo | `maps/g11-singapore.svg`, `persons/g11-gukesh.jpg` |
 | G13 | Photo: mid-day meal (PM Poshan) | `photos/g13-poshan.jpg` |
 | G14 | Photo: Chandrayaan-3 lander on the Moon | `photos/g14-chandrayaan.jpg` |
 | G15 | India map, Andhra Pradesh + Rambilli pin | `maps/g15-varsha.svg` |
 | G19 | Photo: ICGS Samarth at sea | `photos/g19-samarth.jpg` |
+| G21 | Photo: inked voting fingers | `photos/g21-evm.jpg` |
+| G22 | World map, Ireland + Dublin pin | `maps/g22-ireland.svg` |
 | G16, G17 | Photos | `persons/g16-rajkumar-goyal.jpg`, `persons/g17-sanjay-malhotra.jpg` |
 | G18 | India map, Kerala + Kochi pin | `maps/g18-vikrant-kochi.svg` |
 | G24 | India map, Puducherry pin | `maps/g24-puducherry.svg` |
@@ -177,33 +223,45 @@ authentic likeness exists — that question stays unanchored by image.
 | G33 | Photo: Bal Gangadhar Tilak | `persons/g33-tilak.jpg` |
 | G32 | India map (Pune pin) + photo | `maps/g32-sis-pune.svg`, `persons/g32-gokhale.jpg` |
 | G34 | Photos ×2 | `persons/g34-chittaranjan-das.jpg`, `persons/g34-motilal-nehru.jpg` |
+| G35 | Photo: UPSC building & signboard | `photos/g35-upsc.jpg` |
 | G36 | Photo: Lord North | `persons/g36-lord-north.jpg` |
 | G37 | Photo: Lord Canning | `persons/g37-canning.jpg` |
 | G38 | India map, schematic soil belt | `maps/g38-black-soil.svg` |
 | G39 | World map, Sri Lanka | `maps/g39-sri-lanka.svg` |
+| G40 | World map, West Africa + schematic wind arrows | `maps/g40-africa-monsoon.svg` |
 | G41 | India map, Western Ghats (schematic) + NE | `maps/g41-evergreen.svg` |
 | G42 | Photo: Meenakshi Temple gopuram | `photos/g42-gopuram.jpg` |
 | G43 | World map, Brazil + Congo | `maps/g43-equator-af.svg` |
 | G44 | India map, Chhattisgarh + Kanger pin | `maps/g44-kanger.svg` |
 | G45 | India map, Andaman & Nicobar | `maps/g45-jarawa.svg` |
 | G46 | India map, Bihar + Hajipur pin | `maps/g46-gandak.svg` |
+| G47 | Photo | `persons/g47-brundtland.jpg` |
 | G48 | Photo: Adam Smith | `persons/g48-adam-smith.jpg` |
 | G53 | Diagram: metals in kerosene jars | `photos/g53-sodium.png` |
+| G54 | Schematic diagram: cell & ribosomes | `diagrams/g54-ribosome.svg` |
 | G56 | India map, Jammu & Kashmir | `maps/g56-bhand-jk.svg` |
 | G57 | India map, Tamil Nadu | `maps/g57-tamil-classical.svg` |
 | G58 | Photo: Aryabhata satellite (1970s assembly) | `photos/g58-aryabhatta.webp` |
 | G59 | Photo | `persons/g59-sachin.jpg` |
 | G60 | India map (Bihar) + photo | `maps/g60-dinkar-bihar.svg`, `persons/g60-dinkar.jpg` |
 | G61 | India map (Jharkhand) + photo | `maps/g61-birsa.svg`, `persons/g61-birsa-munda.jpg` |
+| G63 | Photo: Saras Mela stall (PIB) | `photos/g63-saras.png` |
 | G62 | Photo: Ashoka Chakra medal | `photos/g62-ashoka-chakra.png` |
 | G64 | India map, Uttar Pradesh | `maps/g64-up-agrivoltaic.svg` |
 | G65 | Photo | `persons/g65-tagore.jpg` |
 | G66 | India map, Tamil Nadu + Chidambaram pin | `maps/g66-chidambaram.svg` |
+| G68 | Schematic diagram: Ctrl + S keys | `diagrams/g68-ctrl-s.svg` |
+| G69 | Schematic diagram: Ctrl + A keys | `diagrams/g69-ctrl-a.svg` |
+| G70 | Schematic diagram: F12 key | `diagrams/g70-f12.svg` |
+| G71 | Schematic diagram: OS layers & kernel | `diagrams/g71-kernel.svg` |
+| G73 | Schematic diagram: worksheet grid | `diagrams/g73-worksheet.svg` |
 | G74 | Photo: Thompson & Ritchie with PDP-11 (Unix) | `photos/g74-unix.jpg` |
 | G75 | India map, Bihar | `maps/g75-bihar-density.svg` |
 | G77 | Photo: National Film Awards ceremony | `photos/g77-nfa.jpg` |
 | G78 | Photos ×2 | `persons/g78-mammootty.jpg`, `persons/g78-kartik-aaryan.jpg` |
 | G79, G80, G86 | Photos | `persons/g79-anant-nag.jpg`, `persons/g80-curzon.jpg`, `persons/g86-swaminathan.webp` |
+| G81 | Photo: sunflower seeds (vitamin E) | `photos/g81-vitamin-e.jpg` |
+| G87 | Diagram: hydrogen pop test | `photos/g87-pop-test.png` |
 | G83 | India map, Odisha + Chilika pin | `maps/g83-chilika.svg` |
 | G85 | India map (UP + Gorakhpur pin) + photo | `maps/g85-chauri-chaura.svg`, `persons/g85-gandhi.jpg` |
 | G90 | World map, USA + San Francisco pin | `maps/g90-san-francisco.svg` |
@@ -212,8 +270,11 @@ authentic likeness exists — that question stays unanchored by image.
 | G95 | Micrographs: leaf stomata | `photos/g95-stomata.jpg` |
 | G96 | India map, Buddha-life pins (★ Sarnath) | `maps/g96-buddha-places.svg` |
 | G97, G99, G101 | Photos | `persons/g97-shubhanshu-shukla.jpg`, `persons/g99-malviya.jpg`, `persons/g101-shaukat-ali.jpg` |
+| G100 | Schematic diagram: human eye & retina | `diagrams/g100-eye.svg` |
 | G103 | India map, Haryana + Panipat pin | `maps/g103-panipat.svg` |
+| G104 | Schematic diagram: browser URL bar | `diagrams/g104-url.svg` |
 | G105 | Photo: RBI tower, Mumbai | `photos/g105-rbi.jpg` |
+| G106 | Schematic diagram: atmosphere layers | `diagrams/g106-troposphere.svg` |
 | G109 | India map (Lahore pin) + photo | `maps/g109-lahore.svg`, `persons/g109-nehru.jpg` |
 | G111 | India map, Godavari course (schematic) | `maps/g111-godavari.svg` |
 | G112 | Diagram: concave-lens rays | `photos/g112-concave-lens.jpg` |
@@ -222,19 +283,22 @@ authentic likeness exists — that question stays unanchored by image.
 | G117 | Photo: Tolkappiyam palm-leaf manuscript | `photos/g117-tolkappiyam.jpg` |
 | G121 | World map (London) + photo | `maps/g121-london.svg`, `persons/g121-naoroji.jpg` |
 | G122 | Photo: Bankim Chandra Chatterjee | `persons/g122-bankim.jpg` |
+| G124 | Photo: cotton picking | `photos/g124-cotton.jpg` |
 | G125 | India map, Maharashtra | `maps/g125-khelo-maharashtra.svg` |
 | R1 | India map, Bihar + Gaya pin | `maps/r1-gaya.svg` |
 | R3 | India map, Karnataka + Maski pin | `maps/r3-maski.svg` |
 | R5 | India map, Goa | `maps/r5-goa.svg` |
+| R6 | Photo: DFCCIL freight train | `photos/r6-freight.jpg` |
+| R9 | Schematic diagram: water phase diagram | `diagrams/r9-triple-point.svg` |
+| R10 | Photo: Meissner levitation | `photos/r10-meissner.jpg` |
+| R11 | Photo: laboratory thermometer (Pexels) | `photos/r11-thermometer.jpg` |
 | R17 | Photo: Chief Justice John Marshall | `persons/r17-marshall.jpg` |
 | R18 | India map extended south, Malé pin | `maps/r18-male.svg` |
 
-Caption-only anchors (no image — verbal hooks for confusable facts):
-G21 (61st = 21→18 in one stride), G40 (monsoon = the winds reversing
-with the seasons), G47 (Brundtland one-liner), G68/G69/G70 (Ctrl+S /
-Ctrl+A / F12 key mnemonics), G81 (Tocopherol ≈ touch/skin → E),
-R9 (0.01 °C triple point). G14, G26, G62 and G105 were caption-only in
+Caption-only anchors: none remain — batch 4 gave every former
+caption-only question an image (G21, G40, G47, G68/G69/G70, G81, R9). G14, G26, G62 and G105 were caption-only in
 batch 1; batch 2 added photographs to them (rows above).
 
-**Totals:** 86 anchored questions · 89 images (41 maps + 30 person
-photographs + 18 photographs/diagrams) · 8 caption-only hooks.
+**Totals:** 101 anchored questions · 112 images (43 maps + 31 person
+photographs + 28 photographs/diagrams + 10 schematic diagrams) ·
+0 caption-only hooks.

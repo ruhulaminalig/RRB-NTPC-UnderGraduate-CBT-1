@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="430" viewBox="0 0 920 430" font-family="DejaVu Sans, Verdana, sans-serif">
+<rect x="0" y="0" width="920" height="430" fill="#fdfcf7"/>
+<text x="26" y="24" font-size="16.5" font-weight="bold" fill="#54451f">URL in a browser address bar (schematic)</text>
+<rect x="60" y="70" width="800" height="230" rx="14" fill="#ffffff" stroke="#9a8f74" stroke-width="2.0"/>
+<rect x="60" y="70" width="800" height="44" rx="14" fill="#e8e2d2" stroke="#9a8f74" stroke-width="1.2"/>
+<rect x="86" y="82" width="210" height="24" rx="8" fill="#ffffff" stroke="#9a8f74" stroke-width="1.0"/>
+<text x="191" y="99" font-size="12" fill="#3a3325" text-anchor="middle">New tab</text>
+<rect x="88" y="140" width="744" height="52" rx="24" fill="#f4eedd" stroke="#b3a075" stroke-width="1.6"/>
+<rect x="112" y="158" width="20" height="16" rx="3" fill="#8a8f74" stroke="none" stroke-width="1.4"/>
+<polyline points="116,158 116,148 128,148 128,158" fill="none" stroke="#8a8f74" stroke-width="3.0" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="148" y="175" font-size="23" fill="#3a3325" text-anchor="start">https://www.example.com/rrb/ntpc</text>
+<line x1="262" y1="186" x2="520" y2="186" stroke="#c0392b" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="390" y1="318" x2="390" y2="202" stroke="#c0392b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M390,202L396,214L384,214Z" fill="#c0392b"/>
+<text x="390" y="345" font-size="17" font-weight="bold" fill="#c0392b" text-anchor="middle">URL (Uniform Resource Locator)</text>
+<text x="390" y="370" font-size="13" fill="#c0392b" text-anchor="middle">— the address of a web page</text>
+</svg>

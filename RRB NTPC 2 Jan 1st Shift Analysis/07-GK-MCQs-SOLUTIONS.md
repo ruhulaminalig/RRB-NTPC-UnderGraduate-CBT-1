@@ -108,6 +108,10 @@ The first hydrogen train (हाइड्रोजन ट्रेन) chugs in 
 
 **Answer: (B) Gardasil-4** — one dose at age 14.
 
+![A girl receiving the HPV vaccine](assets/gk-anchors/photos/g9-hpv.jpg)
+
+The HPV (एचपीवी) vaccine being given — under the national drive, girls aged 14 receive a single dose of Gardasil-4 (गार्डासिल-4).
+
 </details>
 
 **G10.** India's 100th Chess Grandmaster (2026) is:
@@ -264,6 +268,10 @@ ICGS Samarth (ICGS समर्थ) at sea — the Samarth/Sarthak class are Coa
 
 61st Amendment (संशोधन) — read it as '6-1': voting age dropped from 21 to 18 in one stride.
 
+![Women voters showing ink-marked fingers after voting](assets/gk-anchors/photos/g21-evm.jpg)
+
+Voting (मतदान) ink on the finger after casting a ballot — the 61st Amendment (61वाँ संशोधन) lowered the voting age from 21 to 18.
+
 </details>
 
 **G22.** Directive Principles of State Policy (Part IV, Articles 36–51) were borrowed from:
@@ -272,6 +280,10 @@ ICGS Samarth (ICGS समर्थ) at sea — the Samarth/Sarthak class are Coa
 <summary>Show solution</summary>
 
 **Answer: (C) Ireland** — Fundamental Rights came from the USA, residuary powers from Canada, Concurrent List from Australia.
+
+![Whole-world map with Ireland highlighted and Dublin pinned](assets/gk-anchors/maps/g22-ireland.svg)
+
+Directive Principles of State Policy (राज्य के नीति निर्देशक तत्व) — Part IV borrowed from Ireland (आयरलैंड); the pin is Dublin (डबलिन).
 
 </details>
 
@@ -441,6 +453,10 @@ Deshbandhu Das (देशबंधु दास) (round glasses) and Motilal Neh
 
 **Answer: (B) Government of India Act 1919**.
 
+![Union Public Service Commission building, New Delhi](assets/gk-anchors/photos/g35-upsc.jpg)
+
+The Union Public Service Commission (संघ लोक सेवा आयोग) — provision for a Public Service Commission (लोक सेवा आयोग) was first made in the Government of India Act, 1919.
+
 </details>
 
 **G36.** The Regulating Act 1773 was passed under British Prime Minister:
@@ -505,6 +521,10 @@ Just across the Palk Strait (पाक जलडमरूमध्य): Sri Lank
 **Answer: (B) Seasonal reversal of winds**.
 
 African monsoon (मानसून) = the winds themselves reverse with the seasons (a seasonal wind-shift, not permanent trades).
+
+![Whole-world map with West Africa highlighted and schematic seasonal wind arrows](assets/gk-anchors/maps/g40-africa-monsoon.svg)
+
+African monsoon (अफ़्रीकी मानसून) = seasonal reversal (मौसमी दिशा-परिवर्तन) of winds: moist south-westerlies (दक्षिण-पश्चिमी) in July, dry north-easterlies (उत्तर-पूर्वी) in January (schematic arrows).
 
 </details>
 
@@ -601,6 +621,10 @@ At Hajipur/Sonepur (हाजीपुर/सोनपुर) the Gandak (गं
 
 Brundtland (ब्रुंडटलैंड) in one line — 'our needs today, their needs tomorrow' (1987; Rio (रियो)'s Agenda 21 (एजेंडा 21) followed in 1992).
 
+![Gro Harlem Brundtland portrait (SDG Academy)](assets/gk-anchors/persons/g47-brundtland.jpg)
+
+Gro Harlem Brundtland (ग्रो हार्लेम ब्रुंडटलैंड) — the 1987 Brundtland Report (ब्रुंडटलैंड रिपोर्ट) defined sustainable development (सतत विकास).
+
 </details>
 
 **G48.** *The Wealth of Nations* (1776) was written by:
@@ -671,6 +695,10 @@ Sodium (सोडियम) (left jar) resting in kerosene (केरोसि�
 <summary>Show solution</summary>
 
 **Answer: (B) Protein synthesis** — mitochondria = energy; lysosomes = digestion; nucleus = heredity.
+
+![Schematic animal cell with ribosome dots in the cytoplasm](assets/gk-anchors/diagrams/g54-ribosome.svg)
+
+Ribosomes (राइबोसोम) — the cell's protein-synthesis sites, shown as red dots scattered through the cytoplasm (कोशिका-द्रव्य) (schematic).
 
 </details>
 
@@ -793,6 +821,10 @@ The Ashoka Chakra (अशोक चक्र) medal (पदक), obverse and rev
 
 **Answer: (B) Women self-help groups and rural artisans**.
 
+![A Saras Mela stall with rural women artisans](assets/gk-anchors/photos/g63-saras.png)
+
+A Saras Mela (सरस मेला) stall — the fair of rural women self-help groups (स्वयं सहायता समूह) and artisans.
+
 </details>
 
 **G64.** India's first agri-voltaic state is reported to be:
@@ -856,6 +888,10 @@ Chidambaram (चिदंबरम)'s Thillai Nataraj (थिल्लै नट
 
 Ctrl + S: **S** is literally for **S**ave (सेव).
 
+![Schematic keycaps Ctrl + S](assets/gk-anchors/diagrams/g68-ctrl-s.svg)
+
+Hold Ctrl (कंट्रोल) and press S (एस) together — the two keys of Save (सेव) (schematic).
+
 </details>
 
 **G69.** Ctrl + A is the shortcut to:
@@ -867,6 +903,10 @@ Ctrl + S: **S** is literally for **S**ave (सेव).
 
 
 Ctrl + A: **A** is for **A**ll (ऑल) — select everything at once.
+
+![Schematic keycaps Ctrl + A](assets/gk-anchors/diagrams/g69-ctrl-a.svg)
+
+Hold Ctrl (कंट्रोल) and press A (ए) together — Select All (सब चुनें) at once (schematic).
 
 </details>
 
@@ -880,6 +920,10 @@ Ctrl + A: **A** is for **A**ll (ऑल) — select everything at once.
 
 F12 — think 'File under a new name': Save As (सेव ऐज़).
 
+![Schematic keycap F12](assets/gk-anchors/diagrams/g70-f12.svg)
+
+The F12 (एफ12) key — opens Save As (सेव ऐज़), saving under a new name (schematic).
+
 </details>
 
 **G71.** The "kernel" of an operating system:
@@ -888,6 +932,10 @@ F12 — think 'File under a new name': Save As (सेव ऐज़).
 <summary>Show solution</summary>
 
 **Answer: (B) Is the core that manages hardware and resources**.
+
+![Schematic stack of OS layers with the kernel highlighted](assets/gk-anchors/diagrams/g71-kernel.svg)
+
+The kernel (कर्नेल) is the core of the operating system (ऑपरेटिंग सिस्टम) — it manages the hardware (हार्डवेयर) for every program (schematic).
 
 </details>
 
@@ -906,6 +954,10 @@ F12 — think 'File under a new name': Save As (सेव ऐज़).
 <summary>Show solution</summary>
 
 **Answer: (B) Calculation** — spreadsheet work.
+
+![Schematic spreadsheet grid with rows and columns](assets/gk-anchors/diagrams/g73-worksheet.svg)
+
+A worksheet (वर्कशीट) arranges data in rows (पंक्तियाँ) and columns (स्तंभ) of cells (कोशिकाएँ) for calculation (गणना) — spreadsheet work (schematic).
 
 </details>
 
@@ -1012,6 +1064,10 @@ Curzon (कर्ज़न) in full viceregal dress — the Viceroy (वाय�
 
 Tocopherol (टोकोफ़ेरॉल) starts with 'toco', echoing 'touch'/skin (त्वचा) — vitamin E (विटामिन E), the beauty vitamin.
 
+![Sunflower seeds close-up (Health.com photo)](assets/gk-anchors/photos/g81-vitamin-e.jpg)
+
+Sunflower seeds (सूरजमुखी के बीज) — among the richest sources of vitamin E (विटामिन E), the 'touch'/skin vitamin.
+
 </details>
 
 **G82.** Which part of the Constitution is called the Magna Carta of India?
@@ -1084,6 +1140,10 @@ Dr Swaminathan (स्वामीनाथन) at a farm-science congress — f
 <summary>Show solution</summary>
 
 **Answer: (C) Hydrogen** — CO₂ is recognised by turning limewater milky.
+
+![Diagram of the hydrogen pop test with a burning splint](assets/gk-anchors/photos/g87-pop-test.png)
+
+The hydrogen (हाइड्रोजन) 'pop test' — a lighted splint at the tube's mouth burns with a squeaky pop (पॉप) (diagram: SaveMyExams).
 
 </details>
 
@@ -1240,6 +1300,10 @@ Malviya (मालवीय) in his white turban (पगड़ी) — 'Satyamev
 
 **Answer: (C) Retina**.
 
+![Schematic human eye with rays converging on the retina](assets/gk-anchors/diagrams/g100-eye.svg)
+
+Rays from the object pass through the lens (लेंस) and the image forms on the retina (रेटिना) — the screen at the back of the eye (schematic).
+
 </details>
 
 **G101.** The Khilafat Movement (1919) was led in India principally by:
@@ -1286,6 +1350,10 @@ Panipat (पानीपत) in Haryana (हरियाणा) — Ahmad Shah A
 
 **Answer: (A) Uniform Resource Locator**.
 
+![Schematic browser window with the URL highlighted in the address bar](assets/gk-anchors/diagrams/g104-url.svg)
+
+URL (यूआरएल) = Uniform Resource Locator — the address (पता) of a web page, shown in the browser's address bar (schematic).
+
 </details>
 
 **G105.** The Monetary Policy Committee (MPC) of the RBI has how many members?
@@ -1310,6 +1378,10 @@ The RBI (भारतीय रिज़र्व बैंक) tower in Mumbai 
 <summary>Show solution</summary>
 
 **Answer: (B) Troposphere** — all weather happens here.
+
+![Schematic atmosphere layers with clouds in the troposphere](assets/gk-anchors/diagrams/g106-troposphere.svg)
+
+All weather — clouds (बादल), rain (वर्षा) and storms (तूफ़ान) — happens in the troposphere (क्षोभमंडल), the lowest layer (schematic).
 
 </details>
 
@@ -1516,6 +1588,10 @@ Bankim Chandra Chatterjee (बंकिम चंद्र चटर्जी) �
 
 **Answer: (C) Kapas Kranti Mission** — provision of ₹5,659.22 crore as reported, to raise cotton productivity, quality and output.
 
+![A woman picking cotton bolls in a cotton field](assets/gk-anchors/photos/g124-cotton.jpg)
+
+Cotton (कपास) picking — the 2026 Kapas Kranti Mission (कपास क्रांति मिशन) aims to raise cotton productivity and quality.
+
 </details>
 
 **G125.** Who topped the Khelo India Youth Games 2026 medal tally?
@@ -1603,6 +1679,10 @@ Tiny Goa (गोवा), giant ratio: ST (अनुसूचित जनजा�
 
 **Answer: (A) Companies Act 1956** — incorporated in October 2006.
 
+![DFCCIL freight train with container wagons (Indian Express photo)](assets/gk-anchors/photos/r6-freight.jpg)
+
+A dedicated freight corridor (डेडिकेटेड फ्रेट कॉरिडोर) train — DFCCIL (डीएफसीसीआईएल) was incorporated in October 2006 under the Companies Act, 1956 (कंपनी अधिनियम, 1956).
+
 </details>
 
 **R7.** The 29th Amendment (1967) related to:
@@ -1633,6 +1713,10 @@ Tiny Goa (गोवा), giant ratio: ST (अनुसूचित जनजा�
 
 0.01 °C — a whisker above freezing (जमाव बिंदु), the single point where ice, liquid water and vapour coexist.
 
+![Schematic phase diagram of water with the triple point marked](assets/gk-anchors/diagrams/r9-triple-point.svg)
+
+Phase diagram (प्रावस्था आरेख) — at 0.01 °C, ice (बर्फ़), liquid water (द्रव जल) and vapour (वाष्प) coexist at the triple point (त्रि-बिंदु), marked red (schematic).
+
 </details>
 
 **R10.** In the Meissner effect, a superconductor:
@@ -1642,6 +1726,10 @@ Tiny Goa (गोवा), giant ratio: ST (अनुसूचित जनजा�
 
 **Answer: (A) Expels the magnetic field (B = 0 inside)**.
 
+![A magnet levitating over a superconductor (Meissner effect)](assets/gk-anchors/photos/r10-meissner.jpg)
+
+Meissner effect (माइसनर प्रभाव) — a superconductor (अतिचालक) expels the magnetic field, so the magnet levitates (उत्तोलन) above it.
+
 </details>
 
 **R11.** A laboratory thermometer typically measures from:
@@ -1650,6 +1738,10 @@ Tiny Goa (गोवा), giant ratio: ST (अनुसूचित जनजा�
 <summary>Show solution</summary>
 
 **Answer: (B) −10 °C to 110 °C**.
+
+![A laboratory glass thermometer (Pexels photo)](assets/gk-anchors/photos/r11-thermometer.jpg)
+
+A laboratory thermometer (प्रयोगशाला तापमापी) — typically marked from −10 °C to 110 °C.
 
 </details>
 

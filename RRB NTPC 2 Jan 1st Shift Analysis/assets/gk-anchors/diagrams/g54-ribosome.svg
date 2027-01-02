@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="560" viewBox="0 0 920 560" font-family="DejaVu Sans, Verdana, sans-serif">
+<rect x="0" y="0" width="920" height="560" fill="#fdfcf7"/>
+<text x="26" y="24" font-size="16.5" font-weight="bold" fill="#54451f">Animal cell — ribosomes make proteins (schematic)</text>
+<ellipse cx="430" cy="305" rx="335" ry="215" fill="#eef3e4" stroke="#4e7a35" stroke-width="2.2"/>
+<circle cx="390" cy="295" r="88" fill="#f7e8b0" stroke="#b35c14" stroke-width="1.8"/>
+<circle cx="390" cy="295" r="30" fill="#f2cf7e" stroke="#b35c14" stroke-width="1.2"/>
+<ellipse cx="600" cy="210" rx="58" ry="26" fill="#f6cfc0" stroke="#a85b3f" stroke-width="1.6"/>
+<polyline points="562,210 585,201 610,219 638,210" fill="none" stroke="#a85b3f" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="565" cy="400" rx="58" ry="26" fill="#f6cfc0" stroke="#a85b3f" stroke-width="1.6"/>
+<polyline points="527,400 550,391 575,409 603,400" fill="none" stroke="#a85b3f" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="470,250 500,285 475,325 510,360" fill="none" stroke="#8a6d3b" stroke-width="2.0" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="331" cy="183" r="6" fill="#c0392b"/>
+<circle cx="515" cy="155" r="6" fill="#c0392b"/>
+<circle cx="182" cy="308" r="6" fill="#c0392b"/>
+<circle cx="171" cy="282" r="6" fill="#c0392b"/>
+<circle cx="388" cy="419" r="6" fill="#c0392b"/>
+<circle cx="219" cy="208" r="6" fill="#c0392b"/>
+<circle cx="501" cy="462" r="6" fill="#c0392b"/>
+<circle cx="631" cy="231" r="6" fill="#c0392b"/>
+<circle cx="231" cy="171" r="6" fill="#c0392b"/>
+<circle cx="323" cy="416" r="6" fill="#c0392b"/>
+<circle cx="251" cy="334" r="6" fill="#c0392b"/>
+<circle cx="508" cy="260" r="6" fill="#c0392b"/>
+<circle cx="457" cy="152" r="6" fill="#c0392b"/>
+<circle cx="183" cy="202" r="6" fill="#c0392b"/>
+<circle cx="531" cy="280" r="6" fill="#c0392b"/>
+<circle cx="595" cy="375" r="6" fill="#c0392b"/>
+<circle cx="287" cy="331" r="6" fill="#c0392b"/>
+<circle cx="444" cy="436" r="6" fill="#c0392b"/>
+<circle cx="558" cy="231" r="6" fill="#c0392b"/>
+<circle cx="235" cy="301" r="6" fill="#c0392b"/>
+<circle cx="172" cy="364" r="6" fill="#c0392b"/>
+<circle cx="578" cy="331" r="6" fill="#c0392b"/>
+<circle cx="640" cy="240" r="6" fill="#c0392b"/>
+<circle cx="539" cy="338" r="6" fill="#c0392b"/>
+<circle cx="620" cy="461" r="6" fill="#c0392b"/>
+<circle cx="184" cy="376" r="6" fill="#c0392b"/>
+<circle cx="512" cy="478" r="6" fill="#c0392b"/>
+<circle cx="610" cy="230" r="6" fill="#c0392b"/>
+<circle cx="163" cy="292" r="6" fill="#c0392b"/>
+<circle cx="244" cy="171" r="6" fill="#c0392b"/>
+<circle cx="183" cy="399" r="6" fill="#c0392b"/>
+<circle cx="222" cy="217" r="6" fill="#c0392b"/>
+<circle cx="369" cy="435" r="6" fill="#c0392b"/>
+<circle cx="195" cy="287" r="6" fill="#c0392b"/>
+<circle cx="478" cy="262" r="6" fill="#c0392b"/>
+<circle cx="492" cy="300" r="6" fill="#c0392b"/>
+<circle cx="484" cy="338" r="6" fill="#c0392b"/>
+<text x="390" y="300" font-size="14" font-weight="bold" fill="#3a3325" text-anchor="middle">Nucleus</text>
+<line x1="690" y1="150" x2="655" y2="185" stroke="#c0392b" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M655,185L660,173L667,180Z" fill="#c0392b"/>
+<text x="700" y="138" font-size="15" font-weight="bold" fill="#c0392b" text-anchor="start">Ribosomes (राइबोसोम)</text>
+<text x="700" y="160" font-size="13" fill="#c0392b" text-anchor="start">= site of protein synthesis</text>
+<line x1="215" y1="470" x2="255" y2="430" stroke="#4e7a35" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M255,430L250,442L243,435Z" fill="#4e7a35"/>
+<text x="150" y="500" font-size="14" font-weight="bold" fill="#33511f" text-anchor="start">Cell membrane (कोशिका झिल्ली)</text>
+<text x="600" y="170" font-size="12" font-weight="bold" fill="#3a3325" text-anchor="middle">Mitochondrion</text>
+</svg>

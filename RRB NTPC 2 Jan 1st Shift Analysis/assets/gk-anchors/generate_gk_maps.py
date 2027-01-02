@@ -125,7 +125,7 @@ def star_path(cx, cy, r=11):
 
 
 def render(fname, title, mode="india", hilite=(), labels=(), pins=(),
-           regions=(), rivers=(), bbox=None, footer_src=None):
+           regions=(), rivers=(), arrows=(), bbox=None, footer_src=None):
     if bbox is None:
         bbox = (67.5, 98.5, 5.5, 38.5) if mode == "india" else (-180, 180, -58, 74)  # whole-world frame
     proj = Proj(*bbox)
@@ -207,6 +207,29 @@ def render(fname, title, mode="india", hilite=(), labels=(), pins=(),
                 f'<text x="{x:.0f}" y="{y:.0f}" font-size="12" font-weight="bold" '
                 f'fill="#1d4e7e" text-anchor="middle">{esc(lab)}</text>'
             )
+
+    for pts_ll, lab, lx, ly in arrows:
+        pts = [proj(lon, lat) for lon, lat in pts_ll]
+        d = f"M{pts[0][0]:.1f},{pts[0][1]:.1f}" + "".join(
+            f"L{x:.1f},{y:.1f}" for x, y in pts)
+        parts.append(
+            f'<path d="{d}" fill="none" stroke="#1d4e7e" stroke-width="2.4" '
+            f'stroke-linecap="round" stroke-linejoin="round"/>')
+        (x1, y1), (x2, y2) = pts[-2], pts[-1]
+        vx, vy = x2 - x1, y2 - y1
+        n = max((vx * vx + vy * vy) ** 0.5, 1e-6)
+        ux, uy = vx / n, vy / n
+        px, py = -uy, ux
+        b1 = (x2 - 13 * ux + 6 * px, y2 - 13 * uy + 6 * py)
+        b2 = (x2 - 13 * ux - 6 * px, y2 - 13 * uy - 6 * py)
+        parts.append(
+            f'<path d="M{x2:.1f},{y2:.1f}L{b1[0]:.1f},{b1[1]:.1f}'
+            f'L{b2[0]:.1f},{b2[1]:.1f}Z" fill="#1d4e7e"/>')
+        if lab:
+            x, y = proj(lx, ly)
+            parts.append(
+                f'<text x="{x:.0f}" y="{y:.0f}" font-size="12" font-weight="bold" '
+                f'fill="#1d4e7e" text-anchor="middle">{esc(lab)}</text>')
 
     for pin in pins:
         lon, lat, lab = pin[0], pin[1], pin[2]
@@ -518,6 +541,25 @@ def main():
             title="East India Association (1866) — London, Britain",
             hilite=["United Kingdom"],
             pins=[(-0.13, 51.51, "London", {"bold": True})],
+        )),
+        # G22 DPSP from Ireland
+        ("g22-ireland.svg", Wm(
+            title="Directive Principles (Part IV) borrowed from — Ireland",
+            hilite=["Ireland"],
+            pins=[(-6.26, 53.35, "Dublin — Ireland", {"bold": True})],
+        )),
+        # G40 African monsoon (schematic winds)
+        ("g40-africa-monsoon.svg", Wm(
+            title="West African monsoon — winds reverse with the seasons (schematic)",
+            hilite=["Mali", "Niger", "Nigeria", "Chad", "Sudan", "Senegal",
+                    "Guinea", "Sierra Leone", "Liberia", "Ivory Coast", "Ghana",
+                    "Benin", "Togo", "Burkina Faso", "Mauritania"],
+            arrows=[
+                ([(-16, 0.5), (-6, 4.5), (3, 9), (7, 12.5)],
+                 "Jul — moist wind from SW", -25, 3.5),
+                ([(14, 20), (6, 15), (-4, 11.5), (-12, 9.5)],
+                 "Jan — dry wind from NE", -23, 21.5),
+            ],
         )),
     ]
 

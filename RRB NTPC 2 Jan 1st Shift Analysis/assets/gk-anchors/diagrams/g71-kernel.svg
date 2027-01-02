@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="520" viewBox="0 0 920 520" font-family="DejaVu Sans, Verdana, sans-serif">
+<rect x="0" y="0" width="920" height="520" fill="#fdfcf7"/>
+<text x="26" y="24" font-size="16.5" font-weight="bold" fill="#54451f">Operating system layers — the kernel is the core (schematic)</text>
+<rect x="180" y="80" width="560" height="76" rx="12" fill="#f4eedd" stroke="#b3a075" stroke-width="1.4"/>
+<text x="460" y="124" font-size="18" fill="#3a3325" text-anchor="middle">User applications (apps)</text>
+<rect x="180" y="174" width="560" height="76" rx="12" fill="#efe3c2" stroke="#b3a075" stroke-width="1.4"/>
+<text x="460" y="218" font-size="18" fill="#3a3325" text-anchor="middle">System libraries</text>
+<rect x="180" y="268" width="560" height="76" rx="12" fill="#f2a65a" stroke="#b35c14" stroke-width="2.6"/>
+<text x="460" y="312" font-size="18" font-weight="bold" fill="#3a3325" text-anchor="middle">KERNEL (कर्नेल) — core of the OS</text>
+<rect x="180" y="362" width="560" height="76" rx="12" fill="#dfe7d2" stroke="#b3a075" stroke-width="1.4"/>
+<text x="460" y="406" font-size="18" fill="#3a3325" text-anchor="middle">Hardware (CPU, memory, devices)</text>
+<line x1="775" y1="400" x2="775" y2="150" stroke="#1d4e7e" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M775,150L780,162L770,162Z" fill="#1d4e7e"/>
+<line x1="775" y1="150" x2="775" y2="400" stroke="#1d4e7e" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M775,400L770,388L780,388Z" fill="#1d4e7e"/>
+<text x="792" y="285" font-size="13" fill="#1d4e7e" text-anchor="start">requests</text>
+<text x="792" y="305" font-size="13" fill="#1d4e7e" text-anchor="start">&amp; control</text>
+<text x="460" y="478" font-size="14" fill="#3a3325" text-anchor="middle">The kernel talks directly to the hardware on behalf of every program.</text>
+</svg>
