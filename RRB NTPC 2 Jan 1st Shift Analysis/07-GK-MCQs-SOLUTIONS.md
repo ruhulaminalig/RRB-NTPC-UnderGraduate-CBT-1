@@ -2,12 +2,19 @@
 
 Practice MCQs inferred from the 2 Jan 2027 Shift-1 analysis (see `03-GK-GS-SOURCE.md`). Solutions sit in a dropdown under each question — click **Show solution** only after attempting it.
 
+Many questions also carry a **visual memory anchor** — an India/world map or a photograph, with a one-line memory caption — inside the dropdown. Image sources and credits are in `10-GK-VISUAL-ANCHORS-SOURCES.md`.
+
 **G1.** The Khelo India Youth Games 2026 (8th edition) were hosted by:
 (A) Bihar  (B) Tamil Nadu  (C) Telangana  (D) Maharashtra
 <details>
 <summary>Show solution</summary>
 
 **Answer: (C) Telangana** — held 11–22 Dec 2026; Bihar hosted the 7th edition (2025), Tamil Nadu the 6th (2024).
+
+
+![Map of India with Telangana highlighted — Khelo India Youth Games 2026 host](assets/gk-anchors/maps/g1-khelo-telangana.svg)
+
+**Memory anchor:** Hold the Deccan heartland in mind: Bihar hosted in 2025, Tamil Nadu in 2024 — the 8th edition went to saffron-marked Telangana.
 
 </details>
 
@@ -18,6 +25,11 @@ Practice MCQs inferred from the 2 Jan 2027 Shift-1 analysis (see `03-GK-GS-SOURC
 
 **Answer: (B) Aichi–Nagoya, Japan** — India won 85 medals (21 gold, 27 silver, 37 bronze) as reported.
 
+
+![Japan highlighted with Nagoya pinned — 2026 Asian Games](assets/gk-anchors/maps/g2-nagoya.svg)
+
+**Memory anchor:** East Asia's island nation Japan — Aichi–Nagoya hosted the 2026 Asian Games, where India won 85 medals.
+
 </details>
 
 **G3.** The Australian Open 2026 women's singles champion was:
@@ -26,6 +38,11 @@ Practice MCQs inferred from the 2 Jan 2027 Shift-1 analysis (see `03-GK-GS-SOURC
 <summary>Show solution</summary>
 
 **Answer: (C) Elena Rybakina** — she defeated Sabalenka in the final.
+
+
+![Elena Rybakina lifting a trophy](assets/gk-anchors/persons/g3-rybakina.jpg)
+
+**Memory anchor:** Rybakina, trophy held high — she defeated Sabalenka in the Australian Open 2026 final.
 
 </details>
 
@@ -54,6 +71,11 @@ Practice MCQs inferred from the 2 Jan 2027 Shift-1 analysis (see `03-GK-GS-SOURC
 
 **Answer: (C) Indian Railways** — Jind–Sonipat route was reported.
 
+
+![Haryana highlighted with Jind and Sonipat pinned — first hydrogen train route](assets/gk-anchors/maps/g6-hydrogen-train.svg)
+
+**Memory anchor:** The first hydrogen train chugs in Haryana, Jind to Sonipat — just north of Delhi.
+
 </details>
 
 **G7.** The Bharat AI Impact Summit 2026 was hosted at:
@@ -62,6 +84,11 @@ Practice MCQs inferred from the 2 Jan 2027 Shift-1 analysis (see `03-GK-GS-SOURC
 <summary>Show solution</summary>
 
 **Answer: (B) New Delhi** (Bharat Mandapam) — theme: responsible AI use, innovation and global cooperation.
+
+
+![New Delhi pinned on the India map](assets/gk-anchors/maps/g7-ai-summit-delhi.svg)
+
+**Memory anchor:** 'New' Delhi, new-age topic: the AI Impact Summit met at Bharat Mandapam in the capital.
 
 </details>
 
@@ -90,6 +117,11 @@ Practice MCQs inferred from the 2 Jan 2027 Shift-1 analysis (see `03-GK-GS-SOURC
 
 **Answer: (C) Anuj Shrivastava** — Praggnanandhaa, Erigaisi and Gukesh became GMs earlier.
 
+
+![Anuj Shrivastava at a chess board](assets/gk-anchors/persons/g10-anuj-shrivastava.jpg)
+
+**Memory anchor:** Glasses, board, hundred — India’s 100th chess Grandmaster (several reports spell his name 'Shrivatri').
+
 </details>
 
 **G11.** The World Chess Championship 2024 was held in Singapore, where:
@@ -98,6 +130,13 @@ Practice MCQs inferred from the 2 Jan 2027 Shift-1 analysis (see `03-GK-GS-SOURC
 <summary>Show solution</summary>
 
 **Answer: (B) D Gukesh beat Ding Liren** — Gukesh became the youngest world champion at that time.
+
+
+![Singapore highlighted and pinned](assets/gk-anchors/maps/g11-singapore.svg)
+
+![D Gukesh at the World Championship board, Singapore 2024](assets/gk-anchors/persons/g11-gukesh.jpg)
+
+**Memory anchor:** Singapore — the tiny island city-state where Gukesh beat Ding Liren in 2024 (below, hands to his face at the winning moment).
 
 </details>
 
@@ -126,6 +165,9 @@ Practice MCQs inferred from the 2 Jan 2027 Shift-1 analysis (see `03-GK-GS-SOURC
 
 **Answer: (B) 23 August** — marks the Chandrayaan-3 landing.
 
+
+**Memory anchor:** 23 August — Chandrayaan-3 touched down on the 23rd: keep 'two-three' as the date.
+
 </details>
 
 **G15.** Project Varsha is associated with:
@@ -144,6 +186,11 @@ Practice MCQs inferred from the 2 Jan 2027 Shift-1 analysis (see `03-GK-GS-SOURC
 
 **Answer: (B) Rajkumar Goyal**.
 
+
+![Raj Kumar Goyal, Chief Information Commissioner](assets/gk-anchors/persons/g16-rajkumar-goyal.jpg)
+
+**Memory anchor:** Raj Kumar Goyal — chief of the RTI watchdog from Dec 2025, succeeding Heeralal Samariya.
+
 </details>
 
 **G17.** The 26th RBI Governor (from Dec 2024) is:
@@ -153,6 +200,11 @@ Practice MCQs inferred from the 2 Jan 2027 Shift-1 analysis (see `03-GK-GS-SOURC
 
 **Answer: (C) Sanjay Malhotra** — Shaktikanta Das preceded him.
 
+
+![Sanjay Malhotra, RBI Governor](assets/gk-anchors/persons/g17-sanjay-malhotra.jpg)
+
+**Memory anchor:** Das → Malhotra: Sanjay Malhotra took the RBI hot seat in Dec 2024.
+
 </details>
 
 **G18.** INS Vikrant (commissioned 2 Dec 2022, Cochin Shipyard) is India's first:
@@ -161,6 +213,11 @@ Practice MCQs inferred from the 2 Jan 2027 Shift-1 analysis (see `03-GK-GS-SOURC
 <summary>Show solution</summary>
 
 **Answer: (B) Indigenous aircraft carrier**.
+
+
+![Kerala highlighted with Kochi pinned — INS Vikrant built at Cochin Shipyard](assets/gk-anchors/maps/g18-vikrant-kochi.svg)
+
+**Memory anchor:** India's first home-built carrier floated out of Cochin Shipyard, Kochi — 'Cochin builds the carrier'.
 
 </details>
 
@@ -189,6 +246,9 @@ Practice MCQs inferred from the 2 Jan 2027 Shift-1 analysis (see `03-GK-GS-SOURC
 
 **Answer: (C) 61st Amendment** — Act 1988, in force 28 March 1989; Article 326 amended.
 
+
+**Memory anchor:** 61st Amendment — read it as '6-1': voting age dropped from 21 to 18 in one stride.
+
 </details>
 
 **G22.** Directive Principles of State Policy (Part IV, Articles 36–51) were borrowed from:
@@ -216,6 +276,11 @@ Practice MCQs inferred from the 2 Jan 2027 Shift-1 analysis (see `03-GK-GS-SOURC
 
 **Answer: (C) Puducherry**.
 
+
+![Puducherry pinned on the south-east coast](assets/gk-anchors/maps/g24-puducherry.svg)
+
+**Memory anchor:** The little coastal UT with its own Assembly joins Delhi and J&K — Puducherry.
+
 </details>
 
 **G25.** The six states with a Legislative Council are:
@@ -228,6 +293,11 @@ Practice MCQs inferred from the 2 Jan 2027 Shift-1 analysis (see `03-GK-GS-SOURC
 
 **Answer: (A)** — remembered as "KABUTAM"; a bicameral legislature = Assembly + Council.
 
+
+![Six states highlighted: Karnataka, Andhra Pradesh, Telangana, Bihar, Uttar Pradesh, Maharashtra](assets/gk-anchors/maps/g25-council-states.svg)
+
+**Memory anchor:** Only the saffron six have Councils — read the map aloud: Karnataka, Andhra Pradesh, Telangana, Bihar, Uttar Pradesh, Maharashtra = **KABUTAM**.
+
 </details>
 
 **G26.** Article 360 of the Constitution provides for:
@@ -236,6 +306,9 @@ Practice MCQs inferred from the 2 Jan 2027 Shift-1 analysis (see `03-GK-GS-SOURC
 <summary>Show solution</summary>
 
 **Answer: (C) Financial Emergency** — Article 352 = National Emergency, 356 = President's Rule; 360 has never been imposed.
+
+
+**Memory anchor:** Article 360 is the sleeping emergency: 352 and 356 make headlines, 360 has never been imposed.
 
 </details>
 
@@ -264,6 +337,11 @@ Practice MCQs inferred from the 2 Jan 2027 Shift-1 analysis (see `03-GK-GS-SOURC
 
 **Answer: (B) One-third of seats** — 73rd Amendment (1992); Bihar first raised it to 50% (2006).
 
+
+![Bihar highlighted](assets/gk-anchors/maps/g29-bihar-panchayat.svg)
+
+**Memory anchor:** Bihar jumped straight from the one-third rule to one-half women in panchayats (2006) — first state to do so.
+
 </details>
 
 **G30.** After conquering North India, Harshavardhana assumed the title:
@@ -291,6 +369,13 @@ Practice MCQs inferred from the 2 Jan 2027 Shift-1 analysis (see `03-GK-GS-SOURC
 
 **Answer: (B) Gopal Krishna Gokhale** — 12 June 1905, to train youth for national service and social reform.
 
+
+![Maharashtra highlighted with Pune pinned](assets/gk-anchors/maps/g32-sis-pune.svg)
+
+![Gopal Krishna Gokhale in shawl and turban](assets/gk-anchors/persons/g32-gokhale.jpg)
+
+**Memory anchor:** Pune, 1905 — Gokhale (right, in shawl) founded the Servants of India Society to train youth for national service.
+
 </details>
 
 **G33.** Tilak's Home Rule League was started in:
@@ -308,6 +393,13 @@ Practice MCQs inferred from the 2 Jan 2027 Shift-1 analysis (see `03-GK-GS-SOURC
 <summary>Show solution</summary>
 
 **Answer: (B) Chittaranjan Das and Motilal Nehru** — Das was its first president.
+
+
+![Chittaranjan Das portrait](assets/gk-anchors/persons/g34-chittaranjan-das.jpg)
+
+![Motilal Nehru portrait](assets/gk-anchors/persons/g34-motilal-nehru.jpg)
+
+**Memory anchor:** Deshbandhu Das (round glasses) and Motilal Nehru (the grand moustache) founded the Swaraj Party in 1923 — Das was its first president.
 
 </details>
 
@@ -345,6 +437,11 @@ Practice MCQs inferred from the 2 Jan 2027 Shift-1 analysis (see `03-GK-GS-SOURC
 
 **Answer: (B) Black (Regur) soil** — Deccan trap basalt, high moisture retention; Maharashtra > Gujarat.
 
+
+![Schematic black-soil belt over the Deccan](assets/gk-anchors/maps/g38-black-soil.svg)
+
+**Memory anchor:** The dashed Deccan blob sits on basalt lava-rock country; black soil drinks and holds moisture like a sponge — cotton's favourite soil.
+
 </details>
 
 **G39.** Shifting cultivation is called "Chena" in:
@@ -353,6 +450,11 @@ Practice MCQs inferred from the 2 Jan 2027 Shift-1 analysis (see `03-GK-GS-SOURC
 <summary>Show solution</summary>
 
 **Answer: (C) Sri Lanka** — Jhum in NE India; Milpa in Mexico; Roca in Brazil; Ladang in Indonesia/Malaysia.
+
+
+![Sri Lanka highlighted](assets/gk-anchors/maps/g39-sri-lanka.svg)
+
+**Memory anchor:** Just across the Palk Strait: Sri Lanka calls its shifting cultivation 'Chena' (India's north-east version is Jhum).
 
 </details>
 
@@ -372,6 +474,11 @@ Practice MCQs inferred from the 2 Jan 2027 Shift-1 analysis (see `03-GK-GS-SOURC
 
 **Answer: (B) The Western Ghats and the Northeast** — rainfall above 200 cm.
 
+
+![Western Ghats strip and the Northeast highlighted as evergreen-forest zones](assets/gk-anchors/maps/g41-evergreen.svg)
+
+**Memory anchor:** Green where rain never really pauses (above 200 cm): the Western Ghats wall plus the whole Northeast.
+
 </details>
 
 **G42.** The monumental entrance gateway of a Dravidian temple is called:
@@ -390,6 +497,11 @@ Practice MCQs inferred from the 2 Jan 2027 Shift-1 analysis (see `03-GK-GS-SOURC
 
 **Answer: (C) Near the equator (Amazon/Congo basins)** — rain all year, negligible temperature range.
 
+
+![Brazil and the Congo basin highlighted on a world map](assets/gk-anchors/maps/g43-equator-af.svg)
+
+**Memory anchor:** 'Af' lives on the equator's shoulders — the Amazon (Brazil) and Congo basins, with rain in every month.
+
 </details>
 
 **G44.** Kanger Valley National Park is in:
@@ -398,6 +510,11 @@ Practice MCQs inferred from the 2 Jan 2027 Shift-1 analysis (see `03-GK-GS-SOURC
 <summary>Show solution</summary>
 
 **Answer: (B) Chhattisgarh**.
+
+
+![Chhattisgarh highlighted with Kanger Valley pinned](assets/gk-anchors/maps/g44-kanger.svg)
+
+**Memory anchor:** Kanger Valley National Park hides in Bastar's forested south-east — Chhattisgarh.
 
 </details>
 
@@ -408,6 +525,11 @@ Practice MCQs inferred from the 2 Jan 2027 Shift-1 analysis (see `03-GK-GS-SOURC
 
 **Answer: (C) Andaman & Nicobar Islands**.
 
+
+![Andaman & Nicobar Islands highlighted in the Bay of Bengal](assets/gk-anchors/maps/g45-jarawa.svg)
+
+**Memory anchor:** Let the eye travel far south-east into the Bay of Bengal — Jarawa country is the Andaman & Nicobar Islands.
+
 </details>
 
 **G46.** The Gandak river joins the Ganga at:
@@ -417,6 +539,11 @@ Practice MCQs inferred from the 2 Jan 2027 Shift-1 analysis (see `03-GK-GS-SOURC
 
 **Answer: (B) Hajipur/Sonepur (Bihar)**.
 
+
+![Bihar highlighted with Hajipur pinned at the Gandak–Ganga confluence](assets/gk-anchors/maps/g46-gandak.svg)
+
+**Memory anchor:** At Hajipur/Sonepur the Gandak finishes its long run from Nepal and pours into the Ganga.
+
 </details>
 
 **G47.** "Sustainable development" means:
@@ -425,6 +552,9 @@ Practice MCQs inferred from the 2 Jan 2027 Shift-1 analysis (see `03-GK-GS-SOURC
 <summary>Show solution</summary>
 
 **Answer: (B) Meeting present needs without compromising future generations** — Brundtland Report (1987); Agenda 21 at Rio (1992).
+
+
+**Memory anchor:** Brundtland in one line — 'our needs today, their needs tomorrow' (1987; Rio's Agenda 21 followed in 1992).
 
 </details>
 
@@ -507,6 +637,11 @@ Practice MCQs inferred from the 2 Jan 2027 Shift-1 analysis (see `03-GK-GS-SOURC
 
 **Answer: (B) Jammu & Kashmir**.
 
+
+![Jammu & Kashmir highlighted](assets/gk-anchors/maps/g56-bhand-jk.svg)
+
+**Memory anchor:** Bhand Pather is J&K's own traditional folk theatre — pin the name to the northern UT.
+
 </details>
 
 **G57.** India's first classical language (declared in 2004) is:
@@ -515,6 +650,11 @@ Practice MCQs inferred from the 2 Jan 2027 Shift-1 analysis (see `03-GK-GS-SOURC
 <summary>Show solution</summary>
 
 **Answer: (B) Tamil**.
+
+
+![Tamil Nadu highlighted](assets/gk-anchors/maps/g57-tamil-classical.svg)
+
+**Memory anchor:** The first classical-language crown (2004) went south — to Tamil, ahead of Sanskrit, Telugu and Kannada.
 
 </details>
 
@@ -534,6 +674,11 @@ Practice MCQs inferred from the 2 Jan 2027 Shift-1 analysis (see `03-GK-GS-SOURC
 
 **Answer: (A) Sachin Tendulkar**.
 
+
+![Sachin Tendulkar batting for India](assets/gk-anchors/persons/g59-sachin.jpg)
+
+**Memory anchor:** Sachin in India blue — the only cricketer to receive the Bharat Ratna (2014).
+
 </details>
 
 **G60.** Bihar's "national poet" (Rashtriya Kavi) is:
@@ -542,6 +687,13 @@ Practice MCQs inferred from the 2 Jan 2027 Shift-1 analysis (see `03-GK-GS-SOURC
 <summary>Show solution</summary>
 
 **Answer: (B) Ramdhari Singh Dinkar** — Bihar's literacy rate (2011) was reported as 63.82%.
+
+
+![Bihar highlighted](assets/gk-anchors/maps/g60-dinkar-bihar.svg)
+
+![Ramdhari Singh Dinkar, young portrait](assets/gk-anchors/persons/g60-dinkar.jpg)
+
+**Memory anchor:** Bihar's national poet is Ramdhari Singh Dinkar — the state on the map, the poet below.
 
 </details>
 
@@ -552,6 +704,13 @@ Practice MCQs inferred from the 2 Jan 2027 Shift-1 analysis (see `03-GK-GS-SOURC
 
 **Answer: (B) 15 November** — the 150th birth anniversary of Birsa Munda fell in 2025.
 
+
+![Jharkhand highlighted with Ulihatu pinned](assets/gk-anchors/maps/g61-birsa.svg)
+
+![Birsa Munda, 1912 photograph](assets/gk-anchors/persons/g61-birsa-munda.jpg)
+
+**Memory anchor:** Birsa Munda was born at Ulihatu near Ranchi (map) — his birthday, 15 November, is Janjatiya Gaurav Divas.
+
 </details>
 
 **G62.** The peacetime gallantry awards are:
@@ -560,6 +719,9 @@ Practice MCQs inferred from the 2 Jan 2027 Shift-1 analysis (see `03-GK-GS-SOURC
 <summary>Show solution</summary>
 
 **Answer: (B) Ashoka Chakra, Kirti Chakra, Shaurya Chakra** — Param/Maha/Vir Chakra are wartime awards.
+
+
+**Memory anchor:** Peacetime trio Ashoka–Kirti–Shaurya all start soft and peaceful; Param/Maha/Vir belong to war.
 
 </details>
 
@@ -579,6 +741,11 @@ Practice MCQs inferred from the 2 Jan 2027 Shift-1 analysis (see `03-GK-GS-SOURC
 
 **Answer: (C) Uttar Pradesh**.
 
+
+![Uttar Pradesh highlighted](assets/gk-anchors/maps/g64-up-agrivoltaic.svg)
+
+**Memory anchor:** Farms and solar panels sharing the same fields — Uttar Pradesh is reported as the first agri-voltaic state.
+
 </details>
 
 **G65.** Rabindranath Tagore won the Nobel Prize in Literature (1913) for:
@@ -588,6 +755,11 @@ Practice MCQs inferred from the 2 Jan 2027 Shift-1 analysis (see `03-GK-GS-SOURC
 
 **Answer: (C) Gitanjali** — the first non-European laureate in Literature; Bengali original 1910, Yeats wrote the English introduction.
 
+
+![Rabindranath Tagore portrait](assets/gk-anchors/persons/g65-tagore.jpg)
+
+**Memory anchor:** Tagore — *Gitanjali* brought him the 1913 Nobel Prize, the first in Literature for a non-European.
+
 </details>
 
 **G66.** The Thillai Nataraj Temple, with 108 Bharatanatyam poses carved on its gopurams, is at:
@@ -596,6 +768,11 @@ Practice MCQs inferred from the 2 Jan 2027 Shift-1 analysis (see `03-GK-GS-SOURC
 <summary>Show solution</summary>
 
 **Answer: (B) Chidambaram** (Tamil Nadu) — Natyanjali festival at Mahashivratri; Bharatanatyam's old name was Sadir.
+
+
+![Tamil Nadu highlighted with Chidambaram pinned](assets/gk-anchors/maps/g66-chidambaram.svg)
+
+**Memory anchor:** Chidambaram's Thillai Nataraj temple — Shiva dances here as Nataraja, with 108 Bharatanatyam poses carved on its gopurams.
 
 </details>
 
@@ -615,6 +792,9 @@ Practice MCQs inferred from the 2 Jan 2027 Shift-1 analysis (see `03-GK-GS-SOURC
 
 **Answer: (D) Save**.
 
+
+**Memory anchor:** Ctrl + S: **S** is literally for **S**ave.
+
 </details>
 
 **G69.** Ctrl + A is the shortcut to:
@@ -624,6 +804,9 @@ Practice MCQs inferred from the 2 Jan 2027 Shift-1 analysis (see `03-GK-GS-SOURC
 
 **Answer: (A) Select all**.
 
+
+**Memory anchor:** Ctrl + A: **A** is for **A**ll — select everything at once.
+
 </details>
 
 **G70.** F12 / Shift + F12 opens:
@@ -632,6 +815,9 @@ Practice MCQs inferred from the 2 Jan 2027 Shift-1 analysis (see `03-GK-GS-SOURC
 <summary>Show solution</summary>
 
 **Answer: (B) Save As** — save under a new name or location.
+
+
+**Memory anchor:** F12 — think 'File under a new name': Save As.
 
 </details>
 
@@ -678,6 +864,11 @@ Practice MCQs inferred from the 2 Jan 2027 Shift-1 analysis (see `03-GK-GS-SOURC
 
 **Answer: (B) Bihar** — 1,106 persons/km²; West Bengal 1,028 second, Kerala 860 third; lowest Arunachal Pradesh (17); Delhi highest including UTs (11,320); India average 382.
 
+
+![Bihar highlighted as the densest state](assets/gk-anchors/maps/g75-bihar-density.svg)
+
+**Memory anchor:** 1,106 people in every square kilometre — Bihar is the densest *state* (only Delhi, a UT, packs in more).
+
 </details>
 
 **G76.** The computer characteristic "gives correct, uniform results over a long time without error or interruption" is:
@@ -705,6 +896,13 @@ Practice MCQs inferred from the 2 Jan 2027 Shift-1 analysis (see `03-GK-GS-SOURC
 
 **Answer: (B) Mammootty and Kartik Aaryan** — for *Bramayugam* and *Chandu Champion* respectively (the SRK–Vikrant pair was the 71st Awards).
 
+
+![Mammootty portrait](assets/gk-anchors/persons/g78-mammootty.jpg)
+
+![Kartik Aaryan as in Chandu Champion](assets/gk-anchors/persons/g78-kartik-aaryan.jpg)
+
+**Memory anchor:** A shared crown: Mammootty (*Bramayugam*) and Kartik Aaryan (*Chandu Champion*) — two faces, one Best Actor award.
+
 </details>
 
 **G79.** The Dadasaheb Phalke Award (72nd NFAs) went to:
@@ -713,6 +911,11 @@ Practice MCQs inferred from the 2 Jan 2027 Shift-1 analysis (see `03-GK-GS-SOURC
 <summary>Show solution</summary>
 
 **Answer: (B) Anant Nag** (Kannada actor) — the award began in 1954 (first honour to *Shyamchi Aai*); Best Actress was Yami Gautam and Best Popular Film was *Kalki 2898 AD*.
+
+
+![Anant Nag smiling portrait](assets/gk-anchors/persons/g79-anant-nag.jpg)
+
+**Memory anchor:** Anant Nag — Kannada cinema's veteran received the Dadasaheb Phalke Award at the 72nd National Film Awards.
 
 </details>
 
@@ -723,6 +926,11 @@ Practice MCQs inferred from the 2 Jan 2027 Shift-1 analysis (see `03-GK-GS-SOURC
 
 **Answer: (B) Lord Curzon** — the partition was annulled by Hardinge II at the 1911 Delhi Durbar.
 
+
+![Lord Curzon in viceregal robes, c. 1905](assets/gk-anchors/persons/g80-curzon.jpg)
+
+**Memory anchor:** Curzon in full viceregal dress — the Viceroy who partitioned Bengal on 16 October 1905.
+
 </details>
 
 **G81.** "Tocopherol" is the chemical name of vitamin:
@@ -731,6 +939,9 @@ Practice MCQs inferred from the 2 Jan 2027 Shift-1 analysis (see `03-GK-GS-SOURC
 <summary>Show solution</summary>
 
 **Answer: (C) E** — the "beauty vitamin"; A (retinol) deficiency → night blindness; D → rickets; K → clotting.
+
+
+**Memory anchor:** Tocopherol starts with 'toco', echoing 'touch'/skin — vitamin E, the beauty vitamin.
 
 </details>
 
@@ -750,6 +961,11 @@ Practice MCQs inferred from the 2 Jan 2027 Shift-1 analysis (see `03-GK-GS-SOURC
 
 **Answer: (B) Odisha** — first Indian Ramsar site (1981); largest freshwater lake is Wular (J&K), inland saltwater lake is Sambhar (Rajasthan).
 
+
+![Odisha highlighted with Chilika Lake pinned](assets/gk-anchors/maps/g83-chilika.svg)
+
+**Memory anchor:** Chilika spreads along Odisha's coast — India's largest brackish-water lagoon and its first Ramsar site (1981).
+
 </details>
 
 **G84.** The speed of sound is highest in:
@@ -768,6 +984,11 @@ Practice MCQs inferred from the 2 Jan 2027 Shift-1 analysis (see `03-GK-GS-SOURC
 
 **Answer: (B) The Chauri Chaura incident** (4 Feb 1922, Gorakhpur) — the movement had begun 1 Aug 1920.
 
+
+![Uttar Pradesh highlighted with Gorakhpur pinned](assets/gk-anchors/maps/g85-chauri-chaura.svg)
+
+**Memory anchor:** Chauri Chaura, Gorakhpur — one violent spark on 4 February 1922, and Gandhi halted the Non-Cooperation Movement.
+
 </details>
 
 **G86.** The father of the Green Revolution in India is:
@@ -776,6 +997,11 @@ Practice MCQs inferred from the 2 Jan 2027 Shift-1 analysis (see `03-GK-GS-SOURC
 <summary>Show solution</summary>
 
 **Answer: (B) Dr M. S. Swaminathan** — 1966–67 programme, wheat benefited most; Borlaug is the world father, Kurien the White Revolution father.
+
+
+![M. S. Swaminathan at an agrobiodiversity congress](assets/gk-anchors/persons/g86-swaminathan.webp)
+
+**Memory anchor:** Dr Swaminathan at a farm-science congress — father of India's Green Revolution (wheat, 1966–67).
 
 </details>
 
@@ -813,6 +1039,11 @@ Practice MCQs inferred from the 2 Jan 2027 Shift-1 analysis (see `03-GK-GS-SOURC
 
 **Answer: (A) San Francisco, USA** — president Sohan Singh Bhakna, secretary Lala Hardayal; its weekly was named *Gadar*.
 
+
+![United States highlighted with San Francisco pinned](assets/gk-anchors/maps/g90-san-francisco.svg)
+
+**Memory anchor:** An ocean away from Punjab: the Ghadar Party was founded in San Francisco on 1 November 1913.
+
 </details>
 
 **G91.** ROM (Read-Only Memory) is:
@@ -830,6 +1061,11 @@ Practice MCQs inferred from the 2 Jan 2027 Shift-1 analysis (see `03-GK-GS-SOURC
 <summary>Show solution</summary>
 
 **Answer: (A) Atmaram Pandurang** — inspired by Keshab Chandra Sen; Brahmo Samaj (1828, Ram Mohan Roy) and Arya Samaj (1875, Dayananda) are the companions.
+
+
+![Maharashtra highlighted with Mumbai pinned](assets/gk-anchors/maps/g92-prarthana-mumbai.svg)
+
+**Memory anchor:** Mumbai, 1867 — Atmaram Pandurang's Prarthana Samaj prayed and worked for social reform.
 
 </details>
 
@@ -849,6 +1085,11 @@ Practice MCQs inferred from the 2 Jan 2027 Shift-1 analysis (see `03-GK-GS-SOURC
 
 **Answer: (C) Nathu La** — Nathu La and Jelep La are in Sikkim (to Tibet/China); the Sutlej enters India through Shipki La (HP).
 
+
+![Himachal Pradesh and Sikkim highlighted with Shipki La, Rohtang, Jalori and Nathu La pinned](assets/gk-anchors/maps/g94-passes.svg)
+
+**Memory anchor:** Three passes huddle in Himachal (Shipki La, Rohtang, Jalori) — Nathu La is the far-eastern odd one out, in Sikkim.
+
 </details>
 
 **G95.** In photosynthesis, plants take in ______ and release ______.
@@ -867,6 +1108,11 @@ Practice MCQs inferred from the 2 Jan 2027 Shift-1 analysis (see `03-GK-GS-SOURC
 
 **Answer: (C) Sarnath** — the first sermon (Dharmachakra Pravartana); Bodh Gaya is the enlightenment site, Lumbini the birthplace, Kushinagar the mahaparinirvana.
 
+
+![Uttar Pradesh and Bihar highlighted with Lumbini, Bodh Gaya, Sarnath and Kushinagar pinned](assets/gk-anchors/maps/g96-buddha-places.svg)
+
+**Memory anchor:** Walk the life in order: born Lumbini, enlightenment Bodh Gaya, star-marked first sermon at Sarnath (near Varanasi), mahaparinirvana at Kushinagar.
+
 </details>
 
 **G97.** Who received the Ashoka Chakra on the eve of the 77th Republic Day (2026)?
@@ -875,6 +1121,11 @@ Practice MCQs inferred from the 2 Jan 2027 Shift-1 analysis (see `03-GK-GS-SOURC
 <summary>Show solution</summary>
 
 **Answer: (A) Capt Shubhanshu Shukla**.
+
+
+![Shubhanshu Shukla in his Axiom spacesuit waving](assets/gk-anchors/persons/g97-shubhanshu-shukla.jpg)
+
+**Memory anchor:** Shubhanshu in his Axiom suit, waving — India's astronaut on the ISS, honoured with the Ashoka Chakra (2026), as reported.
 
 </details>
 
@@ -894,6 +1145,11 @@ Practice MCQs inferred from the 2 Jan 2027 Shift-1 analysis (see `03-GK-GS-SOURC
 
 **Answer: (A) Pandit Madan Mohan Malviya** — "truth alone triumphs".
 
+
+![Madan Mohan Malviya in a white turban](assets/gk-anchors/persons/g99-malviya.jpg)
+
+**Memory anchor:** Malviya in his white turban — 'Satyameva Jayate' owes its fame to him, not to Gandhi.
+
 </details>
 
 **G100.** The image of an object is formed on the ______ of the human eye.
@@ -911,6 +1167,11 @@ Practice MCQs inferred from the 2 Jan 2027 Shift-1 analysis (see `03-GK-GS-SOURC
 <summary>Show solution</summary>
 
 **Answer: (B) Mohammad Ali and Shaukat Ali** — the Ali brothers, for Hindu–Muslim unity.
+
+
+![Maulana Shaukat Ali in a crescent cap](assets/gk-anchors/persons/g101-shaukat-ali.jpg)
+
+**Memory anchor:** Shaukat Ali — with his brother Mohammad Ali he led the Khilafat Movement for Hindu–Muslim unity.
 
 </details>
 
@@ -930,6 +1191,11 @@ Practice MCQs inferred from the 2 Jan 2027 Shift-1 analysis (see `03-GK-GS-SOURC
 
 **Answer: (B) Ahmad Shah Abdali and the Marathas** — Maratha defeat.
 
+
+![Haryana highlighted with Panipat pinned](assets/gk-anchors/maps/g103-panipat.svg)
+
+**Memory anchor:** Panipat in Haryana — Ahmad Shah Abdali crushed the Marathas here on 14 January 1761.
+
 </details>
 
 **G104.** URL stands for:
@@ -947,6 +1213,9 @@ Practice MCQs inferred from the 2 Jan 2027 Shift-1 analysis (see `03-GK-GS-SOURC
 <summary>Show solution</summary>
 
 **Answer: (B) 6** — three RBI-side (Governor chairs) and three Government nominees.
+
+
+**Memory anchor:** MPC = 6 members: three from the RBI (the Governor chairs) plus three Government nominees.
 
 </details>
 
@@ -984,6 +1253,13 @@ Practice MCQs inferred from the 2 Jan 2027 Shift-1 analysis (see `03-GK-GS-SOURC
 
 **Answer: (B) Jawaharlal Nehru** — December 1929, on the banks of the Ravi.
 
+
+![Punjab highlighted with Lahore pinned across the border](assets/gk-anchors/maps/g109-lahore.svg)
+
+![Young Jawaharlal Nehru, 1906 portrait](assets/gk-anchors/persons/g109-nehru.jpg)
+
+**Memory anchor:** Lahore on the Ravi: in December 1929 young Nehru (below, in a 1906 portrait) presided here and Purna Swaraj was declared — today Lahore is in Pakistan.
+
 </details>
 
 **G110.** Which pair mainly helps in blood clotting?
@@ -1001,6 +1277,11 @@ Practice MCQs inferred from the 2 Jan 2027 Shift-1 analysis (see `03-GK-GS-SOURC
 <summary>Show solution</summary>
 
 **Answer: (C) Godavari** — length about 1,465 km.
+
+
+![Godavari river course drawn from Nashik to the Bay of Bengal](assets/gk-anchors/maps/g111-godavari.svg)
+
+**Memory anchor:** Trace the blue line from Trimbak (Nashik) to the sea — about 1,465 km, the 'Dakshin Ganga'.
 
 </details>
 
@@ -1037,6 +1318,11 @@ Practice MCQs inferred from the 2 Jan 2027 Shift-1 analysis (see `03-GK-GS-SOURC
 <summary>Show solution</summary>
 
 **Answer: (A) 1855** — from Bhognadih (Sahibganj, Jharkhand), led by Sidhu, Kanhu, Chand and Bhairav against exploitation by landlords and moneylenders ("dikus").
+
+
+![Jharkhand highlighted with Bhognadih pinned](assets/gk-anchors/maps/g115-santhal.svg)
+
+**Memory anchor:** Bhognadih in Sahibganj, Jharkhand — Sidhu and Kanhu raised the Santhal Hul here in 1855.
 
 </details>
 
@@ -1092,6 +1378,13 @@ Practice MCQs inferred from the 2 Jan 2027 Shift-1 analysis (see `03-GK-GS-SOURC
 
 **Answer: (B) Dadabhai Naoroji** — of the "drain of wealth" theory; Bose founded the Indian Society (1872) and Tilak a Home Rule League (1916).
 
+
+![United Kingdom highlighted with London pinned](assets/gk-anchors/maps/g121-london.svg)
+
+![Dadabhai Naoroji, 1892 photograph](assets/gk-anchors/persons/g121-naoroji.jpg)
+
+**Memory anchor:** London, 1866: Naoroji (below) founded the East India Association in the imperial capital itself.
+
 </details>
 
 **G122.** Bankim Chandra Chatterjee's novel (1882) containing "Vande Mataram" is:
@@ -1128,6 +1421,11 @@ Practice MCQs inferred from the 2 Jan 2027 Shift-1 analysis (see `03-GK-GS-SOURC
 
 **Answer: (C) Maharashtra** — 143 medals as reported; Haryana second (105), Rajasthan third (57).
 
+
+![Maharashtra highlighted](assets/gk-anchors/maps/g125-khelo-maharashtra.svg)
+
+**Memory anchor:** **M**aharashtra took the **m**aximum — 143 medals, top of the Khelo 2026 tally.
+
 </details>
 
 ---
@@ -1140,6 +1438,11 @@ Practice MCQs inferred from the 2 Jan 2027 Shift-1 analysis (see `03-GK-GS-SOURC
 <summary>Show solution</summary>
 
 **Answer: (B) Gaya** — Maitraka-period records; first Maitraka grant (502 CE) was by Dronasinha.
+
+
+![Bihar highlighted with Gaya pinned](assets/gk-anchors/maps/r1-gaya.svg)
+
+**Memory anchor:** Gaya in south Bihar — its 554 CE inscription is linked to Yajnavarman.
 
 </details>
 
@@ -1159,6 +1462,11 @@ Practice MCQs inferred from the 2 Jan 2027 Shift-1 analysis (see `03-GK-GS-SOURC
 
 **Answer: (B) C. Beadon (1915)** — Maski (Karnataka) is a key early Ashokan edict site.
 
+
+![Karnataka highlighted with Maski pinned](assets/gk-anchors/maps/r3-maski.svg)
+
+**Memory anchor:** Maski in Raichur country, Karnataka — its key Ashoka edict surfaced only in 1915.
+
 </details>
 
 **R4.** The Board of Control under the Charter Act 1793 was headed by:
@@ -1176,6 +1484,11 @@ Practice MCQs inferred from the 2 Jan 2027 Shift-1 analysis (see `03-GK-GS-SOURC
 <summary>Show solution</summary>
 
 **Answer: (C) 1,046**.
+
+
+![Goa highlighted](assets/gk-anchors/maps/r5-goa.svg)
+
+**Memory anchor:** Tiny Goa, giant ratio: ST sex ratio 1,046 (Census 2011).
 
 </details>
 
@@ -1212,6 +1525,9 @@ Practice MCQs inferred from the 2 Jan 2027 Shift-1 analysis (see `03-GK-GS-SOURC
 <summary>Show solution</summary>
 
 **Answer: (B) 0.01 °C** — ice, liquid water and vapour coexist here.
+
+
+**Memory anchor:** 0.01 °C — a whisker above freezing, the single point where ice, liquid water and vapour coexist.
 
 </details>
 
@@ -1293,6 +1609,11 @@ Practice MCQs inferred from the 2 Jan 2027 Shift-1 analysis (see `03-GK-GS-SOURC
 <summary>Show solution</summary>
 
 **Answer: (C) Malé** — India held the BIMSTEC chair at that time.
+
+
+![Malé pinned in the Maldives south of India](assets/gk-anchors/maps/r18-male.svg)
+
+**Memory anchor:** Drop south past Kerala to Malé — BIMSTEC's February 2025 ministerial council met in the Maldives.
 
 </details>
 

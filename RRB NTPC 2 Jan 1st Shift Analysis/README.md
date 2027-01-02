@@ -39,7 +39,7 @@ repeat attempts; they are listed in §B and contribute nothing.
 | `04-MISCELLANEOUS-SOURCE.md` | Overall review: level consensus, good attempts, student voices, centre logistics, pattern change, exclusions |
 | `05-MATHS-MCQs-SOLUTIONS.md` | 27 practice MCQs inferred from the reported maths topics (incl. the 6 recovered stems), each with 5 solution methods in a dropdown (Method 5 = logical fallback; video sources in `08`) |
 | `06-REASONING-MCQs-SOLUTIONS.md` | 23 practice MCQs inferred from the reported reasoning topics (incl. the 3 option-verified questions), with step-by-step solutions in dropdowns |
-| `07-GK-MCQs-SOLUTIONS.md` | 145 practice MCQs inferred from the reported GK questions (G1–G125 + 20-item revision set), each with 4 options and a one-line solution in a dropdown; keys follow the videos' answers as resolved in `03-GK-GS-SOURCE.md` |
+| `07-GK-MCQs-SOLUTIONS.md` | 145 practice MCQs inferred from the reported GK questions (G1–G125 + 20-item revision set), each with 4 options and a one-line solution in a dropdown; keys follow the videos' answers as resolved in `03-GK-GS-SOURCE.md`; 65 questions carry a visual memory anchor (map/photograph + caption) in the dropdown — sources in `10` |
 | `08-MATHS-SOLUTIONS-SOURCES.md` | Maths solution-method sources: 19 YouTube videos (transcripts fetched and read) mined for the different solving methods used in `05`, with per-video technique notes, an MCQ mapping table, and the failed-fetch list |
 | `09-REASONING-SOLUTIONS-SOURCES.md` | Reasoning solution-method sources: 10 YouTube videos (transcripts fetched and read) mined for the different solving methods used in `06`, with per-video technique notes, an MCQ mapping table, and the failed-fetch list |
 
@@ -182,4 +182,6 @@ listed but not mined as Shift-1-only sources:
 - Testbook — RRB NTPC UG CBT 1 Exam Analysis 2027 LIVE (2 Jan): timings/pattern, expected ranges pre-feedback ([link](https://testbook.com/news/rrb-ntpc-ug-cbt-1-exam-analysis-2026-27-live/))
 - ExamAtlas — shift-wise good-attempts compilation naming Adda247, Career Power, Guidely, Shiksha ([link](https://examatlas.com/blogs/rrb-ntpc-exam-analysis))
 - Career Power — 2 January Shift 1 difficulty & good-attempts page; memory-based paper article ([link](https://www.careerpower.in/blog/rrb-ntpc-ug-exam-analysis-2027), [link](https://www.careerpower.in/blog/rrb-ntpc-ug-question-paper-2027))
+- Mission Gyan — RRB NTPC UG Exam Analysis 2027: 2 January Shift 1 ([link](https://blog.missiongyan.com/rrb-ntpc-ug-exam-analysis-2027/))
+xam-analysis-2027), [link](https://www.careerpower.in/blog/rrb-ntpc-ug-question-paper-2027))
 - Mission Gyan — RRB NTPC UG Exam Analysis 2027: 2 January Shift 1 ([link](https://blog.missiongyan.com/rrb-ntpc-ug-exam-analysis-2027/))
