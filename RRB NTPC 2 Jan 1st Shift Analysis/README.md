@@ -41,6 +41,7 @@ repeat attempts; they are listed in §B and contribute nothing.
 | `06-REASONING-MCQs-SOLUTIONS.md` | 23 practice MCQs inferred from the reported reasoning topics (incl. the 3 option-verified questions), with step-by-step solutions in dropdowns |
 | `07-GK-MCQs-SOLUTIONS.md` | 145 practice MCQs inferred from the reported GK questions (G1–G125 + 20-item revision set), each with 4 options and a one-line solution in a dropdown; keys follow the videos' answers as resolved in `03-GK-GS-SOURCE.md` |
 | `08-MATHS-SOLUTIONS-SOURCES.md` | Maths solution-method sources: 19 YouTube videos (transcripts fetched and read) mined for the different solving methods used in `05`, with per-video technique notes, an MCQ mapping table, and the failed-fetch list |
+| `09-REASONING-SOLUTIONS-SOURCES.md` | Reasoning solution-method sources: 10 YouTube videos (transcripts fetched and read) mined for the different solving methods used in `06`, with per-video technique notes, an MCQ mapping table, and the failed-fetch list |
 
 ## How the MCQ files were compiled (read this first)
 
