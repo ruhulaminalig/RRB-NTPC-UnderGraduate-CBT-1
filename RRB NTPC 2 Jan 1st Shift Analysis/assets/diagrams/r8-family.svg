@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="540" viewBox="0 0 920 540" font-family="DejaVu Sans, Verdana, sans-serif">
+<rect x="0" y="0" width="920" height="540" fill="#fdfcf7"/>
+<text x="26" y="24" font-size="16.5" font-weight="bold" fill="#54451f">Blood-relation tree — generations top-down (schematic)</text>
+<rect x="360" y="80" width="200" height="62" rx="10" fill="#fbe3ae" stroke="#c0392b" stroke-width="2.4"/>
+<text x="460" y="108" font-size="19" font-weight="bold" fill="#3a3325" text-anchor="middle">D</text>
+<text x="460" y="130" font-size="13" fill="#3a3325" text-anchor="middle">grandfather</text>
+<rect x="360" y="215" width="200" height="62" rx="10" fill="#f4eedd" stroke="#3a3325" stroke-width="1.8"/>
+<text x="460" y="243" font-size="19" font-weight="bold" fill="#3a3325" text-anchor="middle">C</text>
+<text x="460" y="265" font-size="13" fill="#3a3325" text-anchor="middle">mother</text>
+<rect x="245" y="350" width="200" height="62" rx="10" fill="#f4eedd" stroke="#3a3325" stroke-width="1.8"/>
+<text x="345" y="378" font-size="19" font-weight="bold" fill="#3a3325" text-anchor="middle">A</text>
+<text x="345" y="400" font-size="13" fill="#3a3325" text-anchor="middle">brother</text>
+<rect x="505" y="350" width="200" height="62" rx="10" fill="#f4eedd" stroke="#3a3325" stroke-width="1.8"/>
+<text x="605" y="378" font-size="19" font-weight="bold" fill="#3a3325" text-anchor="middle">B</text>
+<text x="605" y="400" font-size="13" fill="#3a3325" text-anchor="middle">you</text>
+<line x1="460" y1="142" x2="460" y2="215" stroke="#c0392b" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="410" y1="277" x2="345" y2="350" stroke="#3a3325" stroke-width="2.0" stroke-linecap="round"/>
+<line x1="510" y1="277" x2="575" y2="350" stroke="#c0392b" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="345" y1="381" x2="505" y2="381" stroke="#3a3325" stroke-width="1.8" stroke-dasharray="6 5" stroke-linecap="round"/>
+<text x="460" y="480" font-size="15" font-weight="bold" fill="#1d4e7e" text-anchor="middle">Read up the tree from B: B -&gt; C (mother) -&gt; D = mother's father</text>
+<text x="460" y="506" font-size="15" font-weight="bold" fill="#c0392b" text-anchor="middle">D is B's maternal grandfather (nana).</text>
+</svg>
