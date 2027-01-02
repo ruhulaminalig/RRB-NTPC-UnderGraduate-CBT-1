@@ -37,9 +37,9 @@ repeat attempts; they are listed in §B and contribute nothing.
 | `02-REASONING-SOURCE.md` | Reasoning as reported: level, topic map, what did NOT come, exact reported questions |
 | `03-GK-GS-SOURCE.md` | GK/GS as reported: CA/static split, subject-wise break-up, video-wise question inventories |
 | `04-MISCELLANEOUS-SOURCE.md` | Overall review: level consensus, good attempts, student voices, centre logistics, pattern change, exclusions |
-| `05-MATHS-MCQs-SOLUTIONS.md` | 27 practice MCQs inferred from the reported maths topics (incl. the 6 recovered stems), with round-style worked solutions |
-| `06-REASONING-MCQs-SOLUTIONS.md` | 23 practice MCQs inferred from the reported reasoning topics (incl. the 3 option-verified questions), with step-by-step solutions |
-| `07-GK-MCQs-SOLUTIONS.md` | 145 practice MCQs inferred from the reported GK questions (G1–G125 + 20-item revision set), each with 4 options and a one-line solution; keys follow the videos' answers as resolved in `03-GK-GS-SOURCE.md` |
+| `05-MATHS-MCQs-SOLUTIONS.md` | 27 practice MCQs inferred from the reported maths topics (incl. the 6 recovered stems), with round-style worked solutions in dropdowns (click "Show solution" after attempting) |
+| `06-REASONING-MCQs-SOLUTIONS.md` | 23 practice MCQs inferred from the reported reasoning topics (incl. the 3 option-verified questions), with step-by-step solutions in dropdowns |
+| `07-GK-MCQs-SOLUTIONS.md` | 145 practice MCQs inferred from the reported GK questions (G1–G125 + 20-item revision set), each with 4 options and a one-line solution in a dropdown; keys follow the videos' answers as resolved in `03-GK-GS-SOURCE.md` |
 
 ## How the MCQ files were compiled (read this first)
 
