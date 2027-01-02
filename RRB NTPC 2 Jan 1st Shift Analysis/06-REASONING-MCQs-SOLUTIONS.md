@@ -12,6 +12,10 @@ Practice MCQs inferred from the 2 Jan 2027 Shift-1 analysis (see `02-REASONING-S
 
 **Answer: (C) R**
 
+![Schematic circular seating with eight seats facing the centre](assets/diagrams/r1-seating.svg)
+
+Circular-seating schematic: everyone faces the centre, so a person's right hand points anticlockwise — redraw with the question's own names (schematic).
+
 Method 1 — Direct placement: facing the centre, left is clockwise. Seat P, put T opposite him (3rd seat clockwise), S second-to-left of P (2 clockwise seats from P), and Q between R and T. Clockwise order: **P – U – S – T – Q – R**. The 3rd seat from S is **R**.
 
 Method 2 — Seat numbering: number the seats 1–6 clockwise starting at P: P = 1, T = 4 (opposite), S = 3, Q = 5 (next to T with R beyond), R = 6. Opposite of seat 3 is seat 6, so **R**.
@@ -150,6 +154,10 @@ Method 5 — Logical fallback: "between" counts only the places strictly inside 
 <summary>Show solution</summary>
 
 **Answer: (B) Maternal grandfather (nana)**
+
+![Schematic family tree with grandfather, mother and two children](assets/diagrams/r8-family.svg)
+
+Family-tree schematic: draw generations top-down, then read the relation off the tree — B's mother C, her father D (schematic; redraw with the question's names).
 
 Method 1 — Family tree: draw generations — C with her children A and B below her; D above C as C's father. D stands two generations above B, on the mother's side.
 
@@ -322,6 +330,10 @@ Method 5 — Logical fallback: positions counted from A = 1 give 2, 4, 7, 11, 16
 
 **Answer: (C) East**
 
+![Schematic direction walk: north, right turn east, right turn south](assets/diagrams/r17-direction.svg)
+
+Direction-walk schematic: a right turn from north faces east, two right turns face south again — net displacement is the eastward leg only (schematic).
+
 Method 1 — Facing-walk: start facing north. A right turn (90° clockwise from facing) points him east; walk 8 m. A second right turn points him south; walk 10 m. Path: N 10, E 8, S 10.
 
 Method 2 — Coordinate plot: (0, 0) → (0, 10) → (8, 10) → (8, 0). His end position relative to the start is (8, 0): 8 m due **east**.
@@ -378,6 +390,10 @@ Method 5 — Logical fallback: count from the top down to Rohit inclusive gives 
 <summary>Show solution</summary>
 
 **Answer: (B) 18**
+
+![Schematic row of 18 with Meera 7th from left and 12th from right](assets/diagrams/r20-row.svg)
+
+Row schematic: Total = (position from left) + (position from right) − 1, because the person is counted twice (schematic).
 
 Method 1 — Formula: total = left rank + right rank − 1 = $7 + 12 - 1 = 18$.
 

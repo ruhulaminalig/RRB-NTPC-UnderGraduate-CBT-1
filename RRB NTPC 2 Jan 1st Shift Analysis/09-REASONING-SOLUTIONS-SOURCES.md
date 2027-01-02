@@ -162,3 +162,18 @@ below, not mined. Descriptions are never treated as transcripts.
   puzzles but **no cleanly fetched worked-solution video**; R23's
   methods are therefore labelled derivations (letter-bank elimination)
   in the mapping table rather than attributed to a video.
+
+## Diagrams (original schematics)
+
+Hand-coded SVG schematics (`assets/generate_reasoning_diagrams.py` ->
+`assets/diagrams/`), inserted in `06` after the Answer line of the
+first question of each type that needs a picture. Generic teaching
+figures (placeholder seats/names), each labelled "(schematic)" and
+render-QA'd:
+
+| File | Question | Shows |
+|---|---|---|
+| `assets/diagrams/r1-seating.svg` | R1 (circular seating R1-R7) | 8 seats facing centre; right = anticlockwise cue |
+| `assets/diagrams/r8-family.svg` | R8 (blood relations R8-R9) | Top-down tree: D -> C -> A, B |
+| `assets/diagrams/r17-direction.svg` | R17 (direction R17-R18) | N-E-S walk; net displacement dashed |
+| `assets/diagrams/r20-row.svg` | R20 (ranking R19-R20) | 18-cell row; Total = L + R - 1 brackets |
